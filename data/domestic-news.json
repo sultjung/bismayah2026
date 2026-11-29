@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-11-29T02:02:00.644Z",
+  "generatedAt": "2026-11-29T10:20:40.821Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 222,
+  "count": 225,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,16 +23,16 @@
   ],
   "debug": [
     {
-      "query": "비스마야",
-      "ok": true,
-      "beforeFilter": 27,
-      "afterFilter": 27
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 29
+      "beforeFilter": 29,
+      "afterFilter": 28
+    },
+    {
+      "query": "비스마야",
+      "ok": true,
+      "beforeFilter": 26,
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -42,32 +42,27 @@
     },
     {
       "query": "\"이라크\" \"건설\"",
-      "ok": false,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "query": "\"이라크\" \"주택\"",
       "ok": true,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"투자\"",
       "ok": true,
+      "beforeFilter": 18,
+      "afterFilter": 17
+    },
+    {
+      "query": "\"이라크\" \"주택\"",
+      "ok": true,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"신도시\"",
       "ok": true,
-      "beforeFilter": 25,
-      "afterFilter": 25
-    },
-    {
-      "query": "\"한화\" \"인프라\"",
-      "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 28
+      "beforeFilter": 13,
+      "afterFilter": 13
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -77,8 +72,15 @@
     },
     {
       "query": "\"한화 건설부문\"",
-      "ok": false,
-      "error": "HTTP 429 Too Many Requests"
+      "ok": true,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "ok": true,
+      "beforeFilter": 30,
+      "afterFilter": 28
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -1210,6 +1212,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-11-28T11:39:42.860Z"
+    },
+    {
+      "title": "대우건설, 이라크에 중동 최초 침매터널 준공 - 데이터뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "데이터뉴스",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13TGc0LTBrMFhSU0Frbk1CQ3Vtd3JfTXFvdkxyVUV1eUZCcE5iVlBQZC1BLVlBYzRxdGZDUlEzdWxUYzFseTZYemNVZHZlTjVtVTFFdHRmTjR2amhXZUQwNQ?oc=5",
+      "query": "\"이라크\" \"건설\"",
+      "category": "domestic",
+      "description": "대우건설, 이라크에 중동 최초 침매터널 준공 데이터뉴스",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+건설",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-29T10:20:40.821Z"
     },
     {
       "title": "대우건설, 중동 최초 이라크 침매터널 완공 - 위키리크스한국",
@@ -3742,6 +3763,24 @@
       "excludedRules": []
     },
     {
+      "title": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박 - JTBC",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "JTBC",
+      "publishedAt": "2026-11-28T13:35:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzVjlGR21UNmE3cktVT2ZzM2QwYlhXYmpjV2lrNUo2d1Q1NEt4djd4eE5mQ3NsTlBhN2UwWFA0eXNJWHR0X2Q2UlN1MnhXb29YcHJMTQ?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박 JTBC",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-29T10:20:40.821Z"
+    },
+    {
       "title": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박 - 머니투데이 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
@@ -3920,6 +3959,24 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-11-27T02:50:42.537Z"
+    },
+    {
+      "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 하나뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "하나뉴스",
+      "publishedAt": "2026-11-26T11:47:11.000Z",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VMng5N1VWTjZXNVdVMUNNRl9UMlZ0QWJQdUROWEhnemxHRUQxTHZBWTlzS1pJLTlkSVhFSUVFREM1aDJGWi12b2JfYUFua3ZWZzFVY1JSckJsNWJnMElaWHVBSW5Oci05Ri1jUGh3?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 하나뉴스",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-29T10:20:40.821Z"
     },
     {
       "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 누리일보",
@@ -4167,13 +4224,13 @@
     }
   ],
   "incremental": {
-    "reused": 118,
+    "reused": 129,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 102,
+    "retained": 93,
     "deferred": 0
   }
 }
