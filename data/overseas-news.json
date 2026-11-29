@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-11-29T01:15:15.812Z",
+  "generatedAt": "2026-11-29T02:02:00.644Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -80,22 +80,16 @@
       "afterFilter": 0
     },
     {
+      "query": "\"بسماية\"",
+      "ok": true,
+      "beforeFilter": 17,
+      "afterFilter": 17
+    },
+    {
       "query": "\"بسمايه\"",
       "ok": true,
       "beforeFilter": 2,
       "afterFilter": 0
-    },
-    {
-      "query": "\"مشروع بسماية\"",
-      "ok": true,
-      "beforeFilter": 8,
-      "afterFilter": 8
-    },
-    {
-      "query": "\"بسماية\"",
-      "ok": true,
-      "beforeFilter": 16,
-      "afterFilter": 16
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -104,10 +98,9 @@
       "afterFilter": 2
     },
     {
-      "query": "\"خدمات بسماية\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "query": "\"مشروع بسماية\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -122,7 +115,7 @@
       "afterFilter": 5
     },
     {
-      "query": "\"ماء بسماية\"",
+      "query": "\"خدمات بسماية\"",
       "ok": true,
       "beforeFilter": 0,
       "afterFilter": 0
@@ -134,16 +127,16 @@
       "afterFilter": 0
     },
     {
+      "query": "\"ماء بسماية\"",
+      "ok": true,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
       "ok": true,
       "beforeFilter": 9,
       "afterFilter": 8
-    },
-    {
-      "query": "\"العراق\" \"بسماية\"",
-      "ok": true,
-      "beforeFilter": 7,
-      "afterFilter": 6
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -152,10 +145,15 @@
       "afterFilter": 0
     },
     {
-      "query": "\"بغداد\" \"بسماية\"",
+      "query": "\"العراق\" \"بسماية\"",
       "ok": true,
-      "beforeFilter": 6,
+      "beforeFilter": 7,
       "afterFilter": 6
+    },
+    {
+      "query": "\"بغداد\" \"بسماية\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"هانوا\" \"العراق\"",
@@ -182,52 +180,50 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Bismayah\" \"Hanwha\"",
+      "query": "\"العراق\" \"مجمع سكني\"",
       "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "ok": true,
-      "beforeFilter": 10,
-      "afterFilter": 6
+      "beforeFilter": 15,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
       "ok": true,
       "beforeFilter": 25,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
-      "query": "\"العراق\" \"مجمع سكني\"",
-      "ok": true,
-      "beforeFilter": 15,
-      "afterFilter": 9
+      "query": "\"Bismayah\" \"Hanwha\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
       "ok": true,
-      "beforeFilter": 16,
-      "afterFilter": 9
-    },
-    {
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "ok": true,
-      "beforeFilter": 11,
-      "afterFilter": 5
+      "beforeFilter": 15,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 11
+      "beforeFilter": 8,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
       "ok": true,
       "beforeFilter": 9,
       "afterFilter": 6
+    },
+    {
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "ok": true,
+      "beforeFilter": 30,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -244,26 +240,14 @@
     {
       "query": "\"العراق\" \"مدن سكنية\"",
       "ok": true,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
       "ok": true,
-      "beforeFilter": 12,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "ok": true,
-      "beforeFilter": 15,
-      "afterFilter": 11
-    },
-    {
-      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
-      "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 6
+      "beforeFilter": 25,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -272,22 +256,22 @@
       "afterFilter": 14
     },
     {
+      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "ok": true,
+      "beforeFilter": 9,
+      "afterFilter": 6
+    },
+    {
+      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "ok": true,
+      "beforeFilter": 15,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
       "ok": true,
       "beforeFilter": 9,
       "afterFilter": 5
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
-      "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 6
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -296,16 +280,21 @@
       "afterFilter": 3
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
       "ok": true,
-      "beforeFilter": 26,
+      "beforeFilter": 9,
       "afterFilter": 6
     },
     {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
       "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 8
+      "beforeFilter": 27,
+      "afterFilter": 7
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -314,22 +303,16 @@
       "afterFilter": 1
     },
     {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
       "ok": true,
-      "beforeFilter": 2,
-      "afterFilter": 1
+      "beforeFilter": 10,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "ok": true,
-      "beforeFilter": 13,
-      "afterFilter": 4
-    },
-    {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "ok": true,
-      "beforeFilter": 23,
-      "afterFilter": 14
+      "beforeFilter": 9,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -338,46 +321,41 @@
       "afterFilter": 18
     },
     {
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 17
+      "beforeFilter": 23,
+      "afterFilter": 14
     },
     {
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "ok": true,
-      "beforeFilter": 7,
-      "afterFilter": 7
-    },
-    {
-      "query": "\"Iraq\" \"housing project\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Iraq\" \"residential project\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Iraq\" \"new city\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 14
+      "beforeFilter": 15,
+      "afterFilter": 12
+    },
+    {
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "query": "\"Iraq\" \"housing project\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"Iraq\" \"infrastructure project\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"Iraq\" \"construction contract\"",
@@ -386,15 +364,19 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكيه\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "query": "\"Iraq\" \"new city\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
-      "query": "\"حيدر مكية\"",
+      "query": "\"Iraq\" \"residential project\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "query": "\"رئيس هيئة الاستثمار\"",
       "ok": true,
-      "beforeFilter": 1,
+      "beforeFilter": 30,
       "afterFilter": 0
     },
     {
@@ -404,34 +386,38 @@
       "afterFilter": 19
     },
     {
-      "query": "\"رئيس هيئة الاستثمار\"",
+      "query": "\"حيدر مكية\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "query": "\"حيدر مكيه\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
       "ok": true,
-      "beforeFilter": 30,
+      "beforeFilter": 20,
       "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "ok": true,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 1
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "ok": true,
-      "beforeFilter": 10,
-      "afterFilter": 0
     },
     {
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 3
+      "beforeFilter": 11,
+      "afterFilter": 1
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 4
+      "beforeFilter": 10,
+      "afterFilter": 5
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -8637,13 +8623,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 100,
-    "aiProcessed": 41,
+    "reused": 98,
+    "aiProcessed": 38,
     "added": 0,
     "changed": 0,
     "excluded": 1,
-    "failed": 41,
-    "retained": 106,
+    "failed": 38,
+    "retained": 109,
     "deferred": 0
   }
 }

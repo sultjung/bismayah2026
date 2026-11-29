@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-11-29T01:15:15.812Z",
+  "generatedAt": "2026-11-29T02:02:00.644Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 220,
+  "count": 222,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,16 +23,16 @@
   ],
   "debug": [
     {
-      "query": "\"한화\" \"이라크\"",
-      "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 29
-    },
-    {
       "query": "비스마야",
       "ok": true,
       "beforeFilter": 27,
       "afterFilter": 27
+    },
+    {
+      "query": "\"한화\" \"이라크\"",
+      "ok": true,
+      "beforeFilter": 30,
+      "afterFilter": 29
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -42,9 +42,8 @@
     },
     {
       "query": "\"이라크\" \"건설\"",
-      "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -65,10 +64,10 @@
       "afterFilter": 25
     },
     {
-      "query": "\"한화 건설부문\"",
+      "query": "\"한화\" \"인프라\"",
       "ok": true,
       "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 28
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -77,16 +76,15 @@
       "afterFilter": 30
     },
     {
-      "query": "\"한화\" \"플랜트\"",
-      "ok": true,
-      "beforeFilter": 26,
-      "afterFilter": 14
+      "query": "\"한화 건설부문\"",
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
-      "query": "\"한화\" \"인프라\"",
+      "query": "\"한화\" \"플랜트\"",
       "ok": true,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 10
     }
   ],
   "articles": [
@@ -1651,6 +1649,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-11-25T14:16:36.036Z"
+    },
+    {
+      "title": "한화 건설부문, '한화포레나 지제역' 외관 특화설계 적용 - 뉴스토마토",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스토마토",
+      "publishedAt": "2026-11-24T02:03:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUeG1xdXNYU0RzbGNYSHBFWVpVcUhVeWthWGY4WE51clZnRlp0dGI0YnZqVnJzRnNjWkduYk1CaGhkbWF5TFRnSVNIdVQ0VW50VmNUQ3NvanlJUmg3eFdkLQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, '한화포레나 지제역' 외관 특화설계 적용 뉴스토마토",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-29T02:02:00.644Z"
     },
     {
       "title": "[건설사 체력점검 – 한화 건설부문④] 그룹 덕에 키운 외형, 시험대 오른 독자 경쟁력 - 뷰어스",
@@ -3468,6 +3485,24 @@
       "excludedRules": []
     },
     {
+      "title": "[리포트 브리핑]NHN, 'AI 인프라의 성장 잠재력이 실적으로 연결되는 시기' 목표가 87,000원 - 한화투자증권 - 뉴스핌",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스핌",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BWHF2dW5pYVIwVkVSZmM5WllBQllnMndzUjc3c1dTWXQ0TzlQN1pOYld5cXd2M2Nzd2F5S1J6MHdOa1FEbUlnWC1kanp1a3RxLTJkbXdaS0JIeENK?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "[리포트 브리핑]NHN, 'AI 인프라의 성장 잠재력이 실적으로 연결되는 시기' 목표가 87,000원 - 한화투자증권 뉴스핌",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-29T02:02:00.644Z"
+    },
+    {
       "title": "한화투자증권, 블록체인 데이터 인프라 기업 체인링크와 전략적 파트너십 체결 外 - 리얼캐스트",
       "titleKo": "",
       "summaryKo": "",
@@ -4132,13 +4167,13 @@
     }
   ],
   "incremental": {
-    "reused": 136,
+    "reused": 118,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 83,
+    "retained": 102,
     "deferred": 0
   }
 }
