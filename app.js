@@ -191,7 +191,7 @@ async function loadLegacyNewsFiles() {
     try {
       const data = await loadBismayahData(file);
       if (Date.parse(data.generatedAt) > (Date.parse(state.lastCollectionAt)||0)) state.lastCollectionAt=data.generatedAt;
-      state.collectionHealth[segment] = {status:data.collectionStatus || (data.incremental?.failed ? "partial" : "ok"), generatedAt:data.generatedAt, stats:data.incremental||{}, pending:data.pendingArticles?.length||0, lastNewArticleAt:data.lastNewArticleAt||"", apiError:data.apiError||""};
+      state.collectionHealth[segment] = {status:data.collectionStatus || (data.incremental?.failed ? "partial" : "ok"), generatedAt:data.generatedAt, stats:data.incremental||{}, pending:data.pendingArticles?.length||0, lastNewArticleAt:data.lastNewArticleAt||"", apiError:data.apiError||"", sourceHealth:data.sourceHealth||{rssFailed:(data.debug||[]).filter(d=>d.query&&!d.ok).length,rssRateLimited:(data.debug||[]).filter(d=>d.query&&!d.ok&&/HTTP 429/.test(d.error||"")).length,sourceFailed:(data.debug||[]).filter(d=>!d.query&&(!d.ok||d.details?.some(x=>x.ok===false))).length}};
       const articles = Array.isArray(data.articles) ? data.articles : [];
       return articles.map((article) => normalizeLegacyArticle(article, data, segment));
     } catch (error) {
@@ -215,9 +215,10 @@ function renderCollectionHealth() {
   node.textContent=entries.map(([k,label])=>{
     const s=h[k];
     if(!s||s.status==="error")return label+" 데이터 연결 오류";
-    const status=s.apiError?"API 오류":s.status==="partial"?"부분 실패":stale(s)?"수집 지연":"정상";
+    const sh=s.sourceHealth||{};
+    const status=s.apiError?"AI API 오류":s.stats.failed?"AI 번역 일부 실패":sh.rssFailed?"RSS 검색 일부 제한":sh.sourceFailed?"언론사 접속 일부 오류":s.pending?"번역 대기":s.status==="partial"?"일부 수집 오류":stale(s)?"수집 지연":"정상";
     return label+" "+status+" · 신규 "+(s.stats.added??"-")+"건"+(s.pending?" · 번역 대기 "+s.pending+"건":"")+
-      (s.stats.failed?" · 실패 "+s.stats.failed+"건":"")+
+      (s.stats.failed?" · AI 실패 "+s.stats.failed+"건":"")+(sh.rssFailed?" · RSS 실패 "+sh.rssFailed+"건"+(sh.rssRateLimited?" (429 "+sh.rssRateLimited+"건)":""):"")+(sh.rssRecovered?" · RSS 재시도 성공 "+sh.rssRecovered+"건":"")+(sh.sourceFailed?" · 언론사 오류 "+sh.sourceFailed+"건":"")+
       (s.lastNewArticleAt?" · 마지막 신규 "+formatDateTime(s.lastNewArticleAt):"");
   }).join(" | ");
   node.style.color=issue?"#b45309":"";

@@ -41,3 +41,20 @@ test("unverified direct date is removed instead of being shown as recent",async(
  const r=await run([old],[{...raw,publishedAt:"",publishedDateSource:"unknown"}]);
  assert.equal(r.articles[0].publishedAt,"");
 });
+
+import {createRssRequester} from "../scripts/rss-request.mjs";
+test("RSS 429 retries and honors Retry-After",async()=>{
+ let t=0,calls=0;const times=[];
+ const req=createRssRequester({now:()=>t,sleep:async ms=>{t+=ms},random:()=>0,fetchImpl:async()=>{times.push(t);return ++calls===1?new Response("",{status:429,headers:{"Retry-After":"15"}}):new Response("<rss/>");}});
+ const r=await req("https://example.com/rss");assert.equal(r.retries,1);assert.equal(r.rateLimits,1);assert.equal(r.text,"<rss/>");assert.equal(times[1]-times[0],15000);
+});
+test("RSS requests share spacing and non-429 errors are not retried",async()=>{
+ let t=0,calls=0;const times=[];
+ const req=createRssRequester({now:()=>t,sleep:async ms=>{t+=ms},random:()=>0,fetchImpl:async()=>{calls++;times.push(t);return new Response("",{status:404});}});
+ const r=await Promise.allSettled([req("a"),req("b")]);assert.equal(calls,2);assert.ok(times[1]-times[0]>=1000);assert.ok(r.every(x=>x.status==="rejected"&&x.reason.status===404));
+});
+test("RSS retry attempts are bounded",async()=>{
+ let t=0,calls=0;
+ const req=createRssRequester({now:()=>t,sleep:async ms=>{t+=ms},random:()=>0,fetchImpl:async()=>{calls++;return new Response("",{status:429});}});
+ await assert.rejects(req("a"),e=>e.status===429&&e.retries===3);assert.equal(calls,4);
+});

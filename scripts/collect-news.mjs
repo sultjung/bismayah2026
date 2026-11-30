@@ -6,6 +6,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import {articleIdentity, reconcileArticles, cachedRejection} from "./incremental-news.mjs";
+import {createRssRequester} from "./rss-request.mjs";
+const requestGoogleRss=createRssRequester();
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, "data");
@@ -1914,12 +1916,12 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   const all = [];
   const debug = [];
 
-  await mapLimit(cfg.queries, 4, async (query) => {
+  await mapLimit(cfg.queries, 2, async (query) => {
     const url = googleNewsRssUrl(query, cfg);
 
     try {
-      const xml = await fetchText(url);
-      let items = parseRssItems(xml, query, category).slice(0, MAX_PER_QUERY);
+      const rss = await requestGoogleRss(url);
+      let items = parseRssItems(rss.text, query, category).slice(0, MAX_PER_QUERY);
       const beforeFilter = items.length;
 
       if (category === "domestic") {
@@ -1943,6 +1945,8 @@ async function collectGoogleNews(category, cfg, previous, cache) {
       debug.push({
         query,
         ok: true,
+        retries: rss.retries,
+        rateLimits: rss.rateLimits,
         beforeFilter,
         afterFilter: items.length
       });
@@ -1952,6 +1956,9 @@ async function collectGoogleNews(category, cfg, previous, cache) {
       debug.push({
         query,
         ok: false,
+        httpStatus: err.status || null,
+        retries: err.retries || 0,
+        rateLimits: err.rateLimits || (err.status===429?1:0),
         error: String(err.message || err)
       });
 
@@ -2030,8 +2037,10 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   const articles=result.articles;
   console.log("[incremental] "+category+" "+JSON.stringify(result.stats));
 
+  const sourceHealth={rssFailed:debug.filter(d=>d.query&&!d.ok).length,rssRateLimited:debug.filter(d=>d.query&&(d.httpStatus===429||(!d.ok&&/HTTP 429/.test(d.error||"")))).length,rssRecovered:debug.filter(d=>d.query&&d.ok&&d.retries>0).length,sourceFailed:debug.filter(d=>!d.query&&(!d.ok||d.details?.some(x=>x.ok===false))).length};
   return {
     ...previous,
+    sourceHealth,
     category,
     label: cfg.categoryLabel,
     generatedAt: RUN_TIME,
@@ -2117,7 +2126,7 @@ async function main() {
     if(!Array.isArray(previous.articles))throw Error("Invalid archive: "+cfg.output);
     const result=await collectGoogleNews(category,cfg,previous,cache);
     await fs.writeFile(outputPath,JSON.stringify(result,null,2)+"\n","utf8");
-    index.categories[category]={file:"data/"+cfg.output,count:result.count,generatedAt:result.generatedAt,status:result.collectionStatus,incremental:result.incremental,pending:result.pendingArticles.length,lastNewArticleAt:result.lastNewArticleAt,apiError:result.apiError};
+    index.categories[category]={file:"data/"+cfg.output,count:result.count,generatedAt:result.generatedAt,status:result.collectionStatus,incremental:result.incremental,pending:result.pendingArticles.length,lastNewArticleAt:result.lastNewArticleAt,apiError:result.apiError,sourceHealth:result.sourceHealth};
   }
   await fs.writeFile(CACHE_PATH,JSON.stringify(cache,null,2)+"\n","utf8");
   await fs.writeFile(path.join(DATA_DIR,"news-index.json"),JSON.stringify(index,null,2)+"\n","utf8");
