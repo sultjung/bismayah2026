@@ -878,19 +878,19 @@ async function collectIraqMediaSites(previous = []) {
   return {
     sourceCount: sources.length,
     beforeFilter: debug.reduce((sum, item) => sum + Number(item.parsedCount || 0), 0),
-    articles: uniqueRecent(all, MAX_LOCAL_ARTICLES_TOTAL),
+    articles: uniqueRecent(all, MAX_LOCAL_ARTICLES_TOTAL, new Set(previous.map(articleIdentity))),
     debug
   };
 }
 
-function uniqueRecent(items, limit = MAX_TOTAL) {
+function uniqueRecent(items, limit = MAX_TOTAL, archived = new Set()) {
   const cutoff = cutoffDate();
   const map = new Map();
 
   for (const item of items) {
     if (item.publishedAt) {
       const d = new Date(item.publishedAt);
-      if (!Number.isNaN(d.getTime()) && d < cutoff) {
+      if (!Number.isNaN(d.getTime()) && d < cutoff && !archived.has(articleIdentity(item))) {
         continue;
       }
     }
@@ -1593,7 +1593,7 @@ function politicalActorArticleMatches(item) {
   return result.score >= IRAQ_POLITICAL_ACTOR_MIN_SCORE;
 }
 
-let apiBlocked = "";
+let apiBlocked = OPENAI_API_KEY ? "" : "missing_api_key";
 async function aiKorean(prompt, input) {
   if (apiBlocked) return "";
   if (!OPENAI_API_KEY) {
@@ -1982,7 +1982,34 @@ async function collectGoogleNews(category, cfg, previous, cache) {
     }
   }
 
-  const candidates=uniqueRecent(all,Infinity);
+  const archiveKeys = new Set(previous.articles.map(articleIdentity));
+  const candidates=uniqueRecent(all,Infinity,archiveKeys);
+  // Re-check archived direct-source articles whose date was collected by the old
+  // parser, including articles that have disappeared from current feeds.
+  // Bounded per run, date-only, no AI tokens.
+  const currentKeys = new Set(candidates.map(articleIdentity));
+  if (category === "overseas") {
+    const toAudit=previous.articles.filter(a=>!a.publishedDateSource && !a.publicationCheckedAt &&
+      a.sourceType==="iraq-media-direct" && !currentKeys.has(articleIdentity(a)))
+      .sort((a,b)=>Date.parse(b.publishedAt||0)-Date.parse(a.publishedAt||0)).slice(0,24);
+    await mapLimit(toAudit,4,async a=>{
+      try {
+        const html=await fetchText(a.url);
+        // Do not interpret a blocked or redirected landing page as a missing article date.
+        const parsed=parseArticleHtml(html,a.url,{name:a.source});
+        const clean=t=>String(t||"").normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu,"").toLowerCase();
+        if(!parsed || !clean(parsed.title) || clean(parsed.title)!==clean(a.title)){
+          a.publicationCheckedAt=RUN_TIME;return;
+        }
+        a.publishedAt=parsed.publishedAt;
+        a.publishedDateSource=parsed.publishedDateSource;
+        a.publicationCheckedAt=RUN_TIME;
+      } catch {
+        // Keep archived data intact on temporary source errors, but continue through the audit queue.
+        a.publicationCheckedAt=RUN_TIME;
+      }
+    });
+  }
   // A failed translation must survive even when the article falls off the RSS feed.
   const seenCandidates = new Set(candidates.map(articleIdentity));
   for (const item of previous.pendingArticles || []) {
@@ -1995,7 +2022,9 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   const rejected=cache[category]||{};
   const cachedExcluded=requiresAi?fresh.filter(a=>cachedRejection(a,rejected)):[];
   const unprocessed=requiresAi?fresh.filter(a=>!cachedRejection(a,rejected)):fresh;
-  const result=await reconcileArticles({previous:previous.articles,candidates:[...existing,...cachedExcluded,...unprocessed.slice(0,cfg.maxTotal||MAX_TOTAL)],rejected,pending:previous.pendingArticles||[],enrich:enrichArticleKorean,requiresAi,now:RUN_TIME});
+  const cap=cfg.maxTotal||MAX_TOTAL;
+  const deferred=requiresAi?unprocessed.slice(cap).map(a=>({...a,firstSeenAt:a.firstSeenAt||RUN_TIME})):[];
+  const result=await reconcileArticles({previous:previous.articles,candidates:[...existing,...cachedExcluded,...unprocessed.slice(0,cap)],rejected,pending:[...(previous.pendingArticles||[]),...deferred],enrich:enrichArticleKorean,requiresAi,now:RUN_TIME});
   result.stats.deferred=Math.max(0,unprocessed.length-(cfg.maxTotal||MAX_TOTAL));
   cache[category]=result.rejected;
   const articles=result.articles;
@@ -2009,7 +2038,7 @@ async function collectGoogleNews(category, cfg, previous, cache) {
     incremental: result.stats,
     pendingArticles: result.pending,
     lastNewArticleAt: result.stats.added ? RUN_TIME : (previous.lastNewArticleAt || ""),
-    collectionStatus: (result.stats.failed || result.pending.length || debug.some(d=>!d.ok)) ? "partial" : "ok",
+    collectionStatus: (result.stats.failed || result.pending.length || debug.some(d=>!d.ok || d.details?.some(x=>x.ok===false))) ? "partial" : "ok",
     apiError: requiresAi ? apiBlocked : "",
     lookbackDays: DAYS,
     sourceType: cfg.type,
@@ -2080,7 +2109,7 @@ async function main() {
   const cache=await readExisting(CACHE_PATH,{});
   const index=await readExisting(path.join(DATA_DIR,"news-index.json"),{categories:{}});
   index.generatedAt=RUN_TIME;index.lookbackDays=DAYS;index.translatedBy="openai";index.categories||={};
-  if(!OPENAI_API_KEY)throw Error("OPENAI_API_KEY required");
+  // Missing or exhausted credentials must not prevent domestic collection or pending-article persistence.
   for(const [category,cfg] of Object.entries(CATEGORIES)){
     if(!FULL_COLLECTION&&!["domestic","overseas"].includes(category))continue;
     const outputPath=path.join(DATA_DIR,cfg.output);

@@ -30,3 +30,14 @@ test("correct legacy publication dates without AI, preserve trusted dates",async
   const revised=await run([old],[trusted]);assert.equal(revised.stats.aiProcessed,0);assert.equal(revised.articles[0].publishedAt,trusted.publishedAt);
   const later=await run(revised.articles,[{...trusted,publishedAt:now}]);assert.equal(later.articles[0].publishedAt,trusted.publishedAt);
 });
+
+test("publisher date has priority over re-indexed RSS date",async()=>{
+ const trusted={...old,publishedAt:"2026-11-20T00:00:00Z",publishedDateSource:"publisher"};
+ const r=await run([trusted],[{...raw,publishedDateSource:"rss"}]);
+ assert.equal(r.articles[0].publishedAt,trusted.publishedAt);
+ assert.equal(r.articles[0].publishedDateSource,"publisher");
+});
+test("unverified direct date is removed instead of being shown as recent",async()=>{
+ const r=await run([old],[{...raw,publishedAt:"",publishedDateSource:"unknown"}]);
+ assert.equal(r.articles[0].publishedAt,"");
+});

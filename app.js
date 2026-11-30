@@ -207,7 +207,7 @@ function renderCollectionHealth() {
   const h=state.collectionHealth;
   const node=document.querySelector("#collectionHealth");
   const entries=[["domestic","국내"],["global","이라크"]];
-  const stale=s=>!s?.generatedAt||Date.now()-Date.parse(s.generatedAt)>3*3600000;
+  const stale=s=>!Number.isFinite(Date.parse(s?.generatedAt))||Date.now()-Date.parse(s.generatedAt)>3*3600000;
   const issue=entries.some(([k])=>h[k]?.status!=="ok"||stale(h[k]));
   els.syncStatus.classList.toggle("ok",!issue);
   els.syncStatus.style.backgroundColor=issue?"#d97706":"";
@@ -233,6 +233,7 @@ function normalizeLegacyArticle(article, payload, segment) {
     id: article.id || `${segment}-${btoa(unescape(encodeURIComponent((article.url || titleOriginal).slice(0, 80)))).replaceAll("=", "")}`,
     date_found: article.date_found || article.firstSeenAt || "",
     published_date: published,
+    publication_source: article.publishedDateSource || "legacy",
     source: article.source || payload.label || "Unknown",
     title_original: titleOriginal,
     title_ko: normalizeBismayahText(titleKo),
@@ -290,6 +291,7 @@ function normalizeArticle(article) {
     id: article.id || crypto.randomUUID(),
     date_found: article.date_found || article.firstSeenAt || "",
     published_date: article.published_date || article.publishedAt || "",
+    publication_source: article.publication_source || article.publishedDateSource || "legacy",
     source: article.source || "Unknown",
     title_original: article.title_original || article.title || article.titleKo || "제목 없음",
     title_ko: normalizeBismayahText(article.title_ko || article.titleKo || article.title_original || article.title || "제목 없음"),
@@ -502,7 +504,7 @@ function renderNewsList() {
   const html = state.filtered.slice(0, 200).map(a => `
     <article class="news-card">
       <div class="news-meta">
-        <span>${escapeHtml(a.representative_date || a.published_date ? formatDate(a.representative_date || a.published_date) : "발행일 미확인")}</span>
+        <span title="${escapeAttr(a.publication_source==="publisher"?"원문 발행일":a.publication_source==="rss"?"RSS 발행일 (원문과 다를 수 있음)":"기존 발행일 미검증")}">${escapeHtml(a.representative_date || a.published_date ? formatDate(a.representative_date || a.published_date) : "발행일 미확인")}${a.published_date && a.publication_source==="legacy" ? ' (미검증)' : ''}</span>
         <span>·</span>
         <span>${escapeHtml(a.source)}</span>
         <span>·</span>

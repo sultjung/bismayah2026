@@ -24,10 +24,13 @@ const now=new Date().toISOString();
 const previous=fs.existsSync(statePath)?JSON.parse(fs.readFileSync(statePath,'utf8')):null;
 const state=previous?.appId===config.appId?previous:null;
 const known=new Set(state?.seen||[]);
-const fresh=[...new Map(articles.filter(a=>!known.has(a.id)).map(a=>[a.id,a])).values()];
+// Newly discovered archival articles are retained but should not be announced as today's news.
+const fresh=[...new Map(articles.filter(a=>!known.has(a.id)).map(a=>[a.id,a])).values()].filter(a=>{
+ const t=Date.parse(a.date);return Number.isFinite(t)&&t>=Date.parse(now)-7*86400000&&t<=Date.parse(now)+86400000;
+});
 const save=()=>{for(const a of articles)known.add(a.id);fs.writeFileSync(statePath,JSON.stringify({appId:config.appId,seen:[...known].sort()},null,2)+'\n');};
 if(!state){save();console.log('Initial baseline saved without sending old news.');process.exit(0);}
-if(!fresh.length){console.log('No new articles.');process.exit(0);}
+if(!fresh.length){if(articles.some(a=>!known.has(a.id)))save();console.log('No new recent articles.');process.exit(0);}
 fresh.sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
 const counts=Object.entries(fresh.reduce((o,a)=>(o[a.category]=(o[a.category]||0)+1,o),{})).map(([k,v])=>k+' '+v+'건').join(' · ');
 const message=(counts+' | '+fresh[0].title).slice(0,180);

@@ -39,6 +39,7 @@ jobs:
         run: |
           node --check scripts/collect-news.mjs
           node --check app.js
+          node --check scripts/send-news-push.mjs
           node --test tests/news-relevance.test.mjs tests/incremental-news.test.mjs
 
       - name: Validate OpenAI API key before collection

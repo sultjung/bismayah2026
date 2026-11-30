@@ -38,7 +38,7 @@ export async function reconcileArticles({previous,candidates,rejected={},pending
   const fp=fingerprint(a);
   const dateChanged=!!old&&!!a.publishedDateSource&&(old.publishedAt!==a.publishedAt||old.publishedDateSource!==a.publishedDateSource);
   const dates=dateChanged?{publishedAt:a.publishedAt,publishedDateSource:a.publishedDateSource}:{};
-  const firstSeenAt=old?.firstSeenAt||old?.date_found||waiting.get(k)?.firstSeenAt||now;
+  const firstSeenAt=old?.firstSeenAt||old?.date_found||waiting.get(k)?.firstSeenAt||a.firstSeenAt||now;
   if(old&&unchanged(old,a)&&(!requiresAi||reusable(old))){if(dateChanged)saved.set(k,{...old,...dates});waiting.delete(k);stats.reused++;continue;}
   if(requiresAi&&!old&&rejects[rk]?.fingerprint===fp){waiting.delete(k);stats.excluded++;continue;}
   if(!requiresAi){saved.set(k,{...old,...a,firstSeenAt});stats[old?"changed":"added"]++;continue;}
