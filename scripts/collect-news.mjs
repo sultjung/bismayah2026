@@ -452,7 +452,8 @@ function parseRssItems(xml, query, category) {
         titleKo: "",
         summaryKo: "",
         source,
-        publishedAt: pubDate ? new Date(pubDate).toISOString() : "",
+        publishedAt: validPublishedDate(pubDate),
+        publishedDateSource: validPublishedDate(pubDate) ? "rss" : "unknown",
         url: normalizeUrl(link),
         query,
         category,
@@ -615,32 +616,25 @@ function extractFirstTagText(html = "", tag = "h1") {
   return match ? stripTags(match[1]) : "";
 }
 
+function validPublishedDate(value, now = RUN_TIME) {
+  if (!value) return "";
+  const d = new Date(value);
+  if (!Number.isFinite(d.getTime()) || d.getTime() > Date.parse(now) + 86400000) return "";
+  return d.toISOString();
+}
+
 function extractPublishedAt(html = "", fallback = "") {
-  const meta = extractMetaContent(html, [
-    "article:published_time",
-    "article:modified_time",
-    "pubdate",
-    "publishdate",
-    "date",
-    "datePublished",
-    "dateModified"
-  ]);
-
-  const jsonLdDate =
-    (String(html || "").match(/"datePublished"\s*:\s*"([^"]+)"/i) || [])[1] ||
-    (String(html || "").match(/"dateModified"\s*:\s*"([^"]+)"/i) || [])[1] ||
-    "";
-
-  const timeDate =
-    (String(html || "").match(/<time[^>]+datetime=["']([^"']+)["'][^>]*>/i) || [])[1] || "";
-
-  for (const value of [meta, jsonLdDate, timeDate, fallback]) {
-    if (!value) continue;
-    const d = new Date(value);
-    if (!Number.isNaN(d.getTime())) return d.toISOString();
+  // Never interpret updated/modified times, sitemap lastmod, or generic page dates as publication.
+  const meta = extractMetaContent(html, ["article:published_time", "pubdate", "publishdate", "datePublished", "og:published_time"]);
+  const jsonLd = (String(html).match(/"datePublished"\s*:\s*"([^"]+)"/i) || [])[1];
+  const publishedTime = [...String(html).matchAll(/<time\b[^>]*>/gi)]
+    .filter(m => /(?:itemprop=["']datePublished["']|class=["'][^"']*(?:published|pub-date)[^"']*["'])/i.test(m[0]))
+    .map(m => (m[0].match(/datetime=["']([^"']+)["']/i)||[])[1]);
+  for (const [value, source] of [[meta,"publisher"],[jsonLd,"publisher"],...publishedTime.map(v=>[v,"publisher"]),[fallback,"rss"]]) {
+    const date = validPublishedDate(value);
+    if (date) return {publishedAt:date,publishedDateSource:source};
   }
-
-  return "";
+  return {publishedAt:"",publishedDateSource:"unknown"};
 }
 
 function extractStructuredArticleBody(html = "") {
@@ -706,7 +700,7 @@ function parseArticleHtml(html = "", url = "", source = {}, fallbackDate = "") {
 
   const cleanText = extractReadableText(html);
   const description = extractArticleDescription(html);
-  const publishedAt = extractPublishedAt(html, fallbackDate);
+  const publication = extractPublishedAt(html, fallbackDate);
 
   if (!title || title.length < 4) return null;
 
@@ -715,7 +709,7 @@ function parseArticleHtml(html = "", url = "", source = {}, fallbackDate = "") {
     titleKo: "",
     summaryKo: "",
     source: source.name || hostnameOf(url) || "Iraq media",
-    publishedAt,
+    ...publication,
     url: normalizeUrl(url),
     query: `iraq-media-site:${source.id || source.name || hostnameOf(url)}`,
     category: "overseas",
@@ -844,7 +838,7 @@ async function fetchLocalArticle(source, candidate) {
 
   try {
     const html = await fetchText(candidate.url);
-    return parseArticleHtml(html, candidate.url, source, candidate.lastmod || "");
+    return parseArticleHtml(html, candidate.url, source);
   } catch (err) {
     console.warn(`[iraq-media] ${source.name || source.id} ${candidate.url}: ${err.message || err}`);
     return null;
@@ -863,7 +857,7 @@ async function collectIraqMediaSites(previous = []) {
     const sourceResult = await collectCandidateUrlsFromSource(source);
     const rawItems = await mapLimit(sourceResult.candidates, 4, (candidate) => {
       const cached=known.get(articleIdentity(candidate));
-      if(!FULL_COLLECTION && cached && (!candidate.lastmod || Date.parse(candidate.lastmod)<=Date.parse(cached.publishedAt||0)) && !candidate.rssItem) return {...cached};
+      if(!FULL_COLLECTION && cached && cached.publishedDateSource && (!candidate.lastmod || Date.parse(candidate.lastmod)<=Date.parse(cached.publishedAt||0)) && !candidate.rssItem) return {...cached};
       return fetchLocalArticle(source,candidate);
     });
     const validItems = rawItems.filter(Boolean);
@@ -1599,7 +1593,9 @@ function politicalActorArticleMatches(item) {
   return result.score >= IRAQ_POLITICAL_ACTOR_MIN_SCORE;
 }
 
+let apiBlocked = "";
 async function aiKorean(prompt, input) {
+  if (apiBlocked) return "";
   if (!OPENAI_API_KEY) {
     return "";
   }
@@ -1634,7 +1630,13 @@ async function aiKorean(prompt, input) {
     });
 
     if (!res.ok) {
-      console.warn(`[openai] ${res.status} ${await res.text()}`);
+      const raw = await res.text();
+      let code = "";
+      try { code = JSON.parse(raw).error?.code || ""; } catch {}
+      if (res.status === 401 || res.status === 403 || ["insufficient_quota","credit_balance_exhausted","invalid_api_key"].includes(code)) {
+        apiBlocked = code || "http_" + res.status;
+      }
+      console.warn(`[openai] HTTP ${res.status} ${code}`);
       return "";
     }
 
@@ -1862,7 +1864,9 @@ async function enrichArticleKorean(item) {
   ];
 
   for (const prompt of prompts) {
+    if (apiBlocked) break;
     const raw = await aiKorean(prompt, sourceText);
+    if (apiBlocked) break;
     const parsed = parseJsonObject(raw);
 
     const importanceScore = clampNumber(parsed?.importanceScore, 0, 100, Number(item.relevanceScore || 50));
@@ -1979,6 +1983,11 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   }
 
   const candidates=uniqueRecent(all,Infinity);
+  // A failed translation must survive even when the article falls off the RSS feed.
+  const seenCandidates = new Set(candidates.map(articleIdentity));
+  for (const item of previous.pendingArticles || []) {
+    if (!seenCandidates.has(articleIdentity(item))) candidates.push(item);
+  }
   const requiresAi=["overseas","weeklyContext","politicalActors"].includes(category);
   const known=new Set(previous.articles.map(articleIdentity));
   const existing=candidates.filter(a=>known.has(articleIdentity(a)));
@@ -1986,7 +1995,7 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   const rejected=cache[category]||{};
   const cachedExcluded=requiresAi?fresh.filter(a=>cachedRejection(a,rejected)):[];
   const unprocessed=requiresAi?fresh.filter(a=>!cachedRejection(a,rejected)):fresh;
-  const result=await reconcileArticles({previous:previous.articles,candidates:[...existing,...cachedExcluded,...unprocessed.slice(0,cfg.maxTotal||MAX_TOTAL)],rejected,enrich:enrichArticleKorean,requiresAi,now:RUN_TIME});
+  const result=await reconcileArticles({previous:previous.articles,candidates:[...existing,...cachedExcluded,...unprocessed.slice(0,cfg.maxTotal||MAX_TOTAL)],rejected,pending:previous.pendingArticles||[],enrich:enrichArticleKorean,requiresAi,now:RUN_TIME});
   result.stats.deferred=Math.max(0,unprocessed.length-(cfg.maxTotal||MAX_TOTAL));
   cache[category]=result.rejected;
   const articles=result.articles;
@@ -1998,6 +2007,10 @@ async function collectGoogleNews(category, cfg, previous, cache) {
     label: cfg.categoryLabel,
     generatedAt: RUN_TIME,
     incremental: result.stats,
+    pendingArticles: result.pending,
+    lastNewArticleAt: result.stats.added ? RUN_TIME : (previous.lastNewArticleAt || ""),
+    collectionStatus: (result.stats.failed || result.pending.length || debug.some(d=>!d.ok)) ? "partial" : "ok",
+    apiError: requiresAi ? apiBlocked : "",
     lookbackDays: DAYS,
     sourceType: cfg.type,
     maxTotal: cfg.maxTotal || MAX_TOTAL,
@@ -2075,14 +2088,14 @@ async function main() {
     if(!Array.isArray(previous.articles))throw Error("Invalid archive: "+cfg.output);
     const result=await collectGoogleNews(category,cfg,previous,cache);
     await fs.writeFile(outputPath,JSON.stringify(result,null,2)+"\n","utf8");
-    index.categories[category]={file:"data/"+cfg.output,count:result.count,generatedAt:result.generatedAt};
+    index.categories[category]={file:"data/"+cfg.output,count:result.count,generatedAt:result.generatedAt,status:result.collectionStatus,incremental:result.incremental,pending:result.pendingArticles.length,lastNewArticleAt:result.lastNewArticleAt,apiError:result.apiError};
   }
   await fs.writeFile(CACHE_PATH,JSON.stringify(cache,null,2)+"\n","utf8");
   await fs.writeFile(path.join(DATA_DIR,"news-index.json"),JSON.stringify(index,null,2)+"\n","utf8");
   console.log("Collection complete:", index);
 }
 
-export { scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody };
+export { scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main().catch((err) => {
   console.error(err);

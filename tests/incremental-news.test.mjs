@@ -11,3 +11,22 @@ test("reuse existing, retain missing, only translate new",async()=>{let calls=0;
 test("changed content and failure preservation",async()=>{const changed={...raw,description:"new content"};const r=await run([old],[changed]);assert.equal(r.stats.aiProcessed,1);assert.equal(r.articles[0].description,"new content");const f=await run([old],[changed],{enrich:()=>({...changed,translationFailed:true})});assert.deepEqual(f.articles,[old]);assert.equal(f.stats.failed,1);});
 test("rejected cache, changed content retry",async()=>{const a=await run([], [raw],{enrich:x=>({...enrich(x),reportUsefulness:"exclude"})});assert.equal(a.articles.length,0);const b=await run([], [raw],{rejected:a.rejected,enrich:()=>{throw Error("must not call")}});assert.equal(b.stats.aiProcessed,0);const c=await run([], [{...raw,description:"updated"}],{rejected:a.rejected});assert.equal(c.stats.aiProcessed,1);});
 test("tracking URL, weaker source, domestic",async()=>{assert.equal(articleIdentity({...raw,url:raw.url+"?utm_source=x#here"}),articleIdentity(raw));const richer={...old,cleanText:"complete article body"};const r=await run([richer],[raw]);assert.deepEqual(r.articles,[richer]);assert.equal(r.stats.aiProcessed,0);const d=await run([], [{...raw,category:"domestic"}],{requiresAi:false,enrich:()=>{throw Error("no AI")}});assert.equal(d.articles.length,1);});
+
+import {extractPublishedAt} from "../scripts/collect-news.mjs";
+test("publication date never falls back to modified date or generic time",()=>{
+  assert.equal(extractPublishedAt('<meta property="article:modified_time" content="2026-11-25T00:00:00Z"><time datetime="2026-11-25"></time>').publishedAt,"");
+  assert.equal(extractPublishedAt('<meta property="article:modified_time" content="2026-11-25"><script type="application/ld+json">{"datePublished":"2024-01-02"}</script>').publishedAt,"2024-01-02T00:00:00.000Z");
+  assert.equal(extractPublishedAt("", "2026-11-24").publishedDateSource,"rss");
+});
+test("pending translations persist and can be retried off-feed",async()=>{
+  const first=await run([], [fresh],{enrich:()=>({translationFailed:true})});
+  assert.equal(first.pending.length,1);assert.equal(first.articles.length,0);
+  const second=await run([],first.pending,{pending:first.pending});
+  assert.equal(second.articles.length,1);assert.equal(second.pending.length,0);
+  assert.equal(second.articles[0].firstSeenAt,now);
+});
+test("correct legacy publication dates without AI, preserve trusted dates",async()=>{
+  const trusted={...raw,publishedAt:"2026-11-20T00:00:00Z",publishedDateSource:"publisher"};
+  const revised=await run([old],[trusted]);assert.equal(revised.stats.aiProcessed,0);assert.equal(revised.articles[0].publishedAt,trusted.publishedAt);
+  const later=await run(revised.articles,[{...trusted,publishedAt:now}]);assert.equal(later.articles[0].publishedAt,trusted.publishedAt);
+});

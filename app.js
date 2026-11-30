@@ -2,7 +2,8 @@ const state = {
   articles: [],
   filtered: [],
   activeSection: "domestic",
-  lastCollectionAt: ""
+  lastCollectionAt: "",
+  collectionHealth: {}
 };
 
 const els = {
@@ -133,12 +134,13 @@ function installComStyles() {
 async function loadNews() {
   try {
     state.lastCollectionAt = "";
+    state.collectionHealth = {};
     const legacyArticles = await loadLegacyNewsFiles();
     state.articles = legacyArticles.map(normalizeArticle);
 
     if (state.articles.length) {
       const latest = [...state.articles]
-        .map(a => parseDate(a.published_date || a.date_found))
+        .map(a => parseDate(a.published_date))
         .filter(Boolean)
         .sort((a, b) => b - a)[0];
 
@@ -146,7 +148,7 @@ async function loadNews() {
         ? `최근 수집 실행: ${formatDateTime(state.lastCollectionAt)}`
         : latest ? `최근 원문게재일: ${formatDateTime(latest.toISOString())}`
         : "뉴스 데이터 기준";
-      els.syncStatus.classList.add("ok");
+      renderCollectionHealth();
 
       hydrateFilters();
       applyFilters();
@@ -189,9 +191,11 @@ async function loadLegacyNewsFiles() {
     try {
       const data = await loadBismayahData(file);
       if (Date.parse(data.generatedAt) > (Date.parse(state.lastCollectionAt)||0)) state.lastCollectionAt=data.generatedAt;
+      state.collectionHealth[segment] = {status:data.collectionStatus || (data.incremental?.failed ? "partial" : "ok"), generatedAt:data.generatedAt, stats:data.incremental||{}, pending:data.pendingArticles?.length||0, lastNewArticleAt:data.lastNewArticleAt||"", apiError:data.apiError||""};
       const articles = Array.isArray(data.articles) ? data.articles : [];
       return articles.map((article) => normalizeLegacyArticle(article, data, segment));
     } catch (error) {
+      state.collectionHealth[segment]={status:"error"};
       console.warn("News file load failed", file, error);
       return [];
     }
@@ -199,15 +203,35 @@ async function loadLegacyNewsFiles() {
   return groups.flat();
 }
 
+function renderCollectionHealth() {
+  const h=state.collectionHealth;
+  const node=document.querySelector("#collectionHealth");
+  const entries=[["domestic","국내"],["global","이라크"]];
+  const stale=s=>!s?.generatedAt||Date.now()-Date.parse(s.generatedAt)>3*3600000;
+  const issue=entries.some(([k])=>h[k]?.status!=="ok"||stale(h[k]));
+  els.syncStatus.classList.toggle("ok",!issue);
+  els.syncStatus.style.backgroundColor=issue?"#d97706":"";
+  if(!node)return;
+  node.textContent=entries.map(([k,label])=>{
+    const s=h[k];
+    if(!s||s.status==="error")return label+" 데이터 연결 오류";
+    const status=s.apiError?"API 오류":s.status==="partial"?"부분 실패":stale(s)?"수집 지연":"정상";
+    return label+" "+status+" · 신규 "+(s.stats.added??"-")+"건"+(s.pending?" · 번역 대기 "+s.pending+"건":"")+
+      (s.stats.failed?" · 실패 "+s.stats.failed+"건":"")+
+      (s.lastNewArticleAt?" · 마지막 신규 "+formatDateTime(s.lastNewArticleAt):"");
+  }).join(" | ");
+  node.style.color=issue?"#b45309":"";
+}
+
 function normalizeLegacyArticle(article, payload, segment) {
   const titleOriginal = article.title_original || article.title || article.titleKo || article.title_ko || "제목 없음";
   const titleKo = article.title_ko || article.titleKo || article.title || titleOriginal;
   const summaryKo = article.summary_ko || article.summaryKo || article.description || article.summary || "요약 정보가 없습니다.";
-  const published = article.published_date || article.publishedAt || article.date_found || payload.generatedAt || "";
+  const published = article.publishedDateSource === "unknown" ? "" : (article.published_date || article.publishedAt || "");
 
   return {
     id: article.id || `${segment}-${btoa(unescape(encodeURIComponent((article.url || titleOriginal).slice(0, 80)))).replaceAll("=", "")}`,
-    date_found: article.date_found || article.firstSeenAt || published,
+    date_found: article.date_found || article.firstSeenAt || "",
     published_date: published,
     source: article.source || payload.label || "Unknown",
     title_original: titleOriginal,
@@ -264,8 +288,8 @@ function mergeArticles(primary, fallback) {
 function normalizeArticle(article) {
   return {
     id: article.id || crypto.randomUUID(),
-    date_found: article.date_found || article.generatedAt || "",
-    published_date: article.published_date || article.publishedAt || article.date_found || "",
+    date_found: article.date_found || article.firstSeenAt || "",
+    published_date: article.published_date || article.publishedAt || "",
     source: article.source || "Unknown",
     title_original: article.title_original || article.title || article.titleKo || "제목 없음",
     title_ko: normalizeBismayahText(article.title_ko || article.titleKo || article.title_original || article.title || "제목 없음"),
@@ -394,7 +418,7 @@ function applyFilters() {
 
   if (cutoff) {
     filtered = filtered.filter(a => {
-      const d = parseDate(a.published_date || a.date_found);
+      const d = parseDate(a.published_date);
       return d && d >= cutoff;
     });
   }
@@ -478,7 +502,7 @@ function renderNewsList() {
   const html = state.filtered.slice(0, 200).map(a => `
     <article class="news-card">
       <div class="news-meta">
-        <span>${escapeHtml(formatDate(a.representative_date || a.published_date))}</span>
+        <span>${escapeHtml(a.representative_date || a.published_date ? formatDate(a.representative_date || a.published_date) : "발행일 미확인")}</span>
         <span>·</span>
         <span>${escapeHtml(a.source)}</span>
         <span>·</span>
@@ -849,6 +873,7 @@ function formatDateTime(value) {
   const d = parseDate(value);
   if (!d) return value;
   return new Intl.DateTimeFormat("ko-KR", {
+    timeZone: "Asia/Seoul",
     dateStyle: "medium",
     timeStyle: "short"
   }).format(d);
