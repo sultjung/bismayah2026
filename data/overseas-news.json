@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-11-30T03:54:54.971Z",
+  "generatedAt": "2026-12-01T03:36:21.798Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 284,
+  "count": 307,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,381 +74,507 @@
   ],
   "debug": [
     {
-      "query": "\"بسمایه\"",
+      "query": "\"بسماية\"",
       "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"بسمايه\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 2,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"بسمایه\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"مشروع بسماية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 8
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
     },
     {
-      "query": "\"بسماية\"",
-      "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 30
-    },
-    {
       "query": "\"مجمع بسماية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 8
     },
     {
       "query": "\"شقق بسماية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 6,
       "afterFilter": 5
     },
     {
       "query": "\"خدمات بسماية\"",
       "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"ماء بسماية\"",
-      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"كهرباء بسماية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 7,
       "afterFilter": 7
+    },
+    {
+      "query": "\"ماء بسماية\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
       "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 7
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
       "ok": true,
-      "beforeFilter": 11,
-      "afterFilter": 10
-    },
-    {
-      "query": "\"السوداني\" \"بسماية\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 7
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 7,
       "afterFilter": 7
     },
     {
+      "query": "\"السوداني\" \"بسماية\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"هانوا\" \"العراق\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 7
-    },
-    {
-      "query": "\"Hanwha\" \"Bismayah\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Hanwha\" \"Iraq\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
       "ok": true,
-      "beforeFilter": 9,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
       "afterFilter": 7
+    },
+    {
+      "query": "\"Hanwha\" \"Iraq\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"Hanwha\" \"Bismayah\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"Bismayah\" \"Hanwha\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"مشاريع سكنية\"",
       "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 4
-    },
-    {
-      "query": "\"العراق\" \"مجمع سكني\"",
-      "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 6
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
       "ok": true,
-      "beforeFilter": 24,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
       "afterFilter": 5
+    },
+    {
+      "query": "\"العراق\" \"مجمع سكني\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 13,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
       "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 4
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
       "ok": true,
-      "beforeFilter": 10,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 5
+    },
+    {
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 14,
       "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
       "ok": true,
-      "beforeFilter": 9,
-      "afterFilter": 5
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 8
-    },
-    {
       "query": "\"العراق\" \"مدن سكنية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 7,
       "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
       "ok": true,
-      "beforeFilter": 22,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 13,
       "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "ok": true,
-      "beforeFilter": 11,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 12,
       "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
       "ok": true,
-      "beforeFilter": 12,
-      "afterFilter": 9
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
       "ok": true,
-      "beforeFilter": 25,
-      "afterFilter": 16
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
-      "ok": true,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 5
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
       "ok": true,
-      "beforeFilter": 9,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
       "afterFilter": 6
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 7,
       "afterFilter": 3
     },
     {
       "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
       "ok": true,
-      "beforeFilter": 25,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
       "afterFilter": 5
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "ok": true,
-      "beforeFilter": 24,
-      "afterFilter": 15
-    },
-    {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
-      "ok": true,
-      "beforeFilter": 2,
-      "afterFilter": 1
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
+      "afterFilter": 1
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 7
+    },
+    {
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 1
     },
     {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "ok": true,
-      "beforeFilter": 7,
-      "afterFilter": 2
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "ok": true,
-      "beforeFilter": 10,
-      "afterFilter": 9
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
       "ok": true,
-      "beforeFilter": 23,
-      "afterFilter": 14
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 26,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
       "ok": true,
-      "beforeFilter": 22,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 24,
       "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "ok": true,
-      "beforeFilter": 10,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
       "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "ok": true,
-      "beforeFilter": 15,
-      "afterFilter": 12
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 20,
+      "afterFilter": 15
     },
     {
       "query": "\"Iraq\" \"housing project\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"Iraq\" \"residential project\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"Iraq\" \"new city\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"Iraq\" \"infrastructure project\"",
-      "ok": false,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "query": "\"Iraq\" \"construction contract\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
-      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "query": "\"Iraq\" \"construction contract\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 22
-    },
-    {
-      "query": "\"حيدر مكية\"",
-      "ok": true,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"حيدر مكيه\"",
-      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"رئيس هيئة الاستثمار\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 0
     },
     {
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 21
+    },
+    {
+      "query": "\"حيدر مكية\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"حيدر مكيه\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "ok": false,
-      "error": "HTTP 429 Too Many Requests"
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 16,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "ok": true,
-      "beforeFilter": 6,
-      "afterFilter": 1
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "ok": true,
-      "beforeFilter": 10,
-      "afterFilter": 4
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 3,
+      "afterFilter": 0
     },
     {
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
       "ok": true,
-      "beforeFilter": 29,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
       "afterFilter": 3
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 13,
+      "afterFilter": 5
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "ok": true,
-      "beforeFilter": 1,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
       "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "ok": true,
-      "beforeFilter": 1,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 395,
-      "afterFilter": 10,
+      "beforeFilter": 396,
+      "afterFilter": 9,
       "details": [
         {
           "id": "alrabiaa",
@@ -524,7 +650,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "iraq-parliament",
@@ -590,7 +716,7 @@
             {
               "url": "https://today-agency.net/",
               "ok": true,
-              "count": 43
+              "count": 44
             }
           ],
           "candidateCount": 45,
@@ -628,7 +754,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "nina",
@@ -831,17 +957,17 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 6
+              "count": 7
             },
             {
               "url": "https://www.iraqinews.com/business/",
               "ok": true,
-              "count": 1
+              "count": 2
             }
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 1
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -873,8 +999,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 2
+          "parsedCount": 32,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -1888,6 +2014,49 @@
       "publishedDateSource": "publisher"
     },
     {
+      "title": "وزير النفط يفتتح أنبوب الغاز (المحمودية – بسماية) بطاقة 600 مليون قدم مكعب قياسي - وكالة انباء براثا",
+      "titleKo": "이라크 석유부 장관, 비스마야-마후디야 가스 파이프라인 개통",
+      "summaryKo": "이라크 석유부 장관이 비스마야와 마후디야를 연결하는 가스 파이프라인을 개통하였다.\n이 파이프라인은 600백만 입방피트의 가스 처리 능력을 갖추고 있다.\n가스 파이프라인 개통으로 에너지 공급망 강화.\n비스마야 지역의 에너지 인프라 확장.\n가스 처리 능력 증대.\n에너지 공급망 강화로 해석.\n비스마야 지역의 에너지 인프라 확대 전망\n가스 파이프라인 개통은 이라크의 에너지 자립성 향상에 기여할 가능성.",
+      "source": "وكالة انباء براثا",
+      "publishedAt": "2026-11-29T06:12:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LS3QtV3hhRkFZVWtlVF9DYXM3SUJqZVNULWplTmd2UWJhanJERWFhZDdwRUY4c3JvMXg2WVk2MGNaSmxjNW5WLTdhSHgwcFNB?oc=5",
+      "query": "\"بسماية\"",
+      "category": "overseas",
+      "description": "وزير النفط يفتتح أنبوب الغاز (المحمودية – بسماية) بطاقة 600 مليون قدم مكعب قياسي وكالة انباء براثا",
+      "relevanceScore": 100,
+      "priority": "high",
+      "matchedRules": [
+        "비스마야 직접 언급",
+        "비스마야 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "가스 파이프라인 개통으로 에너지 공급망 강화",
+        "비스마야 지역의 에너지 인프라 확장",
+        "가스 처리 능력 증대"
+      ],
+      "reportBullet": "11.29, 이라크 석유부, 비스마야-마후디야 가스 파이프라인 개통.",
+      "reportSubBullets": [
+        "에너지 공급망 강화로 해석",
+        "비스마야 지역의 에너지 인프라 확대 전망"
+      ],
+      "reportImplication": "가스 파이프라인 개통은 이라크의 에너지 자립성 향상에 기여할 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 80,
+      "importance_score": 80,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "cb86fdee0b6cf4670b04c1c1c40257e9a47982b7620c00d2068735bef31c886c",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "وزير النفط يفتتح أنبوب الغاز (المحمودية – بسماية) بطاقة 600 مليون قدم مكعب قياسي - وكالة الانباء العراقية (واع)",
       "titleKo": "이라크 석유부 장관, 비스마야 가스관 개통",
       "summaryKo": "이라크 석유부 장관이 비스마야와 마후디야를 연결하는 가스관을 개통하였다.\n이 가스관은 600백만 입방피트의 용량을 갖추고 있다.\n가스관은 비스마야와 마후디야를 연결하는 주요 인프라로 기능.\n가스관의 용량은 600백만 입방피트로 설정.\n이 프로젝트는 이라크의 에너지 공급망을 강화하는 데 기여.\n가스관 개통으로 에너지 공급망 강화 가능성.\n비스마야 지역의 에너지 인프라 확장 필요.\n이라크의 에너지 인프라 확장은 건설 및 투자 기회를 확대할 것으로 예상.",
@@ -2344,7 +2513,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
       "firstSeenAt": "2026-11-26T02:50:37.503Z",
       "aiInputFingerprint": "52ab06bc6f766d3bca3cd9dfd9bd8c3f7f05e61dc9b0b7b75d42f36d9f6fa79b",
-      "aiProcessedAt": "2026-11-26T02:50:37.503Z"
+      "aiProcessedAt": "2026-11-26T02:50:37.503Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "الاستثمار: مشروع بسماية مُنح موافقة بيئية أصولية - جريدة الصباح",
@@ -3284,6 +3454,42 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "وزير الاستثمار يبحث مع رئيس الهيئة الوطنية للاستثمار العراقية تعزيز التعاون - بوابة أخبار اليوم الإلكترونية",
+      "titleKo": "이라크 투자부 장관, 국가투자위원장과 협력 강화 논의",
+      "summaryKo": "이라크 투자부 장관이 국가투자위원회 위원장과의 회담을 통해 협력 강화를 논의하였다.\n이라크 내 투자 환경 개선 가능성.",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "publishedAt": "2026-11-30T16:39:22.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNdXZKSzUzaUNCWkpjQXdYTC02UGZZRUxDNnNNakc1UXc3VzhpNzlPa1dGQ1p5YnZJdG5UWjhRejRxelB5ZUxGQ2pHNnBCWkFTeFl1aTZBZXd6SDVmek9zb0c1dUhyUjdtZ0c4M2Z3RnYzTWFjdjFUdVoxYWd5cjVMN29YNU81TFJFT3o2NW5ic2o1Vkl3a3JfRjFOenVGeE84a1RDYkxCYlhaYTZwQUxIX3pPZHRybFZ6TFdmc1ZYMVRURktGMEZoSmRaUDNMSnZmbWJScXNNbXVwbzY2X1ZZdFpyWkdVZW93T0xBVUQ5UkZfUXVaenVxZjhSTTF3emZaU19JNHU1ak94QkdUM21LYmFUSTNSUU8zSWdYanRNTUUxWGpqbjlLN0dIUmhSRF9KZVFkOHpGVHJtYlRMYnZzWS0tUDZnLUdhSFc5bktyNGdLUGRfdzhBb3RhNXVEVk5vSGQyMW5ELUV4d2psbk5jOTJ3ZF9WTjZ5TGtzbmJsRQ?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "وزير الاستثمار يبحث مع رئيس الهيئة الوطنية للاستثمار العراقية تعزيز التعاون بوابة أخبار اليوم الإلكترونية",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "NIC/투자위원장 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크 투자부, 국가투자위원회와 협력 강화 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 내 투자 환경 개선 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "fee656245b69705d782fd403bcd41e3af381bf0ce657316a6c45465987fcdeaf",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "وكالة الإقتصاد نيوز - رئيس هيئة الاستثمار يعلن جاهزية البصرة لانطلاق المدن العصرية ومبادرة (وطن) - E C O N O M Y - N E W S",
       "titleKo": "이라크 바스라, 현대 도시 개발 준비 완료",
       "summaryKo": "바스라에서 현대 도시 개발이 시작될 준비가 완료되었다는 발표가 있었다.\n이와 함께 '국가'라는 이름의 새로운 이니셔티브도 소개되었다.\n바스라에서 현대 도시 개발 프로젝트가 시작될 준비 완료.\n'국가' 이니셔티브에 대한 설명 포함.\n바스라에서의 도시 개발 프로젝트는 지역 경제 활성화 가능성.\n'국가' 이니셔티브는 추가적인 투자 유치 필요.\n바스라의 현대 도시 개발은 이라크 건설 시장에 긍정적 신호로 작용할 가능성.",
@@ -3362,11 +3568,54 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "وكالة الإقتصاد نيوز - رئيس هيئة الاستثمار يؤكد أهمية توسيع حضور الشركات والمستثمرين اللبنانيين في العراق - E C O N O M Y - N E W S",
+      "titleKo": "이라크, 레바논 기업 및 투자자 유치 중요성 강조",
+      "summaryKo": "이라크 투자위원회 의장이 레바논 기업과 투자자들의 이라크 진출 확대의 중요성을 강조함.\n이로 인해 이라크의 경제 성장과 투자 환경 개선이 기대됨.\n레바논 기업의 이라크 진출 확대 필요성 언급.\n이라크 경제 성장에 기여할 것으로 기대.\n투자 환경 개선을 위한 노력 강조.\n레바논 기업의 이라크 시장 진출 가능성 언급.\n이라크 경제 성장에 긍정적 영향 예상.\n레바논 기업의 진출 확대가 이라크 경제에 긍정적 영향을 미칠 가능성.",
+      "source": "E C O N O M Y - N E W S",
+      "publishedAt": "2026-11-10T10:04:49.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81eHIwR2ZiM3hNWUVlQW5YNDZrTjROU0xRaXZNRVRreVNzMFhydjdRZTQwcERLNWZMN09mRnd1ZUpvcU1tZzVGT1ZVRTVqVE9mcE9ONW5hLVV2ZU05VFE?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "وكالة الإقتصاد نيوز - رئيس هيئة الاستثمار يؤكد أهمية توسيع حضور الشركات والمستثمرين اللبنانيين في العراق E C O N O M Y - N E W S",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "NIC/투자위원장 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "레바논 기업의 이라크 진출 확대 필요성 언급",
+        "이라크 경제 성장에 기여할 것으로 기대",
+        "투자 환경 개선을 위한 노력 강조"
+      ],
+      "reportBullet": "11.10, 이라크 투자위원회, 레바논 기업 진출 확대 필요성 강조.",
+      "reportSubBullets": [
+        "레바논 기업의 이라크 시장 진출 가능성 언급.",
+        "이라크 경제 성장에 긍정적 영향 예상."
+      ],
+      "reportImplication": "레바논 기업의 진출 확대가 이라크 경제에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "2f8c1018b4919b92edeb75aa0ef3e8b39ef95d3a6608a38f149bcab41b0bef59",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "رئيس هيئة الاستثمار يعلن جاهزية البصرة لانطلاق المدن العصرية ومبادرة (وطن) » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
       "titleKo": "바그다드, 현대 도시 개발 준비 완료 발표",
       "summaryKo": "이라크 투자위원회 의장이 바그다드에서 현대 도시 개발 프로젝트의 준비가 완료되었음을 발표함.\n이 프로젝트는 지역 경제 활성화에 기여할 것으로 기대됨.\n바그다드에서 현대 도시 개발 프로젝트 발표.\n지역 경제 활성화 기대.\n프로젝트 진행으로 지역 경제 활성화 가능성.\n현대 도시 개발이 이라크의 인프라 개선 필요.\n현대 도시 개발 프로젝트는 이라크의 경제 성장에 긍정적인 영향을 미칠 것으로 예상됨.",
       "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-11-10T17:17:52.000Z",
+      "publishedAt": "2026-11-09T17:17:52.000Z",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NQzdGVF9Lc2VwUGFJR2NkRkVCMXJYOFhlYm9hd1hkbXQwWmtkamtWWGwxUmQ1WGM2aHFXbWw1Y0hXTWJqUl9tTHpOSmk?oc=5",
       "query": "\"هيئة الاستثمار\" \"سكني\"",
       "category": "overseas",
@@ -3546,7 +3795,8 @@
       "bismayahRelevance": "none",
       "constructionImpact": "low",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
     },
     {
       "title": "رئيس هيئة الاستثمار يبحث في الدوحة توسيع الاستثمارات القطرية في العراق - وكالة موازين نيوز",
@@ -3617,7 +3867,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "dc4df2bb1273f01d936b46239f7853f67d7ffcde5e366dfe3080fc83e642fde9",
-      "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+      "aiProcessedAt": "2026-11-25T03:57:33.581Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "رئيس هيئة الاستثمار: العراق يعيش عهداً يقوده الاقتصاد ومليونا قطعة ووحدة سكنية سترى النور قريباً - E C O N O M Y - N E W S",
@@ -3961,6 +4212,42 @@
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
     },
     {
+      "title": "في العراق.. مخاوف من تأخر مبادرة “وطن” وسط مطالبات بحلول لأزمة السكن - شفقنا العراق",
+      "titleKo": "이라크, 주택 위기 해결을 위한 '와탄' 이니셔티브 지연 우려",
+      "summaryKo": "이라크에서 주택 위기를 해결하기 위한 '와탄' 이니셔티브의 지연에 대한 우려가 커지고 있다.\n이와 관련하여 해결책을 요구하는 목소리가 높아지고 있다.\n주택 문제 해결을 위한 정책적 대응 필요.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-11-30T22:26:13.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zWUxjNnlTZHBpWmRzWmNhcGFsZ3phR1hkS2pLUnk4RHBMLVdpa1JtRkRyWFBIRDZEZy1NWURabzlicVo0YWNLNXZmUjA?oc=5",
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "category": "overseas",
+      "description": "في العراق.. مخاوف من تأخر مبادرة “وطن” وسط مطالبات بحلول لأزمة السكن شفقنا العراق",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크, '와탄' 이니셔티브 지연 우려.",
+      "reportSubBullets": [],
+      "reportImplication": "주택 문제 해결을 위한 정책적 대응 필요.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "d04588545fdfc9bd787d62f9ea2fda3219cc3ae4c9a723877505504316fd4f32",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "الزيدي يكرم أبطال بارالمبي العراق ويمنحهم أراضي سكنية ضمن مبادرة وطن - شبكة 964",
       "titleKo": "이라크 패럴림픽 영웅들에게 주택 부지 제공",
       "summaryKo": "이라크의 패럴림픽 영웅들이 주택 부지를 수여받았다.\n이는 국가 차원의 주택 지원 프로그램의 일환으로 진행되었다.",
@@ -4175,7 +4462,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T01:55:57.865Z",
       "aiInputFingerprint": "01ced3e631181934c8486fcdb7037917cb55e5423f00810d29645dfb3b8e7e67",
-      "aiProcessedAt": "2026-11-30T01:55:57.865Z"
+      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "العراق يطلق قاعدة بيانات عقارية رقمية موحدة تمهيداً لتوزيع مليون قطعة أرض سكنية - الجريدة العقارية",
@@ -4256,7 +4544,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
       "firstSeenAt": "2026-11-30T01:55:57.865Z",
       "aiInputFingerprint": "b1d8886bd830132b8115fd7d2eeadd2a0af2522103b68a6cafc2b8ea24aa7af5",
-      "aiProcessedAt": "2026-11-30T01:55:57.865Z"
+      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "العراق يطلق مشروع توزيع مليون قطعة أرض سكنية عبر قاعدة بيانات رقمية - الخلاصة نت",
@@ -4299,7 +4588,7 @@
       "titleKo": "이라크, 시민에게 백만 개 주택용 토지 분배 준비",
       "summaryKo": "이라크 정부가 시민들에게 백만 개의 주택용 토지를 분배할 계획을 세우고 있다.\n주택 공급 확대를 통한 시민 생활 개선 가능성.",
       "source": "CNN الاقتصادية",
-      "publishedAt": "2026-11-28T10:12:07.000Z",
+      "publishedAt": "2026-11-28T10:11:22.000Z",
       "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPZklHTHZxaUpFSDJaNUotRXdzYk1vR054U2JsaWhjMzZvOHFLWkpSZXYzOTNiU2lRdXM2ekpKMnhYZW11c3RTOTRvOVRCMW9JbXo4eVlrbFByckNZWGhGSXI3dzNkNHRaUGxTMFI0UXRJWFNsbzZUZWFaZlRsRllLbm9PazB1SEVJVk5nQUpBd1lsbTEtVnZydG05MGloYkJYeVhtQ2t3RnM2b1ZxU3V6Qk9DQUQ5Ry1qYWdXcC1rc0s4LW9yanVjRGF6M2F2NjB3TC1EZjhOVjFFODJ0T1M5QlpPRWRVcnloaWQ0T0dURWwwd0xqdjhCdGNGMndyZTMxN1FlRlgwTS1oaENiMWcyaDUxYklvSnlBQV9FcW5uN2VJMVMwMVhrOTZveENZS2FPU0kzajk5eVB5TDZRZTgxZEZad3JOUTk3dEJLTkdBWW4ya2FVZG9fOXVwQVFXVDNkSGdGTGNPUTRxZFJNcVhRckdKekNkbTJ5XzhCUkFiUUdCbFFaazJucmU3UGZTOVVEUjNIWFFHT1MxWTlwV0ZnWG1Za0psNWxFVF9GeXZiaURuT1NiTm9pUXVSczYtanlvdEZXOEtEWGV5RDR0Rmg2YjBGcmc?oc=5",
       "query": "\"العراق\" \"توزيع الاراضي\"",
       "category": "overseas",
@@ -4367,7 +4656,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
       "firstSeenAt": "2026-11-30T00:01:18.941Z",
       "aiInputFingerprint": "9cc111f805afe82ab0ca18d83b17a807f2e9065c04482a8788b89e93c487bc13",
-      "aiProcessedAt": "2026-11-30T00:01:18.941Z"
+      "aiProcessedAt": "2026-11-30T00:01:18.941Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "خطوات متقدمة نحو توزيع الأراضي.. ميسان تنجز 90% من تهيئة 15 ألف قطعة سكنية# - عراق اوبزيرفر",
@@ -4408,43 +4698,7 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T01:55:57.865Z",
       "aiInputFingerprint": "7cb99d80ad2b409ac79361aae406f63437780e10b120cc4b674bf5480ad71912",
-      "aiProcessedAt": "2026-11-30T01:55:57.865Z"
-    },
-    {
-      "title": "هيئة الاستثمار: توزيع سندات ملكية مشروع المليون قطعة أرض سكنية مطلع 2027 » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크, 2027년 초 100만 주택 부지 소유권 증서 배포 예정",
-      "summaryKo": "이라크 국가투자위원회가 2027년 초에 100만 개 주택 부지의 소유권 증서를 배포할 계획을 발표하였다.\n이라크 주택 시장에 긍정적인 영향을 미칠 가능성.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-11-27T08:33:27.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfOFlXSElvcDBXVkczRlJTeDVzM2NIajJibVFla0lFd2s1Q0FfZXBtTUxJYTJBZzREQUFxaktBTnh6MnNvSjdDdEJMZEJMbzRJZGc?oc=5",
-      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
-      "category": "overseas",
-      "description": "هيئة الاستثمار: توزيع سندات ملكية مشروع المليون قطعة أرض سكنية مطلع 2027 » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급",
-        "NIC/투자위원회+주택/투자",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "2027년 초, 이라크 국가투자위원회, 100만 주택 부지 소유권 증서 배포 계획.",
-      "reportSubBullets": [],
-      "reportImplication": "이라크 주택 시장에 긍정적인 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "bismayah",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "direct",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-11-30T00:01:18.941Z",
-      "aiInputFingerprint": "238edafdc14578431f8949004f0c128fc9ff70775d732c52ee9af2037a99c01a",
-      "aiProcessedAt": "2026-11-30T00:01:18.941Z",
+      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
       "publishedDateSource": "rss"
     },
     {
@@ -4480,6 +4734,43 @@
       "firstSeenAt": "2026-11-25T23:07:51.946Z",
       "aiInputFingerprint": "43b3917ef0cb77e4dc2d31365ab9f31cbfe5b81f82f3beb80ee880e494c16df9",
       "aiProcessedAt": "2026-11-25T23:07:51.946Z"
+    },
+    {
+      "title": "هيئة الاستثمار: توزيع سندات ملكية مشروع المليون قطعة أرض سكنية مطلع 2027 » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 2027년 초 100만 주택 부지 소유권 증서 배포 예정",
+      "summaryKo": "이라크 국가투자위원회가 2027년 초에 100만 개 주택 부지의 소유권 증서를 배포할 계획을 발표하였다.\n이라크 주택 시장에 긍정적인 영향을 미칠 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-11-24T11:32:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfOFlXSElvcDBXVkczRlJTeDVzM2NIajJibVFla0lFd2s1Q0FfZXBtTUxJYTJBZzREQUFxaktBTnh6MnNvSjdDdEJMZEJMbzRJZGc?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "هيئة الاستثمار: توزيع سندات ملكية مشروع المليون قطعة أرض سكنية مطلع 2027 » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "NIC/투자위원회+주택/투자",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2027년 초, 이라크 국가투자위원회, 100만 주택 부지 소유권 증서 배포 계획.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 주택 시장에 긍정적인 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-11-30T00:01:18.941Z",
+      "aiInputFingerprint": "238edafdc14578431f8949004f0c128fc9ff70775d732c52ee9af2037a99c01a",
+      "aiProcessedAt": "2026-11-30T00:01:18.941Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "محافظ كربلاء يعلن إطلاق مبادرة رئيس الوزراء لتوفير السكن - موقع كلمة الإخباري",
@@ -4958,44 +5249,6 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
     },
     {
-      "title": "بينها أبراج معروفة.. أربيل توقف البيع في 35 مشروعاً سكنياً وتحذر من ضياع الأموال - شبكة 964",
-      "titleKo": "아르빌, 35개 주택 프로젝트 판매 중단 및 자금 손실 경고",
-      "summaryKo": "아르빌 당국이 35개 주택 프로젝트의 판매를 중단하고, 투자자들에게 자금 손실에 대한 경고를 발령하였다.\n아르빌에서 판매 중단된 프로젝트는 여러 유명한 건축물 포함.\n판매 중단 조치는 투자자 보호를 위한 것으로 해석.\n투자자 보호를 위한 조치로 해석.\n자금 손실 가능성 경고.\n아르빌의 주택 시장 불안정성이 투자에 미치는 영향 우려.",
-      "source": "شبكة 964",
-      "publishedAt": "2026-11-21T10:33:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5TbWdOSzZCVmhWSjFTN1ZQQXlaWjl0VUtkeU9xTmZjcHdOTWFHTjc3aENaQmZ6aXFHb3lPT0pLUVdpdw?oc=5",
-      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
-      "category": "overseas",
-      "description": "بينها أبراج معروفة.. أربيل توقف البيع في 35 مشروعاً سكنياً وتحذر من ضياع الأموال شبكة 964",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "아르빌에서 판매 중단된 프로젝트는 여러 유명한 건축물 포함.",
-        "판매 중단 조치는 투자자 보호를 위한 것으로 해석."
-      ],
-      "reportBullet": "11.21, 아르빌 당국, 35개 주택 프로젝트 판매 중단.",
-      "reportSubBullets": [
-        "투자자 보호를 위한 조치로 해석.",
-        "자금 손실 가능성 경고."
-      ],
-      "reportImplication": "아르빌의 주택 시장 불안정성이 투자에 미치는 영향 우려.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "bismayah",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "publishedDateSource": "rss"
-    },
-    {
       "title": "أربيل توقف التعامل مع 35 مشروعاً سكنياً وتتوعد المخالفين بسحب الأراضي وإغلاق المكاتب - باسنیوز",
       "titleKo": "아르빌, 35개 주택사업 중단 및 위반자 처벌 예고",
       "summaryKo": "아르빌 당국이 35개의 주택사업에 대한 거래를 중단한다고 발표.\n위반 시 토지 회수 및 사무소 폐쇄 조치를 예고.\n아르빌 당국의 주택사업 중단 결정.\n위반자에 대한 강력한 처벌 방침.\n토지 회수 및 사무소 폐쇄 가능성.\n위반자에 대한 강력한 처벌 조치로 해석.\n주택사업의 투명성 및 규제 필요성 강조.\n아르빌 지역의 주택사업 규제 강화 흐름.\n주택사업 진행에 제약이 발생할 수 있음.\n아르빌 지역의 주택사업에 대한 규제가 강화될 가능성.",
@@ -5032,6 +5285,44 @@
       "constructionImpact": "medium",
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "publishedDateSource": "rss"
+    },
+    {
+      "title": "بينها أبراج معروفة.. أربيل توقف البيع في 35 مشروعاً سكنياً وتحذر من ضياع الأموال - شبكة 964",
+      "titleKo": "아르빌, 35개 주택 프로젝트 판매 중단 및 자금 손실 경고",
+      "summaryKo": "아르빌 당국이 35개 주택 프로젝트의 판매를 중단하고, 투자자들에게 자금 손실에 대한 경고를 발령하였다.\n아르빌에서 판매 중단된 프로젝트는 여러 유명한 건축물 포함.\n판매 중단 조치는 투자자 보호를 위한 것으로 해석.\n투자자 보호를 위한 조치로 해석.\n자금 손실 가능성 경고.\n아르빌의 주택 시장 불안정성이 투자에 미치는 영향 우려.",
+      "source": "شبكة 964",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5TbWdOSzZCVmhWSjFTN1ZQQXlaWjl0VUtkeU9xTmZjcHdOTWFHTjc3aENaQmZ6aXFHb3lPT0pLUVdpdw?oc=5",
+      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
+      "category": "overseas",
+      "description": "بينها أبراج معروفة.. أربيل توقف البيع في 35 مشروعاً سكنياً وتحذر من ضياع الأموال شبكة 964",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "아르빌에서 판매 중단된 프로젝트는 여러 유명한 건축물 포함.",
+        "판매 중단 조치는 투자자 보호를 위한 것으로 해석."
+      ],
+      "reportBullet": "11.21, 아르빌 당국, 35개 주택 프로젝트 판매 중단.",
+      "reportSubBullets": [
+        "투자자 보호를 위한 조치로 해석.",
+        "자금 손실 가능성 경고."
+      ],
+      "reportImplication": "아르빌의 주택 시장 불안정성이 투자에 미치는 영향 우려.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "publishedDateSource": "rss"
     },
     {
@@ -5695,6 +5986,41 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "برلماني عراقي: الاستثمار السكني أصبح حكراً على المليارديرات.. وسلم الرواتب طوق نجاة للكادحين - Kurdistan24",
+      "titleKo": "이라크 의원: 주택 투자가 억만장자 전유물로 전락",
+      "summaryKo": "이라크의 한 의원이 주택 투자가 억만장자들만의 전유물이 되었다고 주장함.\n저소득층에게는 월급이 생존의 유일한 희망으로 작용하고 있다는 의견을 제시함.\n저소득층의 주거 문제 해결을 위한 정책 필요성이 대두됨.",
+      "source": "Kurdistan24",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52dDJXRjBLckRoNVJFZDZTMlRzQXI4SUFnOU5xVFhHZWR3WV9xS3docmRJSXVBMjg1ZFppLS1LNnVvY05RR1JwZ244bmkyZXpFRkh4a2R3?oc=5",
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "برلماني عراقي: الاستثمار السكني أصبح حكراً على المليارديرات.. وسلم الرواتب طوق نجاة للكادحين Kurdistan24",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "10.30, 이라크 의원, 주택 투자 억만장자 전유 주장.",
+      "reportSubBullets": [],
+      "reportImplication": "저소득층의 주거 문제 해결을 위한 정책 필요성이 대두됨.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 72,
+      "importance_score": 72,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "a457fbef9088313a4401bd55a74d4bf8b7698540f122b9220569cc3c4e08fe8b",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "العراق يشدد ضوابط توزيع مليون قطعة أرض سكنية لمنع التلاعب - الحدث",
       "titleKo": "이라크, 주택용 토지 분배 규제 강화",
       "summaryKo": "이라크 정부가 주택용 토지 100만 필지 분배에 대한 규제를 강화하여 부정행위를 방지하기로 하였다.\n주택사업의 투명성 증대 가능성.",
@@ -5832,7 +6158,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "de5712b0e7192acd77713fb048be54931fde9c7c934d0be749551281c9749a4f",
-      "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+      "aiProcessedAt": "2026-11-25T03:57:33.581Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "المصرف العقاري العراقي يخصص تريليون دينار إضافي للمبادرة السكنية خلال 2026 - الجريدة العقارية",
@@ -5902,7 +6229,8 @@
       "bismayahRelevance": "direct",
       "constructionImpact": "high",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "publishedDateSource": "rss"
     },
     {
       "title": "العراق يعلن آلية المفاضلة بين المتقدمين لحجز مليون قطعة أرض سكنية - الحدث",
@@ -6128,6 +6456,43 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "قانون الأراضي السكنية في العراق يفتح الباب لفرص عمل وتنشيط قطاعات البناء - شفقنا العراق",
+      "titleKo": "이라크 주택 토지 법안, 건설 부문 활성화 기회 제공",
+      "summaryKo": "이라크의 주택 토지 법안이 새로운 일자리 창출과 건설 부문 활성화를 위한 기회를 제공하고 있다.\n건설 부문에 긍정적인 영향을 미칠 것으로 예상.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-10-22T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41Z3hpYzYwY0NXTmNDN2xkaVhkV0NfOE11b0djQUh2NlRzaDg5MlN4bkxiZlZoRkxNRUpod1hKVFNXTWxlSkdZUVd5bFU?oc=5",
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "قانون الأراضي السكنية في العراق يفتح الباب لفرص عمل وتنشيط قطاعات البناء شفقنا العراق",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "10.22, 이라크, 주택 토지 법안 통과.",
+      "reportSubBullets": [],
+      "reportImplication": "건설 부문에 긍정적인 영향을 미칠 것으로 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "dde233704a4c2c08e14bb27a3b907d2d678b6bac5007251d44da184e717033d9",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "المالكي: أهمية الارتقاء بواقع الإعمار والإسكان - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم - شفقنا العراق",
       "titleKo": "말리키: 건설 및 주택 현실 개선의 중요성",
       "summaryKo": "말리키 전 총리가 이라크의 건설 및 주택 현실 개선의 필요성을 강조함.\n이라크의 주택 문제 해결을 위한 정책적 노력이 필요하다는 입장을 표명함.\n이라크의 건설 및 주택 정책 개선이 필요함을 시사.",
@@ -6200,6 +6565,46 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "المالكي يؤكد أهمية تسريع تنفيذ المشاريع الخدمية والارتقاء بواقع الإعمار والإسكان » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "말리키, 서비스 프로젝트 실행 가속화의 중요성 강조",
+      "summaryKo": "말리키는 서비스 프로젝트의 신속한 실행과 건설 및 주택 현실 개선의 중요성을 강조하였다.\n서비스 프로젝트의 신속한 실행은 이라크의 건설 및 주택 시장에 긍정적인 영향을 미칠 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-10-22T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uNEhvZ2ZoN0hFSDItaHBFbFI3REQyZHVSV2hCdUV0VXpmZEFxbDF2ZmdaTnpKQk1ycEdDbUtvLXo1djlGeHRwYldINHd0NGQtaHc?oc=5",
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "المالكي يؤكد أهمية تسريع تنفيذ المشاريع الخدمية والارتقاء بواقع الإعمار والإسكان » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "10.22, 말리키, 서비스 프로젝트 실행 가속화 강조.",
+      "reportSubBullets": [],
+      "reportImplication": "서비스 프로젝트의 신속한 실행은 이라크의 건설 및 주택 시장에 긍정적인 영향을 미칠 가능성.",
+      "politicalActors": [
+        "말리키"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "84ba891476243916fb7de088d13e38d4be4ed2d61a8a5fc99993b2c6b749191a",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "الشيخ حمودي: ضرورة إيجاد الحلول لضمان انسيابية مشاريع الإسكان والبنى التحتية » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
@@ -6441,6 +6846,49 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "مبادرة وطن في الموصل.. نقل ملكية أراضٍ تمهيدًا للاستثمار السكني - شفقنا العراق",
+      "titleKo": "모술, 주택 투자 준비를 위한 토지 소유권 이전",
+      "summaryKo": "모술에서 주택 투자 촉진을 위한 토지 소유권 이전이 진행되고 있다.\n이는 지역 경제 활성화와 주택 공급 확대를 목표로 하고 있다.\n모술에서 주택 투자 관련 토지 소유권 이전 작업 진행.\n지역 경제 활성화 및 주택 공급 확대를 위한 조치.\n투자 촉진을 위한 정부의 의지 확인.\n지역 경제 활성화 가능성.\n주택 공급 확대 필요.\n주택 투자 확대를 위한 정책적 지원이 필요.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-10-17T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaei1jOUk0M0JxeFpXV1JTS2VwRkFYX29QWHNTMV9qRks5Zno5UjdYMnVfRlZMVWsycmhEYzVuWHBldnNxVzlJVlhCYjQ?oc=5",
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "مبادرة وطن في الموصل.. نقل ملكية أراضٍ تمهيدًا للاستثمار السكني شفقنا العراق",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "모술에서 주택 투자 관련 토지 소유권 이전 작업 진행.",
+        "지역 경제 활성화 및 주택 공급 확대를 위한 조치.",
+        "투자 촉진을 위한 정부의 의지 확인."
+      ],
+      "reportBullet": "10.17, 모술, 주택 투자 촉진을 위한 토지 소유권 이전 진행.",
+      "reportSubBullets": [
+        "지역 경제 활성화 가능성.",
+        "주택 공급 확대 필요."
+      ],
+      "reportImplication": "주택 투자 확대를 위한 정책적 지원이 필요.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "54581a648c099364d3169c05fb02950d426f1e30b9fb4ae9fed13c443b01bd7d",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "الزيدي يطلق مشروع توزيع قطع أراضي سكنية ويدعو للاستثمار في مطار الموصل الدولي - RojNews.News",
@@ -7457,6 +7905,211 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "Baghdad closes two border crossings in Iraqi Kurdistan - Iraqi News",
+      "titleKo": "이라크, 쿠르드 자치구 내 두 개 국경 통로 폐쇄",
+      "summaryKo": "이라크 당국이 쿠르드 자치구에서 시리아와 이란으로 가는 두 개의 국경 통로를 폐쇄하였다.\n이 조치는 연방 정부의 통제 강화를 위한 일환으로, 불법 석유 밀수 방지를 목표로 하고 있다.\n이라크 국경군 사령관이 알-왈리드와 바슈타 통로의 폐쇄를 확인함.\n이라크 연방 대법원이 연방 정부의 국경 배치 권한을 지지함.\n미국 재무부의 요청에 따라 이란과의 통로 제한 조치가 시행됨.\n쿠르드 자치구의 불법 석유 밀수 방지 필요.\n추가 국경 통로 폐쇄 계획이 있음.\n이번 주 이라크 정부의 국경 통제 강화가 두드러짐.\n건설 및 투자 사업에 대한 불확실성 증가.\n국경 통로 통제 강화로 인해 이라크 내 석유 및 물자 유통에 영향을 미칠 가능성.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-11-30T17:03:27.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/baghdad-closes-two-border-crossings-in-iraqi-kurdistan/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Iraqi authorities closed on Thursday the al-Walid crossing with Syria and the Bashta crossing with Iran in Iraqi Kurdistan. An aerial view of cars and trucks loaded with goods waiting to cross over into Syria at the al-Rabia border crossing on April 20, 2026. Photo: AFP Baghdad (IraqiNews.com) – Iraqi authorities closed on Thursday the al-Walid crossing with Syria and the Bashta crossing with Iran in territory administered by the Kurdistan Regional Government (KRG). The step is part of a broader campaign by Baghdad to assert federal control over strategic infrastructure, borders, and oil revenues in the semi-autonomous region. Iraq’s Border Forces Commander Mohammed al-Saidi confirmed the shutdown of the al-Walid crossing, located in Nineveh province on the Syrian border, and the Bashta crossing, located on the Iranian border. Baghdad has classified these two border crossings and several other regional transit points as unofficial, with plans to shut down additional crossings along the Iranian border. Last Tuesday, Iraqi Prime Minister Ali al-Zaidi ordered federal authorities to take over all KRG-managed border crossings and disputed oil fields. The closures immediately followed a decision by Iraq’s Federal Supreme Court upholding the federal government’s constitutional authority to deploy forces along all international borders, including inside the Kurdistan region of Iraq. Baghdad aims to halt the unrecorded transport of crude oil and other goods. An Iraqi government committee estimated that illicit oil smuggling from Iraqi Kurdistan cost the state over $100 billion between 2008 and 2025, recommending legal action against KRG officials. According to reports, tightening control over border crossings also follows requests from the US Treasury urging Baghdad to restrict transit points with Iran to curb illicit financial and trade flows.",
+      "relevanceScore": 50,
+      "priority": "top",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "An aerial view of cars and trucks loaded with goods waiting to cross over into Syria at the al-Rabia border crossing on April 20, 2026. Photo: AFP Baghdad (IraqiNews.com) – Iraqi authorities closed on Thursday the al-Walid crossing with Syria and the Bashta crossing with Iran in territory administered by the Kurdistan Regional Government (KRG). The step is part of a broader campaign by Baghdad to assert federal control over strategic infrastructure, borders, and oil revenues in the semi-autonomous region. Iraq’s Border Forces Commander Mohammed al-Saidi confirmed the shutdown of the al-Walid crossing, located in Nineveh province on the Syrian border, and the Bashta crossing, located on the Iranian border. Baghdad has classified these two border crossings and several other regional transit points as unofficial, with plans to shut down additional crossings along the Iranian border. Last Tuesday, Iraqi Prime Minister Ali al-Zaidi ordered federal authorities to take over all KRG-managed border crossings and disputed oil fields. The closures immediately followed a decision by Iraq’s Federal Supreme Court upholding the federal government’s constitutional authority to deploy forces along all international borders, including inside the Kurdistan region of Iraq. Baghdad aims to halt the unrecorded transport of crude oil and other goods. An Iraqi government committee estimated that illicit oil smuggling from Iraqi Kurdistan cost the state over $100 billion between 2008 and 2025, recommending legal action against KRG officials. According to reports, tightening control over border crossings also follows requests from the US Treasury urging Baghdad to restrict transit points with Iran to curb illicit financial and trade flows.",
+      "articleLead": "",
+      "fullText": "An aerial view of cars and trucks loaded with goods waiting to cross over into Syria at the al-Rabia border crossing on April 20, 2026. Photo: AFP Baghdad (IraqiNews.com) – Iraqi authorities closed on Thursday the al-Walid crossing with Syria and the Bashta crossing with Iran in territory administered by the Kurdistan Regional Government (KRG). The step is part of a broader campaign by Baghdad to assert federal control over strategic infrastructure, borders, and oil revenues in the semi-autonomous region. Iraq’s Border Forces Commander Mohammed al-Saidi confirmed the shutdown of the al-Walid crossing, located in Nineveh province on the Syrian border, and the Bashta crossing, located on the Iranian border. Baghdad has classified these two border crossings and several other regional transit points as unofficial, with plans to shut down additional crossings along the Iranian border. Last Tuesday, Iraqi Prime Minister Ali al-Zaidi ordered federal authorities to take over all KRG-managed border crossings and disputed oil fields. The closures immediately followed a decision by Iraq’s Federal Supreme Court upholding the federal government’s constitutional authority to deploy forces along all international borders, including inside the Kurdistan region of Iraq. Baghdad aims to halt the unrecorded transport of crude oil and other goods. An Iraqi government committee estimated that illicit oil smuggling from Iraqi Kurdistan cost the state over $100 billion between 2008 and 2025, recommending legal action against KRG officials. According to reports, tightening control over border crossings also follows requests from the US Treasury urging Baghdad to restrict transit points with Iran to curb illicit financial and trade flows.",
+      "originalTextLength": 1743,
+      "detailsKo": [
+        "이라크 국경군 사령관이 알-왈리드와 바슈타 통로의 폐쇄를 확인함.",
+        "이라크 연방 대법원이 연방 정부의 국경 배치 권한을 지지함.",
+        "미국 재무부의 요청에 따라 이란과의 통로 제한 조치가 시행됨."
+      ],
+      "reportBullet": "11.30, 이라크 정부, 쿠르드 자치구 내 두 개 국경 통로 폐쇄.",
+      "reportSubBullets": [
+        "쿠르드 자치구의 불법 석유 밀수 방지 필요.",
+        "추가 국경 통로 폐쇄 계획이 있음."
+      ],
+      "reportImplication": "국경 통로 통제 강화로 인해 이라크 내 석유 및 물자 유통에 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "이번 주 이라크 정부의 국경 통제 강화가 두드러짐.",
+      "possibleImpact": "건설 및 투자 사업에 대한 불확실성 증가.",
+      "reportCategory": "politics",
+      "importanceScore": 85,
+      "importance_score": 85,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "d887ff089c889ab24b349904425a1ee60548137183bc75db150cb0282efe4e22",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "15 مدينة جديدة تفتح أبواب الاستثمار أمام الشركات المصرية في العراق - شبكة تواصل الإخبارية",
+      "titleKo": "이라크, 이집트 기업을 위한 15개 신규 투자 도시 개방",
+      "summaryKo": "이라크에서 이집트 기업을 위한 15개의 새로운 도시가 투자 기회를 제공하고 있다.\n이로 인해 양국 간의 경제 협력이 강화될 것으로 기대된다.\n이집트 기업의 이라크 진출이 확대될 가능성.",
+      "source": "شبكة تواصل الإخبارية",
+      "publishedAt": "2026-11-30T16:21:18.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BTTVRUzRJQzlva3VJZ0Q3UWlKcDF5Q2ZnZUh4X1ZUVVFLT2Z0TG9pRTdDOE41dldlLTZYUWpscWx4aU8tckpQbUEyWWJRRHA0UTUw?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "15 مدينة جديدة تفتح أبواب الاستثمار أمام الشركات المصرية في العراق شبكة تواصل الإخبارية",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크, 이집트 기업을 위한 신규 투자 도시 개방.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트 기업의 이라크 진출이 확대될 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "4c9153fc57990fe89989fc49bfe74af41d9220ffcbaaf0516b9eb1d31a0365c9",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "العراق يطرح فرصا أمام الشركات المصرية للمشاركة في إنشاء 15 مدينة عصرية - https://www.youlyou.com/",
+      "titleKo": "이라크, 이집트 기업에 15개 현대 도시 건설 기회 제공",
+      "summaryKo": "이라크가 이집트 기업들에게 15개의 현대 도시 건설에 참여할 기회를 제안함.\n이 사업은 이라크의 도시 개발을 촉진할 것으로 기대됨.\n이라크의 도시 개발 사업 확대 가능성.",
+      "source": "https://www.youlyou.com/",
+      "publishedAt": "2026-11-30T15:25:45.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JcGRGX19SdUxIa3ZWN24wRnJYMk4wODFmQUxaREZrYU1wS0pJdFQ0YTZNVVBqZ1FnblhaUjF2dnAyTUdP?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "العراق يطرح فرصا أمام الشركات المصرية للمشاركة في إنشاء 15 مدينة عصرية https://www.youlyou.com/",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크, 이집트 기업에 도시 건설 참여 기회 제공.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크의 도시 개발 사업 확대 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "40eba284a49f05c023acb68db945efcaa4a02f9e96bfbd09e3d51b880965b8fd",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "Iraq expands campaign against oil smugglers - Iraqi News",
+      "titleKo": "이라크, 석유 밀수 단속 강화",
+      "summaryKo": "이라크 정부가 석유 밀수 및 인프라 공격을 방지하기 위한 노력을 강화하고 있다.\n최근 키르쿠크에서 석유 파이프라인의 변조가 발견된 후, 관련 기관이 현장 점검을 실시하고 밀수 방지 작전을 지속할 것이라고 발표하였다.\n키르쿠크에서 석유 파이프라인 변조 발견.\n이라크 국가안전서비스가 바빌과 디얄라에서 두 개의 석유 밀수 네트워크를 차단.\n정부의 석유 밀수 방지 계획이 시행 중.\n키르쿠크에서의 변조 발견으로 인한 현장 점검 실시.\n바빌과 디얄라에서 밀수 네트워크 차단 조치.\n정부의 석유 밀수 방지 계획 시행.\n이번 주 이라크 정부의 석유 밀수 단속 강화가 주요 이슈로 부각됨.\n건설 및 인프라 프로젝트의 안전성이 향상될 것으로 예상.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-11-30T13:06:23.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-expands-campaign-against-oil-smugglers/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Iraqi officials have stepped up efforts to stop oil smuggling after tampering with an oil pipeline in Kirkuk province was discovered. A worker controls a valve at the Iraq-Turkey oil pipeline in Kirkuk. Photo: AFP Baghdad (IraqiNews.com) – Following the Federal Intelligence and Investigation Agency’s (FIIA) declaration on Sunday that it had discovered tampering with an oil pipeline in Kirkuk province, Iraqi officials have stepped up efforts to stop oil smuggling and assaults on oil infrastructure. The agency said in a statement that a field inspection revealed signs of unauthorized interference, including the discovery of tools designed for opening valves, as well as evidence of excavation and backfilling in the surrounding area. To assist future legal actions, the agency claimed to have turned over the valve and the location to the authorities, as evidenced by an official report. Additionally, to protect public property and the nation’s oil wealth while thwarting attempts to harm infrastructure, the FIIA reiterated its commitment to continuing intelligence and preventive operations. The discovery of the violation in the northern Iraqi province occurred just hours after authorities found eight tanks filled with petroleum products in the provinces of Basra and Kirkuk. This action was part of ongoing efforts to combat fuel smuggling. On Saturday, the Iraqi National Security Service (INSS) also announced breaking up two oil-smuggling networks in the provinces of Babil and Diyala, as part of security efforts to curb such activities and protect oil resources. These security operations come at a time the Iraqi government implements a plan to combat oil smuggling and assert state authority over border crossings. The plan, based on directives issued by Iraqi Prime Minister Ali al-Zaidi, aims to curtail smuggling operations—stretching from the Jurf al-Sakhar area all the way to the Kurdistan region of Iraq.",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "A worker controls a valve at the Iraq-Turkey oil pipeline in Kirkuk. Photo: AFP Baghdad (IraqiNews.com) – Following the Federal Intelligence and Investigation Agency’s (FIIA) declaration on Sunday that it had discovered tampering with an oil pipeline in Kirkuk province, Iraqi officials have stepped up efforts to stop oil smuggling and assaults on oil infrastructure. The agency said in a statement that a field inspection revealed signs of unauthorized interference, including the discovery of tools designed for opening valves, as well as evidence of excavation and backfilling in the surrounding area. To assist future legal actions, the agency claimed to have turned over the valve and the location to the authorities, as evidenced by an official report. Additionally, to protect public property and the nation’s oil wealth while thwarting attempts to harm infrastructure, the FIIA reiterated its commitment to continuing intelligence and preventive operations. The discovery of the violation in the northern Iraqi province occurred just hours after authorities found eight tanks filled with petroleum products in the provinces of Basra and Kirkuk. This action was part of ongoing efforts to combat fuel smuggling. On Saturday, the Iraqi National Security Service (INSS) also announced breaking up two oil-smuggling networks in the provinces of Babil and Diyala, as part of security efforts to curb such activities and protect oil resources. These security operations come at a time the Iraqi government implements a plan to combat oil smuggling and assert state authority over border crossings. The plan, based on directives issued by Iraqi Prime Minister Ali al-Zaidi, aims to curtail smuggling operations—stretching from the Jurf al-Sakhar area all the way to the Kurdistan region of Iraq.",
+      "articleLead": "",
+      "fullText": "A worker controls a valve at the Iraq-Turkey oil pipeline in Kirkuk. Photo: AFP Baghdad (IraqiNews.com) – Following the Federal Intelligence and Investigation Agency’s (FIIA) declaration on Sunday that it had discovered tampering with an oil pipeline in Kirkuk province, Iraqi officials have stepped up efforts to stop oil smuggling and assaults on oil infrastructure. The agency said in a statement that a field inspection revealed signs of unauthorized interference, including the discovery of tools designed for opening valves, as well as evidence of excavation and backfilling in the surrounding area. To assist future legal actions, the agency claimed to have turned over the valve and the location to the authorities, as evidenced by an official report. Additionally, to protect public property and the nation’s oil wealth while thwarting attempts to harm infrastructure, the FIIA reiterated its commitment to continuing intelligence and preventive operations. The discovery of the violation in the northern Iraqi province occurred just hours after authorities found eight tanks filled with petroleum products in the provinces of Basra and Kirkuk. This action was part of ongoing efforts to combat fuel smuggling. On Saturday, the Iraqi National Security Service (INSS) also announced breaking up two oil-smuggling networks in the provinces of Babil and Diyala, as part of security efforts to curb such activities and protect oil resources. These security operations come at a time the Iraqi government implements a plan to combat oil smuggling and assert state authority over border crossings. The plan, based on directives issued by Iraqi Prime Minister Ali al-Zaidi, aims to curtail smuggling operations—stretching from the Jurf al-Sakhar area all the way to the Kurdistan region of Iraq.",
+      "originalTextLength": 1797,
+      "detailsKo": [
+        "키르쿠크에서 석유 파이프라인 변조 발견.",
+        "이라크 국가안전서비스가 바빌과 디얄라에서 두 개의 석유 밀수 네트워크를 차단.",
+        "정부의 석유 밀수 방지 계획이 시행 중."
+      ],
+      "reportBullet": "11.30, 이라크 정부, 석유 밀수 단속 강화.",
+      "reportSubBullets": [
+        "키르쿠크에서의 변조 발견으로 인한 현장 점검 실시.",
+        "바빌과 디얄라에서 밀수 네트워크 차단 조치."
+      ],
+      "reportImplication": "석유 밀수 방지 노력이 건설 및 인프라 안전에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "이번 주 이라크 정부의 석유 밀수 단속 강화가 주요 이슈로 부각됨.",
+      "possibleImpact": "건설 및 인프라 프로젝트의 안전성이 향상될 것으로 예상.",
+      "reportCategory": "security",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "523a98d22282907ddb4323166ba52b807fb1e9edc35e7b521d95248be826b931",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "دمشق تعول على الشركات العراقية في إعادة اعمار سوريا - شفق نيوز",
+      "titleKo": "시리아 재건에 이라크 기업 기대",
+      "summaryKo": "시리아 정부가 이라크 기업의 참여를 통해 재건을 추진하고 있다는 소식.\n이라크 기업들이 시리아의 재건 사업에 중요한 역할을 할 것으로 기대됨.",
+      "source": "شفق نيوز",
+      "publishedAt": "2026-11-30T12:38:46.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNSkdHUGdIXzRrcGFheEpKc3hObmRhYWRUc2dRX1JvT1I5bmF4TXhkWDREa2dRWmc5Si16M1M4RWtUVjVSX0Nnd2Y2a2RnYmY5dUIyWF9Kam1ESFpWWV9ETDBVbERpNEQ3Yk9nZmtmd1lMejEzeFpCRndSUDNoSDdaZTRQY2VkREd3YXQ3R0hnQVFfR2x3UlNOV2w0aEJaOFc1T3BVYV90NFByWUk1RTA1U3ByekdmWjRtTm9SRkU4amlXcDFWNDBvdUIyU0xfRVkyZlE2NEI3NmhQUzZJR3Y0U3AtZHFuU0JuVW9TM2tWWnRZWW5uRmtLZlp6UFFRV0ZPYlhxMEdvc2NUVWxjbUxWT25RSEFTTkRlTEYzSEV0Y3ZFVmhpdmUteW9Kak1KM2NvT1F4RlEwUWZST2ZRejA3eEdadVJ1TU5DSUQ1ZEpWT0NIQk93alBYVVNlb2JvM2NpN09QZkhQM0JBbzVFX3lJY01CMUNEazRXYzdDaE9YWVNBUGFVTkZGM3Z1aG5OazlmRnV3SmlHUEU2ZEpTZ2hzMFJLT0VtMHVCbmV6SW0xcjRyd1VDM0cxTUlBSWxlcXR6SFpv?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "دمشق تعول على الشركات العراقية في إعادة اعمار سوريا شفق نيوز",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 시리아 정부, 이라크 기업의 재건 참여 기대.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 기업의 해외 진출 기회 확대 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "9f37f76c80c0af8be34617bf807b16143f3637d266303c6bc14eddf72467e163",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "رئيس وزراء العراق: لا تراجع عن مواجهة الفساد وحصر السلاح بيد الدولة | هذا اليوم",
       "titleKo": "이라크 총리, 부패 척결 및 무기 국가 집중 의지 표명",
       "summaryKo": "이라크 총리 알리 자이디는 정부가 부패와의 전쟁을 지속하고 무기를 국가에 집중할 것이라고 밝혔다.\n이는 시민권에 기반한 주권 국가 건설을 목표로 한다.\n부패 척결 의지 표명.\n무기 국가 집중 추진.\n주권 국가 건설 목표.\n부패와의 전쟁 지속 가능성.\n무기 집중으로 국가 안전 강화 필요.\n시민권 기반 주권 국가 건설 확대 전망.\n이번 주 이라크 정부의 부패 척결 의지가 강화되는 신호.\n부패 척결이 건설 및 투자 환경 개선에 기여할 가능성.",
@@ -7598,6 +8251,47 @@
       "aiInputFingerprint": "cd5417ef032dfcc9b10bbd582a9bb5dc43eb4fb4a129c14e26083060eb5a6c1d",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "العراق يفتتح أنبوبا لنقل الغاز إلى الشبكة الكهرباء الوطنية في بغداد - بوابة الشروق",
+      "titleKo": "이라크, 바그다드에 전력망으로 가스를 운반하는 파이프라인 개통",
+      "summaryKo": "이라크가 바그다드에서 국가 전력망으로 가스를 운반하는 새로운 파이프라인을 개통하였다.\n이 프로젝트는 에너지 공급을 개선하고 전력 생산을 지원하는 데 기여할 것으로 기대된다.\n가스 파이프라인 개통으로 전력망 안정성 향상.\n에너지 공급 다변화 및 효율성 증대 기대.\n전력 생산 지원을 위한 에너지 공급 개선 필요.\n가스 운반으로 전력망 안정성 확대 전망.\n에너지 공급 다변화로 건설 및 인프라 프로젝트에 긍정적 영향.",
+      "source": "بوابة الشروق",
+      "publishedAt": "2026-11-29T10:35:53.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTklMTXBTNXVCNll4VktPVnlBNWpQQkYxbWNsU3ZsMFh0V04wRm1zSDBNbmJ3aGdfaVBmOThPSG9PazlLb2dqSkpqYW9lUEFfZ2ZCZC1sR0xZNFBOQUFSYmgyckJFOFhxNkhYN1VwNDZuZUtXcWloc0l5Mm90aUozcHJNbTB4Z2ZGVnlCdEtIT2hrUVE2Q3dCaEdmQ1NINFhPaU4tN2JYZw?oc=5",
+      "query": "\"كهرباء بسماية\"",
+      "category": "overseas",
+      "description": "العراق يفتتح أنبوبا لنقل الغاز إلى الشبكة الكهرباء الوطنية في بغداد بوابة الشروق",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "가스 파이프라인 개통으로 전력망 안정성 향상",
+        "에너지 공급 다변화 및 효율성 증대 기대"
+      ],
+      "reportBullet": "11.29, 이라크, 가스 파이프라인 개통.",
+      "reportSubBullets": [
+        "전력 생산 지원을 위한 에너지 공급 개선 필요.",
+        "가스 운반으로 전력망 안정성 확대 전망."
+      ],
+      "reportImplication": "에너지 공급 다변화로 건설 및 인프라 프로젝트에 긍정적 영향.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "55752907638fd6f5a53ee8eb9085544e670138237dc0e0447838217eaab49a22",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "العراق يفتتح أنبوباً لنقل الغاز إلى شبكة الكهرباء في بغداد - العربية",
@@ -7788,6 +8482,49 @@
       "aiInputFingerprint": "8fc2600eb023bca97e21612054515968ad13fb39ba0f16bc879d79d81adef9dc",
       "aiProcessedAt": "2026-11-30T01:55:57.865Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "تحالفات مصرية أردنية مقترحة للمشاركة في مشروعات إعادة إعمار سوريا والعراق وغزة - عالم المال",
+      "titleKo": "이집트-요르단, 이라크 재건 프로젝트 참여 제안",
+      "summaryKo": "이집트와 요르단이 이라크 재건 프로젝트에 참여하기 위한 제휴를 제안하였다.\n이들은 시리아와 가자 지구의 재건에도 관심을 보이고 있다.\n이집트와 요르단의 협력 제안.\n이라크 재건 프로젝트 참여 의사.\n시리아 및 가자 지구 재건 관심.\n이집트와 요르단의 협력으로 해석.\n재건 프로젝트 확대 가능성.\n이라크 재건 사업에 대한 외국의 관심 증가.",
+      "source": "عالم المال",
+      "publishedAt": "2026-11-26T13:04:40.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQVEIyRHRuQUVLdElwTnhzTHkwd1o1MlBXdDczdnVCRWtZZzVHV2xBYmNUUDRXQVFSeENRRDZkWFJCSDlsNTR6QUJENXBLRXA0NUN6SC1oYnVJdWJmeDZnZVlYLU1vQURlMTBxLUJiSmRHaWhaVmM2RG4taUo2ZWx5RHU2THB6a1lMUGxmUjNPXzFJVTFja2JVOUlrS0R2YmlpZ1pNTTF0RmtLbG53ZWVJUkMzb1pOR2pJZW5HSzFmcDBoS2VmemcxQWlhX1A5UmxMWkRuNVpVOGRfTFBvRTE0bWVnZUtIOUxJQ01MNDN1cGU1SU5lblVrRGdDUUVsaHlkSXdQSS1qc3NCcC1IR3V2cWVDcGJzbUlXNVZUWXFrR2JnRGp4YUl3amdZTmtXM0MtZTM3N2o1MHZQTkZoRXNSamRtWHc2NVJjbHFZUkhZdFNFTUpVa2NlWVFFbnprR2JlbWFuckc2RWxlbXJXbGM0ZUxsY2xGV01YLUZhRkN1Q1drNlhtWFh5QU5yVUEtdnJjZktiV3pBTnBGX1ZMTGc?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "تحالفات مصرية أردنية مقترحة للمشاركة في مشروعات إعادة إعمار سوريا والعراق وغزة عالم المال",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이집트와 요르단의 협력 제안",
+        "이라크 재건 프로젝트 참여 의사",
+        "시리아 및 가자 지구 재건 관심"
+      ],
+      "reportBullet": "11.26, 이집트-요르단, 이라크 재건 프로젝트 참여 제안.",
+      "reportSubBullets": [
+        "이집트와 요르단의 협력으로 해석.",
+        "재건 프로젝트 확대 가능성."
+      ],
+      "reportImplication": "이라크 재건 사업에 대한 외국의 관심 증가.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "985dfecd2e76ee4113547aabfbf302e8d3ae6718b2aa12544a664ab325c5d74f",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "رئيس الوزراء: مصر تتوافق مع ليبيا والعراق والسودان على مشروعات كبرى في الطاقة وإعادة الإعمار - https://www.youlyou.com/",
@@ -8323,41 +9060,6 @@
     {
       "title": "العقارات وإعادة الإعمار تدفعان التعاون الاقتصادي بين مصر والعراق - الشرق بلومبرغ",
       "titleKo": "부동산 및 재건축이 이집트와 이라크 간 경제 협력을 촉진",
-      "summaryKo": "부동산 및 재건축 분야가 이집트와 이라크 간의 경제 협력을 강화하는 중요한 요소로 작용하고 있음.\n부동산 및 재건축 분야의 협력이 양국 간의 경제적 유대를 강화할 가능성.",
-      "source": "الشرق بلومبرغ",
-      "publishedAt": "2026-11-23T07:10:50.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPVTFjSjNWVnpkbUhadDdIUVVfMXRSd181WF8zUVFGTmlESDZTVklXNGxEZWNfQ29GVVI4RzI0OHp4WG1Pek1MSWtBczBFb1BNdzk0S1kzWDVjb2Rpcl9aMVp0Z0lJS0NKQ3JfYUZqNDlHeC1sbmNQZXZ5N2Y5WTRtYnA3ZzduTTItcjNuMXgyQmhRTnZ1YnVUZU9UcW5DNEo0STNhTzBhTTVtZXV5ZjZoVGdnd0dxSlUyM0tMbkNmVHVuZ1pVTWc2U2FxT3Z1cWU3QVlOanpfdnJCU3ZfOUtzV01uazdKYndXblVtTVpNbEpvMEpGWDBHYzdBSlpCUXVzakFSZUNkNUFOWGlSVzBxOTNuMzYwYWFLUU5nRTd5bmlhbzAtUzdvejJWY1p0blBrVnJJeHVZUWdWS3Y0WExza0NrZ2pwRi1VdlF2MTg0RkQ2UUlrdGphNm5YLUhaNkd6UWswdUo2Sjd4NnRHT0FVZlloWUtIU0xrTzdseG5wMDJfQUZQdlFOV3hWblE5M3dIaDFscUxqY2Q1azNKNm5rYXVzckt4Mms0aWVTVUotS2Z5SEtnVFNHOE0yU3lnOEpzREdaUUV6bTRMSV9pUEIteGhCWU4tYnNidWc?oc=5",
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "category": "overseas",
-      "description": "العقارات وإعادة الإعمار تدفعان التعاون الاقتصادي بين مصر والعراق الشرق بلومبرغ",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "11.23, 이집트와 이라크, 경제 협력 강화.",
-      "reportSubBullets": [],
-      "reportImplication": "부동산 및 재건축 분야의 협력이 양국 간의 경제적 유대를 강화할 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "economy",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-11-30T00:01:18.941Z",
-      "aiInputFingerprint": "55969a3f5c38a2b517658af8dd780c107168deb8bb966ba0241b60356c68fa4b",
-      "aiProcessedAt": "2026-11-30T00:01:18.941Z",
-      "publishedDateSource": "rss"
-    },
-    {
-      "title": "العقارات وإعادة الإعمار تدفعان التعاون الاقتصادي بين مصر والعراق - الشرق بلومبرغ",
-      "titleKo": "부동산 및 재건축이 이집트와 이라크 간 경제 협력을 촉진",
       "summaryKo": "부동산 및 재건축 분야에서의 협력이 이집트와 이라크 간의 경제 협력을 강화하고 있음.\n두 나라의 기업들이 공동 프로젝트를 통해 상호 이익을 추구하고 있음.",
       "source": "الشرق بلومبرغ",
       "publishedAt": "2026-11-23T06:04:34.000Z",
@@ -8711,6 +9413,41 @@
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
     },
     {
+      "title": "العقارات وإعادة الإعمار تدفعان التعاون الاقتصادي بين مصر والعراق - الشرق بلومبرغ",
+      "titleKo": "부동산 및 재건축이 이집트와 이라크 간 경제 협력을 촉진",
+      "summaryKo": "부동산 및 재건축 분야가 이집트와 이라크 간의 경제 협력을 강화하는 중요한 요소로 작용하고 있음.\n부동산 및 재건축 분야의 협력이 양국 간의 경제적 유대를 강화할 가능성.",
+      "source": "الشرق بلومبرغ",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPVTFjSjNWVnpkbUhadDdIUVVfMXRSd181WF8zUVFGTmlESDZTVklXNGxEZWNfQ29GVVI4RzI0OHp4WG1Pek1MSWtBczBFb1BNdzk0S1kzWDVjb2Rpcl9aMVp0Z0lJS0NKQ3JfYUZqNDlHeC1sbmNQZXZ5N2Y5WTRtYnA3ZzduTTItcjNuMXgyQmhRTnZ1YnVUZU9UcW5DNEo0STNhTzBhTTVtZXV5ZjZoVGdnd0dxSlUyM0tMbkNmVHVuZ1pVTWc2U2FxT3Z1cWU3QVlOanpfdnJCU3ZfOUtzV01uazdKYndXblVtTVpNbEpvMEpGWDBHYzdBSlpCUXVzakFSZUNkNUFOWGlSVzBxOTNuMzYwYWFLUU5nRTd5bmlhbzAtUzdvejJWY1p0blBrVnJJeHVZUWdWS3Y0WExza0NrZ2pwRi1VdlF2MTg0RkQ2UUlrdGphNm5YLUhaNkd6UWswdUo2Sjd4NnRHT0FVZlloWUtIU0xrTzdseG5wMDJfQUZQdlFOV3hWblE5M3dIaDFscUxqY2Q1azNKNm5rYXVzckt4Mms0aWVTVUotS2Z5SEtnVFNHOE0yU3lnOEpzREdaUUV6bTRMSV9pUEIteGhCWU4tYnNidWc?oc=5",
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "category": "overseas",
+      "description": "العقارات وإعادة الإعمار تدفعان التعاون الاقتصادي بين مصر والعراق الشرق بلومبرغ",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.23, 이집트와 이라크, 경제 협력 강화.",
+      "reportSubBullets": [],
+      "reportImplication": "부동산 및 재건축 분야의 협력이 양국 간의 경제적 유대를 강화할 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-11-30T00:01:18.941Z",
+      "aiInputFingerprint": "55969a3f5c38a2b517658af8dd780c107168deb8bb966ba0241b60356c68fa4b",
+      "aiProcessedAt": "2026-11-30T00:01:18.941Z",
+      "publishedDateSource": "rss"
+    },
+    {
       "title": "محطات الرصد تتعطل والأنشطة المخالفة مستمرة.. ماذا يحدث في سماء بغداد؟ - وكالة الصحافة المستقلة",
       "titleKo": "바그다드 하늘에서의 불법 활동 지속",
       "summaryKo": "바그다드에서 감시 시스템이 중단되었으며, 불법 활동이 계속되고 있다.",
@@ -8950,7 +9687,8 @@
       "bismayahRelevance": "none",
       "constructionImpact": "medium",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
     },
     {
       "title": "سفير العراق في القاهرة يبحث مع شركتي أوراسكوم للإنشاءات وسياك فرص التعاون في مشاريع الإعمار والتنمية - وزارة الخارجية العراقية",
@@ -9184,7 +9922,7 @@
       "titleKo": "이라크 건설부, 바그다드-사마라 도로 상세 설명",
       "summaryKo": "이라크 건설부가 바그다드와 사마라를 연결하는 도로에 대한 세부 사항을 발표하였다.\n도로 건설 사업의 진행 상황을 주의 깊게 살펴볼 필요.",
       "source": "وكالة انباء براثا",
-      "publishedAt": "2026-11-11T12:33:40.000Z",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tUUlkb0JsNzJpZWxWQlhOWDQwRkpRUTdyc3FWVG9mNFRHZzJCb2RGLXpzYnhhOHlYUzB0N1MySkx1X2tHdkZiYnVPR0IxUQ?oc=5",
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
       "category": "overseas",
@@ -9208,7 +9946,8 @@
       "bismayahRelevance": "none",
       "constructionImpact": "medium",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
     },
     {
       "title": "حوادث السير في العراق تحتّم إعادة إعمار الطرق - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم - شفقنا العراق",
@@ -9971,18 +10710,18 @@
     {
       "title": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق‌",
       "titleKo": "이라크, 새로운 공군 기지 건설 결정",
-      "summaryKo": "이라크 정부가 새로운 군용 공군 기지를 건설하기로 결정하였다.\n이 기지는 기존의 평화 기지를 대체하는 형태로 건설될 예정이다.\n정부가 군사 기지 건설을 위한 계약을 체결할 예정이다.\n이라크 전역에 최소 15개의 공군 기지가 운영 중이다.\n기존 평화 기지를 대체하는 기지 건설로 해석.\n군사 인프라 확장을 위한 조치.\n군사 인프라 강화가 지역 안보에 긍정적 영향을 미칠 가능성.",
+      "summaryKo": "이라크 정부가 새로운 군용 공군 기지 건설을 결정하였다.\n이 기지는 기존의 평화 공군 기지를 대체할 예정이다.\n정부는 알라시드 캠프 프로젝트를 수행하는 회사에 새로운 공군 기지 건설을 의무화함.\n이라크 전역에 최소 15개의 공군 기지가 존재함.\n기존 평화 공군 기지를 대체할 기지로 해석.\n알라시드 캠프 프로젝트와 연계된 조치.\n이라크의 군사 인프라 확장이 예상됨.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1224",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
-      "cleanText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
+      "cleanText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
-      "originalTextLength": 1142,
+      "fullText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
+      "originalTextLength": 1198,
       "relevanceScore": 50,
       "priority": "high",
       "matchedRules": [
@@ -9994,44 +10733,44 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "detailsKo": [
-        "정부가 군사 기지 건설을 위한 계약을 체결할 예정이다.",
-        "이라크 전역에 최소 15개의 공군 기지가 운영 중이다."
+        "정부는 알라시드 캠프 프로젝트를 수행하는 회사에 새로운 공군 기지 건설을 의무화함.",
+        "이라크 전역에 최소 15개의 공군 기지가 존재함."
       ],
       "reportBullet": "10.3, 이라크 정부, 새로운 군용 공군 기지 건설 결정.",
       "reportSubBullets": [
-        "기존 평화 기지를 대체하는 기지 건설로 해석.",
-        "군사 인프라 확장을 위한 조치."
+        "기존 평화 공군 기지를 대체할 기지로 해석.",
+        "알라시드 캠프 프로젝트와 연계된 조치."
       ],
-      "reportImplication": "군사 인프라 강화가 지역 안보에 긍정적 영향을 미칠 가능성.",
+      "reportImplication": "이라크의 군사 인프라 확장이 예상됨.",
       "politicalActors": [],
       "weeklySignal": "",
       "possibleImpact": "",
       "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
+      "importanceScore": 80,
+      "importance_score": 80,
       "bismayahRelevance": "none",
       "constructionImpact": "high",
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "2fd1632bf0df091ef74d5ddb6d825d5b1537f44f9dc72985c7243125b9a769b4",
-      "aiProcessedAt": "2026-11-30T03:54:54.971Z"
+      "aiInputFingerprint": "a914d0501a4cff4d3e0675a1a4c74b111f3c4a7f65a3f68e0c10553af30fdc0a",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق‌",
-      "titleKo": "이라크, 첫 고속도로 교통 구역 개통",
-      "summaryKo": "이라크 내무부 장관 압델 아미르 샴리, 알안바르주 플루자에서 첫 고속도로 교통 구역을 개통.\n현재 7개의 교통 구역이 건설 중이며, 교통사고 예방을 위한 조치로 해석.\n첫 고속도로 교통 구역은 플루자에 위치.\n교통사고 예방을 위한 주요 도로 관리 강화.\n현재 7개의 교통 구역이 동시에 건설 중.\n교통사고로 인한 피해 감소 필요.\n도로 안전 관리 강화 가능성.\n교통 인프라 개선이 사고 예방에 기여할 것으로 기대.",
+      "titleKo": "이라크, 첫 고속도로 교통 구역 개설",
+      "summaryKo": "이라크 내무부 장관이 알안바르주 플루자에서 첫 고속도로 교통 구역을 개설하였다.\n이번 개설은 현재 진행 중인 7개 교차로 중 하나로, 교통사고 예방을 위한 조치로 해석된다.\n첫 고속도로 교통 구역은 플루자에 위치.\n교통사고 예방을 위한 주요 조치로 추진.\n현재 7개 교차로가 동시에 건설 중.\n교통사고로 인한 인명 피해 감소 필요.\n주요 도로망 개선을 통한 교통 흐름 원활화 가능성.\n교통 인프라 개선이 건설 사업에 긍정적 영향을 미칠 것으로 예상.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1926",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
-      "cleanText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
+      "cleanText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
-      "originalTextLength": 1394,
+      "fullText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
+      "originalTextLength": 1450,
       "relevanceScore": 50,
       "priority": "high",
       "matchedRules": [
@@ -10044,15 +10783,15 @@
       "sourceType": "iraq-media-direct",
       "detailsKo": [
         "첫 고속도로 교통 구역은 플루자에 위치.",
-        "교통사고 예방을 위한 주요 도로 관리 강화.",
-        "현재 7개의 교통 구역이 동시에 건설 중."
+        "교통사고 예방을 위한 주요 조치로 추진.",
+        "현재 7개 교차로가 동시에 건설 중."
       ],
-      "reportBullet": "10.1, 이라크 내무부, 첫 고속도로 교통 구역 개통.",
+      "reportBullet": "10.1, 이라크 내무부, 첫 고속도로 교통 구역 개설.",
       "reportSubBullets": [
-        "교통사고로 인한 피해 감소 필요.",
-        "도로 안전 관리 강화 가능성."
+        "교통사고로 인한 인명 피해 감소 필요.",
+        "주요 도로망 개선을 통한 교통 흐름 원활화 가능성."
       ],
-      "reportImplication": "교통 인프라 개선이 사고 예방에 기여할 것으로 기대.",
+      "reportImplication": "교통 인프라 개선이 건설 사업에 긍정적 영향을 미칠 것으로 예상.",
       "politicalActors": [],
       "weeklySignal": "",
       "possibleImpact": "",
@@ -10064,8 +10803,298 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "860e76584f47b401c784f520d7bfd4714cedc90a5cbd15ae706709c5064d7670",
-      "aiProcessedAt": "2026-11-30T03:54:54.971Z"
+      "aiInputFingerprint": "a6f5f833ac0f536f219e9e5ee86454f72d1f65f8ec18906ca173fdddb4039c9f",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5%",
+      "titleKo": "이라크, 5% 관세 통합 적용 시작",
+      "summaryKo": "이라크 정부가 2026년 12월 1일부터 수입품에 대한 관세를 5%로 통합 적용하기로 결정하였다.\n이 조치는 무역 흐름을 원활하게 하고 수입 절차를 간소화하기 위한 것이다.\n관세 통합 적용은 2026년 12월 1일부터 시행.\n일부 원자재와 특정 제품은 예외로 처리.\n국내 생산 보호를 위한 법률 준수 강조.\n수입품에 대한 관세 통합으로 무역 절차 간소화 필요.\n특정 제품의 예외 조치로 국내 생산 지원 가능성.\n관세 통합 조치는 이라크의 무역 환경 개선에 기여할 것으로 예상.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-11-30T22:06:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/economy/61810--5.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5% العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5% بغداد- ميل أعلنت الهيئة العامة للكمارك، اليوم الثلاثاء، المباشرة بتطبيق قرار مجلس الوزراء رقم (677) لسنة 2026، القاضي بتعديل الرسوم الكمركية على البضائع المستوردة لتكون بنسبة (5%)، اعتباراً من الأول من كانون الأول 2026. وقال مدير عام الهيئة العامة للكمارك، ثامر قاسم داود، في بيان، إن الهيئة باشرت بتنفيذ القرار، تنفيذاً لتوجيهات دولة رئيس مجلس الوزراء، وبإشراف ومتابعة معالي وزير المالية، بما يسهم في توحيد التعرفة الكمركية وتنظيم حركة التجارة وتسهيل إجراءات الاستيراد. وأوضح أن \"القرار تضمن استثناء المواد الأولية الداخلة في الصناعات المحلية والخطوط الإنتاجية ومستلزمات الإنتاج المشمولة بقرار مجلس الوزراء رقم (433) لسنة 2026\". وأضاف أن \"الاستثناءات تشمل أيضاً بيض المائدة وقطع وأحشاء وأطراف الدجاج الطازجة والمبردة، ولحوم الدجاج المجمدة، والحيوانات الحية من الأبقار والعجول والأغنام، والأدوية المستوردة المشمولة بقرار مجلس الوزراء رقم (605) لسنة 2026، على أن يستمر العمل بالأحكام الخاصة بها لغاية 31 كانون الأول 2026\". وأكد المدير العام استمرار العمل بالقرارات الصادرة وفق قانون حماية المنتجات العراقية رقم (11) لسنة 2010، مشدداً على الالتزام بتنفيذ القرار بجميع بنوده واستثناءاته، بما يضمن انسيابية العمل الكمركي ودعم الإنتاج المحلي وتنظيم حركة التجارة. جميع الحقوق محفوظة (ميل نيوز)",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5% العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5% بغداد- ميل أعلنت الهيئة العامة للكمارك، اليوم الثلاثاء، المباشرة بتطبيق قرار مجلس الوزراء رقم (677) لسنة 2026، القاضي بتعديل الرسوم الكمركية على البضائع المستوردة لتكون بنسبة (5%)، اعتباراً من الأول من كانون الأول 2026. وقال مدير عام الهيئة العامة للكمارك، ثامر قاسم داود، في بيان، إن الهيئة باشرت بتنفيذ القرار، تنفيذاً لتوجيهات دولة رئيس مجلس الوزراء، وبإشراف ومتابعة معالي وزير المالية، بما يسهم في توحيد التعرفة الكمركية وتنظيم حركة التجارة وتسهيل إجراءات الاستيراد. وأوضح أن \"القرار تضمن استثناء المواد الأولية الداخلة في الصناعات المحلية والخطوط الإنتاجية ومستلزمات الإنتاج المشمولة بقرار مجلس الوزراء رقم (433) لسنة 2026\". وأضاف أن \"الاستثناءات تشمل أيضاً بيض المائدة وقطع وأحشاء وأطراف الدجاج الطازجة والمبردة، ولحوم الدجاج المجمدة، والحيوانات الحية من الأبقار والعجول والأغنام، والأدوية المستوردة المشمولة بقرار مجلس الوزراء رقم (605) لسنة 2026، على أن يستمر العمل بالأحكام الخاصة بها لغاية 31 كانون الأول 2026\". وأكد المدير العام استمرار العمل بالقرارات الصادرة وفق قانون حماية المنتجات العراقية رقم (11) لسنة 2010، مشدداً على الالتزام بتنفيذ القرار بجميع بنوده واستثناءاته، بما يضمن انسيابية العمل الكمركي ودعم الإنتاج المحلي وتنظيم حركة التجارة. جميع الحقوق محفوظة (ميل نيوز)",
+      "articleLead": "",
+      "fullText": "العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5% العراق يباشر بتطبيق قرار توحيد التعرفة الكمركية بنسبة 5% بغداد- ميل أعلنت الهيئة العامة للكمارك، اليوم الثلاثاء، المباشرة بتطبيق قرار مجلس الوزراء رقم (677) لسنة 2026، القاضي بتعديل الرسوم الكمركية على البضائع المستوردة لتكون بنسبة (5%)، اعتباراً من الأول من كانون الأول 2026. وقال مدير عام الهيئة العامة للكمارك، ثامر قاسم داود، في بيان، إن الهيئة باشرت بتنفيذ القرار، تنفيذاً لتوجيهات دولة رئيس مجلس الوزراء، وبإشراف ومتابعة معالي وزير المالية، بما يسهم في توحيد التعرفة الكمركية وتنظيم حركة التجارة وتسهيل إجراءات الاستيراد. وأوضح أن \"القرار تضمن استثناء المواد الأولية الداخلة في الصناعات المحلية والخطوط الإنتاجية ومستلزمات الإنتاج المشمولة بقرار مجلس الوزراء رقم (433) لسنة 2026\". وأضاف أن \"الاستثناءات تشمل أيضاً بيض المائدة وقطع وأحشاء وأطراف الدجاج الطازجة والمبردة، ولحوم الدجاج المجمدة، والحيوانات الحية من الأبقار والعجول والأغنام، والأدوية المستوردة المشمولة بقرار مجلس الوزراء رقم (605) لسنة 2026، على أن يستمر العمل بالأحكام الخاصة بها لغاية 31 كانون الأول 2026\". وأكد المدير العام استمرار العمل بالقرارات الصادرة وفق قانون حماية المنتجات العراقية رقم (11) لسنة 2010، مشدداً على الالتزام بتنفيذ القرار بجميع بنوده واستثناءاته، بما يضمن انسيابية العمل الكمركي ودعم الإنتاج المحلي وتنظيم حركة التجارة. جميع الحقوق محفوظة (ميل نيوز)",
+      "originalTextLength": 1301,
+      "detailsKo": [
+        "관세 통합 적용은 2026년 12월 1일부터 시행.",
+        "일부 원자재와 특정 제품은 예외로 처리.",
+        "국내 생산 보호를 위한 법률 준수 강조."
+      ],
+      "reportBullet": "11.30, 이라크 정부, 5% 관세 통합 적용 시작.",
+      "reportSubBullets": [
+        "수입품에 대한 관세 통합으로 무역 절차 간소화 필요.",
+        "특정 제품의 예외 조치로 국내 생산 지원 가능성."
+      ],
+      "reportImplication": "관세 통합 조치는 이라크의 무역 환경 개선에 기여할 것으로 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "588b217b27a8031236cac53d1d345486248057d901d037c8c80d2b70b916827c",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة",
+      "titleKo": "이라크 의회, 제2 입법 세션 종료 발표",
+      "summaryKo": "이라크 의회가 제2 입법 세션의 종료를 발표하였다.\n2027년 예산안을 통과시키기 위한 특별 회의를 개최할 준비가 되어 있다고 밝혔다.\n2026년 11월 1일부터 12월 1일까지 의회 활동 연장 결정.\n2027년 예산안은 현재 내각에 제출된 상태.\n특별 회의 소집 준비 완료.\n2027년 예산안 통과를 위한 특별 회의 소집 가능성.\n의회 활동 연장 조치로 해석.\n이번 주 의회 활동 종료로 인해 예산안 통과 일정에 대한 불확실성 증가.\n예산안 통과 지연이 건설 및 투자 사업에 부정적 영향을 미칠 가능성.\n예산안 통과 여부가 향후 건설 및 투자 사업에 미치는 영향 주목.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-11-30T20:47:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/political/61808--.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة بغداد- ميل قررت رئاسة مجلس النواب، اليوم الإثنين، انتهاء الفصل التشريعي الثاني للسنة التشريعية الاولى للدورة الانتخابية السادسة، فيما أكدت استعدادها لعقد جلسة استثنائية لإقرار موازنة 2027. وذكر بيان لرئاسة مجلس النواب، أنه \"بعد ان تقرر تمديد عمل مجلس النواب اعتباراً من 1/11/2026 ولغاية 1/12/2026، بغية ورود مشروع قانون الموازنة العامة الاتحادية لعام 2027 إلى المجلس، وحيث ان المشروع مازال في عهدة مجلس الوزراء، قررت رئاسة مجلس النواب اعلان انتهاء الفصل التشريعي الثاني للسنة التشريعية الاولى للدورة الانتخابية السادسة\". وأضاف، أن \"رئاسة المجلس تؤكد استعدادها للدعوة الى جلسة استثنائية حال ورود مشروع قانون الموازنة الاتحادية لعام ٢٠٢٧ ،وفقاً للدستور وأحكام النظام الداخلي للمجلس، واستكمال الإجراءات التشريعية اللازمة لإقراره\". جميع الحقوق محفوظة (ميل نيوز)",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة بغداد- ميل قررت رئاسة مجلس النواب، اليوم الإثنين، انتهاء الفصل التشريعي الثاني للسنة التشريعية الاولى للدورة الانتخابية السادسة، فيما أكدت استعدادها لعقد جلسة استثنائية لإقرار موازنة 2027. وذكر بيان لرئاسة مجلس النواب، أنه \"بعد ان تقرر تمديد عمل مجلس النواب اعتباراً من 1/11/2026 ولغاية 1/12/2026، بغية ورود مشروع قانون الموازنة العامة الاتحادية لعام 2027 إلى المجلس، وحيث ان المشروع مازال في عهدة مجلس الوزراء، قررت رئاسة مجلس النواب اعلان انتهاء الفصل التشريعي الثاني للسنة التشريعية الاولى للدورة الانتخابية السادسة\". وأضاف، أن \"رئاسة المجلس تؤكد استعدادها للدعوة الى جلسة استثنائية حال ورود مشروع قانون الموازنة الاتحادية لعام ٢٠٢٧ ،وفقاً للدستور وأحكام النظام الداخلي للمجلس، واستكمال الإجراءات التشريعية اللازمة لإقراره\". جميع الحقوق محفوظة (ميل نيوز)",
+      "articleLead": "",
+      "fullText": "البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة البرلمان يعلن انتهاء الفصل التشريعي الثاني: مستعدون لجلسة استثنائية لإقرار الموازنة بغداد- ميل قررت رئاسة مجلس النواب، اليوم الإثنين، انتهاء الفصل التشريعي الثاني للسنة التشريعية الاولى للدورة الانتخابية السادسة، فيما أكدت استعدادها لعقد جلسة استثنائية لإقرار موازنة 2027. وذكر بيان لرئاسة مجلس النواب، أنه \"بعد ان تقرر تمديد عمل مجلس النواب اعتباراً من 1/11/2026 ولغاية 1/12/2026، بغية ورود مشروع قانون الموازنة العامة الاتحادية لعام 2027 إلى المجلس، وحيث ان المشروع مازال في عهدة مجلس الوزراء، قررت رئاسة مجلس النواب اعلان انتهاء الفصل التشريعي الثاني للسنة التشريعية الاولى للدورة الانتخابية السادسة\". وأضاف، أن \"رئاسة المجلس تؤكد استعدادها للدعوة الى جلسة استثنائية حال ورود مشروع قانون الموازنة الاتحادية لعام ٢٠٢٧ ،وفقاً للدستور وأحكام النظام الداخلي للمجلس، واستكمال الإجراءات التشريعية اللازمة لإقراره\". جميع الحقوق محفوظة (ميل نيوز)",
+      "originalTextLength": 925,
+      "detailsKo": [
+        "2026년 11월 1일부터 12월 1일까지 의회 활동 연장 결정.",
+        "2027년 예산안은 현재 내각에 제출된 상태.",
+        "특별 회의 소집 준비 완료."
+      ],
+      "reportBullet": "11.30, 이라크 의회, 제2 입법 세션 종료 발표.",
+      "reportSubBullets": [
+        "2027년 예산안 통과를 위한 특별 회의 소집 가능성.",
+        "의회 활동 연장 조치로 해석."
+      ],
+      "reportImplication": "예산안 통과 여부가 향후 건설 및 투자 사업에 미치는 영향 주목.",
+      "politicalActors": [],
+      "weeklySignal": "이번 주 의회 활동 종료로 인해 예산안 통과 일정에 대한 불확실성 증가.",
+      "possibleImpact": "예산안 통과 지연이 건설 및 투자 사업에 부정적 영향을 미칠 가능성.",
+      "reportCategory": "politics",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "cf86f7fa90fe239accad56fb66c4204e16f66396ca320a850a285c93974bc4c1",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "مصر تطرح تخصيص منطقة حرة للمستثمرين العراقيين.. ومشروعات المدن الصناعية على رأس فرص التعاون | أموال الغد - اخبارك نت",
+      "titleKo": "이집트, 이라크 투자자를 위한 자유구역 지정 제안",
+      "summaryKo": "이집트가 이라크 투자자들을 위한 자유구역을 지정할 계획을 발표함.\n산업 도시 프로젝트가 협력 기회의 주요 항목으로 언급됨.\n이라크 기업의 이집트 진출 가능성 확대.",
+      "source": "اخبارك نت",
+      "publishedAt": "2026-11-30T19:46:17.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimgZBVV95cUxPd3dlMTJ5bzhEQ1JacW1DUG9kN3BBTFE5Z0VmZ21xa2dUSlliN1pLNWMyYy1pdHh1S2Vib1VTSVFCc2pvZUdqVVBLX1FMRk9VZnE2U29CSkJNZjNvd2tWbWl3cnROU1ZjQzl2bk5UeGk0NE5fX1dlNlN3T0pzaTlBcGg1Y1VUU28xODZURFpnUndMSXZkei0wMkNHS3owak56UnpIeDJjbkFnYlp5eHhubk5IZExIVENTalBnd050cUE3RTF6S0hxM3hMUWxpWlBBbEVNeG5SR3JLak5kQzd5ZWRiVlpDeDh5cHlJV2N4YzhqVG1zN0lQSTZxdlVIcjhVUTdSRjYydWZoaWRrYWRlNFNNT1RRSmluTTlJT1YwSlAwbEtPNEdmSlIycWRkblNGTGFEYURlSzNsalFtcmJaWU5CZjhGLU9TY3Z1Wk14Wlk1U2Z5cjU5cWVQN1VBZ2lqbkt3Ni0zR283cVVTWGR0T3F6OEQyM1JHa1JjTXIyUzFUVS1iQzlUSmhVVGlzTWxDMlMxcEdaZjMxcHkzSWtQc1RyMVdodHRwWFhZYkIxT1Jrd2ZRN1hwYklSWkNTUmlmTS1KM1B5ek5PWWdKOTlZX2F5alNDMVIxbW1nTTV6YzhiaEoweGlVSzExMlJIb21iQkV6QlcxUkdIVko0MmRKTF9zUjBrdnk5dmxwa2U5MHBZZk1la3lIc3JNQ1JnQWQ0QUgtamdiYVRoUnAxcXAyMExCRE5GZEoxc1hDUHFqTk81WFVYRXVCVzJpdlphSVFxdlJlVlphTldtMGNrRUQ2V3paaTBOckI2V2tMbi1iaVhDZWo1dGgyOVluQlJVcUdJM0tLSGEtODBlNE1SaW5mek9OajNiN0x3cGJCcS1kR3ZCMWhmTkNKUEdTSjdHdU5ST19nSUl2N0dBV2JFenQtMVpPMmNkbmIxbGtGT0F1SG5lR091dWJ3bHRrcy1GNFJDYXNSSnNvaGVsUW5FclhjUURzMmgwMGlJSlpkcUZmM2k2LVI3QlpzaGhSbVppOUdaSGpFNDdLZFZlQQ?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "مصر تطرح تخصيص منطقة حرة للمستثمرين العراقيين.. ومشروعات المدن الصناعية على رأس فرص التعاون | أموال الغد اخبارك نت",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이집트, 이라크 투자자를 위한 자유구역 지정 제안.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 기업의 이집트 진출 가능성 확대.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "99d642a8380baa8f25409eba1080f4adcbac35310e3f19a23239550b724dc7c2",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات",
+      "titleKo": "이라크 교육부, 일부 전공에서 볼로냐 과정 적용 중단",
+      "summaryKo": "이라크 교육부가 일부 전공에서 볼로냐 과정의 적용을 중단하기로 결정하였다.\n이 결정은 교육부 장관의 주재 하에 열린 회의에서 이루어졌으며, 새로운 위원회를 구성하여 기존의 교육 체계를 재검토할 예정이다.\n볼로냐 과정 적용 중단 결정.\n위원회 구성하여 교육 체계 재검토.\n기존 교육 과정으로 복귀.\n교육부 장관 주재 회의에서 결정.\n새로운 위원회가 기존 교육 체계 재검토 예정.\n이 결정은 이라크 교육 시스템의 안정성을 높이고, 기존 교육 과정의 신뢰성을 회복할 가능성.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-11-30T19:30:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/local/61805--.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات بغداد- ميل أقر وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الاثنين، خلال ترؤسه اجتماع هيئة الرأي، حزمة قرارات تتعلق بتنظيم المسارات الأكاديمية وتطوير الأداء الجامعي، من بينها إيقاف تطبيق مسار بولونيا في عدد من التخصصات الدراسية، وتشكيل لجنة وزارية عليا لمراجعة تطبيقه. وذكرت الوزارة في بيان، أن \"الاجتماع عقد بحضور أعضاء هيئة الرأي من الملاك المتقدم في الوزارة ورؤساء الجامعات الحكومية، لمناقشة الملفات المدرجة على جدول الأعمال واستعراض المقترحات المتعلقة بتطوير البيئة الجامعية وتنظيم الإجراءات الأكاديمية والإدارية في مؤسسات التعليم العالي\". وأكد الوزير أهمية اعتماد المعالجات التي تستند إلى الرصانة العلمية والضوابط القانونية، ومراعاة خصوصية الحالات المعروضة، بما يضمن كفاءة الأداء المؤسسي وانتظام المسارات التعليمية والإدارية في الجامعات. وأضاف البيان أن \"الوزير وجه بتشكيل منتدى للطلبة في كل مرحلة دراسية، يجري اختيار أعضائه العشرين بالانتخاب، بهدف إشراك الطلبة في إبداء الرأي بشأن العملية التعليمية والفعاليات والأنشطة الجامعية وشؤونهم، على أن يرتبط ممثلو الطلبة بعميد الكلية بصورة مباشرة\". وأشار إلى أن \"التوجيهات تضمنت الاهتمام بالمختبرات العلمية وتوفير المستلزمات الحديثة، ومتابعة صيانة القاعات الدراسية والبنى التحتية، فضلاً عن الاهتمام بالدراسات العليا وبحوث الطلبة والمجلات العلمية، واختيار عناوين بحثية تواكب التطورات العلمية الحديثة وتنسجم مع احتياجات سوق العمل\". وتابع أن \"الوزير شدد على معالجة المشكلات الجامعية وفق الصلاحيات المخولة للقيادات الجامعية، وعدم ترحيلها إلى الوزارة، فضلاً عن اضطلاع كليات المجموعة الطبية بدورها في التوعية بمرض السحايا من خلال تشكيل فرق عمل لتنفيذ زيارات ميدانية إلى المدارس\". ولفت البيان إلى أن \"التوجيهات شملت إلغاء اعتماد مؤشر (H-index) في استمارة تقييم الأداء للتدريسيين في جميع التخصصات العلمية والإنسانية، وتولي تشكيلات الوزارة في المحافظات متابعة شؤون الطلبة، ومعالجة بعض الحالات المتعلقة بنقص الإقامة وعدم الانسجام والكفاءة العلمية، فضلاً عن توظيف الشهادة بما يتناسب مع نوع الإعاقة وإمكانات ذوي الهمم\". وبشأن القرارات، أوضح البيان أن \"هيئة الرأي قررت تشكيل لجنة وزارية عليا لإعادة مراجعة وتدقيق وتقييم تطبيق مسار بولونيا في التخصصات المشمولة به، ورفع التوصيات اللازمة إلى الوزير لاتخاذ القرارات المناسبة\". وأضاف أن \"الهيئة قررت إيقاف تطبيق مسار بولونيا في كليات وأقسام التربية للعلوم الإنسانية، والتربية للعلوم الصرفة، والتربية البدنية وعلوم الرياضة، والفنون الجميلة، والعلوم السياسية، والإعلام، للطلبة المقبولين في العام الدراسي 2026-2027، واعتماد الأنظمة والمناهج الدراسية التي كانت معمولاً بها سابقاً\". وأشار إلى أن \"القرار شمل أيضاً إيقاف العمل بمسار بولونيا في كليات وأقسام القانون والحقوق اعتباراً من الطلبة المقبولين للعام الدراسي 2026-2027، والعودة إلى الأنظمة والمناهج الدراسية المعتمدة قبل تطبيق المسار، فضلاً عن التريث في تطبيق قرار إلغاء نظام العبور في كليات المجموعة الطبية في الوقت الحاضر\". وبحسب البيان، وافقت الهيئ",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات بغداد- ميل أقر وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الاثنين، خلال ترؤسه اجتماع هيئة الرأي، حزمة قرارات تتعلق بتنظيم المسارات الأكاديمية وتطوير الأداء الجامعي، من بينها إيقاف تطبيق مسار بولونيا في عدد من التخصصات الدراسية، وتشكيل لجنة وزارية عليا لمراجعة تطبيقه. وذكرت الوزارة في بيان، أن \"الاجتماع عقد بحضور أعضاء هيئة الرأي من الملاك المتقدم في الوزارة ورؤساء الجامعات الحكومية، لمناقشة الملفات المدرجة على جدول الأعمال واستعراض المقترحات المتعلقة بتطوير البيئة الجامعية وتنظيم الإجراءات الأكاديمية والإدارية في مؤسسات التعليم العالي\". وأكد الوزير أهمية اعتماد المعالجات التي تستند إلى الرصانة العلمية والضوابط القانونية، ومراعاة خصوصية الحالات المعروضة، بما يضمن كفاءة الأداء المؤسسي وانتظام المسارات التعليمية والإدارية في الجامعات. وأضاف البيان أن \"الوزير وجه بتشكيل منتدى للطلبة في كل مرحلة دراسية، يجري اختيار أعضائه العشرين بالانتخاب، بهدف إشراك الطلبة في إبداء الرأي بشأن العملية التعليمية والفعاليات والأنشطة الجامعية وشؤونهم، على أن يرتبط ممثلو الطلبة بعميد الكلية بصورة مباشرة\". وأشار إلى أن \"التوجيهات تضمنت الاهتمام بالمختبرات العلمية وتوفير المستلزمات الحديثة، ومتابعة صيانة القاعات الدراسية والبنى التحتية، فضلاً عن الاهتمام بالدراسات العليا وبحوث الطلبة والمجلات العلمية، واختيار عناوين بحثية تواكب التطورات العلمية الحديثة وتنسجم مع احتياجات سوق العمل\". وتابع أن \"الوزير شدد على معالجة المشكلات الجامعية وفق الصلاحيات المخولة للقيادات الجامعية، وعدم ترحيلها إلى الوزارة، فضلاً عن اضطلاع كليات المجموعة الطبية بدورها في التوعية بمرض السحايا من خلال تشكيل فرق عمل لتنفيذ زيارات ميدانية إلى المدارس\". ولفت البيان إلى أن \"التوجيهات شملت إلغاء اعتماد مؤشر (H-index) في استمارة تقييم الأداء للتدريسيين في جميع التخصصات العلمية والإنسانية، وتولي تشكيلات الوزارة في المحافظات متابعة شؤون الطلبة، ومعالجة بعض الحالات المتعلقة بنقص الإقامة وعدم الانسجام والكفاءة العلمية، فضلاً عن توظيف الشهادة بما يتناسب مع نوع الإعاقة وإمكانات ذوي الهمم\". وبشأن القرارات، أوضح البيان أن \"هيئة الرأي قررت تشكيل لجنة وزارية عليا لإعادة مراجعة وتدقيق وتقييم تطبيق مسار بولونيا في التخصصات المشمولة به، ورفع التوصيات اللازمة إلى الوزير لاتخاذ القرارات المناسبة\". وأضاف أن \"الهيئة قررت إيقاف تطبيق مسار بولونيا في كليات وأقسام التربية للعلوم الإنسانية، والتربية للعلوم الصرفة، والتربية البدنية وعلوم الرياضة، والفنون الجميلة، والعلوم السياسية، والإعلام، للطلبة المقبولين في العام الدراسي 2026-2027، واعتماد الأنظمة والمناهج الدراسية التي كانت معمولاً بها سابقاً\". وأشار إلى أن \"القرار شمل أيضاً إيقاف العمل بمسار بولونيا في كليات وأقسام القانون والحقوق اعتباراً من الطلبة المقبولين للعام الدراسي 2026-2027، والعودة إلى الأنظمة والمناهج الدراسية المعتمدة قبل تطبيق المسار، فضلاً عن التريث في تطبيق قرار إلغاء نظام العبور في كليات المجموعة الطبية في الوقت الحاضر\". وبحسب البيان، وافقت الهيئة على استحداث دبلومات مهنية في التخصصات الطبية بموافقة المجلس العراقي للاختصاصات الطبية، ووضع آلية جديدة لمعادلة الشهادات للمجموعة الطبية تتضمن فتح دورة خاصة للمتقدمين، تتولى لجنة مختصة تحديد موادها بما يضمن الرصانة العلمية والكفاءة الأكاديمية. كما قررت منح مجالس الجامعات صلاحية تحديد عدد درجات المساعدة وفقاً للحالة المعروضة، على أن تتولى الجامعة التوصية بشأنها واستحصال مصادقة الوزير فيما يتعلق بالدراسات العليا، والموافقة على تكليف أعضاء الهيئة التدريسية بالتدريس في الدراسة المسائية لاستكمال النصاب التدريسي المحدد قانوناً. وختم البيان بالإشارة إلى الإبقاء على قرار هيئة الرأي الوارد في الفقرة ثانياً/7 من محضر الاجتماع العاشر، بموجب كتاب هيئة الرأي ذي العدد (21 س/77) في 19 أيار 2024، على أن تتولى الدائرة القانونية حصراً إعداد تعميم توضيحي بشأنه. جميع الحقوق محفوظة (ميل نيوز)",
+      "articleLead": "",
+      "fullText": "التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات التعليم توقف تطبيق مسار بولونيا في عدد من التخصصات بغداد- ميل أقر وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الاثنين، خلال ترؤسه اجتماع هيئة الرأي، حزمة قرارات تتعلق بتنظيم المسارات الأكاديمية وتطوير الأداء الجامعي، من بينها إيقاف تطبيق مسار بولونيا في عدد من التخصصات الدراسية، وتشكيل لجنة وزارية عليا لمراجعة تطبيقه. وذكرت الوزارة في بيان، أن \"الاجتماع عقد بحضور أعضاء هيئة الرأي من الملاك المتقدم في الوزارة ورؤساء الجامعات الحكومية، لمناقشة الملفات المدرجة على جدول الأعمال واستعراض المقترحات المتعلقة بتطوير البيئة الجامعية وتنظيم الإجراءات الأكاديمية والإدارية في مؤسسات التعليم العالي\". وأكد الوزير أهمية اعتماد المعالجات التي تستند إلى الرصانة العلمية والضوابط القانونية، ومراعاة خصوصية الحالات المعروضة، بما يضمن كفاءة الأداء المؤسسي وانتظام المسارات التعليمية والإدارية في الجامعات. وأضاف البيان أن \"الوزير وجه بتشكيل منتدى للطلبة في كل مرحلة دراسية، يجري اختيار أعضائه العشرين بالانتخاب، بهدف إشراك الطلبة في إبداء الرأي بشأن العملية التعليمية والفعاليات والأنشطة الجامعية وشؤونهم، على أن يرتبط ممثلو الطلبة بعميد الكلية بصورة مباشرة\". وأشار إلى أن \"التوجيهات تضمنت الاهتمام بالمختبرات العلمية وتوفير المستلزمات الحديثة، ومتابعة صيانة القاعات الدراسية والبنى التحتية، فضلاً عن الاهتمام بالدراسات العليا وبحوث الطلبة والمجلات العلمية، واختيار عناوين بحثية تواكب التطورات العلمية الحديثة وتنسجم مع احتياجات سوق العمل\". وتابع أن \"الوزير شدد على معالجة المشكلات الجامعية وفق الصلاحيات المخولة للقيادات الجامعية، وعدم ترحيلها إلى الوزارة، فضلاً عن اضطلاع كليات المجموعة الطبية بدورها في التوعية بمرض السحايا من خلال تشكيل فرق عمل لتنفيذ زيارات ميدانية إلى المدارس\". ولفت البيان إلى أن \"التوجيهات شملت إلغاء اعتماد مؤشر (H-index) في استمارة تقييم الأداء للتدريسيين في جميع التخصصات العلمية والإنسانية، وتولي تشكيلات الوزارة في المحافظات متابعة شؤون الطلبة، ومعالجة بعض الحالات المتعلقة بنقص الإقامة وعدم الانسجام والكفاءة العلمية، فضلاً عن توظيف الشهادة بما يتناسب مع نوع الإعاقة وإمكانات ذوي الهمم\". وبشأن القرارات، أوضح البيان أن \"هيئة الرأي قررت تشكيل لجنة وزارية عليا لإعادة مراجعة وتدقيق وتقييم تطبيق مسار بولونيا في التخصصات المشمولة به، ورفع التوصيات اللازمة إلى الوزير لاتخاذ القرارات المناسبة\". وأضاف أن \"الهيئة قررت إيقاف تطبيق مسار بولونيا في كليات وأقسام التربية للعلوم الإنسانية، والتربية للعلوم الصرفة، والتربية البدنية وعلوم الرياضة، والفنون الجميلة، والعلوم السياسية، والإعلام، للطلبة المقبولين في العام الدراسي 2026-2027، واعتماد الأنظمة والمناهج الدراسية التي كانت معمولاً بها سابقاً\". وأشار إلى أن \"القرار شمل أيضاً إيقاف العمل بمسار بولونيا في كليات وأقسام القانون والحقوق اعتباراً من الطلبة المقبولين للعام الدراسي 2026-2027، والعودة إلى الأنظمة والمناهج الدراسية المعتمدة قبل تطبيق المسار، فضلاً عن التريث في تطبيق قرار إلغاء نظام العبور في كليات المجموعة الطبية في الوقت الحاضر\". وبحسب البيان، وافقت الهيئة على استحداث دبلومات مهنية في التخصصات الطبية بموافقة المجلس العراقي للاختصاصات الطبية، ووضع آلية جديدة لمعادلة الشهادات للمجموعة الطبية تتضمن فتح دورة خاصة للمتقدمين، تتولى لجنة مختصة تحديد موادها بما يضمن الرصانة العلمية والكفاءة الأكاديمية. كما قررت منح مجالس الجامعات صلاحية تحديد عدد درجات المساعدة وفقاً للحالة المعروضة، على أن تتولى الجامعة التوصية بشأنها واستحصال مصادقة الوزير فيما يتعلق بالدراسات العليا، والموافقة على تكليف أعضاء الهيئة التدريسية بالتدريس في الدراسة المسائية لاستكمال النصاب التدريسي المحدد قانوناً. وختم البيان بالإشارة إلى الإبقاء على قرار هيئة الرأي الوارد في الفقرة ثانياً/7 من محضر الاجتماع العاشر، بموجب كتاب هيئة الرأي ذي العدد (21 س/77) في 19 أيار 2024، على أن تتولى الدائرة القانونية حصراً إعداد تعميم توضيحي بشأنه. جميع الحقوق محفوظة (ميل نيوز)",
+      "originalTextLength": 3583,
+      "detailsKo": [
+        "볼로냐 과정 적용 중단 결정",
+        "위원회 구성하여 교육 체계 재검토",
+        "기존 교육 과정으로 복귀"
+      ],
+      "reportBullet": "11.30, 이라크 교육부, 볼로냐 과정 적용 중단 결정.",
+      "reportSubBullets": [
+        "교육부 장관 주재 회의에서 결정.",
+        "새로운 위원회가 기존 교육 체계 재검토 예정."
+      ],
+      "reportImplication": "이 결정은 이라크 교육 시스템의 안정성을 높이고, 기존 교육 과정의 신뢰성을 회복할 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "e3265a43c166809e7625e7b28ee1bd11c484c9f92e613dffcd99b8a63f7873ba",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق - بوابة بلوم",
+      "titleKo": "이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획",
+      "summaryKo": "이집트가 이라크의 새로운 도시, 산업 및 교통 프로젝트에 참여할 계획을 발표함.\n이로 인해 양국 간의 협력이 강화될 것으로 기대됨.\n이집트의 참여로 이라크 건설 및 인프라 사업에 긍정적 영향을 미칠 가능성.",
+      "source": "بوابة بلوم",
+      "publishedAt": "2026-11-30T15:30:31.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNLWQzQTBqekRBbVVGMFNidnNHazBHcGpfNHY3dWRQRVdYMUxGeTd4TUNRSDNfMElsRlo3WkFCMG9JTzltNHRCVjVZT0lkQVUtUjRLUFFGX3l3eWxoVlZXMC1wNGJOMF84ckRTZWdUR3JvRTNoSEhYUFFTcWZvblVkbjRvRmw2WnhVYXNOcFhhWGFzdGlsQ2lDT3R0dEk1SnVfQ0czZnRyWUl6OHJHNlgwaVV3eF9ZVFVucnZpRWREOVdBTDBpb0FRQjRra3lNUU8wSEVYVXBLNTdSeldiRGhUNzRya3B1R19sR2pWNEVzT2Z2ZFVHazZoY01GM0w3R3JTNWxwenJVUjg2VzJnSFNfU09TSE1yRUFLN3lGcUJWZnlJYXFsMVVVUFlDYkY2dC1uQ0JKXzlsQlBmM1JPa0NuUGtWbDVxOE4zR0F1c201WHBCVzdZZjMyN1gwQ0NpX2dIYTVtZkhQNFBEbWpLRVE?oc=5",
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "category": "overseas",
+      "description": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق بوابة بلوم",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트의 참여로 이라크 건설 및 인프라 사업에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "5685fc333f802cf1810ec98f1c0ffef6d91fc200a2f45a8068a5766623b0fea9",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "العراق يفتح أبواب 15 مدينة عصرية ومشاريع استراتيجية أمام الشركات المصرية - شبكة الساعة",
+      "titleKo": "이라크, 이집트 기업에 15개 현대 도시 및 전략적 프로젝트 개방",
+      "summaryKo": "이라크가 이집트 기업들에게 15개의 현대 도시와 여러 전략적 프로젝트에 대한 접근을 허용하였다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-11-30T15:18:49.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPSjlPWXpBV3hDOG5qWXJyU1p4UURJRFNTOUxIT05KV0xLZ3YyT05Pb05NMy1HcEhhRjQ1aWIzX2xDQVZpTDgyX1dwc0d1aHpmTWdWY0x5b1RnSmIwNlpxeU81ckVjU05JY2RMZ3ZQX1pCVkIwRmZyazJxY2FLRE5vOFBublJualVDdkcyRXJhOVgyNlVMRXF6UEx0a3praVFsQVhRRHFXZUlIZERNVG1palRUU3YyOTRQMXpnaVUzdjhEME1PeGk1Q19Kd1VhYWRKdXJFOU9fMEt5a1V5SE9zR2dOdDM4ZjB2MVJ0ckhMWFJhc0dUYm9sZ3gtMFRxNk9rdTJhN1IzY3FhN3F6QlAzWVo3N3NsNUVVQ3BPQ0pxS21Ja3g2RGllalYyTU4wSTJvMVVUdGNmbkJsS0V4azk4U1dONWRjZlBTdDZiYllrY3NDSUhZMGc1WWNOTjJ0TXlMdjBubExLSjJaT0tSd3NBbEhsUXE2VU0zYlBaZENtTEdNcmQ2SklpZFRXMEpxWGhNMjBRNjNadG5HZ3lYV2NDVlI4aGJ3NTVIVzFsR0dmZ2o3OHFOMVZMbW1XMWZlVHJoV05MTnlFMzV1S0hmSDZfWE9Xbkhid04wYVVxS1lmZTBseVU2cHhzLVR1ak9NV3luQTgwT1RMeDEzWkpaNlhLWGJuOU5aVHhrX2RpT1ljRXU3RXI0ZTdnaE4xMVdlV0tiQk9jVDNPczJjS2pmM0R0RTJmcVpjSHFjNVZr?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "العراق يفتح أبواب 15 مدينة عصرية ومشاريع استراتيجية أمام الشركات المصرية شبكة الساعة",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크, 이집트 기업에 현대 도시 및 프로젝트 개방.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트 기업의 이라크 진출 가능성이 확대됨.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "2c78e556a8b55f6d787bb68677ba77dda94fcd989ee4c74935f0d0dd9900b243",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "وكالة الإقتصاد نيوز - العراق لمصر: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية - E C O N O M Y - N E W S",
+      "titleKo": "이라크, 이집트 기업에 현대 도시 프로젝트 기회 제공",
+      "summaryKo": "이라크가 이집트 기업들에게 현대 도시 프로젝트를 수행할 기회를 제공하고 있다.\n이로 인해 양국 간의 경제 협력이 강화될 것으로 기대된다.\n이집트 기업의 참여로 이라크 건설 시장의 활성화 가능성.",
+      "source": "E C O N O M Y - N E W S",
+      "publishedAt": "2026-11-30T15:00:48.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SQm0tNG9VYUVsZ1VuM2pFRy1WRGw5THZmUzJtaTFjY0Y1Q2dITUk3Zm1EMXhvYTNmbERvQWNqZFJKejRXY24wb0hUdEdRcVp0NnpmZWdTZmhULXN5LUE?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "وكالة الإقتصاد نيوز - العراق لمصر: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية E C O N O M Y - N E W S",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크, 이집트 기업에 현대 도시 프로젝트 기회 제공.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트 기업의 참여로 이라크 건설 시장의 활성화 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "16e17c7b747af2393259eada58b055e3f895d4549d4a7aeb4a8e6c2ffe9d029d",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "خلاف يسبق كردستان إلى «حوار بغداد» | هذا اليوم",
@@ -11280,6 +12309,47 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "الاستثمار توقف مبيعات مشروع \"حوراء بغداد\" وتطلق منصة إلكترونية لحصر العقود - Alsumaria",
+      "titleKo": "이라크, '후르와 바그다드' 프로젝트 판매 중단 및 계약 관리 전자 플랫폼 출시",
+      "summaryKo": "이라크 정부가 '후르와 바그다드' 주택 프로젝트의 판매를 중단하였다.\n이와 함께 계약 관리를 위한 전자 플랫폼을 출시하였다.\n후르와 바그다드 프로젝트의 판매 중단 결정.\n계약 관리 전자 플랫폼의 출시.\n판매 중단 조치로 해석.\n계약 관리 효율성 향상 가능성.\n주택 프로젝트의 판매 중단은 시장에 부정적 영향을 미칠 수 있음.",
+      "source": "Alsumaria",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOaUpfNDJpUjY5WlFFQS13cXVwOWtlQlc3WjA4R0VaZnFSamJyMU9DaXRqWjVoSlVFVTExQWl0VnhOelQ5M2hqSFVMWV85Z0Z6OXI4cEYyck90NFFsT09vMk50SXlGeGllZUxVVFZsY1hCWlNJR095NUVHUHBYclQyOHJzZm1iX2tNRVp2TzJiTW1mVDJZaC00aFlDXzlPTUltVE02MndSdm1FSWxvQjMtbzduXzl2Z3Q1Ulg4dmdLUEhUVXFvNlhvajE0aUxqRnFsVElFSzBhX0ctSDg2R09nMlFsdlNGVzJaZVpCejNFTFpBSkROd29pZlJmVktEeUZBamR3cUlNdEVQa0lQLVRpdjdCLVlVVVl3TjAtVDMtaXlDQUN4SWFsUEJVR3J1WWtjcEJlVE1DWmtNeldGOFBfSV9EaXZrUGRzMXVCWHZKV1hhM25qdXpHR0s1aGg2MUpJbnRPVjdvbXY0RnJhUnh3VlVBU2JlNkxpdDYtU21ZRnhwUGdBdlJBc3NzUFlVTk9ud0NjVHdJQkJ2RlB3WHVyeDZLeGNHdktqTFh1QUxfcXJNTjFVMEtwQ1c5bFJzeTc4N1Y2ZmhQMU9feUxGektpRkp1aGh1MHdDb2JqdHV4ZnZkU2RWdmw2djR1UlNwRWpONkFVbE1MY3ZIQWhsckpWQlRQc01YZFhQNWZGR3JHOFlkSzk0VEU5ZU5hcWRfV1BfdU5XeEhJZk8zSV9mR2pzbVRCWW1aeFdLdkRkQmptSzJCY3ZZX1VmQg?oc=5",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "الاستثمار توقف مبيعات مشروع \"حوراء بغداد\" وتطلق منصة إلكترونية لحصر العقود Alsumaria",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "후르와 바그다드 프로젝트의 판매 중단 결정.",
+        "계약 관리 전자 플랫폼의 출시."
+      ],
+      "reportBullet": "11.5, 이라크 정부, '후르와 바그다드' 프로젝트 판매 중단.",
+      "reportSubBullets": [
+        "판매 중단 조치로 해석.",
+        "계약 관리 효율성 향상 가능성."
+      ],
+      "reportImplication": "주택 프로젝트의 판매 중단은 시장에 부정적 영향을 미칠 수 있음.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "d8197c876e48c5d5df846fabc01bd2807b87b27b8a4a7f4448efac56a4d299f2",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "لتأمين دخل دائم.. 5 مشاريع لنساء الريف وصغار المزارعين في العراق قريباً - شبكة 964",
       "titleKo": "이라크, 농촌 여성 및 소규모 농민을 위한 5개 프로젝트 추진 예정",
       "summaryKo": "이라크에서 농촌 여성과 소규모 농민을 위한 5개의 프로젝트가 곧 시작될 예정이다.\n이 프로젝트들은 지속 가능한 수입을 보장하기 위한 목적을 가지고 있다.\n농촌 경제 활성화와 여성의 경제적 자립 가능성 증가.",
@@ -11584,7 +12654,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T00:01:18.941Z",
       "aiInputFingerprint": "7ebef3cf9efc8250fe4821aa5257bcac7fa88502f690dd29a986de31e3622591",
-      "aiProcessedAt": "2026-11-30T00:01:18.941Z"
+      "aiProcessedAt": "2026-11-30T00:01:18.941Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "وزير التجارة يوجه دعوة إلى شركة بوهلر والشركات السويسرية لزيارة العراق والمشاركة في الدورة الخمسين لمعرض بغداد الدولي إعلام التجارة وجّه وزير التجارة الدكتور مصطفى نزار العاني دعوة إلى شركة بوهلر للصناعات الكهروميكانيكية لزيارة العراق، فضلاً عن دعوة الشركات السو - Facebook",
@@ -11687,7 +12758,8 @@
       "bismayahRelevance": "none",
       "constructionImpact": "low",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
     },
     {
       "title": "60 مشروعًا حتى 2030.. خطة خماسية لإعادة رسم البنية التحتية في العراق - شفقنا العربي",
@@ -11808,19 +12880,19 @@
     },
     {
       "title": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران‌",
-      "titleKo": "미국 재무부, 이라크 플라이 바그다드 항공사에 제재",
-      "summaryKo": "미국 재무부가 이라크 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 발표하였다.\n제재 대상에는 이란의 군사 조직과 연관된 인물들이 포함되어 있다.\n미국 재무부는 하마스와 관련된 인물들에 대해 제재를 부과.\n제재 대상 중 한 명은 이란의 군사 조직과 연관된 인물로 확인.\n제재는 이라크 내 미국 및 동맹군에 대한 공격과 관련된 활동과 연관.\n제재는 하마스와 관련된 인물들에 대한 것으로 해석.\n이란 군사 조직과의 연관성이 강조됨.\n이번 주 미국의 제재 조치가 이라크 내 정치 및 경제 상황에 미치는 영향이 주목됨.\n건설 및 투자 사업에 대한 불확실성이 증가할 수 있음.\n이란과의 연관성이 있는 기업에 대한 제재가 이라크 내 건설 및 투자 환경에 부정적 영향을 미칠 가능성.",
+      "titleKo": "미국 재무부, 플라이 바그다드 항공사에 제재 발표",
+      "summaryKo": "미국 재무부가 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 부과했다.\n제재 대상에는 이란의 군사 조직과 연관된 인물들이 포함되어 있다.\n미국 재무부는 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 발표.\n제재 대상에는 이란의 군사 조직과 연관된 인물들이 포함.\n제재는 이란의 군사 활동과 관련된 인물들의 자산을 동결하는 조치.\n제재는 이란의 군사 조직과 연관된 인물들에 대한 자산 동결을 포함.\n이란의 군사 활동과 관련된 인물들이 제재 대상에 포함.\n이번 주 이란과의 관계가 긴장되고 있는 신호.\n건설 사업에 대한 투자 심리가 위축될 수 있는 가능성.\n이란과의 관계가 복잡해짐에 따라 이라크 내 건설 사업에 영향을 미칠 가능성.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1929",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
-      "cleanText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
+      "cleanText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة شرطة الطاقة تدخل حالة الانذار القصوى “ج” الاعلام الامني: ضبط عجلة محملة بالوقود وصواريخ قاذفات بعد مطاردة في قضاء الطوز الأنواء الجوية تتوقع هطول أمطار غزيرة يومي الثلاثاء والأربعاء وتحذر من الفيضانات والسيول رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية © جميع الحقوق محفوظة",
-      "originalTextLength": 2193,
+      "fullText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". شرطة بابل تكشف ملابسات جريمة قتل حدث: شقيقان قتلا ابن شقيقهما بسبب خلافات سابقة قرارات مجلس الوزراء لجلسة اليوم الثلاثاء واسط تستنفر لمواجهة مرض السحايا.. تعفير المدارس وتفعيل ردهات العزل وتشكيل خلايا أزمة محافظ كربلاء: الحكومة المحلية والجماهير تدعم إجراءات الحكومة المركزية للحفاظ على ثروات العراق وفرض هيبة الدولة الزيدي يتفق مع وزير النقل التركي على وضع حجر الأساس لمشروع طريق التنمية بداية العام المقبل الوقف السني يوجه بإقامة صلاة موحدة يوم الجمعة المقبل دعما لإجراءات رئيس الوزراء رئاسة البرلمان تعلن انتهاء الفصل التشريعي الثاني وتؤكد استعدادها لعقد جلسة استثنائية لإقرار الموازنة ‏إيران توثق استخدام أراضي 5 دول خليجية والأردن في هجمات ضدها منصور بارزاني: أرفض اتهامات حماية عمليات تهريب النفط وأطالب بالمثول أمام محكمة محايدة لإظهار الحقائق © جميع الحقوق محفوظة",
+      "originalTextLength": 2249,
       "relevanceScore": 45,
       "priority": "high",
       "matchedRules": [
@@ -11832,19 +12904,19 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "detailsKo": [
-        "미국 재무부는 하마스와 관련된 인물들에 대해 제재를 부과.",
-        "제재 대상 중 한 명은 이란의 군사 조직과 연관된 인물로 확인.",
-        "제재는 이라크 내 미국 및 동맹군에 대한 공격과 관련된 활동과 연관."
+        "미국 재무부는 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 발표.",
+        "제재 대상에는 이란의 군사 조직과 연관된 인물들이 포함.",
+        "제재는 이란의 군사 활동과 관련된 인물들의 자산을 동결하는 조치."
       ],
-      "reportBullet": "10.2, 미국 재무부, 이라크 플라이 바그다드 항공사에 제재 발표.",
+      "reportBullet": "10.2, 미국 재무부, 플라이 바그다드 항공사 제재 발표.",
       "reportSubBullets": [
-        "제재는 하마스와 관련된 인물들에 대한 것으로 해석.",
-        "이란 군사 조직과의 연관성이 강조됨."
+        "제재는 이란의 군사 조직과 연관된 인물들에 대한 자산 동결을 포함.",
+        "이란의 군사 활동과 관련된 인물들이 제재 대상에 포함."
       ],
-      "reportImplication": "이란과의 연관성이 있는 기업에 대한 제재가 이라크 내 건설 및 투자 환경에 부정적 영향을 미칠 가능성.",
+      "reportImplication": "이란과의 관계가 복잡해짐에 따라 이라크 내 건설 사업에 영향을 미칠 가능성.",
       "politicalActors": [],
-      "weeklySignal": "이번 주 미국의 제재 조치가 이라크 내 정치 및 경제 상황에 미치는 영향이 주목됨.",
-      "possibleImpact": "건설 및 투자 사업에 대한 불확실성이 증가할 수 있음.",
+      "weeklySignal": "이번 주 이란과의 관계가 긴장되고 있는 신호.",
+      "possibleImpact": "건설 사업에 대한 투자 심리가 위축될 수 있는 가능성.",
       "reportCategory": "politics",
       "importanceScore": 75,
       "importance_score": 75,
@@ -11853,24 +12925,30 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "71e32010b48c9a964127b9a3460d258c6671ee0d9df1f873b2341abca1ac3726",
-      "aiProcessedAt": "2026-11-30T03:54:54.971Z"
+      "aiInputFingerprint": "7541c73cca4e5762b20bfd4181bf1e5dd058ccedb84bd2378690edda715b72aa",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     }
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 156,
-    "aiProcessed": 5,
-    "added": 4,
-    "changed": 1,
-    "excluded": 2,
+    "reused": 138,
+    "aiProcessed": 26,
+    "added": 23,
+    "changed": 3,
+    "excluded": 1,
     "failed": 0,
-    "retained": 123,
+    "retained": 143,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-11-30T03:54:54.971Z",
-  "collectionStatus": "partial",
-  "apiError": ""
+  "lastNewArticleAt": "2026-12-01T03:36:21.798Z",
+  "collectionStatus": "ok",
+  "apiError": "",
+  "sourceHealth": {
+    "rssFailed": 0,
+    "rssRateLimited": 0,
+    "rssRecovered": 1,
+    "sourceFailed": 0
+  }
 }

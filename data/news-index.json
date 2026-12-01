@@ -1,47 +1,59 @@
 {
-  "generatedAt": "2026-11-30T03:54:54.971Z",
+  "generatedAt": "2026-12-01T03:36:21.798Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
-      "count": 247,
-      "generatedAt": "2026-11-30T03:54:54.971Z",
+      "count": 258,
+      "generatedAt": "2026-12-01T03:36:21.798Z",
       "status": "ok",
       "incremental": {
-        "reused": 140,
+        "reused": 119,
         "aiProcessed": 0,
-        "added": 5,
-        "changed": 0,
+        "added": 11,
+        "changed": 4,
         "excluded": 0,
         "failed": 0,
-        "retained": 102,
+        "retained": 124,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-11-30T03:54:54.971Z",
-      "apiError": ""
+      "lastNewArticleAt": "2026-12-01T03:36:21.798Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 0,
+        "sourceFailed": 0
+      }
     },
     "overseas": {
       "file": "data/overseas-news.json",
-      "count": 284,
-      "generatedAt": "2026-11-30T03:54:54.971Z",
-      "status": "partial",
+      "count": 307,
+      "generatedAt": "2026-12-01T03:36:21.798Z",
+      "status": "ok",
       "incremental": {
-        "reused": 156,
-        "aiProcessed": 5,
-        "added": 4,
-        "changed": 1,
-        "excluded": 2,
+        "reused": 138,
+        "aiProcessed": 26,
+        "added": 23,
+        "changed": 3,
+        "excluded": 1,
         "failed": 0,
-        "retained": 123,
+        "retained": 143,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-11-30T03:54:54.971Z",
-      "apiError": ""
+      "lastNewArticleAt": "2026-12-01T03:36:21.798Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 1,
+        "sourceFailed": 0
+      }
     },
     "weeklyContext": {
       "file": "data/weekly-context-news.json",

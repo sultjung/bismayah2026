@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-11-30T03:54:54.971Z",
+  "generatedAt": "2026-12-01T03:36:21.798Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 247,
+  "count": 258,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -25,68 +25,90 @@
     {
       "query": "비스마야",
       "ok": true,
-      "beforeFilter": 26,
-      "afterFilter": 26
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 25,
+      "afterFilter": 25
     },
     {
       "query": "\"한화\" \"이라크\"",
       "ok": true,
-      "beforeFilter": 30,
-      "afterFilter": 29
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 30
     },
     {
-      "query": "\"이라크\" \"주택\"",
+      "query": "\"이라크\" \"사업\"",
       "ok": true,
-      "beforeFilter": 13,
-      "afterFilter": 13
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"투자\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 28
     },
     {
+      "query": "\"이라크\" \"주택\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 15,
+      "afterFilter": 15
+    },
+    {
       "query": "\"이라크\" \"신도시\"",
       "ok": true,
-      "beforeFilter": 27,
-      "afterFilter": 27
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 22,
+      "afterFilter": 22
     },
     {
       "query": "\"한화\" \"건설\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
+      "query": "\"한화 건설부문\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 30
     },
     {
       "query": "\"한화\" \"인프라\"",
       "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 25
     },
     {
       "query": "\"한화\" \"플랜트\"",
       "ok": true,
-      "beforeFilter": 28,
-      "afterFilter": 16
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 12
     }
   ],
   "articles": [
@@ -1030,7 +1052,8 @@
         "제목:한화+건설부문",
         "제목:한화+인프라"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화 건설부문, 환경 인프라 사업 참여 확대…지자체별 설루션 제공 - KB Think",
@@ -1326,7 +1349,7 @@
       "firstSeenAt": "2026-11-29T20:27:23.300Z"
     },
     {
-      "title": "이라크 해저 수로 아래 1.26㎞ 잇다…대우건설, 중동 첫 침매터널 준공 - 머니투데이 - 머니투데이",
+      "title": "이라크 해저 수로 아래 1.26㎞ 잇다…대우건설, 중동 첫 침매터널 준공 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
       "source": "머니투데이",
@@ -1334,7 +1357,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGMnlrU0tmNUlmQTBDTTVqeHdHU1dQZmxiZFVUQTZreHYycWJ1OE1hOHN5WjR3SUhXNjg4eGYxOXAwbG90d1RsSmVwOFM2am5Wa2ZUdWo2N3A2ZFF3ZC0xc2M0ZHFaYldmQ3fSAW9BVV95cUxOSlhEbzVSRVZiVzJncXRZVE9tNGpicnI3Mmh6SVVtUm1xbmpHblZiRUpnbmp2eWRibmlQLU1pN3BXcU5WYjZ2U05CSC13SGtPSFczVHMtWThVQTltWHJrZXhzWnNzNmJIUHlUNjR1dzA?oc=5",
       "query": "\"이라크\" \"건설\"",
       "category": "domestic",
-      "description": "이라크 해저 수로 아래 1.26㎞ 잇다…대우건설, 중동 첫 침매터널 준공 - 머니투데이 머니투데이",
+      "description": "이라크 해저 수로 아래 1.26㎞ 잇다…대우건설, 중동 첫 침매터널 준공 머니투데이",
       "relevanceScore": 78,
       "priority": "high",
       "matchedRules": [
@@ -1861,6 +1884,26 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "전기신문",
+      "publishedAt": "2026-11-30T03:10:37.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PNV9OWWxtRHB6UmYxYVA5WmVscVJRZWI5a010VzNVbzQ1Z3JvbVRlQVM4Z3g5bzh0b2NSNThjLTRNaWdTNXhqZjZMbmhqb0p1OXM4TFlKMDlOMkV2Q29VNUtnTm5PS1lnTUJZMHZLbTHSAXBBVV95cUxPTzVfTllsbURwelJmMWFQOVplbHFSUWViOWtNdFczVW80NWdyb21UZUFTOGd4OW84dG9jUjU4Yy00TWlnUzV4amY2TG5oam9KdTlzOExZSjA5TjJFdkNvVTVLZ05uT0tZZ01CWTB2S20x?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 건설환경관리 우수사례 경진대회 장관상 수상 전기신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "한화 건설부문, 건설환경관리 우수사례 경진대회 장관상 수상 - 전기신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "전기신문",
       "publishedAt": "2026-11-30T03:04:10.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rM2JGQjh6NWlyRUNKajQ4bk5ISV9FaDhQcnVZRnJ2cXVfUHBFNHRSUzJMSFlqQnY1eU1ZQXVPbG1nQUZKcFpQcXY4Mk1WZk1WTDJYeVVodklCeG15ZFdWVkx1YlFLc2Z0dnZoRNIBcEFVX3lxTE9PNV9OWWxtRHB6UmYxYVA5WmVscVJRZWI5a010VzNVbzQ1Z3JvbVRlQVM4Z3g5bzh0b2NSNThjLTRNaWdTNXhqZjZMbmhqb0p1OXM4TFlKMDlOMkV2Q29VNUtnTm5PS1lnTUJZMHZLbTE?oc=5",
@@ -1875,6 +1918,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-11-30T03:54:54.971Z"
+    },
+    {
+      "title": "한화 건설부문, 건설환경관리 '우수'...기후부장관상 수상 - ESG경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "ESG경제",
+      "publishedAt": "2026-11-30T01:18:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tdU9IWVI2a0FFWGlLdWZsYjF3N3J6X0s1VTl5YzlYQnhxSTFfTHFOc3FQR3FrZUlab3EtUVAxZmYzdTc4a1l4SzdzeUpBM25YVHNaYnY2dU1rZEtlOGVWTFhfaTc0MnZSMFlmVg?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 건설환경관리 '우수'...기후부장관상 수상 ESG경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "한화 건설부문, 건설환경관리 우수 '기후부 장관상' 수상 - 뉴스1",
@@ -1895,6 +1958,26 @@
       "excludedRules": [],
       "firstSeenAt": "2026-11-30T02:42:09.121Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화 건설부문, 건설환경관리 경진대회 기후부장관상 수상 - 연합뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "연합뉴스",
+      "publishedAt": "2026-11-30T00:54:55.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RzQ1ejlYNml4N2poSEJyMEFybUczZFJTLW9YV3duVUdwR2VHRXRULWJEUlR1RE1GdFhWaG15OUdwZGNaMll4ME9DV1ozME1CQ2VKSUdIZVlIZmPSAWBBVV95cUxPTDlWU3dKTl8wYnl1dUNwUXZ4UEJPS0pEV2NsWXpFSWlOMkoyX290WGJySVFsM2hiaXVReGdxaWE2bHBGUmdvV1ZzbkZ6cVNpcmNsTEw5SzNxcDZqY2ZLUzQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 건설환경관리 경진대회 기후부장관상 수상 연합뉴스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "한화 건설부문, '한화포레나 지제역' 외관 특화설계 적용 - 뉴스토마토",
@@ -2309,15 +2392,15 @@
       "firstSeenAt": "2026-11-26T15:08:19.753Z"
     },
     {
-      "title": "한화 건설부문, 하안주공5단지 시공사 선정… 누적 수주액 역대 최고 - 머니투데이 - 머니투데이",
+      "title": "한화 건설부문, 하안주공5단지 시공사 선정… 누적 수주액 역대 최고 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
       "source": "머니투데이",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96UFpqWmREb05obFZERmwxbGg2bEZwYlVWRXFIczU3RFYwZHhOYld1TWtlMnVYQ09jakRuTDg1VkJzQThCa0dqQVlOMklzaS1oLVViSVlwMG1PYTBNTXh5M2I4N3BETFFFS0HSAW9BVV95cUxNM2IydktKRktRd0ZlclFJQ0JzOTlaX0RjeXlGLU1jWTRRdEFrUFlkVEJyNkktOVktVkxQVXRmMlo4S1h2azBnbFR5MEZxOXRscnlCX1NkaUZpUHhRV0tGdk1hVENMSnNBdGVVNzNqUE0?oc=5",
-      "query": "\"한화\" \"건설\"",
+      "query": "\"한화 건설부문\"",
       "category": "domestic",
-      "description": "한화 건설부문, 하안주공5단지 시공사 선정… 누적 수주액 역대 최고 - 머니투데이 머니투데이",
+      "description": "한화 건설부문, 하안주공5단지 시공사 선정… 누적 수주액 역대 최고 머니투데이",
       "relevanceScore": 75,
       "priority": "high",
       "matchedRules": [
@@ -2325,7 +2408,8 @@
         "제목:한화+건설부문"
       ],
       "excludedRules": [],
-      "publishedDateSource": "rss"
+      "publishedDateSource": "rss",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "한화 건설부문, 1조698억 ‘하안주공5단지’ 재건축 수주… 누적 수주액 2조5264억 - Chosunbiz",
@@ -2367,6 +2451,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문, 1조원 규모 광명 하안주공5단지 재건축 수주 - 연합뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "연합뉴스",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51WGI4S0RPbWJZRERRaXpJNlpVc1JHRmFjNVg2V29YZlc2dmZWYXQ3cGVFa0ZzSnp2UWJESlgyWlF4aEx4bVZJUnYwYUpTTUhjbmpSeE9rQWI5bjDSAWBBVV95cUxNb3FROUw2R1B1bEFKM0xOOHBDZ2RoU1l1SEZEZzFaWWJ2UkhhalZWcFQzRU9nQTNNSWlEaklEOThfRGlVV1haUmxndHRBRVpvRHFnSElaZ0NMVjVjUkd3N3E?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 1조원 규모 광명 하안주공5단지 재건축 수주 연합뉴스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "한화 건설부문, 하안주공5단지 수주…올해 정비사업 2.5조 돌파 - 더구루",
       "titleKo": "",
       "summaryKo": "",
@@ -2402,6 +2506,26 @@
         "제목:한화+건설부문"
       ],
       "excludedRules": [],
+      "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화 건설부문, 하안주공5단지 수주…올해 수주액 2.5조 역대 최대 - 뉴시스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴시스",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YR3RjN3l5MFJPTFhWSksyOGlkbktzVkVqMm00Rkk3R1pXZXIyNTlaSFVEV1VBNUd5NWx6MzJxbUdhUm5VQk9kcHJySzZRSXNCbVZxZERSZ3duMUttM1FwN9IBeEFVX3lxTE9mM2VMaDZZTWRWbVVhZXV3OEVFSWNvZEw3UVN3Z0lrdzBjcDFhOXNFdXBES2V3S2NHNzIwYU5ENXZNZXpDWEowOFJtb241N2I5QXFLSkVRcDR4dFhQMkVLSmh2NUNfaWoxTTI2cmJxS2t0bEtsVWczUw?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 하안주공5단지 수주…올해 수주액 2.5조 역대 최대 뉴시스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-25T23:07:51.946Z",
       "publishedDateSource": "rss"
     },
     {
@@ -2588,25 +2712,6 @@
       "excludedRules": []
     },
     {
-      "title": "한화 건설부문, 하안주공5단지 수주…올해 수주액 2.5조 역대 최대 - 뉴시스",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "뉴시스",
-      "publishedAt": "2026-11-19T00:31:31.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YR3RjN3l5MFJPTFhWSksyOGlkbktzVkVqMm00Rkk3R1pXZXIyNTlaSFVEV1VBNUd5NWx6MzJxbUdhUm5VQk9kcHJySzZRSXNCbVZxZERSZ3duMUttM1FwN9IBeEFVX3lxTE9mM2VMaDZZTWRWbVVhZXV3OEVFSWNvZEw3UVN3Z0lrdzBjcDFhOXNFdXBES2V3S2NHNzIwYU5ENXZNZXpDWEowOFJtb241N2I5QXFLSkVRcDR4dFhQMkVLSmh2NUNfaWoxTTI2cmJxS2t0bEtsVWczUw?oc=5",
-      "query": "\"한화 건설부문\"",
-      "category": "domestic",
-      "description": "한화 건설부문, 하안주공5단지 수주…올해 수주액 2.5조 역대 최대 뉴시스",
-      "relevanceScore": 75,
-      "priority": "high",
-      "matchedRules": [
-        "제목:한화+건설",
-        "제목:한화+건설부문"
-      ],
-      "excludedRules": [],
-      "firstSeenAt": "2026-11-25T23:07:51.946Z"
-    },
-    {
       "title": "한화 건설부문, 광명 하안주공5단지 1조원대 수주…정비사업 2.5조 돌파 - www.ebn.co.kr",
       "titleKo": "",
       "summaryKo": "",
@@ -2664,7 +2769,7 @@
       "publishedDateSource": "rss"
     },
     {
-      "title": "한화 건설부문, '돌출 발코니' 시공 안전성 높인다…접합기술 특허 출원 - 머니투데이 - 머니투데이",
+      "title": "한화 건설부문, '돌출 발코니' 시공 안전성 높인다…접합기술 특허 출원 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
       "source": "머니투데이",
@@ -2672,7 +2777,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZnRmOURCV0JaRlgtdDFKZU5YNmx5cUY5Qk1hMlB5ZG0tejhZVHVWNGlPNHN2YXJqUC1VNk9uLTNIQ0tqcjd0WEpMeFowVUZzcG0tcjZnYXpnT19uUkVOSEVoVU9JMmdjWXfSAW9BVV95cUxOZ091ejBIckpDbWRaYmJCRDRsaTBHNXFfUEs3MjNrZHFIcnVmcWpvdnFMY3BvN2M3dEVDVVZSMmtsRTJfRjI4Q3BsY1VJS0M0eVdpZTk0bVlMdl95SFRTbEo2ZVJ2OVBrbGdCdUdqbW8?oc=5",
       "query": "\"한화\" \"건설\"",
       "category": "domestic",
-      "description": "한화 건설부문, '돌출 발코니' 시공 안전성 높인다…접합기술 특허 출원 - 머니투데이 머니투데이",
+      "description": "한화 건설부문, '돌출 발코니' 시공 안전성 높인다…접합기술 특허 출원 머니투데이",
       "relevanceScore": 75,
       "priority": "high",
       "matchedRules": [
@@ -2680,7 +2785,8 @@
         "제목:한화+건설부문"
       ],
       "excludedRules": [],
-      "publishedDateSource": "rss"
+      "publishedDateSource": "rss",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "한화 건설부문, 발코니 미리 만들어 붙인다…검증 후 포레나 적용 추진 - 이코노미톡뉴스",
@@ -3122,6 +3228,25 @@
       "excludedRules": []
     },
     {
+      "title": "전기요금 4600만원 아끼는 한화 건설현장…환경부 장관상 수상 - 이코노미톡뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "이코노미톡뉴스",
+      "publishedAt": "2026-11-30T09:13:54.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jYlhTN2lEMHZUM1NqOGpwc1J0VGlXS0dGMjQxUU15dUNSNHo1VkFkS3FRYnRFTnlFbnp6NHZDUmlieGVjajM5QWdwSS1EeWdjd1dMSXlsSEhvYnRJR0txZTJEcllmNm84ckJ3MVJn?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "전기요금 4600만원 아끼는 한화 건설현장…환경부 장관상 수상 이코노미톡뉴스",
+      "relevanceScore": 35,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "㈜한화 3분기 영업익 521억원… 건설 대형사업 준공에 전년比20%↓ - Chosunbiz",
       "titleKo": "",
       "summaryKo": "",
@@ -3137,7 +3262,46 @@
         "제목:한화+건설"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-30T02:42:09.121Z"
+      "firstSeenAt": "2026-11-30T02:42:09.121Z",
+      "publishedDateSource": "rss"
+    },
+    {
+      "title": "KB증권·한화투자증권, 토큰증권 사업 맞손…상품·인프라 공동 개발 - 인포스탁데일리",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "인포스탁데일리",
+      "publishedAt": "2026-12-01T03:26:47.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1najlaTzhXOTI5cDBKSGxkV1pBZDhUWGg1NkdpVkdHRGxEUnRkZVRpZHl2MFZPeGE1bGtDbWNXdk9oYzlfRW8ya2RnRURnVzZMZG5WcWZhb2ZLZU03NkFRejFORnJkSW8zU0JDU2RPQlU3OGR1MWc?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB증권·한화투자증권, 토큰증권 사업 맞손…상품·인프라 공동 개발 인포스탁데일리",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "KB-한화증권, 토큰증권 컨소시엄 구성...인프라 공동 활용 및 발행·판매 협력 - 오피니언뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "오피니언뉴스",
+      "publishedAt": "2026-12-01T02:03:06.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02a01INEQwbEJCZzdpSktPSWhWUXFjZUtXa1FIU2FFdnIyd0JQRF9ZSFVKT3d5M2ROam00dEdvS0Q1cnRrNnlVelc1QnhYdC1IQ1VXRW5nZF9zTUljdHBKVmhyMFdoM1Ztbk81dWo2dnBqdw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB-한화증권, 토큰증권 컨소시엄 구성...인프라 공동 활용 및 발행·판매 협력 오피니언뉴스",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 : 네이버 블로그 - Naver Blog",
@@ -3393,6 +3557,25 @@
         "제목:한화+인프라"
       ],
       "excludedRules": []
+    },
+    {
+      "title": "한화운용, 'PLUS 글로벌AI병목인프라액티브' ETF 상장 - 머니투데이",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "머니투데이",
+      "publishedAt": "2026-11-24T05:59:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OU3gwWExoaTlsYlJWeG1jdmpLdDBrTVRsTnFJZDZuRlVMX3JuTVJwaERoVEdTWjBEbkYzWVZsT1N6SHUzVU1JdzJKN0JNZlJYSXBIM3ZGaUl2RDA2ZlpfMDhjWVQzaVMy0gFuQVVfeXFMTWZfQ0QwS29ZMGxXb2NIb0NZS3h6OWJWalljLTRROU9oNS1rTTJzNy1mOXNhbllIcFdzNWt3WmNOckdqX1hlWGlYT0ducWxqQjRPTFQ1eUpWWlpCRFl0ZXJST1JDaWdSdGFVWGtWd3c?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화운용, 'PLUS 글로벌AI병목인프라액티브' ETF 상장 머니투데이",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "한화운용, 'PLUS 글로벌AI병목인프라액티브' ETF 상장 - 머니투데이 - 머니투데이",
@@ -3803,7 +3986,8 @@
       "matchedRules": [
         "제목:한화+인프라"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화파워, LNG운반선 FSRU 개조사업 확대…글로벌 LNG 인프라 시장 공략 - 해사신문",
@@ -3881,7 +4065,7 @@
       "publishedDateSource": "rss"
     },
     {
-      "title": "발사체·AIDC·통신까지…한화그룹, '통합 우주 인프라' 구축 시동 - 머니투데이 - 머니투데이",
+      "title": "발사체·AIDC·통신까지…한화그룹, '통합 우주 인프라' 구축 시동 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
       "source": "머니투데이",
@@ -3889,14 +4073,15 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nRk9sYkxKSEY5elAwNXBqSjU0Ri1McjZfY0MwTmRhNDVrSEVQbU5TUm50cEVUMlRQdXBfQ2ROdlNuVFFKaFlfMGc0b3YxOVpMNHZ1VUpDc25uMG9VVEJSODBHQ0N6QkR0R1HSAW9BVV95cUxOY1JoQUZqV0tNQ2YtS0tnVkJYSlVpXzctYW1ZUlVVN3pPYVk4c19hZ1hXZVlySi1iQjIzaFFReXdFWDlZdXFpTHdaZzR1bDBXS1VUTkdBdEo3bEZXTW5MaFFFYXlvZVp4QTJmZ0k1aDA?oc=5",
       "query": "\"한화\" \"인프라\"",
       "category": "domestic",
-      "description": "발사체·AIDC·통신까지…한화그룹, '통합 우주 인프라' 구축 시동 - 머니투데이 머니투데이",
+      "description": "발사체·AIDC·통신까지…한화그룹, '통합 우주 인프라' 구축 시동 머니투데이",
       "relevanceScore": 25,
       "priority": "normal",
       "matchedRules": [
         "제목:한화+인프라"
       ],
       "excludedRules": [],
-      "publishedDateSource": "rss"
+      "publishedDateSource": "rss",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "해양플랜트 시공 넘어 발전소까지···한화오션, 육상 플랜트 사업 키운다 - 뉴스웨이",
@@ -3987,7 +4172,8 @@
         "제목:한화+인프라"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-29T02:02:00.644Z"
+      "firstSeenAt": "2026-11-29T02:02:00.644Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화투자증권, 블록체인 데이터 인프라 기업 체인링크와 전략적 파트너십 체결 外 - 리얼캐스트",
@@ -4272,7 +4458,8 @@
         "제목:이라크 단독"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-29T20:27:23.300Z"
+      "firstSeenAt": "2026-11-29T20:27:23.300Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박 - JTBC",
@@ -4430,6 +4617,25 @@
       "summaryKo": "",
       "source": "연합뉴스",
       "publishedAt": "2026-11-28T00:19:30.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QQkFDY2NVeGlBNlBIZHptZVMyMGNWN2lta2xBb2diQ24tc2ZBWGhkRjBpek1vQzEtSWtpR1VhSjBlWW81bDdSdHFBcUFpSHhlOHVJOUdQekRKYW_SAWBBVV95cUxORGZ0V0UxNnhRU3JaN3RCc2VoU296Y0VvVWVITlhDeTEzb0JGelZfYmdkUFJvSjdyemw4c29TcmEydUNjU2s3QVJSV1ZWMFFnekgwMlhnb2lmWTRTRmhXQUY?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\" 연합뉴스",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\" - 연합뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "연합뉴스",
+      "publishedAt": "2026-11-28T00:19:30.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZnRXRTE2eFFTclo3dEJzZWhTb3pjRW9VZUhOWEN5MTNvQkZ6Vl9iZ2RQUm9KN3J6bDhzb1NyYTJ1Q2NTazdBUlJXVlYwUWd6SDAyWGdvaWZZNFNGaFdBRtIBYEFVX3lxTE5EZnRXRTE2eFFTclo3dEJzZWhTb3pjRW9VZUhOWEN5MTNvQkZ6Vl9iZ2RQUm9KN3J6bDhzb1NyYTJ1Q2NTazdBUlJXVlYwUWd6SDAyWGdvaWZZNFNGaFdBRg?oc=5",
       "query": "\"이라크\" \"투자\"",
       "category": "domestic",
@@ -4555,6 +4761,25 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최:중수청일보 - 중수청일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "중수청일보",
+      "publishedAt": "2026-11-26T10:29:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yb1B2c0hkUDRSQ3ZpTFJOcGFuRllXMWVCVzd0by1QQzNNVmVLeS01cC1mbmtVNUZxYU92SlNrRjlvMXpCMy1kVdIBZEFVX3lxTE4yMEtyb0dkVVRIS2ZXdHRXUS1NUVpOcm5rZXdHd05nblQwYnVoZkZYTGhwTHFScGl5WXV3V2ZvNnZyNUlnWXhjUzNkNEJTNXlJek5zNEFEWFJDMElQNmk5MXRXN1Q?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최:중수청일보 중수청일보",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
       "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 시사일보",
       "titleKo": "",
       "summaryKo": "",
@@ -4590,6 +4815,25 @@
       "excludedRules": [],
       "firstSeenAt": "2026-11-27T02:50:42.537Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "이라크, 쿠르드 유전·국경 통제권 회수… 쿠르드 자치정부와 갈등 - Chosunbiz",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Chosunbiz",
+      "publishedAt": "2026-11-24T16:31:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm5xd2dsVmZ4Z0FibGQ3aGVjT0FUc0c3RkRKM1JWaDA0MlNKV2FMYmhaVDFEaGlyRE5aX3piU2tDN0tTeDJxMFk0R2dTY3c0VzJJVTIxckdnNWlmQ2tLb1d3bWhHaWUtUFJzbGczelJYQnBzbkJuSTZVUEZOMFo1eXZZd0QwR3dqWEcwN2hhV01mR09QV3dSNW1kUXJkUdIBsgFBVV95cUxOREF3ODRCUHQ1eHBZMkRVXzBoZ25qbG43a2s0Y1pkOG4zMXJBSFpEaXBiaDdEMHg3MmptOW15MWpnNXNwSExQZ2tMem81T0JOWGY1LU96U0JBaG5oY1RrcDJDMnJsTlkzcEI1bEt2TmloSmh3YUdTX0tVRU5uc2V1UGNHcFRwbnRtaUM1Tmpidnp5UkFRTzd2d1pET0w2RVNlbkFKM1p6NF91Z2VrbzVlVUVB?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이라크, 쿠르드 유전·국경 통제권 회수… 쿠르드 자치정부와 갈등 Chosunbiz",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
       "title": "이라크, 쿠르드 유전·국경 통제권 회수… 쿠르드 자치정부와 갈등 - Chosunbiz",
@@ -4711,7 +4955,8 @@
       "matchedRules": [
         "제목:이라크 단독"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "“한국에 돈 갚을게, 대신 6개월 후에”…‘수천억 미지급’ 이라크, 빚잔치 끝낼 수 있나 [핫이슈] - 나우뉴스",
@@ -4786,18 +5031,24 @@
     }
   ],
   "incremental": {
-    "reused": 140,
+    "reused": 119,
     "aiProcessed": 0,
-    "added": 5,
-    "changed": 0,
+    "added": 11,
+    "changed": 4,
     "excluded": 0,
     "failed": 0,
-    "retained": 102,
+    "retained": 124,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-11-30T03:54:54.971Z",
+  "lastNewArticleAt": "2026-12-01T03:36:21.798Z",
   "collectionStatus": "ok",
-  "apiError": ""
+  "apiError": "",
+  "sourceHealth": {
+    "rssFailed": 0,
+    "rssRateLimited": 0,
+    "rssRecovered": 0,
+    "sourceFailed": 0
+  }
 }
