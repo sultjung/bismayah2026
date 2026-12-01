@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-01T04:40:58.224Z",
+  "generatedAt": "2026-12-01T09:23:54.684Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 258,
+  "count": 261,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -24,91 +24,91 @@
   "debug": [
     {
       "query": "비스마야",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 26,
+      "afterFilter": 26
     },
     {
       "query": "\"한화\" \"이라크\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 29,
+      "afterFilter": 29
     },
     {
       "query": "\"이라크\" \"사업\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"건설\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"투자\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
-    },
-    {
-      "query": "\"이라크\" \"신도시\"",
-      "ok": false,
-      "httpStatus": 503,
-      "retries": 0,
-      "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"주택\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 28
+    },
+    {
+      "query": "\"이라크\" \"신도시\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 22,
+      "afterFilter": 22
     },
     {
       "query": "\"한화\" \"건설\"",
-      "ok": false,
-      "httpStatus": 503,
-      "retries": 1,
-      "rateLimits": 1,
-      "error": "HTTP 503 Service Unavailable"
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"한화 건설부문\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"한화\" \"인프라\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 25
     },
     {
       "query": "\"한화\" \"플랜트\"",
-      "ok": false,
-      "httpStatus": 503,
+      "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "error": "HTTP 503 Service Unavailable"
+      "beforeFilter": 30,
+      "afterFilter": 12
     }
   ],
   "articles": [
@@ -598,6 +598,29 @@
         "제목:이라크 단독"
       ],
       "excludedRules": []
+    },
+    {
+      "title": "한화 건설부문, 계약 해지 '대전역세권'…기대감 높아진 '이라크' - FETV",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "FETV",
+      "publishedAt": "2026-10-21T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1aGRFNHdHTDQzVkpQQTFlSHVDSjdPcWxpUDdESi13dE5Lbk5kNHdyR2dLVHZaeW5Vc0tnWV9abnFia0R4ZF9aZUJ2RmEwbDJSODFFYTRTd1I2VXZGVklQaFpCOUY2SF9C?oc=5",
+      "query": "비스마야",
+      "category": "domestic",
+      "description": "한화 건설부문, 계약 해지 '대전역세권'…기대감 높아진 '이라크' FETV",
+      "relevanceScore": 243,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+이라크",
+        "제목:이라크+건설",
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T09:23:54.684Z"
     },
     {
       "title": "한화 이라크 7만 가구 건설 재개, 내주 부속계약 협상 돌입 - 한국신용신문",
@@ -1564,6 +1587,25 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "대우건설, 이라크 침매터널 준공…중동 최초 - 매일일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일일보",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqUjBraXJDQnQxQnQtSm1xZXRYUENYYWpwVDQxU3I4NUt2cXRaNjlSNF9KYzBOUE90bHJEakFpcDlqZlJOVDRiamcxOEJQekViOXMxVDlyblVSU0d3RDhMdWtMcXY?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "대우건설, 이라크 침매터널 준공…중동 최초 매일일보",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+건설",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "publishedDateSource": "rss"
+    },
+    {
       "title": "대우건설, 중동 최초 이라크 침매터널 완공 - 위키리크스한국",
       "titleKo": "",
       "summaryKo": "",
@@ -1579,7 +1621,8 @@
         "제목:이라크+건설",
         "제목:이라크 단독"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "대우건설, 이라크 침매터널 준공확인서 받아…중동 첫 사례 - 페로타임즈",
@@ -1618,24 +1661,6 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-11-30T00:01:18.941Z"
-    },
-    {
-      "title": "대우건설, 이라크 침매터널 준공…중동 최초 - 매일일보",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "매일일보",
-      "publishedAt": "2026-11-18T04:07:56.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqUjBraXJDQnQxQnQtSm1xZXRYUENYYWpwVDQxU3I4NUt2cXRaNjlSNF9KYzBOUE90bHJEakFpcDlqZlJOVDRiamcxOEJQekViOXMxVDlyblVSU0d3RDhMdWtMcXY?oc=5",
-      "query": "\"이라크\" \"사업\"",
-      "category": "domestic",
-      "description": "대우건설, 이라크 침매터널 준공…중동 최초 매일일보",
-      "relevanceScore": 78,
-      "priority": "high",
-      "matchedRules": [
-        "제목:이라크+건설",
-        "제목:이라크 단독"
-      ],
-      "excludedRules": []
     },
     {
       "title": "대우건설, 이라크 신항만 침매터널 준공 - 아시아경제",
@@ -2471,6 +2496,25 @@
       "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
+      "title": "한화 건설부문, 1조원대 광명 하안주공5단지 수주…정비사업 2.5조 '역대 최대' - 뉴스핌",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스핌",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bjFpZkNkai03M1p5Zy1hX2luRzhCTmt3bTNJNFQtbkd6TWtXTEFSOHhoOFRNa1JTUmY1eHpxc1NFc0dtWC1aZTRyS2VJa2dNWTU4c3dVS1hnQy1n?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 1조원대 광명 하안주공5단지 수주…정비사업 2.5조 '역대 최대' 뉴스핌",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "publishedDateSource": "rss"
+    },
+    {
       "title": "한화 건설부문, 하안주공5단지 수주…올해 정비사업 2.5조 돌파 - 더구루",
       "titleKo": "",
       "summaryKo": "",
@@ -2612,24 +2656,6 @@
       "query": "\"한화 건설부문\"",
       "category": "domestic",
       "description": "한화 건설부문, 하안주공5단지 수주...누적 정비사업 2.5조 돌파 뉴스포스트",
-      "relevanceScore": 75,
-      "priority": "high",
-      "matchedRules": [
-        "제목:한화+건설",
-        "제목:한화+건설부문"
-      ],
-      "excludedRules": []
-    },
-    {
-      "title": "한화 건설부문, 1조원대 광명 하안주공5단지 수주…정비사업 2.5조 '역대 최대' - 뉴스핌",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "뉴스핌",
-      "publishedAt": "2026-11-19T02:41:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bjFpZkNkai03M1p5Zy1hX2luRzhCTmt3bTNJNFQtbkd6TWtXTEFSOHhoOFRNa1JTUmY1eHpxc1NFc0dtWC1aZTRyS2VJa2dNWTU4c3dVS1hnQy1n?oc=5",
-      "query": "\"한화 건설부문\"",
-      "category": "domestic",
-      "description": "한화 건설부문, 1조원대 광명 하안주공5단지 수주…정비사업 2.5조 '역대 최대' 뉴스핌",
       "relevanceScore": 75,
       "priority": "high",
       "matchedRules": [
@@ -2823,7 +2849,8 @@
         "제목:한화+건설부문"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-25T23:07:51.946Z"
+      "firstSeenAt": "2026-11-25T23:07:51.946Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화 건설부문, 'PC 발코니 접합기술' 개발…실물 시험시공 완료 - 오피니언뉴스",
@@ -3014,7 +3041,8 @@
         "제목:한화+건설부문"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-25T03:57:33.581Z"
+      "firstSeenAt": "2026-11-25T03:57:33.581Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화 건설부문, 평택 '한화포레나 지제역' 11월 분양…1098가구 규모 - 오피니언뉴스",
@@ -3195,7 +3223,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "파이낸셜뉴스",
-      "publishedAt": "2026-11-19T09:18:01.000Z",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVUpsaUtTY2Jqd3ZFZ1ZnWGdqYTY2NEJtVTgtN3lJeWxocHdiWDlqTjlBR21YNWtYMGd6YnR5ZUd0VEtvQ01vbGVCV2ZOellPdmVSSXN5VFZVdw?oc=5",
       "query": "\"한화\" \"건설\"",
       "category": "domestic",
@@ -3207,7 +3235,8 @@
         "제목:한화건설"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-25T03:57:33.581Z"
+      "firstSeenAt": "2026-11-25T03:57:33.581Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화오션, 해양플랜트 기술로 AI 인프라 공략… ABB와 협력 - 비즈트리뷴",
@@ -3302,6 +3331,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "한화투자증권·KB증권, 토큰증권 동맹…인프라부터 상품까지 협력 - 서울경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "서울경제",
+      "publishedAt": "2026-12-01T00:23:36.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWlI1QWJSMk9iY0FZNnR2OWwyOXM3QjdraEU1eGlZTUc5SlVvZkRHOWJ6dmkwelRPNl9CMkFla3lTVWFpR3M5d3JSdjhaYzZaaWfSAVNBVV95cUxOSTFScDhyT1V6cWJaWGVRMGoxOFVOR2N5OUstVmtpY2ZrdDhtVHJCS0JxRWFBUUZkWU1CMUhnaXpLWnRXZkhpZWVpNjE2dndtN0pzcw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화투자증권·KB증권, 토큰증권 동맹…인프라부터 상품까지 협력 서울경제",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T09:23:54.684Z"
     },
     {
       "title": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 : 네이버 블로그 - Naver Blog",
@@ -4102,6 +4150,25 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화오션, ABB와 ‘부유식 데이터센터’ 전력·제어 기술 동맹… 차세대 해양 인프라 선점 - 파이낸스스코프",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "파이낸스스코프",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IMjV3cEI1bkxSaEdIN1A3VGppWjZ6OG1EY1F0Q3VVcktzZ2RCVEZQa0ZRTWYtb2NLaXhHVFJhT3NHMGlXNmFiN2NfbFNyWVJfX19BSnZ2bEkxZEtSMlVZdzdUbVRsZWliX2c?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화오션, ABB와 ‘부유식 데이터센터’ 전력·제어 기술 동맹… 차세대 해양 인프라 선점 파이낸스스코프",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-01T09:23:54.684Z"
+    },
+    {
       "title": "한화오션, ABB와 부유식 데이터센터 기술 개발 맞손…해양 디지털 인프라 시장 공략 - 거제신문",
       "titleKo": "",
       "summaryKo": "",
@@ -4440,7 +4507,8 @@
         "제목:이라크 단독"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-30T00:01:18.941Z"
+      "firstSeenAt": "2026-11-30T00:01:18.941Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "미국 정부, 베네수엘라·이라크에 OPEC 탈퇴 권유…원유 공급 변수 부상 - 글로벌이코노믹",
@@ -4721,7 +4789,8 @@
         "제목:이라크 단독"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-29T10:20:40.821Z"
+      "firstSeenAt": "2026-11-29T10:20:40.821Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 누리일보",
@@ -4938,7 +5007,8 @@
         "제목:이라크 단독"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-29T20:27:23.300Z"
+      "firstSeenAt": "2026-11-29T20:27:23.300Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "이라크 “원유 37% 파격 할인”…근데 수입은 왜 그대로지? - 중앙일보",
@@ -5031,22 +5101,22 @@
     }
   ],
   "incremental": {
-    "reused": 0,
+    "reused": 134,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 258,
+    "retained": 124,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-01T03:36:21.798Z",
-  "collectionStatus": "partial",
+  "lastNewArticleAt": "2026-12-01T09:23:54.684Z",
+  "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
-    "rssFailed": 11,
+    "rssFailed": 0,
     "rssRateLimited": 0,
     "rssRecovered": 0,
     "sourceFailed": 0
