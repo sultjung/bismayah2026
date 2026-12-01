@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-01T03:36:21.798Z",
+  "generatedAt": "2026-12-01T04:40:58.224Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -24,91 +24,91 @@
   "debug": [
     {
       "query": "비스마야",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 25
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"한화\" \"이라크\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"이라크\" \"사업\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"이라크\" \"건설\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"이라크\" \"투자\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 28
-    },
-    {
-      "query": "\"이라크\" \"주택\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 15
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"이라크\" \"신도시\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 22
+      "error": "HTTP 503 Service Unavailable"
+    },
+    {
+      "query": "\"이라크\" \"주택\"",
+      "ok": false,
+      "httpStatus": 503,
+      "retries": 0,
+      "rateLimits": 0,
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"한화\" \"건설\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "ok": false,
+      "httpStatus": 503,
+      "retries": 1,
+      "rateLimits": 1,
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"한화 건설부문\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"한화\" \"인프라\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 25
+      "error": "HTTP 503 Service Unavailable"
     },
     {
       "query": "\"한화\" \"플랜트\"",
-      "ok": true,
+      "ok": false,
+      "httpStatus": 503,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 12
+      "error": "HTTP 503 Service Unavailable"
     }
   ],
   "articles": [
@@ -5031,22 +5031,22 @@
     }
   ],
   "incremental": {
-    "reused": 119,
+    "reused": 0,
     "aiProcessed": 0,
-    "added": 11,
-    "changed": 4,
+    "added": 0,
+    "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 124,
+    "retained": 258,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
   "lastNewArticleAt": "2026-12-01T03:36:21.798Z",
-  "collectionStatus": "ok",
+  "collectionStatus": "partial",
   "apiError": "",
   "sourceHealth": {
-    "rssFailed": 0,
+    "rssFailed": 11,
     "rssRateLimited": 0,
     "rssRecovered": 0,
     "sourceFailed": 0
