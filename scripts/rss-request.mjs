@@ -1,7 +1,7 @@
 // Shared request pacing and bounded retry for Google News RSS.
 export function createRssRequester({fetchImpl=globalThis.fetch,sleep=ms=>new Promise(r=>setTimeout(r,ms)),now=Date.now,random=Math.random,minGap=1000,maxGap=3000,maxRetries=3,maxCooldown=120000}={}){
  let gate=Promise.resolve(), nextAt=0, blockedUntil=0;
- async function reserve(){
+ async function startRequest(url){
    const turn=gate.then(async()=>{
      for(;;){
        const wait=Math.max(nextAt,blockedUntil)-now();
@@ -10,15 +10,17 @@ export function createRssRequester({fetchImpl=globalThis.fetch,sleep=ms=>new Pro
        await sleep(wait);
      }
      nextAt=now()+minGap+Math.floor(random()*(maxGap-minGap));
+     // Invoke fetch within the gate, not in a later microtask. Release the gate without waiting for the response.
+     return {response:fetchImpl(url,{signal:AbortSignal.timeout(15000),headers:{"user-agent":"Mozilla/5.0 Bismayah News Monitor GitHub Actions","accept":"application/rss+xml,application/xml,text/xml,*/*;q=0.8"}})};
    });
    gate=turn.catch(()=>{});
-   await turn;
+   const {response}=await turn;
+   return response;
  }
  return async function request(url){
    let retries=0,rateLimits=0;
    for(;;){
-     await reserve();
-     const res=await fetchImpl(url,{signal:AbortSignal.timeout(15000),headers:{"user-agent":"Mozilla/5.0 Bismayah News Monitor GitHub Actions","accept":"application/rss+xml,application/xml,text/xml,*/*;q=0.8"}});
+     const res=await startRequest(url);
      if(res.ok)return {text:await res.text(),retries,rateLimits};
      const err=new Error("HTTP "+res.status+" "+res.statusText);
      err.status=res.status;
