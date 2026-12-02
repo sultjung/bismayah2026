@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-02T16:06:40.326Z",
+  "generatedAt": "2026-12-02T21:29:45.647Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 277,
+  "count": 279,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -35,8 +35,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 28
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -67,16 +67,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 29
+      "beforeFilter": 13,
+      "afterFilter": 13
     },
     {
       "query": "\"이라크\" \"신도시\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 23
+      "beforeFilter": 14,
+      "afterFilter": 14
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -100,15 +100,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 28
     },
     {
       "query": "\"한화\" \"플랜트\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 16
+      "beforeFilter": 30,
+      "afterFilter": 13
     }
   ],
   "articles": [
@@ -1210,6 +1210,26 @@
       "source": "TradingView",
       "publishedAt": "2026-12-01T17:28:06.000Z",
       "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWkF2NEtlb2dJdFJmaVNzV3RaYk9VSkdpRGJqcUI1Mm1rNlpMd1daQUVQdTRWeFI1XzFqN2NlSGdCVTF4MWhYYnppN3NMczgtYnVhTGhFWkMwRTlZNGpJZVU3S3hpMUotN3owcEFZVVRJZXJGVG5B?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "엑슨, 일일 100만 배럴 생산 규모의 유전을 통해 이라크 사업 확대 추진 - 블룸버그 뉴스 TradingView",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+사업",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T21:29:45.647Z"
+    },
+    {
+      "title": "엑슨, 일일 100만 배럴 생산 규모의 유전을 통해 이라크 사업 확대 추진 - 블룸버그 뉴스 - TradingView",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T17:28:06.000Z",
+      "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56UUlELTRRdTdJblhSMVRZellWU2JhTk9lb1dWM1Vhd0VrMkg3UlRsa2VRcGR3dDAyVkc3THZiT0tUM2VWV1pPYVNhTUJLRTVWT2lKUTljdE1ZRTFELUtWQjVnZ3FDMVQzLV9YNWh1dTZIZWFab2tR?oc=5",
       "query": "\"이라크\" \"사업\"",
       "category": "domestic",
@@ -1969,6 +1989,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화 건설부문, 정비사업 수주 2.5조‘역대 최대’…1년 새 3배 - 대한경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "대한경제",
+      "publishedAt": "2026-12-01T20:00:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XdkVBbF9YWjh0MlZfODAzTzJreVlQVHdsY0t2Q2daTU1FMlgyTjFfVVZRWUNIUExXWnZpTXhidGIzdE5raW1zYUU5bGZFd0w4WmdCY1BvUzNOQWRBWkZmdjVwQ1FOS29ZQXFQOU9VcV9WRWM?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 정비사업 수주 2.5조‘역대 최대’…1년 새 3배 대한경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T21:29:45.647Z"
     },
     {
       "title": "한화 건설부문, 정비사업 수주 2.5조‘역대 최대’…1년 새 3배 - 대한경제",
@@ -5426,16 +5466,16 @@
   "incremental": {
     "reused": 141,
     "aiProcessed": 0,
-    "added": 7,
-    "changed": 1,
+    "added": 2,
+    "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 128,
+    "retained": 136,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-02T16:06:40.326Z",
+  "lastNewArticleAt": "2026-12-02T21:29:45.647Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
