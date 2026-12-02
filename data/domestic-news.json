@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-01T23:48:27.719Z",
+  "generatedAt": "2026-12-02T16:06:40.326Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 270,
+  "count": 277,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -35,8 +35,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "beforeFilter": 28,
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -59,8 +59,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 28
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -100,14 +100,14 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 29
     },
     {
       "query": "\"한화\" \"플랜트\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 29,
       "afterFilter": 16
     }
   ],
@@ -742,7 +742,8 @@
         "제목:한화+건설",
         "제목:한화+건설부문"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "[어바웃 C] 김우석 ㈜한화 건설부문 대표, 비스마야 회수 물꼬 - Daum",
@@ -1201,6 +1202,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "엑슨, 일일 100만 배럴 생산 규모의 유전을 통해 이라크 사업 확대 추진 - 블룸버그 뉴스 - TradingView",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T17:28:06.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56UUlELTRRdTdJblhSMVRZellWU2JhTk9lb1dWM1Vhd0VrMkg3UlRsa2VRcGR3dDAyVkc3THZiT0tUM2VWV1pPYVNhTUJLRTVWT2lKUTljdE1ZRTFELUtWQjVnZ3FDMVQzLV9YNWh1dTZIZWFab2tR?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "엑슨, 일일 100만 배럴 생산 규모의 유전을 통해 이라크 사업 확대 추진 - 블룸버그 뉴스 TradingView",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+사업",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
     },
     {
       "title": "이라크, 천궁-II 자금 집행 지시…LIG D&A “사업 일정대로” - 데일리방산",
@@ -1950,6 +1971,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문, 정비사업 수주 2.5조‘역대 최대’…1년 새 3배 - 대한경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "대한경제",
+      "publishedAt": "2026-12-01T20:00:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56VzFNT1ZfMkc0OVNlS1FzT200R1AzaDNvQVNJaVFfT19NRWFMNkkwaWw4SHNSTGxxLUk1LS11d3FqMGlLc1R2R0dNMEQzTjJmVkt2VWtVZGVJUGRfb0xaQk9OTE1VeXdqUEpHckZ6bG9YNGxw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 정비사업 수주 2.5조‘역대 최대’…1년 새 3배 대한경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
+    },
+    {
       "title": "한화 건설부문, 건설환경관리 우수사례 경진대회 장관상 수상 - 전기신문",
       "titleKo": "",
       "summaryKo": "",
@@ -2130,7 +2171,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "코리아리포트",
-      "publishedAt": "2026-11-23T13:39:46.000Z",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qX0NTMDNqMk5pMVI0UnpiNlRDdm5aYUxuWFpjT1BWNGtDTkFwdkNxM3VWVmV6dTI5T2NNMFBRR1Q1QWtOdUx6ejd1MXp3bzdaNExmMlZGYWpoYnMtM1lpSmNPcV9JbkNvcV9kRWVYMEg?oc=5",
       "query": "\"한화\" \"건설\"",
       "category": "domestic",
@@ -2179,6 +2220,26 @@
         "제목:한화+건설부문"
       ],
       "excludedRules": []
+    },
+    {
+      "title": "[건설사 체력점검 – 한화 건설부문①] 일감은 쌓였는데 실적은 부진…딜레마 - 뷰어스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뷰어스",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82NVdzWVY2LXhob3gxYTdOVm1jVF85WHlZSFRReEViOUNfWkpiSXBXcDlBTVFBN1VzNkFBd2NpaGV4bXFERW9nRXZEWm1mTEJUbEJoOHNFeFU?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[건설사 체력점검 – 한화 건설부문①] 일감은 쌓였는데 실적은 부진…딜레마 뷰어스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
     },
     {
       "title": "'하수처리 1등' 한화 건설부문, 수처리 현대화 역량 강화 - 머니투데이",
@@ -3286,7 +3347,8 @@
         "제목:이라크 단독"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-25T14:16:36.036Z"
+      "firstSeenAt": "2026-11-25T14:16:36.036Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "포레나 앞세운 한화건설…올 정비사업 수주 2조5천억 ‘역대급’ - 파이낸셜뉴스",
@@ -3363,6 +3425,25 @@
       "excludedRules": [],
       "firstSeenAt": "2026-11-30T02:42:09.121Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "KB증권·한화투자증권, 토큰증권 시장 공략…상품·인프라 공동 개발 - 금융경제신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "금융경제신문",
+      "publishedAt": "2026-12-02T01:15:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrdHRDRmh0dmVlQ0hTc2I4akhwdXVpeldZTXNaeXNKbzlsa3lVX3NZRTY1ODBtb2gwbEpQTFp6QVhMQkptbHk1bXBsdVBFUTVTMUpOMkN0ZW90dHhqS25LbG40Z2J0M3JMZmsyMtIBb0FVX3lxTFBLSDFWOXNyamx3MHluSFJrQ2lJSE9FWFprbU5jWWpfT3ZHMlFTQkVLZk1NWEhJNmk1RzdVbjVTbklRUnVUbl9TUDE1X240bHZXTDdmUkx1VUlBUUtCbXI1NnNWb0ZJaS0zOTMyRUZabw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB증권·한화투자증권, 토큰증권 시장 공략…상품·인프라 공동 개발 금융경제신문",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
     },
     {
       "title": "KB증권·한화투자증권, 토큰증권 동맹…인프라·상품 공동 공략 - 헤럴드경제",
@@ -4019,24 +4100,6 @@
       "excludedRules": []
     },
     {
-      "title": "한화파워, LNG선→FSRU 개조 또 수주…글로벌 LNG 인프라 공략 확대 - https://www.sisaworld.kr/",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "https://www.sisaworld.kr/",
-      "publishedAt": "2026-11-20T10:03:19.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQWNMTnBSeWNXQ3ViLVh2MG9XM1FYaURRVnhvdzRMaGUxYzB3Y0xDSzNXbWVUTkhWN3lhZW5zOE40dG4wcHlLWkJGblNtb0NFb0NrN2V3V1JRMHJiQ25iVUdjTk8zTjRBS1E?oc=5",
-      "query": "\"한화\" \"인프라\"",
-      "category": "domestic",
-      "description": "한화파워, LNG선→FSRU 개조 또 수주…글로벌 LNG 인프라 공략 확대 https://www.sisaworld.kr/",
-      "relevanceScore": 25,
-      "priority": "normal",
-      "matchedRules": [
-        "제목:한화+인프라"
-      ],
-      "excludedRules": [],
-      "publishedDateSource": "rss"
-    },
-    {
       "title": "'역대 최대' 앤트로픽 IPO수혜 기대...한화운용, AI인프라 ETF 출시 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
@@ -4054,6 +4117,43 @@
       "excludedRules": [],
       "firstSeenAt": "2026-11-26T02:50:37.503Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화파워, LNG선→FSRU 개조 또 수주…글로벌 LNG 인프라 공략 확대 - https://www.sisaworld.kr/",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "https://www.sisaworld.kr/",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQWNMTnBSeWNXQ3ViLVh2MG9XM1FYaURRVnhvdzRMaGUxYzB3Y0xDSzNXbWVUTkhWN3lhZW5zOE40dG4wcHlLWkJGblNtb0NFb0NrN2V3V1JRMHJiQ25iVUdjTk8zTjRBS1E?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화파워, LNG선→FSRU 개조 또 수주…글로벌 LNG 인프라 공략 확대 https://www.sisaworld.kr/",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화證 “현대오토에버, 현대차그룹 AI 인프라 구축…내년 매출·수익성 개선 기대” - 팝콘뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "팝콘뉴스",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oN25BR2JGTEc0ekpHUmJBaDF6OE5SeWY0RVN1azBIczRjVV9aVnBPODBMQmJ4X1BQckVhakpGVnZ0M25QMzdseUQ2VXhkVW43YXZkTVRFV3BBcmhMVVBoTk5BWmtjOFhVU2lHWDNn0gFyQVVfeXFMTmd5REVoMm1VZERxN2xyV01EMWx1NHAwR1J3UGN5UXdRc0xzNDFPNGtDMHJEUVo3dzR5N1d1U2hsN0lRdHExQk51SG5sY0hvSHhDNUU4ckRhYllIdzVnc3BTRlZLb05KenFBZjJIOXNiN2xn?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화證 “현대오토에버, 현대차그룹 AI 인프라 구축…내년 매출·수익성 개선 기대” 팝콘뉴스",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
     },
     {
       "title": "한화·미래에셋운용, AI ETF 24일 출격…인프라·LLM에 베팅 - 뉴스포스트",
@@ -4551,6 +4651,25 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "전력 인프라 호황 탄 한화솔루션⋯'초고압·HVDC' 소재로 수익성 극대화 - 아이뉴스24",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "아이뉴스24",
+      "publishedAt": "2026-10-16T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LcnRVT3NRQkZiNWcxNmtrenFGNTNzU0k5OU5pcWF5S2hDWTBydjFrR2twbnppb3k2UG1uelhZTlRBQkNBSjNBdjhIYw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "전력 인프라 호황 탄 한화솔루션⋯'초고압·HVDC' 소재로 수익성 극대화 아이뉴스24",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
+    },
+    {
       "title": "[위클리오늘] 산업일반 소식_KCC, 한화시스템, SK오션플랜트(10.15) - 위클리오늘",
       "titleKo": "",
       "summaryKo": "",
@@ -4713,7 +4832,7 @@
       "firstSeenAt": "2026-11-29T10:20:40.821Z"
     },
     {
-      "title": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박 - 머니투데이",
+      "title": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박 - 머니투데이 - 머니투데이",
       "titleKo": "",
       "summaryKo": "",
       "source": "머니투데이",
@@ -4721,7 +4840,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZV9qeUxZUFhSTzRIV1drS21lbjJvOFNINThBR296dUNMY2xWX0ZvTVBtTjdBMGF2U2hlQ0FqQVhFcGUwZ0pxRWNXazNCUDJwWkNhUnVMTXNtcTE0LWg0U1ZlNks0V2dX0gFuQVVfeXFMUEx0QUotZGF0QU1lVi1SaF9icmRhdzMzTEc1alBtaWNrXzBoSlBDM1FYZU9JVzdRekloODhaV0FuYmJkay1LRHUxclVpVEdEUmtLSGUtbjdNMHZ0dktrZTczY2lfQTc2enNXV0dTeUE?oc=5",
       "query": "\"이라크\" \"투자\"",
       "category": "domestic",
-      "description": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박 머니투데이",
+      "description": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박 - 머니투데이 머니투데이",
       "relevanceScore": 18,
       "priority": "normal",
       "matchedRules": [
@@ -4920,6 +5039,25 @@
       "firstSeenAt": "2026-11-28T01:56:44.898Z"
     },
     {
+      "title": "미국은 베네수엘라와 이라크에 OPEC 탈퇴를 압박하고 있다. 이는 세계 석유 공급망을 확대하기 위한 계산된 움직임이다. - Vietnam.vn",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-11-27T15:13:55.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1FmN0VrT2RkZzJWcG92bE90Qzh2amVJNmxvZ001UUpSekgwUktQNHNfNUpUQkNCNVlGQmdRWE03TGhmZmZ4cmtwRjhQdzY4WGxuNGpmaFpoVE9wT2hPcFdzOXRKM1d3U0tOX1FiX0dSUV8xRnRLdkJkVDRBUDdxOGJ2T2g0aGtod3p1b2VPck9GdjVDZEFnVg?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "미국은 베네수엘라와 이라크에 OPEC 탈퇴를 압박하고 있다. 이는 세계 석유 공급망을 확대하기 위한 계산된 움직임이다. Vietnam.vn",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-02T16:06:40.326Z"
+    },
+    {
       "title": "외교부, 정의혜차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최...\"앞으로도 한-이라크 간 실질협력 강화, 고위급 교류 포함한 양국 소통 지속\" - 자유방송",
       "titleKo": "",
       "summaryKo": "",
@@ -4973,7 +5111,8 @@
         "제목:이라크 단독"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-28T02:40:39.363Z"
+      "firstSeenAt": "2026-11-28T02:40:39.363Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - OTN뉴스",
@@ -5285,18 +5424,18 @@
     }
   ],
   "incremental": {
-    "reused": 138,
+    "reused": 141,
     "aiProcessed": 0,
-    "added": 9,
-    "changed": 4,
+    "added": 7,
+    "changed": 1,
     "excluded": 0,
     "failed": 0,
-    "retained": 119,
+    "retained": 128,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-01T23:48:27.719Z",
+  "lastNewArticleAt": "2026-12-02T16:06:40.326Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
