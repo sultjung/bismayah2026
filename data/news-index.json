@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-02T21:29:45.647Z",
+  "generatedAt": "2026-12-03T20:33:11.355Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
-      "count": 279,
-      "generatedAt": "2026-12-02T21:29:45.647Z",
+      "count": 288,
+      "generatedAt": "2026-12-03T20:33:11.355Z",
       "status": "ok",
       "incremental": {
-        "reused": 141,
+        "reused": 136,
         "aiProcessed": 0,
-        "added": 2,
-        "changed": 0,
+        "added": 9,
+        "changed": 1,
         "excluded": 0,
         "failed": 0,
-        "retained": 136,
+        "retained": 142,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-12-02T21:29:45.647Z",
+      "lastNewArticleAt": "2026-12-03T20:33:11.355Z",
       "apiError": "",
       "sourceHealth": {
         "rssFailed": 0,
@@ -31,79 +31,79 @@
     },
     "overseas": {
       "file": "data/overseas-news.json",
-      "count": 384,
-      "generatedAt": "2026-12-02T21:29:45.647Z",
+      "count": 408,
+      "generatedAt": "2026-12-03T20:33:11.355Z",
       "status": "ok",
       "incremental": {
-        "reused": 158,
-        "aiProcessed": 17,
-        "added": 14,
-        "changed": 3,
+        "reused": 155,
+        "aiProcessed": 30,
+        "added": 24,
+        "changed": 6,
         "excluded": 1,
         "failed": 0,
-        "retained": 209,
+        "retained": 223,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-12-02T21:29:45.647Z",
-      "apiError": "",
-      "sourceHealth": {
-        "rssFailed": 0,
-        "rssRateLimited": 0,
-        "rssRecovered": 3,
-        "sourceFailed": 0
-      }
-    },
-    "weeklyContext": {
-      "file": "data/weekly-context-news.json",
-      "count": 400,
-      "generatedAt": "2026-12-02T16:06:40.326Z",
-      "status": "partial",
-      "incremental": {
-        "reused": 136,
-        "aiProcessed": 82,
-        "added": 80,
-        "changed": 2,
-        "excluded": 0,
-        "failed": 0,
-        "retained": 182,
-        "pending": 209,
-        "deferred": 209
-      },
-      "pending": 209,
-      "lastNewArticleAt": "2026-12-02T16:06:40.326Z",
-      "apiError": "",
-      "sourceHealth": {
-        "rssFailed": 0,
-        "rssRateLimited": 0,
-        "rssRecovered": 1,
-        "sourceFailed": 0
-      }
-    },
-    "politicalActors": {
-      "file": "data/iraq-political-actors.json",
-      "count": 444,
-      "generatedAt": "2026-12-02T16:06:40.326Z",
-      "status": "partial",
-      "incremental": {
-        "reused": 176,
-        "aiProcessed": 90,
-        "added": 86,
-        "changed": 0,
-        "excluded": 0,
-        "failed": 4,
-        "retained": 182,
-        "pending": 417,
-        "deferred": 413
-      },
-      "pending": 417,
-      "lastNewArticleAt": "2026-12-02T16:06:40.326Z",
+      "lastNewArticleAt": "2026-12-03T20:33:11.355Z",
       "apiError": "",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
         "rssRecovered": 0,
+        "sourceFailed": 0
+      }
+    },
+    "weeklyContext": {
+      "file": "data/weekly-context-news.json",
+      "count": 480,
+      "generatedAt": "2026-12-03T20:33:11.355Z",
+      "status": "partial",
+      "incremental": {
+        "reused": 164,
+        "aiProcessed": 80,
+        "added": 80,
+        "changed": 0,
+        "excluded": 0,
+        "failed": 0,
+        "retained": 236,
+        "pending": 202,
+        "deferred": 202
+      },
+      "pending": 202,
+      "lastNewArticleAt": "2026-12-03T20:33:11.355Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 0,
+        "sourceFailed": 0
+      }
+    },
+    "politicalActors": {
+      "file": "data/iraq-political-actors.json",
+      "count": 532,
+      "generatedAt": "2026-12-03T20:33:11.355Z",
+      "status": "partial",
+      "incremental": {
+        "reused": 213,
+        "aiProcessed": 91,
+        "added": 88,
+        "changed": 1,
+        "excluded": 0,
+        "failed": 2,
+        "retained": 230,
+        "pending": 421,
+        "deferred": 419
+      },
+      "pending": 421,
+      "lastNewArticleAt": "2026-12-03T20:33:11.355Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 3,
         "sourceFailed": 0
       }
     },
