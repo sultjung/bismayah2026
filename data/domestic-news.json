@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-04T11:02:25.294Z",
+  "generatedAt": "2026-12-04T13:42:24.635Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -59,19 +59,27 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 25
+      "beforeFilter": 30,
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"주택\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 29
+      "beforeFilter": 11,
+      "afterFilter": 11
     },
     {
-      "query": "\"한화\" \"건설\"",
+      "query": "\"이라크\" \"신도시\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 14,
+      "afterFilter": 14
+    },
+    {
+      "query": "\"한화 건설부문\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
@@ -79,18 +87,10 @@
       "afterFilter": 30
     },
     {
-      "query": "\"이라크\" \"신도시\"",
+      "query": "\"한화\" \"건설\"",
       "ok": true,
       "retries": 1,
       "rateLimits": 1,
-      "beforeFilter": 20,
-      "afterFilter": 20
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -107,8 +107,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
+      "beforeFilter": 29,
+      "afterFilter": 17
     }
   ],
   "articles": [
@@ -1397,15 +1397,15 @@
       "excludedRules": []
     },
     {
-      "title": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 - BBS불교방송",
+      "title": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 - BBS 불교방송",
       "titleKo": "",
       "summaryKo": "",
-      "source": "BBS불교방송",
+      "source": "BBS 불교방송",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUUx4eFJGV2RiRmxUeHA3UlpkenRpcE5QTERnYmhrNFFKRXY1NDJPcjRRSGU0SDVLbmJiUnlSSjc5Y2hqLThSbG1hMHNucEU3NVdVNmZZamNoX2xPMHNBTy1HUTZMUGF3eWRr?oc=5",
       "query": "\"이라크\" \"사업\"",
       "category": "domestic",
-      "description": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 BBS불교방송",
+      "description": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 BBS 불교방송",
       "relevanceScore": 78,
       "priority": "high",
       "matchedRules": [
@@ -5797,13 +5797,13 @@
     }
   ],
   "incremental": {
-    "reused": 141,
+    "reused": 144,
     "aiProcessed": 0,
-    "added": 6,
-    "changed": 0,
+    "added": 0,
+    "changed": 1,
     "excluded": 0,
     "failed": 0,
-    "retained": 149,
+    "retained": 151,
     "pending": 0,
     "deferred": 0
   },
