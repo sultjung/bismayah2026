@@ -28,10 +28,10 @@ test("a normal zero-article update prevents a second collection", async () => {
   assert.match(await recoverHourly({ index, now, listRuns: never, dispatch: never }), /up to date/);
 });
 
-test("no duplicate recovery before :47, during collection, or after an attempt", async () => {
+test("no duplicate recovery while data is fresh, during collection, or after an attempt", async () => {
   const index = indexAt(t("00:21"));
   const never = () => assert.fail("should not check or dispatch a backup");
-  assert.match(await recoverHourly({ index, now: t("01:46"), listRuns: never, dispatch: never }), /Outside/);
+  assert.match(await recoverHourly({ index, now: t("01:30"), listRuns: never, dispatch: never }), /up to date/);
   for (const status of ["queued", "in_progress", "pending", "waiting"]) {
     assert.match(await recoverHourly({ index, now: t("01:47"), listRuns: async () => [{ status }], dispatch: never }), /active/);
   }
@@ -48,7 +48,35 @@ test("missing hourly slot dispatches once, and only in hourly mode", async () =>
   const requested = { event: "workflow_dispatch", inputMode: "hourly", recoverySlot: recipients[0], now };
   assert.deepEqual(collectionPlan({ ...requested, index }), { run: true, mode: "hourly" });
   assert.equal(collectionPlan({ ...requested, index: indexAt(t("01:44")) }).run, false);
-  assert.equal(collectionPlan({ ...requested, now: t("02:17"), index }).run, false);
+  assert.deepEqual(collectionPlan({ ...requested, now: t("02:19"), index }), { run: true, mode: "hourly" });
+  assert.equal(collectionPlan({ ...requested, now: t("02:19"), index: indexAt(t("02:18")) }).run, false);
+});
+
+test("delayed push recovers stale data at :40 or across the hour without reprocessing fresh data", async () => {
+  const stale = indexAt(t("00:25"));
+  const slots = [];
+  const listRuns = async () => [];
+  const dispatch = async (slot) => slots.push(slot);
+  assert.match(await recoverHourly({ index: stale, now: t("02:40"), listRuns, dispatch }), /Dispatched/);
+  assert.match(await recoverHourly({ index: stale, now: t("03:04"), listRuns, dispatch }), /Dispatched/);
+  assert.deepEqual(slots, [iso(t("02:17")), iso(t("02:17"))]);
+  assert.match(await recoverHourly({
+    index: stale, now: t("03:04"),
+    listRuns: async () => [{status: "completed", display_title: recoveryTitle(t("02:17"))}],
+    dispatch: () => assert.fail("same-slot dispatch must not repeat"),
+  }), /already attempted/);
+
+  const never = () => assert.fail("fresh feeds must not check or dispatch recovery");
+  assert.match(await recoverHourly({ index: indexAt(t("02:26")), now: t("02:53"), listRuns: never, dispatch: never }), /up to date/);
+  assert.match(await recoverHourly({ index: indexAt(t("01:26")), now: t("02:40"), listRuns: never, dispatch: never }), /up to date/);
+});
+
+test("recovery accepts only canonical non-future :17 UTC slot labels", () => {
+  const now = t("02:40");
+  const index = indexAt(t("00:25"));
+  for (const recoverySlot of ["not a timestamp", iso(t("03:17")), iso(t("02:18")), "2026-12-05T02:17:00Z"]) {
+    assert.equal(collectionPlan({ event: "workflow_dispatch", inputMode: "hourly", recoverySlot, index, now }).run, false);
+  }
 });
 
 test("both category timestamps are required and future timestamps do not count", () => {

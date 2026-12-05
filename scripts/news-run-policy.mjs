@@ -3,7 +3,7 @@ import { pathToFileURL } from "node:url";
 
 const HOUR = 60 * 60_000;
 const PRIMARY_OFFSET = 17 * 60_000;
-const RECOVERY_OFFSET = 30 * 60_000;
+const MAX_HOURLY_AGE = 75 * 60_000;
 const HOURLY_CATEGORIES = ["domestic", "overseas"];
 const ACTIVE_STATUSES = new Set(["queued", "in_progress", "pending", "requested", "waiting"]);
 const MAIN = "main";
@@ -26,11 +26,17 @@ export function hasHourlyUpdate(index, slot, now) {
 }
 
 export function collectionPlan({ event, schedule, inputMode, recoverySlot, index, now = Date.now() }) {
-  const slot = collectionSlot(now);
+  let slot = collectionSlot(now);
   if (event === "workflow_dispatch" && recoverySlot) {
-    if (inputMode !== "hourly" || recoverySlot !== new Date(slot).toISOString() || now < slot + RECOVERY_OFFSET) {
-      return { run: false, reason: "Recovery does not match the current fallback window." };
+    const requestedSlot = Date.parse(recoverySlot);
+    if (inputMode !== "hourly" || !Number.isFinite(requestedSlot) ||
+        requestedSlot > slot || collectionSlot(requestedSlot) !== requestedSlot ||
+        new Date(requestedSlot).toISOString() !== recoverySlot) {
+      return { run: false, reason: "Invalid hourly recovery slot." };
     }
+    // A queued recovery can start after the hour rolls over. Recheck the
+    // original slot so a later successful collection supersedes it.
+    slot = requestedSlot;
   } else if (event === "workflow_dispatch") {
     if (inputMode !== "full" && inputMode !== "hourly") throw new Error("Unexpected manual collection mode.");
     return { run: true, mode: inputMode };
@@ -48,8 +54,9 @@ export function collectionPlan({ event, schedule, inputMode, recoverySlot, index
 
 export async function recoverHourly({ index, now = Date.now(), listRuns, dispatch }) {
   const slot = collectionSlot(now);
-  if (now < slot + RECOVERY_OFFSET) return "Outside the current fallback window.";
-  if (hasHourlyUpdate(index, slot, now)) return "Both hourly categories are already up to date.";
+  // GitHub can deliver the :47 event in another hour. Measure age rather
+  // than assuming its arrival minute identifies the original cron slot.
+  if (hasHourlyUpdate(index, now - MAX_HOURLY_AGE, now)) return "Both hourly categories are already up to date.";
 
   const runs = await listRuns();
   if (!Array.isArray(runs)) throw new Error("Unable to verify active collection runs.");
