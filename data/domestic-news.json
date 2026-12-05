@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-05T11:11:54.505Z",
+  "generatedAt": "2026-12-05T11:50:57.463Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -87,20 +87,20 @@
       "afterFilter": 30
     },
     {
+      "query": "\"한화 건설부문\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
       "query": "\"한화\" \"인프라\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 29
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 30
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -5937,9 +5937,9 @@
     }
   ],
   "incremental": {
-    "reused": 145,
+    "reused": 147,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -5954,7 +5954,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
