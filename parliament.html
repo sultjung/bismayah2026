@@ -4,16 +4,20 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>이라크 국회의원 현황 | Bismayah News Monitor</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png?v=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <script src="./theme.js?v=1"></script>
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./parliament.css?v=20261001-seats" />
+  <link rel="stylesheet" href="./editorial.css?v=1">
   <link rel="manifest" href="./manifest.webmanifest">
-  <meta name="theme-color" content="#ffffff">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="BNCP News">
   <link rel="apple-touch-icon" href="./assets/favicon.png">
   <script src="./pwa.js" defer></script>
 </head>
 <body class="parliament-page">
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
   <header class="parliament-hero">
     <nav class="topbar">
       <div class="brand">
@@ -23,7 +27,13 @@
           <small>Member of Iraqi Parliament · 2026</small>
         </div>
       </div>
-      <a class="parliament-back-link" href="./index.html">← 뉴스 대시보드로 돌아가기</a>
+      <div class="pwa-actions"><a class="parliament-back-link" href="./index.html">← 뉴스 대시보드</a>
+        <label class="theme-picker">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.1 15.2A8.4 8.4 0 0 1 8.8 3.9 8.7 8.7 0 1 0 20.1 15.2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="sr-only">화면 색상 모드</span>
+          <select data-theme-control aria-label="화면 색상 모드"><option value="system">자동</option><option value="light">라이트</option><option value="dark">다크</option></select>
+        </label>
+      </div>
     </nav>
 
     <section class="parliament-hero-content">
@@ -39,7 +49,7 @@
     </section>
   </header>
 
-  <main class="parliament-container">
+  <main class="parliament-container" id="main-content" tabindex="-1">
     <section class="stats-grid">
       <article class="stat-card">
         <span>전체 의원 수</span>
@@ -97,7 +107,7 @@
           <span id="mpResultBadge" class="badge">0명</span>
         </div>
 
-        <div id="mpTableWrap" class="parliament-table-wrap">
+        <div id="mpTableWrap" class="parliament-table-wrap" role="region" aria-label="국회의원 표" tabindex="0">
           <p class="loading">국회의원 데이터를 불러오는 중입니다.</p>
         </div>
       </section>

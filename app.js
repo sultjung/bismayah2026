@@ -2,8 +2,9 @@ const state = {
   articles: [],
   filtered: [],
   activeSection: "domestic",
-  lastCollectionAt: "",
-  collectionHealth: {}
+  collectionDates: {},
+  visibleLimit: 24,
+  loading: true
 };
 
 const els = {
@@ -22,7 +23,6 @@ const els = {
   latestDate: document.querySelector("#latestDate"),
   resultCountBadge: document.querySelector("#resultCountBadge"),
   lastUpdated: document.querySelector("#lastUpdated"),
-  syncStatus: document.querySelector("#syncStatus"),
   sectionCountBadge: document.querySelector("#sectionCountBadge"),
   currentSectionTitle: document.querySelector("#currentSectionTitle"),
   currentSectionDesc: document.querySelector("#currentSectionDesc"),
@@ -45,10 +45,10 @@ function installComStyles() {
     }
 
     .com-ministry-card {
-      border: 1px solid rgba(15,23,42,.10);
+      border: 1px solid var(--line);
       border-radius: 16px;
       padding: 16px 18px;
-      background: rgba(248,250,252,.85);
+      background: var(--surface);
     }
 
     .com-ministry-head {
@@ -65,7 +65,7 @@ function installComStyles() {
 
     .com-ministry-card h4 {
       margin: 0 0 4px;
-      color: #0f172a;
+      color: var(--ink);
       font-size: 18px;
       line-height: 1.45;
       word-break: keep-all;
@@ -79,8 +79,8 @@ function installComStyles() {
       min-width: 44px;
       padding: 5px 10px;
       border-radius: 999px;
-      background: #eef2f7;
-      color: #475569;
+      background: var(--tag-neutral);
+      color: var(--muted);
       font-size: 13px;
       font-weight: 700;
       white-space: nowrap;
@@ -97,7 +97,7 @@ function installComStyles() {
     .com-activity-row {
       padding: 13px 0 0;
       margin-top: 13px;
-      border-top: 1px solid rgba(15,23,42,.08);
+      border-top: 1px solid var(--line);
     }
 
     .com-activity-row:first-child {
@@ -108,7 +108,7 @@ function installComStyles() {
 
     .com-activity-row p {
       margin: 7px 0 0;
-      color: #334155;
+      color: var(--muted);
       line-height: 1.65;
       word-break: keep-all;
     }
@@ -131,37 +131,20 @@ function installComStyles() {
 }
 
 
+function renderUpdateTime() {
+  const time = state.collectionDates[state.activeSection];
+  els.lastUpdated.textContent = time ? `업데이트: ${formatDateTime(time)} KST` : "업데이트 시간 미확인";
+}
+
 async function loadNews() {
-  try {
-    state.lastCollectionAt = "";
-    state.collectionHealth = {};
-    const legacyArticles = await loadLegacyNewsFiles();
-    state.articles = legacyArticles.map(normalizeArticle);
-
-    if (state.articles.length) {
-      const latest = [...state.articles]
-        .map(a => parseDate(a.published_date))
-        .filter(Boolean)
-        .sort((a, b) => b - a)[0];
-
-      els.lastUpdated.textContent = state.lastCollectionAt
-        ? `최근 수집 실행: ${formatDateTime(state.lastCollectionAt)}`
-        : latest ? `최근 원문게재일: ${formatDateTime(latest.toISOString())}`
-        : "뉴스 데이터 기준";
-      renderCollectionHealth();
-
-      hydrateFilters();
-      applyFilters();
-      return;
-    }
-
-    els.newsList.innerHTML = `<p class="empty">데이터를 불러오지 못했습니다. data/domestic-news.json 또는 data/overseas-news.json 파일을 확인하세요.</p>`;
-    els.lastUpdated.textContent = "데이터 연결 오류";
-  } catch (err) {
-    console.error(err);
-    els.newsList.innerHTML = `<p class="empty">데이터를 불러오지 못했습니다. 뉴스 데이터 파일을 확인하세요.</p>`;
-    els.lastUpdated.textContent = "데이터 연결 오류";
-  }
+  const articles = await loadLegacyNewsFiles();
+  state.loading = false;
+  state.articles = articles.map(normalizeArticle);
+  // COM fetches its own data. A late news request must not overwrite that section.
+  if (state.activeSection === "com") return;
+  renderUpdateTime();
+  hydrateFilters();
+  applyFilters();
 }
 
 async function loadBismayahData(file) {
@@ -170,8 +153,14 @@ async function loadBismayahData(file) {
   latest.searchParams.set("v", version);
 
   try {
-    const response = await fetch(latest, { cache: "no-store", signal: AbortSignal.timeout(5000) });
-    if (response.ok) return await response.json();
+    const controller = new AbortController();
+    const deadline = setTimeout(() => controller.abort(), 5000);
+    try {
+      const response = await fetch(latest, { cache: "no-store", signal: controller.signal });
+      if (response.ok) return await response.json();
+    } finally {
+      clearTimeout(deadline);
+    }
   } catch (error) {
     console.warn("Latest Bismayah data unavailable", file, error);
   }
@@ -190,38 +179,15 @@ async function loadLegacyNewsFiles() {
   const groups = await Promise.all(files.map(async ({ file, segment }) => {
     try {
       const data = await loadBismayahData(file);
-      if (Date.parse(data.generatedAt) > (Date.parse(state.lastCollectionAt)||0)) state.lastCollectionAt=data.generatedAt;
-      state.collectionHealth[segment] = {status:data.collectionStatus || (data.incremental?.failed ? "partial" : "ok"), generatedAt:data.generatedAt, stats:data.incremental||{}, pending:data.pendingArticles?.length||0, lastNewArticleAt:data.lastNewArticleAt||"", apiError:data.apiError||"", sourceHealth:data.sourceHealth||{rssFailed:(data.debug||[]).filter(d=>d.query&&!d.ok).length,rssRateLimited:(data.debug||[]).filter(d=>d.query&&!d.ok&&/HTTP 429/.test(d.error||"")).length,sourceFailed:(data.debug||[]).filter(d=>!d.query&&(!d.ok||d.details?.some(x=>x.ok===false))).length}};
+      if (parseDate(data.generatedAt)) state.collectionDates[segment] = data.generatedAt;
       const articles = Array.isArray(data.articles) ? data.articles : [];
       return articles.map((article) => normalizeLegacyArticle(article, data, segment));
     } catch (error) {
-      state.collectionHealth[segment]={status:"error"};
       console.warn("News file load failed", file, error);
       return [];
     }
   }));
   return groups.flat();
-}
-
-function renderCollectionHealth() {
-  const h=state.collectionHealth;
-  const node=document.querySelector("#collectionHealth");
-  const entries=[["domestic","국내"],["global","이라크"]];
-  const stale=s=>!Number.isFinite(Date.parse(s?.generatedAt))||Date.now()-Date.parse(s.generatedAt)>3*3600000;
-  const issue=entries.some(([k])=>h[k]?.status!=="ok"||stale(h[k]));
-  els.syncStatus.classList.toggle("ok",!issue);
-  els.syncStatus.style.backgroundColor=issue?"#d97706":"";
-  if(!node)return;
-  node.textContent=entries.map(([k,label])=>{
-    const s=h[k];
-    if(!s||s.status==="error")return label+" 데이터 연결 오류";
-    const sh=s.sourceHealth||{};
-    const status=s.apiError?"AI API 오류":s.stats.failed?"AI 번역 일부 실패":sh.rssFailed?"RSS 검색 일부 제한":sh.sourceFailed?"언론사 접속 일부 오류":s.pending?"번역 대기":s.status==="partial"?"일부 수집 오류":stale(s)?"수집 지연":"정상";
-    return label+" "+status+" · 신규 "+(s.stats.added??"-")+"건"+(s.pending?" · 번역 대기 "+s.pending+"건":"")+
-      (s.stats.failed?" · AI 실패 "+s.stats.failed+"건":"")+(sh.rssFailed?" · RSS 실패 "+sh.rssFailed+"건"+(sh.rssRateLimited?" (429 "+sh.rssRateLimited+"건)":""):"")+(sh.rssRecovered?" · RSS 재시도 성공 "+sh.rssRecovered+"건":"")+(sh.sourceFailed?" · 언론사 오류 "+sh.sourceFailed+"건":"")+
-      (s.lastNewArticleAt?" · 마지막 신규 "+formatDateTime(s.lastNewArticleAt):"");
-  }).join(" | ");
-  node.style.color=issue?"#b45309":"";
 }
 
 function normalizeLegacyArticle(article, payload, segment) {
@@ -313,11 +279,11 @@ function normalizeArticle(article) {
 const SECTION_META = {
   domestic: {
     title: "국내 언론사",
-    desc: "구글 한국 뉴스 기준, 최근 1주일 사이 “비스마야 / 한화 이라크 / 이라크 사업” 키워드가 기사에 명시된 결과만 표시합니다."
+    desc: "비스마야·이라크 사업과 한화 건설·인프라·플랜트 관련 국내 기사입니다."
   },
   global: {
     title: "이라크 언론사",
-    desc: "Google News RSS와 지정 이라크 현지 언론사 사이트를 함께 수집하여, Bismayah, Hanwha Iraq, NIC, 투자·주택·건설 관련 핵심 키워드 결과를 표시합니다."
+    desc: "이라크 현지 언론의 주택·투자 뉴스와 한국어 요약입니다."
   },
   sns: {
     title: "SNS",
@@ -355,9 +321,13 @@ function updateSectionUI() {
   const meta = SECTION_META[state.activeSection] || SECTION_META.global;
   els.currentSectionTitle.textContent = meta.title;
   els.currentSectionDesc.textContent = meta.desc;
+  if (state.activeSection === "com") els.lastUpdated.textContent = "업데이트 시간 확인 중";
+  else if (state.articles.length || Object.keys(state.collectionDates).length) renderUpdateTime();
 
   els.sectionTabs.forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.section === state.activeSection);
+    const active = btn.dataset.section === state.activeSection;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
   });
 }
 
@@ -386,6 +356,8 @@ function fillSelect(select, values, firstText) {
 }
 
 function applyFilters() {
+  state.visibleLimit = 24;
+  if (state.activeSection === "com") return;
   const keyword = els.searchInput.value.trim().toLowerCase();
   const period = els.periodFilter.value;
   const country = els.countryFilter.value;
@@ -429,15 +401,15 @@ function applyFilters() {
   if (country !== "all") filtered = filtered.filter(a => a.country === country);
   if (org !== "all") filtered = filtered.filter(a => a.organization === org);
 
-  filtered.sort((a, b) => {
+  const compare = (a, b) => {
     if (sort === "importance") return b.importance_score - a.importance_score;
-    if (sort === "published") return parseDate(b.published_date) - parseDate(a.published_date);
-    if (sort === "found") return parseDate(b.date_found) - parseDate(a.date_found);
+    if (sort === "published") return compareDates(b.representative_date || b.published_date, a.representative_date || a.published_date);
+    if (sort === "found") return compareDates(b.date_found, a.date_found);
     if (sort === "source") return a.source.localeCompare(b.source);
     return 0;
-  });
-
+  };
   state.filtered = ["domestic", "global"].includes(state.activeSection) ? collapseRelatedNews(filtered) : filtered;
+  state.filtered.sort(compare);
   renderStats();
   renderNewsList();
   renderTopNews();
@@ -497,48 +469,82 @@ function renderNewsList() {
     return;
   }
 
+  if (state.loading) {
+    els.newsList.innerHTML = '<p class="loading">뉴스를 불러오는 중입니다.</p>';
+    return;
+  }
   if (!state.filtered.length) {
-    els.newsList.innerHTML = `<p class="empty">조건에 맞는 기사가 없습니다.</p>`;
+    const message = !state.collectionDates[state.activeSection] && !state.articles.some(a => a.segment === state.activeSection)
+      ? "뉴스 데이터를 확인할 수 없습니다. 잠시 후 새로고침해 주세요."
+      : "조건에 맞는 기사가 없습니다.";
+    els.newsList.innerHTML = `<p class="empty">${message}</p>`;
     return;
   }
 
-  const html = state.filtered.slice(0, 200).map(a => `
+  const html = state.filtered.slice(0, state.visibleLimit).map(a => `
     <article class="news-card">
       <div class="news-meta">
         <span title="${escapeAttr(a.publication_source==="publisher"?"원문 발행일":a.publication_source==="rss"?"RSS 발행일 (원문과 다를 수 있음)":"기존 발행일 미검증")}">${escapeHtml(a.representative_date || a.published_date ? formatDate(a.representative_date || a.published_date) : "발행일 미확인")}${a.published_date && a.publication_source==="legacy" ? ' (미검증)' : ''}</span>
         <span>·</span>
         <span>${escapeHtml(a.source)}</span>
-        <span>·</span>
-        <span>${escapeHtml(a.country)}</span>
-        <span>·</span>
+        <span aria-hidden="true">·</span>
         <span>${escapeHtml(a.organization)}</span>
       </div>
       <h3 class="news-title">
-        <a href="${escapeAttr(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.title_ko)}</a>
+        <a ${articleLinkAttrs(a.url)} dir="auto">${escapeHtml(a.title_ko)}</a>
       </h3>
       ${a.country === "Iraq" || a.segment === "global" && a.language !== "ko"
         ? `<p class="news-summary iraq-news-summary">${escapeHtml(a.summary_ko)}</p>`
         : ""}
       <div class="tag-row">
         <span class="tag importance">중요도 ${a.importance_score}</span>
-        ${a.related_articles?.length ? `<span class="tag">관련기사 ${a.related_articles.length}건</span>` : ""}
         <span class="tag">${escapeHtml(a.category)}</span>
-        ${(a.keywords || []).slice(0, 6).map(k => `<span class="tag">${escapeHtml(normalizeBismayahText(k))}</span>`).join("")}
+        ${(a.keywords || []).slice(0, 3).map(k => `<span class="tag" dir="auto">${escapeHtml(normalizeBismayahText(k))}</span>`).join("")}
       </div>
-      ${a.related_articles?.length ? `<details class="related-news"><summary>관련기사 (${a.related_articles.length}건)</summary><ul>${a.related_articles.map(r => `<li><a href="${escapeAttr(r.url)}" target="_blank" rel="noopener">${escapeHtml(r.title_ko)}</a></li>`).join("")}</ul></details>` : ""}
+      ${a.related_articles?.length ? `<details class="related-news"><summary>관련기사 (${a.related_articles.length}건)</summary><ul>${a.related_articles.map(r => `<li><a ${articleLinkAttrs(r.url)} dir="auto">${escapeHtml(r.title_ko)}</a></li>`).join("")}</ul></details>` : ""}
     </article>
   `).join("");
 
-  els.newsList.innerHTML = html;
+  const remaining = state.filtered.length - state.visibleLimit;
+  els.newsList.innerHTML = html + (remaining > 0
+    ? `<button class="load-more" type="button">기사 더 보기 · ${remaining.toLocaleString()}건</button>`
+    : "");
+  els.newsList.querySelector(".load-more")?.addEventListener("click", () => {
+    const previousLimit = state.visibleLimit;
+    const openRelated = [...els.newsList.querySelectorAll(".news-card")].map(card => card.querySelector(".related-news")?.open);
+    state.visibleLimit += 24;
+    renderNewsList();
+    const cards = els.newsList.querySelectorAll(".news-card");
+    openRelated.forEach((open, i) => { if (open) cards[i].querySelector(".related-news").open = true; });
+    const next = cards[previousLimit];
+    const link = next?.querySelector("a[href]");
+    if (link) link.focus();
+    else if (next) { next.tabIndex = -1; next.focus(); }
+  });
+}
+
+function compareDates(left, right) {
+  const a = parseDate(left)?.getTime();
+  const b = parseDate(right)?.getTime();
+  if (a === b) return 0;
+  if (a === undefined) return -1;
+  if (b === undefined) return 1;
+  return a - b;
 }
 
 function collapseRelatedNews(articles) {
   const parent = articles.map((_, index) => index);
   const find = index => parent[index] === index ? index : (parent[index] = find(parent[index]));
   const join = (a, b) => { parent[find(a)] = find(b); };
-  for (let i = 0; i < articles.length; i += 1) {
-    for (let j = i + 1; j < articles.length; j += 1) {
-      if (sameNewsEvent(articles[i], articles[j])) join(i, j);
+  const dated = articles
+    .map((article, index) => ({ index, time: parseDate(article.published_date)?.getTime() }))
+    .filter(record => record.time !== undefined)
+    .sort((a, b) => a.time - b.time);
+  for (let i = 0; i < dated.length; i += 1) {
+    const first = dated[i];
+    for (let j = i + 1; j < dated.length && dated[j].time - first.time <= 72 * 3600000; j += 1) {
+      const second = dated[j];
+      if (sameNewsEvent(articles[first.index], articles[second.index])) join(first.index, second.index);
     }
   }
   const groups = new Map();
@@ -762,7 +768,7 @@ function renderComList() {
         </summary>
         <div class="com-ministry-list">
           ${ministryHtml}
-          <a class="source-link" href="${escapeAttr(a.url)}" target="_blank" rel="noopener">원문 보기</a>
+          <a class="source-link" ${articleLinkAttrs(a.url)}>원문 보기</a>
         </div>
       </details>
     `;
@@ -784,7 +790,7 @@ function renderComTopNews() {
       .sort((x, y) => Number(y.priority_score || 0) - Number(x.priority_score || 0))[0];
 
     return `
-      <a class="top-item" href="${escapeAttr(a.url)}" target="_blank" rel="noopener">
+      <a class="top-item" ${articleLinkAttrs(a.url)}>
         <strong>${escapeHtml(formatDate(a.published_date))} COM 주요활동</strong>
         <small>${escapeHtml(topMinistry?.ministry_ko || a.summary_ko || "부처별 활동 요약")} · 우선도 ${escapeHtml(a.importance_score)}</small>
       </a>
@@ -814,7 +820,7 @@ function renderTopNews() {
   }
 
   els.topNews.innerHTML = top.map(a => `
-    <a class="top-item" href="${escapeAttr(a.url)}" target="_blank" rel="noopener">
+    <a class="top-item" ${articleLinkAttrs(a.url)}>
       <strong>${escapeHtml(a.title_ko)}</strong>
       <small>${escapeHtml(a.source)} · ${escapeHtml(formatDate(a.published_date))} · 중요도 ${a.importance_score}</small>
     </a>
@@ -829,7 +835,7 @@ function downloadCsv() {
 
   const rows = state.filtered.map(a => headers.map(h => {
     const value = h === "keywords" ? (a.keywords || []).join("|") : a[h];
-    return `"${String(value ?? "").replaceAll('"', '""')}"`;
+    return escapeCsvCell(value);
   }).join(","));
 
   const csv = [headers.join(","), ...rows].join("\n");
@@ -838,17 +844,17 @@ function downloadCsv() {
   const a = document.createElement("a");
   a.href = url;
   a.download = `bismayah-news-${new Date().toISOString().slice(0,10)}.csv`;
+  document.body.appendChild(a);
   a.click();
-  URL.revokeObjectURL(url);
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 function getCutoffDate(period) {
   if (period === "all") return null;
   const days = Number(period);
-  const d = new Date();
-  d.setDate(d.getDate() - days);
-  d.setHours(0, 0, 0, 0);
-  return d;
+  const seoulDay = formatDate(new Date());
+  return new Date(Date.parse(`${seoulDay}T00:00:00+09:00`) - days * 86400000);
 }
 
 function parseDate(value) {
@@ -899,6 +905,23 @@ function escapeAttr(str) {
   return escapeHtml(str).replaceAll("`", "&#096;");
 }
 
+// Link entities are feed data. Only enable outbound web links.
+function articleLinkAttrs(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === "https:" || url.protocol === "http:") {
+      return `href="${escapeAttr(url.href)}" target="_blank" rel="noopener noreferrer"`;
+    }
+  } catch { /* missing or non-web link */ }
+  return "";
+}
+
+function escapeCsvCell(value) {
+  const text = String(value ?? "");
+  const safe = typeof value === "string" && /^[\s]*[=+\-@]/.test(text) ? "'" + text : text;
+  return `"${safe.replaceAll('"', '""')}"`;
+}
+
 [
   els.searchInput,
   els.periodFilter,
@@ -909,7 +932,9 @@ function escapeAttr(str) {
 
 els.sectionTabs.forEach(btn => {
   btn.addEventListener("click", () => {
-    state.activeSection = btn.dataset.section;
+    const nextSection = btn.dataset.section;
+    if (state.activeSection === nextSection) return;
+    state.activeSection = nextSection;
     updateSectionUI();
 
     // 섹션 전환 시 기본 기간은 1주일로 유지
@@ -917,6 +942,10 @@ els.sectionTabs.forEach(btn => {
     els.orgFilter.value = "all";
     els.periodFilter.value = "7";
     hydrateFilters();
+    if (state.activeSection === "com") {
+      els.newsList.innerHTML = '<p class="loading">COM 주요활동을 불러오는 중입니다.</p>';
+      els.topNews.innerHTML = "";
+    }
     applyFilters();
   });
 });
@@ -927,8 +956,6 @@ els.resetBtn.addEventListener("click", () => {
   els.countryFilter.value = "all";
   els.orgFilter.value = "all";
   els.sortFilter.value = "published";
-  state.activeSection = "domestic";
-  updateSectionUI();
   hydrateFilters();
   applyFilters();
 });

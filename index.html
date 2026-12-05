@@ -6,109 +6,107 @@
   <title>비스마야 뉴스 모니터</title>
 
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=1">
-  <link rel="shortcut icon" href="./assets/favicon.ico?v=1">
 
 
+  <meta name="theme-color" content="#f7f4ed">
+  <script src="./theme.js?v=1"></script>
   <link rel="stylesheet" href="./style.css">
-  <link rel="stylesheet" href="./section-tabs.css?v=13">
+  <link rel="stylesheet" href="./editorial.css?v=1">
   <link rel="manifest" href="./manifest.webmanifest">
-  <meta name="theme-color" content="#ffffff">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="BNCP News">
   <link rel="apple-touch-icon" href="./assets/favicon.png">
   <script src="./pwa.js" defer></script>
-  <style>
-  .pwa-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-  #installApp{border:0;border-radius:10px;background:#ed6c00;color:white;font:inherit;font-weight:700;padding:10px 14px;cursor:pointer}
-  #installApp[hidden]{display:none}
-  #installGuide{width:min(90vw,420px);box-sizing:border-box;border:0;border-radius:16px;padding:24px;color:#222;line-height:1.65}
-  #installGuide::backdrop{background:#0007}
-  #installGuide button{padding:8px 16px;border:0;border-radius:8px;background:#ed6c00;color:white;font:inherit}
-  </style>
   <script src="./push.js?v=3" defer></script>
-  <style>#pushToggle{border:1px solid currentColor;border-radius:10px;background:white;color:#b44c00;font:inherit;font-weight:700;padding:10px 14px;cursor:pointer}#pushToggle:disabled{opacity:.65;cursor:wait}#pushStatus{font-size:.8rem;color:inherit;max-width:220px}</style>
 </head>
-<body>
+<body class="news-page">
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
   <header class="hero">
-    <nav class="topbar">
+    <nav class="topbar" aria-label="사이트 메뉴">
       <div class="brand">
-        <span class="brand-mark"></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19V9l7-3 7 3v10M3 19h18M9 19v-5h6v5M12 3v3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
         <div>
-          <strong>Bismayah News Monitor</strong>
-          <small>BNCP · Iraq · Hanwha · NIC</small>
+          <strong>Bismayah Brief</strong>
+          <small>BNCP 뉴스 모니터</small>
         </div>
       </div>
-      <div class="pwa-actions"><button id="installApp" type="button">앱 설치</button><button id="pushToggle" type="button">🔔 뉴스 알림</button><span id="pushStatus" role="status" aria-live="polite"></span><a class="source-link" href="https://news.google.com/" target="_blank" rel="noopener">News Sources</a></div>
+      <div class="pwa-actions">
+        <label class="theme-picker">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.1 15.2A8.4 8.4 0 0 1 8.8 3.9 8.7 8.7 0 1 0 20.1 15.2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="sr-only">화면 색상 모드</span>
+          <select data-theme-control aria-label="화면 색상 모드"><option value="system">자동</option><option value="light">라이트</option><option value="dark">다크</option></select>
+        </label>
+        <button id="pushToggle" type="button">뉴스 알림</button>
+        <button id="installApp" type="button">앱 설치</button>
+        <span id="pushStatus" role="status" aria-live="polite"></span>
+      </div>
     </nav>
 
     <section class="hero-content">
       <div>
-        <p class="eyebrow">AI-ready Monitoring Dashboard</p>
-        <h1>비스마야 관련 뉴스</h1>
+        <p class="eyebrow"><span class="edition-dot" aria-hidden="true"></span> BNCP NEWSROOM <span class="edition-divider" aria-hidden="true">/</span> IRAQ · KOREA</p>
+        <h1>비스마야 <span>뉴스</span></h1>
         <p class="hero-desc">
-          Bismayah, Hanwha Iraq, NIC, 이라크 주택·투자사업 관련 뉴스를 매일 수집하고
-          날짜·키워드·국가·기관별로 확인하는 대시보드입니다.
+          비스마야 신도시와 이라크 주택·투자 동향을 한곳에서 확인하세요.
         </p>
       </div>
 
       <div class="hero-side-stack">
         <a class="parliament-mini-card" href="./parliament.html" aria-label="이라크 국회의원 현황 페이지로 이동">
-          <img src="./assets/iraq-parliament.png" alt="이라크 국회 마크" />
+          <img src="./assets/iraq-parliament.png" alt="" width="40" height="40">
           <div>
             <strong>이라크 국회의원 현황</strong>
             <small>329명 의원 현황 보기</small>
           </div>
+          <svg class="outbound-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m-9 0h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
 
         <div class="status-card">
-          <span id="syncStatus" class="status-dot"></span>
-          <div>
-            <strong id="lastUpdated">데이터 확인 중</strong>
-            <small>GitHub Actions 자동 업데이트 기준</small>
-          </div>
+          <svg class="update-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <strong id="lastUpdated" role="status">업데이트 시간 확인 중</strong>
         </div>
       </div>
     </section>
   </header>
 
-  <main class="container">
-    <section class="source-section-tabs">
-      <button class="source-tab source-tab-with-image active" data-section="domestic" type="button">
-        <img src="./assets/flag-kr.svg" alt="태극기" width="62" height="62" />
+  <main class="container" id="main-content" tabindex="-1">
+    <nav class="source-section-tabs" aria-label="뉴스 출처">
+      <button class="source-tab source-tab-with-image active" data-section="domestic" type="button" aria-pressed="true">
+        <img src="./assets/flag-kr.svg" alt="" width="30" height="30" />
         <span class="source-tab-kicker">KOREA</span>
         <strong>국내 언론사</strong>
       </button>
 
-      <button class="source-tab source-tab-with-image" data-section="global" type="button">
-        <img src="./assets/flag-iq.svg" alt="이라크 국기" width="62" height="62" />
+      <button class="source-tab source-tab-with-image" data-section="global" type="button" aria-pressed="false">
+        <img src="./assets/flag-iq.svg" alt="" width="30" height="30" />
         <span class="source-tab-kicker">IRAQ MEDIA</span>
         <strong>이라크 언론사</strong>
       </button>
 
-      <a class="source-tab source-tab-with-image" href="https://www.facebook.com/search/posts/?q=%D8%A8%D8%B3%D9%85%D8%A7%D9%8A%D8%A9&amp;filters=eyJyZWNlbnRfcG9zdHM6MCI6IntcIm5hbWVcIjpcInJlY2VudF9wb3N0c1wiLFwiYXJnc1wiOlwiXCJ9In0%3D" target="_blank" rel="noopener noreferrer" style="text-decoration: none" aria-label="페이스북에서 بسماية 최근 게시글 검색 (새 창)">
-        <img src="./assets/sns-network.svg" alt="SNS 네트워크 아이콘" width="62" height="62" />
+      <a class="source-tab source-tab-with-image" href="https://www.facebook.com/search/posts/?q=%D8%A8%D8%B3%D9%85%D8%A7%D9%8A%D8%A9&amp;filters=eyJyZWNlbnRfcG9zdHM6MCI6IntcIm5hbWVcIjpcInJlY2VudF9wb3N0c1wiLFwiYXJnc1wiOlwiXCJ9In0%3D" target="_blank" rel="noopener noreferrer" aria-label="페이스북에서 بسماية 최근 게시글 검색 (새 창)">
+        <img src="./assets/sns-network.svg" alt="" width="30" height="30" />
         <span class="source-tab-kicker">FACEBOOK</span>
-        <strong>SNS · 페이스북</strong>
-        <small>بسماية 최근 게시글 검색 ↗</small>
+        <strong>SNS · 페이스북 <svg class="outbound-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m-9 0h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></strong>
+        <small><bdi lang="ar">بسماية</bdi> 검색 ↗</small>
       </a>
 
-      <button class="source-tab source-tab-com source-tab-with-image" data-section="com" type="button">
+      <button class="source-tab source-tab-com source-tab-with-image" data-section="com" type="button" aria-pressed="false">
         <span class="source-tab-kicker">COM</span>
-        <img src="./assets/com-main-activity.png" alt="COM 주요활동 아이콘" />
+        <img src="./assets/com-main-activity.png" alt="" width="30" height="30" />
         <strong>COM 주요활동</strong>
         <small>날짜별 · 부처별 주요활동 요약</small>
       </button>
-    </section>
+    </nav>
 
-    <section class="section-helper">
+    <section class="section-helper" aria-labelledby="currentSectionTitle">
       <div>
-        <strong id="currentSectionTitle">국내 언론사</strong>
-        <p id="currentSectionDesc">구글 한국 뉴스 기준, 최근 1주일 사이 “비스마야 / 한화 이라크 / 이라크 사업” 키워드가 기사에 명시된 결과만 표시합니다.</p>
+        <h2 id="currentSectionTitle">국내 언론사</h2>
+        <p id="currentSectionDesc">비스마야·이라크 사업과 한화 건설·인프라·플랜트 관련 국내 기사입니다.</p>
       </div>
       <span id="sectionCountBadge" class="badge">0건</span>
     </section>
 
-    <section class="filters">
+    <section class="filters" aria-label="기사 검색 및 필터">
       <div class="filter-row">
         <label>
           키워드 검색
@@ -150,12 +148,12 @@
           </select>
         </label>
 
-        <button id="resetBtn" class="ghost-btn">필터 초기화</button>
-        <button id="downloadBtn" class="primary-btn" type="button">목록 다운로드</button>
+        <button id="resetBtn" class="ghost-btn" type="button">초기화</button>
+        <button id="downloadBtn" class="primary-btn" type="button">CSV 다운로드</button>
       </div>
     </section>
 
-    <section class="stats-grid">
+    <section class="stats-grid" aria-label="기사 통계">
       <article class="stat-card">
         <span>전체 기사 수</span>
         <strong id="totalCount">0</strong>
@@ -181,7 +179,7 @@
             <p class="eyebrow">Latest News</p>
             <h2>최근 뉴스</h2>
           </div>
-          <span id="resultCountBadge" class="badge">0건</span>
+          <span id="resultCountBadge" class="badge" role="status">0건</span>
         </div>
 
         <div id="newsList" class="news-list">
@@ -189,10 +187,10 @@
         </div>
       </section>
 
-      <aside class="panel">
+      <aside class="panel signals-panel" aria-label="주요 뉴스">
         <div class="panel-head">
           <div>
-            <p class="eyebrow">Top Signals</p>
+            <p class="eyebrow">IN FOCUS</p>
             <h2>주요 뉴스</h2>
           </div>
         </div>
@@ -202,11 +200,11 @@
   </main>
 
   <footer class="footer">
-    <p>저작권·출처 안내: 본 사이트는 뉴스와 공개 게시물의 제목·요약 및 원문 링크를 정보 제공 목적으로 제공합니다. 원문 기사·게시물·이미지의 저작권은 각 권리자에게 있으며, 정확한 내용과 전체 문맥은 원문에서 확인해 주세요.</p>
+    <div class="footer-inner"><p>저작권·출처 안내: 본 사이트는 뉴스와 공개 게시물의 제목·요약 및 원문 링크를 정보 제공 목적으로 제공합니다. 원문 기사·게시물·이미지의 저작권은 각 권리자에게 있으며, 정확한 내용과 전체 문맥은 원문에서 확인해 주세요.</p><a href="https://news.google.com/" target="_blank" rel="noopener">Google 뉴스 <svg class="outbound-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m-9 0h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   </footer>
 
-  <script src="./app.js?v=20261130-clean-header-v4"></script>
-  <script src="./assets/com-patch.js?v=6"></script>
+  <script src="./app.js?v=20261205-editorial"></script>
+  <script src="./assets/com-patch.js?v=20261205"></script>
   <dialog id="installGuide"><h2>BNCP News 설치</h2><p><strong>아이폰:</strong> Safari에서 공유 버튼 → 홈 화면에 추가 → 추가.</p><p><strong>갤럭시:</strong> Chrome 메뉴(⋮) → 앱 설치 또는 홈 화면에 추가.</p><p>카카오톡 등 앱 내 브라우저에서는 Safari 또는 Chrome으로 열어 주세요.</p><form method="dialog"><button>닫기</button></form></dialog>
 </body>
-  </html>
+</html>

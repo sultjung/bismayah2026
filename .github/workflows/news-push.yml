@@ -9,6 +9,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  # GitHub permissions are job-level; only the scheduled step exports the token
+  # for recovery and all steps check out trusted main, never the triggering ref.
+  actions: write
 concurrency:
   group: bncp-news-push
   cancel-in-progress: false
@@ -18,13 +21,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
+        id: runtime
         with:
-          node-version: "20"
+          node-version: "24"
+          package-manager-cache: false
       - name: Detect new news and send
         env:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
@@ -40,3 +45,11 @@ jobs:
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
+      - name: Recover a missed hourly collection
+        if: ${{ !cancelled() && github.event_name == 'schedule' && steps.runtime.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          git fetch --no-tags origin main
+          git show FETCH_HEAD:data/news-index.json | node scripts/news-run-policy.mjs recover

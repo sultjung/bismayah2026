@@ -18,6 +18,7 @@
     orgFilter: $("#orgFilter"),
     sortFilter: $("#sortFilter"),
     downloadBtn: $("#downloadBtn"),
+    resetBtn: $("#resetBtn"),
     newsList: $("#newsList"),
     topNews: $("#topNews"),
     totalCount: $("#totalCount"),
@@ -33,6 +34,7 @@
 
   let payload = null;
   let loadingPromise = null;
+  let renderTicket = 0;
 
   function isComActive() {
     const active = $(".source-tab.active");
@@ -108,7 +110,7 @@
 
   function normalizeComSummaryText(value) {
     let text = cleanComText(value);
-    if (!text || /[\u0600-\u06FF]/.test(text)) return "원문 분류를 확인할 수 없어 요약 보류";
+    if (!text || /[\u0600-\u06FF]/.test(text) && !/[가-힣]/.test(text)) return "원문 분류를 확인할 수 없어 요약 보류";
 
     const replacements = [
       ["발급 및 갱신 업무를 완료했습니다", "발급·갱신 업무 완료"],
@@ -194,17 +196,6 @@
     return d ? d.toISOString().slice(0, 10) : "-";
   }
 
-  function getCutoffDate(period) {
-    if (period === "all") return null;
-
-    const days = Number(period || 7);
-    const d = new Date();
-    d.setDate(d.getDate() - days);
-    d.setHours(0, 0, 0, 0);
-
-    return d;
-  }
-
   function unique(arr) {
     return [...new Set(arr.filter(Boolean))];
   }
@@ -256,15 +247,11 @@
       comSmall.textContent = "날짜별 · 부처별 주요활동 자동 요약";
     }
 
-    if (els.lastUpdated && data.generated_at) {
-      const d = parseDate(data.generated_at);
-
-      if (d) {
-        els.lastUpdated.textContent = `COM 업데이트: ${new Intl.DateTimeFormat("ko-KR", {
-          dateStyle: "medium",
-          timeStyle: "short",
-        }).format(d)}`;
-      }
+    if (els.lastUpdated) {
+      const date = parseDate(data.generated_at);
+      els.lastUpdated.textContent = date
+        ? `업데이트: ${formatDateTime(date)} KST`
+        : "업데이트 시간 미확인";
     }
   }
 
@@ -272,12 +259,15 @@
     if (!els.countryFilter || !els.orgFilter) return;
 
     const selectedOrg = els.orgFilter.value || "all";
+    const selectedCountry = els.countryFilter.value || "all";
 
     els.countryFilter.innerHTML = `
       <option value="all">전체</option>
       <option value="Iraq">Iraq</option>
     `;
-    els.countryFilter.value = "all";
+    if ([...els.countryFilter.options].some((option) => option.value === selectedCountry)) {
+      els.countryFilter.value = selectedCountry;
+    }
 
     const categories = unique(
       articles.flatMap((a) => (a.ministries || []).map((m) => cleanComText(m.category)))
@@ -365,10 +355,8 @@
 
     filtered.sort((a, b) => {
       if (sort === "published" || sort === "found") {
-        return (
-          (parseDate(b.published_date || b.date_found) || 0) -
-          (parseDate(a.published_date || a.date_found) || 0)
-        );
+        const field = sort === "found" ? "date_found" : "published_date";
+        return compareDates(b[field], a[field]);
       }
 
       if (sort === "source") {
@@ -431,11 +419,6 @@
   }
 
   function renderComStats(allArticles, filteredArticles) {
-    const activityCount = filteredArticles.reduce(
-      (sum, a) => sum + ((a.ministries || []).length),
-      0
-    );
-
     const groupedMinistryCount = filteredArticles.reduce(
       (sum, a) => sum + groupMinistriesByName(a.ministries || []).length,
       0
@@ -452,8 +435,8 @@
       .sort((a, b) => b - a)[0];
 
     if (els.totalCount) els.totalCount.textContent = allArticles.length.toLocaleString();
-    if (els.filteredCount) els.filteredCount.textContent = activityCount.toLocaleString();
-    if (els.countryCount) els.countryCount.textContent = "1";
+    if (els.filteredCount) els.filteredCount.textContent = filteredArticles.length.toLocaleString();
+    if (els.countryCount) els.countryCount.textContent = allArticles.length ? "1" : "0";
     if (els.latestDate) els.latestDate.textContent = latest ? formatDate(latest.toISOString()) : "-";
     if (els.resultCountBadge) els.resultCountBadge.textContent = `${groupedMinistryCount.toLocaleString()}개 부처`;
     if (els.sectionCountBadge) els.sectionCountBadge.textContent = `${allActivityCount.toLocaleString()}개 항목`;
@@ -471,11 +454,7 @@
       const allGroups = groupMinistriesByName(article.ministries || []);
       const ministryGroups = allGroups.map((group) => ({
         ...group,
-        rows: group.rows
-          .filter((row) => !/[\u0600-\u06FF]/.test(cleanComText(row.summary_ko || "")))
-          .slice()
-          .sort((a, b) => Number(b.priority_score || 0) - Number(a.priority_score || 0))
-          .slice(0, 5),
+        rows: [...group.rows].sort((a, b) => Number(b.priority_score || 0) - Number(a.priority_score || 0)),
       })).filter((group) => group.rows.length > 0);
       const totalActivityCount = ministryGroups.reduce(
         (sum, group) => sum + group.rows.reduce((rowSum, row) => rowSum + splitComActivities(row.summary_ko).length, 0),
@@ -532,7 +511,7 @@
             <div class="tag-row com-main-tags">
               <span class="tag importance">최고 중요도 ${escapeHtml(article.importance_score || 50)}</span>
               <span class="tag">정부/정책</span><span class="tag">COM</span>
-              <a class="source-link" href="${escapeAttr(article.url || "#")}" target="_blank" rel="noopener">원문 보기</a>
+              <a class="source-link" ${articleLinkAttrs(article.url)}>원문 보기</a>
             </div>
             ${ministriesHtml}
           </div>
@@ -564,7 +543,7 @@
     }
 
     els.topNews.innerHTML = rows.map((m) => `
-      <a class="top-item" href="${escapeAttr(m.url || "#")}" target="_blank" rel="noopener">
+      <a class="top-item" ${articleLinkAttrs(m.url)}>
         <strong>${escapeHtml(m.ministry_ko || m.ministry_ar)} · ${escapeHtml(m.count)}건</strong>
         <small>${escapeHtml(formatDate(m.date))} · 중요도 ${escapeHtml(m.priority_score || 50)}</small>
       </a>
@@ -573,13 +552,12 @@
 
   async function renderCom() {
     if (!isComActive()) return;
-
-    if (els.newsList) {
-      els.newsList.innerHTML = `<p class="loading">COM 주요활동 데이터를 불러오는 중입니다.</p>`;
-    }
+    const ticket = ++renderTicket;
+    const remainsActive = () => ticket === renderTicket && isComActive();
 
     try {
       const data = await loadComData();
+      if (!remainsActive()) return;
       const articles = data.articles || [];
 
       updateComHeader(data);
@@ -592,12 +570,14 @@
       renderComTopNews(filtered);
     } catch (err) {
       console.error("COM activities load failed:", err);
+      if (!remainsActive()) return;
+      if (els.lastUpdated) els.lastUpdated.textContent = "업데이트 시간 미확인";
 
       if (els.newsList) {
         els.newsList.innerHTML = `
           <div class="news-section-placeholder">
             <strong>COM 데이터를 불러오지 못했습니다</strong>
-            <p>data/com-activities.json 파일 생성 여부와 assets/com-patch.js 문법 오류 여부를 확인하세요.</p>
+            <p>인터넷 연결을 확인하고 새로고침해 주세요.</p>
           </div>`;
       }
 
@@ -612,7 +592,7 @@
 
     const rows = [];
 
-    for (const article of payload.articles || []) {
+    for (const article of filterComArticles(payload.articles || [])) {
       for (const m of article.ministries || []) {
         rows.push({
           published_date: formatDate(article.published_date),
@@ -643,7 +623,7 @@
     const csv = [
       headers.join(","),
       ...rows.map((row) =>
-        headers.map((h) => `"${String(row[h] ?? "").replaceAll('"', '""')}"`).join(",")
+        headers.map((h) => escapeCsvCell(row[h])).join(",")
       ),
     ].join("\n");
 
@@ -656,37 +636,18 @@
 
     a.href = url;
     a.download = `com-activities-${new Date().toISOString().slice(0, 10)}.csv`;
+    document.body.appendChild(a);
     a.click();
-
-    URL.revokeObjectURL(url);
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
   function hookEvents() {
-    $$(".source-tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        setTimeout(() => {
-          if (btn.dataset.section === "com") {
-            renderCom();
-          }
-        }, 80);
-      });
-    });
-
-    [
-      els.searchInput,
-      els.periodFilter,
-      els.countryFilter,
-      els.orgFilter,
-      els.sortFilter,
-    ]
+    $('button[data-section="com"]')?.addEventListener("click", renderCom);
+    [els.searchInput, els.periodFilter, els.countryFilter, els.orgFilter, els.sortFilter]
       .filter(Boolean)
-      .forEach((el) => {
-        el.addEventListener("input", () => {
-          if (isComActive()) {
-            setTimeout(renderCom, 0);
-          }
-        });
-      });
+      .forEach(el => el.addEventListener("input", renderCom));
+    els.resetBtn?.addEventListener("click", renderCom);
 
     if (els.downloadBtn) {
       els.downloadBtn.addEventListener(
@@ -722,8 +683,8 @@
       }
 
       .com-ministry-group {
-        border-top: 1px solid rgba(15,23,42,.08);
-        padding: 3px 0 !important;
+        border-top: 1px solid var(--line);
+        padding: 10px 0 !important;
       }
 
       .com-ministry-group:first-of-type {
@@ -740,9 +701,9 @@
 
       .com-ministry-head h4 {
         margin: 0 0 1px !important;
-        font-size: 20px;
+        font-size: 1rem;
         line-height: 1.2;
-        color: #1f2937;
+        color: var(--ink);
       }
 
 
@@ -751,22 +712,25 @@
         padding: 0;
         margin: 0 !important;
         display: grid;
-        gap: 1px !important;
+        gap: 5px !important;
       }
 
       .com-day-card > summary { cursor: pointer; list-style: none; }
       .com-day-card > summary::-webkit-details-marker { display: none; }
-      .com-day-card > summary::after { content: "날짜별 내용 펼치기"; display: block; color: #64748b; font-size: 13px; margin-top: 6px; }
+      .com-day-card > summary::after { content: "날짜별 내용 펼치기"; display: block; color: var(--muted); font-size: 13px; margin-top: 6px; }
       .com-day-card[open] > summary::after { content: "접기"; }
       .com-day-content { padding-top: 12px; }
       .com-activity-points { margin: 4px 0 0; padding-left: 22px; }
-      .com-activity-points li { margin: 3px 0; line-height: 1.45; }
+      .com-activity-points li { margin: 3px 0; line-height: 1.55; font-size: .87rem; }
+      .com-day-content .com-main-tags { align-items: center; }
+      .com-day-content .com-main-tags .source-link { margin: 0; }
+      .com-ministry-head .tag { flex-shrink: 0; }
 
       .com-activity-row {
         padding: 5px 10px !important;
         margin: 0 !important;
         border-radius: 8px;
-        background: rgba(248,250,252,.85);
+        background: var(--surface);
       }
 
       .com-activity-row .news-meta {
