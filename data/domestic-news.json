@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-07T01:52:00.270Z",
+  "generatedAt": "2026-12-07T02:30:58.471Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -36,7 +36,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 29
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -60,7 +60,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 27
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -87,14 +87,6 @@
       "afterFilter": 30
     },
     {
-      "query": "\"한화 건설부문\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
-    },
-    {
       "query": "\"한화\" \"인프라\"",
       "ok": true,
       "retries": 0,
@@ -103,12 +95,20 @@
       "afterFilter": 28
     },
     {
-      "query": "\"한화\" \"플랜트\"",
+      "query": "\"한화 건설부문\"",
       "ok": true,
       "retries": 1,
       "rateLimits": 1,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 30
+    },
+    {
+      "query": "\"한화\" \"플랜트\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 15
     }
   ],
   "articles": [
@@ -6375,13 +6375,13 @@
     }
   ],
   "incremental": {
-    "reused": 146,
+    "reused": 145,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 178,
+    "retained": 180,
     "pending": 0,
     "deferred": 0
   },
