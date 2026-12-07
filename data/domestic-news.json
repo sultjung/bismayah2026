@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-07T00:40:11.518Z",
+  "generatedAt": "2026-12-07T01:52:00.270Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 324,
+  "count": 325,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -27,8 +27,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 24
+      "beforeFilter": 25,
+      "afterFilter": 25
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -60,7 +60,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 26
+      "afterFilter": 27
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -68,15 +68,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 27
     },
     {
       "query": "\"이라크\" \"신도시\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 19
+      "beforeFilter": 18,
+      "afterFilter": 18
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -100,13 +100,13 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 28
     },
     {
       "query": "\"한화\" \"플랜트\"",
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 14
     }
@@ -3996,6 +3996,25 @@
       "firstSeenAt": "2026-12-06T20:26:27.601Z"
     },
     {
+      "title": "DB증권 \"한화, 목표가↓…내년 건설 실적개선·주주환원 기대\" - 연합뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "연합뉴스",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05LXhIblQ1YkVmWk1wY0FCSjZEUmxBbWw0ckFHYWJZMi1jamtmSU44SW9PY2I5dUxmUFl4djJaQ3JteHA1LXlqcmJWUHNTTW1MZXlzNjNyNEtqS2vSAWBBVV95cUxPYjlUOUlkRUZWVFJPa0o1RTZfNWo4Rm8yVWpaaTFENU1kbE9XNTNzc1p4a0NHLXJiYjZkeE8wWGhPZ1FQbk9xV0p2dU9iUFJZUjNkTTduSktWR09EWTNsMHc?oc=5",
+      "query": "\"한화\" \"이라크\"",
+      "category": "domestic",
+      "description": "DB증권 \"한화, 목표가↓…내년 건설 실적개선·주주환원 기대\" 연합뉴스",
+      "relevanceScore": 35,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-07T01:52:00.270Z"
+    },
+    {
       "title": "㈜한화 3분기 영업익 521억원… 건설 대형사업 준공에 전년比20%↓ - Chosunbiz",
       "titleKo": "",
       "summaryKo": "",
@@ -6356,24 +6375,24 @@
     }
   ],
   "incremental": {
-    "reused": 147,
+    "reused": 146,
     "aiProcessed": 0,
-    "added": 3,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 174,
+    "retained": 178,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-07T00:40:11.518Z",
+  "lastNewArticleAt": "2026-12-07T01:52:00.270Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
