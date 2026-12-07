@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-07T02:30:58.471Z",
+  "generatedAt": "2026-12-07T08:57:56.753Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 325,
+  "count": 328,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -36,7 +36,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -60,7 +60,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 26
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -71,15 +71,23 @@
       "afterFilter": 27
     },
     {
-      "query": "\"이라크\" \"신도시\"",
+      "query": "\"한화\" \"건설\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
+      "query": "\"이라크\" \"신도시\"",
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 18,
       "afterFilter": 18
     },
     {
-      "query": "\"한화\" \"건설\"",
+      "query": "\"한화 건설부문\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
@@ -92,15 +100,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 29
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -4053,6 +4053,44 @@
       "firstSeenAt": "2026-12-06T09:29:38.735Z"
     },
     {
+      "title": "20조 캐나다 LNG 사업 탄력…한화오션, 해양플랜트 영토 넓힌다 - 이데일리",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "이데일리",
+      "publishedAt": "2026-12-07T07:28:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSUhFd21oQWU0enRURGVweUx5eFhtR1ZFTGxDcE5yQW1jTjNhSUxWTGZ2MHR1VFhWLXdaNjI2TWUyOXJLbzJvQjJfOGxLV21hbHlQZHVwZlZRd2ZQT3BfMnJrUE84c0JERlhtTkFxZjBoZDlNNEVKODFNQjg2VEZjNQ?oc=5",
+      "query": "\"한화\" \"플랜트\"",
+      "category": "domestic",
+      "description": "20조 캐나다 LNG 사업 탄력…한화오션, 해양플랜트 영토 넓힌다 이데일리",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+플랜트"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-07T08:57:56.753Z"
+    },
+    {
+      "title": "한화시스템, ICT 사업 확장…에너지 인프라서 새 수익원 찾는다 - PRESS9",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "PRESS9",
+      "publishedAt": "2026-12-07T03:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BcUJzbDduTEV1UzVGbElpOVRfcGsyNHJWNUdBcTdja2p2VllKRmhaNnBPcGRueE1TT2p2ZjdxclZOeEg4c0FGYi1CZlhtSkJsdy1rSE1CUHRHMHpuNnlkWTQ1OGt3QQ?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화시스템, ICT 사업 확장…에너지 인프라서 새 수익원 찾는다 PRESS9",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-07T08:57:56.753Z"
+    },
+    {
       "title": "한화시스템, 3350억 SAR 군집위성 수주…‘우주 인프라’ 구축 탄력 - 투데이신문",
       "titleKo": "",
       "summaryKo": "",
@@ -6230,6 +6268,25 @@
       "firstSeenAt": "2026-12-03T21:32:36.597Z"
     },
     {
+      "title": "이라크의 '이 없으면 잇몸' 작전… 호르무즈 해협 막히자 '시리아 육로'로 원유 수출 - 뉴스핌",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스핌",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DRWFwNnFyRVV0UTZDZ0RzLUdfUXA4aHc2ajBOWG5JdVNCcFFPUGJuUEkzQnpaekl3TVN4ejdkODFpNHEtanNodUtCNUM3LXNlRmYtVXlFRl9IT3M5?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이라크의 '이 없으면 잇몸' 작전… 호르무즈 해협 막히자 '시리아 육로'로 원유 수출 뉴스핌",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-07T08:57:56.753Z"
+    },
+    {
       "title": "[단독] 韓기업들, 이라크에 정유공장 지어주고 1조원 날릴 위기 - 조선일보",
       "titleKo": "",
       "summaryKo": "",
@@ -6377,7 +6434,7 @@
   "incremental": {
     "reused": 145,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -6386,7 +6443,7 @@
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-07T01:52:00.270Z",
+  "lastNewArticleAt": "2026-12-07T08:57:56.753Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
