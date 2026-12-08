@@ -9,15 +9,19 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  # GitHub permissions are job-level; only the scheduled step exports the token
-  # for recovery and all steps check out trusted main, never the triggering ref.
+  # The token is exported only to upstream-job verification and scheduled recovery.
+  # All steps check out trusted main, never a triggering ref.
   actions: write
 concurrency:
   group: bncp-news-push
   cancel-in-progress: false
 jobs:
   notify:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success' ||
+      (github.event.workflow_run.name == 'Collect BNCP News' &&
+       github.event.workflow_run.conclusion == 'failure')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -30,11 +34,18 @@ jobs:
         with:
           node-version: "24"
           package-manager-cache: false
+      - name: Check whether upstream publication is eligible for push
+        id: push-eligibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/news-push-eligibility.mjs
       - name: Detect new news and send
+        if: steps.push-eligibility.outputs.send == 'true'
         env:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
         run: node scripts/send-news-push.mjs
       - name: Persist sent article IDs
+        if: steps.push-eligibility.outputs.send == 'true'
         run: |
           if [ ! -f data/push-state.json ]; then exit 0; fi
           git add data/push-state.json

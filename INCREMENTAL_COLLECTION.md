@@ -7,3 +7,5 @@
 Existing articles and summaries are retained, changed content is reprocessed, failed translations can be retried off-feed, and excluded results are cached. The search lookback remains 60 days. COM history is maintained independently.
 
 To verify recovery, check **BNCP News Push** for the scheduled freshness-check result and **Collect BNCP News** for any conditional recovery run. A manual **Collect BNCP News → Run workflow → hourly** still runs an immediate hourly collection. GitHub may delay or omit scheduled runs; recovery cannot trigger if both scheduled workflows are skipped.
+
+The existing deduplicated mobile push sender can also run after a failed news collector when the same run attempt saved the news and failed only at final issue reporting. Collection or commit failures do not qualify. Collector alerts remain unchanged, and this eligibility check does not invoke AI.
