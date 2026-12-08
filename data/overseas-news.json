@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-08T08:36:27.505Z",
+  "generatedAt": "2026-12-08T14:17:54.130Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 541,
+  "count": 546,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -118,8 +118,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 6
+    },
+    {
+      "query": "\"شقق بسماية\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 4,
+      "afterFilter": 2
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -130,20 +138,12 @@
       "afterFilter": 0
     },
     {
-      "query": "\"شقق بسماية\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 4,
-      "afterFilter": 2
-    },
-    {
       "query": "\"كهرباء بسماية\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 7,
+      "afterFilter": 5
     },
     {
       "query": "\"ماء بسماية\"",
@@ -166,8 +166,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -231,7 +231,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -246,16 +246,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
-      "afterFilter": 6
-    },
-    {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 6
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -263,14 +255,22 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
+    },
+    {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 13,
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 11
     },
     {
@@ -278,7 +278,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 11
     },
     {
@@ -310,8 +310,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 7
+      "beforeFilter": 27,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -326,7 +326,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 19,
       "afterFilter": 8
     },
     {
@@ -335,15 +335,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 12
+      "beforeFilter": 21,
+      "afterFilter": 13
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -374,7 +374,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 5
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 14
     },
     {
@@ -415,7 +415,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -423,7 +423,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -431,7 +431,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -503,7 +503,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -542,7 +542,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 3
     },
     {
@@ -573,8 +573,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
-      "afterFilter": 14,
+      "beforeFilter": 316,
+      "afterFilter": 10,
       "details": [
         {
           "id": "alrabiaa",
@@ -650,7 +650,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 0
         },
         {
           "id": "iraq-parliament",
@@ -716,7 +716,7 @@
             {
               "url": "https://today-agency.net/",
               "ok": true,
-              "count": 44
+              "count": 43
             }
           ],
           "candidateCount": 45,
@@ -754,7 +754,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 1
         },
         {
           "id": "nina",
@@ -792,7 +792,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 0
+          "matchedCount": 1
         },
         {
           "id": "alawla",
@@ -924,11 +924,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 2
+              "count": 5
             }
           ],
-          "candidateCount": 2,
-          "parsedCount": 2,
+          "candidateCount": 5,
+          "parsedCount": 5,
           "matchedCount": 0
         },
         {
@@ -957,7 +957,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 3
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -965,9 +965,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 12,
-          "parsedCount": 12,
-          "matchedCount": 4
+          "candidateCount": 11,
+          "parsedCount": 11,
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -4799,7 +4799,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "42e012d6a531b60e3114ccd019e57dd015626eef1144e16f97e88ef8a7f4785d",
-      "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+      "aiProcessedAt": "2026-11-25T03:57:33.581Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "لجنة نيابية ترصد مخالفات في مشاريع سكنية متلكئة بذي قار - شفقنا العراق",
@@ -5034,6 +5035,59 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة",
+      "titleKo": "이라크 총리, 1000채 주택 건설 기부 발표",
+      "summaryKo": "이라크 총리 알리 파흘 알자이디가 19개 주에서 저소득 가정을 위한 1000채의 주택을 자신의 비용으로 건설하겠다고 발표함.\n이 기부는 사회적 연대와 협력을 강조하는 인도적 이니셔티브로 평가됨.\n알자이디 총리는 저소득 가정을 위한 주택 건설을 위해 19개 주에서 1000채를 기부할 것이라고 발표.\n이 기부는 사회적 연대와 협력을 통해 저소득 가정에 도움을 주기 위한 노력으로 해석됨.\n주택 배분은 소득 수준, 가족 수, 사회적 상태 등을 고려하여 공정하게 이루어질 예정.\n기부된 주택은 저소득 가정에 배분될 예정.\n주택 배분을 위한 구체적인 기준과 절차가 마련될 것.\n저소득 가정을 위한 주택 건설 기부는 지역 사회의 협력과 연대를 강화하는 계기가 될 전망.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-12-08T13:26:39.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/local/62039--1000-.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة أعلن رئيس مجلس الوزراء، علي فالح الزيدي، اليوم الثلاثاء، التبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة . وذكر بيان لمكتبه الإعلامي ورد لـ\"ميل\" أن \"رئيس مجلس الوزراء استقبل المواطن سيف عباس گطوف، الذي بادر ببناء أكثر من (500) دار سكنية من خلال جمع التبرعات من المواطنين في محافظة بابل، وتوزيعها على العوائل المتعففة في المحافظة، حيث حضر اللقاء وزير العمل والشؤون الاجتماعية \". وأشاد \"بهذه المبادرة الإنسانية؛ لما تجسده من قيم التكافل والتضامن بين أبناء الشعب العراقي، مؤكداً أن هذه المبادرات تمثل صورة مشرقة للتعاون المجتمعي، وتعزز الجهود الرامية إلى مساعدة العوائل المتعففة وتوفير حياة كريمة لها \". وتبرع الزيدي، وفقاً للبيان، \"بإنشاء (1000) دار سكنية على نفقته الخاصة، تُوزع على العوائل المتعففة في (19) محافظة، وفق آليات ومعايير عادلة وشفافة، تأخذ بنظر الاعتبار مستوى الدخل، وعدد أفراد الأسرة، والحالة الاجتماعية، ومدى حاجة العائلة إلى السكن، بما يضمن وصول هذه المبادرة إلى مستحقيها الفعليين \". ووجّه رئيس مجلس الوزراء \"وزارة العمل والشؤون الاجتماعية بالتنسيق مع الجهات المعنية، لوضع الآليات اللازمة لتنفيذ المبادرة، وإعداد قوائم المستفيدين وفق ضوابط دقيقة تضمن العدالة في التوزيع والشفافية في التنفيذ\". جميع الحقوق محفوظة (ميل نيوز)",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة أعلن رئيس مجلس الوزراء، علي فالح الزيدي، اليوم الثلاثاء، التبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة . وذكر بيان لمكتبه الإعلامي ورد لـ\"ميل\" أن \"رئيس مجلس الوزراء استقبل المواطن سيف عباس گطوف، الذي بادر ببناء أكثر من (500) دار سكنية من خلال جمع التبرعات من المواطنين في محافظة بابل، وتوزيعها على العوائل المتعففة في المحافظة، حيث حضر اللقاء وزير العمل والشؤون الاجتماعية \". وأشاد \"بهذه المبادرة الإنسانية؛ لما تجسده من قيم التكافل والتضامن بين أبناء الشعب العراقي، مؤكداً أن هذه المبادرات تمثل صورة مشرقة للتعاون المجتمعي، وتعزز الجهود الرامية إلى مساعدة العوائل المتعففة وتوفير حياة كريمة لها \". وتبرع الزيدي، وفقاً للبيان، \"بإنشاء (1000) دار سكنية على نفقته الخاصة، تُوزع على العوائل المتعففة في (19) محافظة، وفق آليات ومعايير عادلة وشفافة، تأخذ بنظر الاعتبار مستوى الدخل، وعدد أفراد الأسرة، والحالة الاجتماعية، ومدى حاجة العائلة إلى السكن، بما يضمن وصول هذه المبادرة إلى مستحقيها الفعليين \". ووجّه رئيس مجلس الوزراء \"وزارة العمل والشؤون الاجتماعية بالتنسيق مع الجهات المعنية، لوضع الآليات اللازمة لتنفيذ المبادرة، وإعداد قوائم المستفيدين وفق ضوابط دقيقة تضمن العدالة في التوزيع والشفافية في التنفيذ\". جميع الحقوق محفوظة (ميل نيوز)",
+      "articleLead": "",
+      "fullText": "الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة على نفقته الخاصة أعلن رئيس مجلس الوزراء، علي فالح الزيدي، اليوم الثلاثاء، التبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة . وذكر بيان لمكتبه الإعلامي ورد لـ\"ميل\" أن \"رئيس مجلس الوزراء استقبل المواطن سيف عباس گطوف، الذي بادر ببناء أكثر من (500) دار سكنية من خلال جمع التبرعات من المواطنين في محافظة بابل، وتوزيعها على العوائل المتعففة في المحافظة، حيث حضر اللقاء وزير العمل والشؤون الاجتماعية \". وأشاد \"بهذه المبادرة الإنسانية؛ لما تجسده من قيم التكافل والتضامن بين أبناء الشعب العراقي، مؤكداً أن هذه المبادرات تمثل صورة مشرقة للتعاون المجتمعي، وتعزز الجهود الرامية إلى مساعدة العوائل المتعففة وتوفير حياة كريمة لها \". وتبرع الزيدي، وفقاً للبيان، \"بإنشاء (1000) دار سكنية على نفقته الخاصة، تُوزع على العوائل المتعففة في (19) محافظة، وفق آليات ومعايير عادلة وشفافة، تأخذ بنظر الاعتبار مستوى الدخل، وعدد أفراد الأسرة، والحالة الاجتماعية، ومدى حاجة العائلة إلى السكن، بما يضمن وصول هذه المبادرة إلى مستحقيها الفعليين \". ووجّه رئيس مجلس الوزراء \"وزارة العمل والشؤون الاجتماعية بالتنسيق مع الجهات المعنية، لوضع الآليات اللازمة لتنفيذ المبادرة، وإعداد قوائم المستفيدين وفق ضوابط دقيقة تضمن العدالة في التوزيع والشفافية في التنفيذ\". جميع الحقوق محفوظة (ميل نيوز)",
+      "originalTextLength": 1292,
+      "detailsKo": [
+        "알자이디 총리는 저소득 가정을 위한 주택 건설을 위해 19개 주에서 1000채를 기부할 것이라고 발표.",
+        "이 기부는 사회적 연대와 협력을 통해 저소득 가정에 도움을 주기 위한 노력으로 해석됨.",
+        "주택 배분은 소득 수준, 가족 수, 사회적 상태 등을 고려하여 공정하게 이루어질 예정."
+      ],
+      "reportBullet": "12.8, 이라크 총리, 1000채 주택 건설 기부 발표.",
+      "reportSubBullets": [
+        "기부된 주택은 저소득 가정에 배분될 예정.",
+        "주택 배분을 위한 구체적인 기준과 절차가 마련될 것."
+      ],
+      "reportImplication": "저소득 가정을 위한 주택 건설 기부는 지역 사회의 협력과 연대를 강화하는 계기가 될 전망.",
+      "politicalActors": [
+        "알리 파흘 알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-08T14:17:54.130Z",
+      "aiInputFingerprint": "885e87c2551e7888bfd8860a5e9af6bd46b8bc68c1c7192485c3e6c4856eba09",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
     },
     {
       "title": "العراق يعلن آلية التسجيل والتقديم والفئات المستفيدة من مبادرة الأراضي السكنية - العربية",
@@ -10565,6 +10619,57 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
+      "title": "Iraq’s 5% customs tariff expected to cut consumer prices by up to 18% - Iraqi News",
+      "titleKo": "이라크, 5% 관세 도입으로 소비자 물가 최대 18% 인하 예상",
+      "summaryKo": "이라크의 새로운 5% 통합 관세가 2026년 12월부터 시행되며, 전자제품, 차량, 가구 등의 소매 가격을 12%에서 18%까지 낮출 것으로 기대됨.\n그러나 관세 인하가 국내 제조업체에 부정적인 영향을 미칠 수 있다는 우려도 제기됨.\n새로운 관세 체계는 수입품에 대해 5%의 고정 세율을 적용.\n국내 제조업체는 높은 전기, 연료, 인건비로 인해 가격 경쟁력이 저하될 가능성.\n소비자에게는 전자제품 및 의류 등에서 큰 혜택이 예상됨.\n관세 인하로 소비자 물가 인하 가능성.\n국내 제조업체의 경쟁력 저하 우려.\n관세 인하가 소비자에게는 긍정적이나, 국내 산업에 부정적 영향을 미칠 수 있음.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-08T11:18:30.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-unified-5-percent-customs-tariff-cut-consumer-prices-warnings-local-industry-december-2026/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Economists project Iraq’s new 5% unified customs tariff, effective Dec 2026 under Cabinet Resolution 677, will lower prices on electronics, cars, and furniture by 12–18% while posing risks to local factories. Grand Faw Port. File photo. Baghdad (IraqiNews.com) – Economic experts say Iraq’s new unified 5% customs tariff on imported goods, which took effect at the start of December 2026 under Cabinet Resolution No. 677, will curb price manipulation and close smuggling loopholes while driving retail prices for electronics, mobile phones, vehicles, spare parts, and furniture down by 12% to 18%. However, economists warned that slashing duties from as high as 30% down to 5% could undercut locally manufactured goods and threaten domestic factories with production cuts or closure. Economist Adnan Bahiya stated that enforcing the flat 5% rate nationwide—including at Kurdistan Region border crossings via the automated ASYCUDA system—eliminates tariff disparities across entry points and ensures fair competition among traders. He explained that the policy accelerates customs clearance for backlogged port cargo and incentivizes merchants to use official border crossings rather than smuggling routes. According to Bahiya, consumers stand to benefit most from steep duty reductions on goods previously taxed at 30%, such as electrical appliances, and 15%, including clothing, footwear, and vehicles. Under the new framework, raw materials and production lines for local manufacturing remain taxed at 1%, while essential commodities such as eggs, poultry, meat, and medicines are exempted. Bahiya also linked the tariff overhaul to the Central Bank’s decision to double annual traveler dollar allocations from six to twelve times a year at $3,000 per trip, noting that both measures aim to reduce parallel-market dollar demand and support the Iraqi dinar. Despite the consumer benefits, Bahiya cautioned that lowering tariffs from 30% to 5% risks making imported items significantly cheaper than Iraqi-made equivalents, which suffer from high domestic electricity, fuel, and labor costs. He warned that small and medium-sized local industries—particularly processed foods, detergents, furniture, and plastics—could be forced to scale back operations or shut down, resulting in job losses. Economic researcher Imad Al-Muhammadawi echoed calls for strict border oversight and nationwide ASYCUDA automation to maximize non-oil state revenues, reduce red tape, and prevent fee manipulation, stressing that effective implementation requires protecting basic goods and production inputs so living and manufacturing costs remain contained.",
+      "relevanceScore": 60,
+      "priority": "top",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Grand Faw Port. File photo. Baghdad (IraqiNews.com) – Economic experts say Iraq’s new unified 5% customs tariff on imported goods, which took effect at the start of December 2026 under Cabinet Resolution No. 677, will curb price manipulation and close smuggling loopholes while driving retail prices for electronics, mobile phones, vehicles, spare parts, and furniture down by 12% to 18%. However, economists warned that slashing duties from as high as 30% down to 5% could undercut locally manufactured goods and threaten domestic factories with production cuts or closure. Economist Adnan Bahiya stated that enforcing the flat 5% rate nationwide—including at Kurdistan Region border crossings via the automated ASYCUDA system—eliminates tariff disparities across entry points and ensures fair competition among traders. He explained that the policy accelerates customs clearance for backlogged port cargo and incentivizes merchants to use official border crossings rather than smuggling routes. According to Bahiya, consumers stand to benefit most from steep duty reductions on goods previously taxed at 30%, such as electrical appliances, and 15%, including clothing, footwear, and vehicles. Under the new framework, raw materials and production lines for local manufacturing remain taxed at 1%, while essential commodities such as eggs, poultry, meat, and medicines are exempted. Bahiya also linked the tariff overhaul to the Central Bank’s decision to double annual traveler dollar allocations from six to twelve times a year at $3,000 per trip, noting that both measures aim to reduce parallel-market dollar demand and support the Iraqi dinar. Despite the consumer benefits, Bahiya cautioned that lowering tariffs from 30% to 5% risks making imported items significantly cheaper than Iraqi-made equivalents, which suffer from high domestic electricity, fuel, and labor costs. He warned that small and medium-sized local industries—particularly processed foods, detergents, furniture, and plastics—could be forced to scale back operations or shut down, resulting in job losses. Economic researcher Imad Al-Muhammadawi echoed calls for strict border oversight and nationwide ASYCUDA automation to maximize non-oil state revenues, reduce red tape, and prevent fee manipulation, stressing that effective implementation requires protecting basic goods and production inputs so living and manufacturing costs remain contained.",
+      "articleLead": "",
+      "fullText": "Grand Faw Port. File photo. Baghdad (IraqiNews.com) – Economic experts say Iraq’s new unified 5% customs tariff on imported goods, which took effect at the start of December 2026 under Cabinet Resolution No. 677, will curb price manipulation and close smuggling loopholes while driving retail prices for electronics, mobile phones, vehicles, spare parts, and furniture down by 12% to 18%. However, economists warned that slashing duties from as high as 30% down to 5% could undercut locally manufactured goods and threaten domestic factories with production cuts or closure. Economist Adnan Bahiya stated that enforcing the flat 5% rate nationwide—including at Kurdistan Region border crossings via the automated ASYCUDA system—eliminates tariff disparities across entry points and ensures fair competition among traders. He explained that the policy accelerates customs clearance for backlogged port cargo and incentivizes merchants to use official border crossings rather than smuggling routes. According to Bahiya, consumers stand to benefit most from steep duty reductions on goods previously taxed at 30%, such as electrical appliances, and 15%, including clothing, footwear, and vehicles. Under the new framework, raw materials and production lines for local manufacturing remain taxed at 1%, while essential commodities such as eggs, poultry, meat, and medicines are exempted. Bahiya also linked the tariff overhaul to the Central Bank’s decision to double annual traveler dollar allocations from six to twelve times a year at $3,000 per trip, noting that both measures aim to reduce parallel-market dollar demand and support the Iraqi dinar. Despite the consumer benefits, Bahiya cautioned that lowering tariffs from 30% to 5% risks making imported items significantly cheaper than Iraqi-made equivalents, which suffer from high domestic electricity, fuel, and labor costs. He warned that small and medium-sized local industries—particularly processed foods, detergents, furniture, and plastics—could be forced to scale back operations or shut down, resulting in job losses. Economic researcher Imad Al-Muhammadawi echoed calls for strict border oversight and nationwide ASYCUDA automation to maximize non-oil state revenues, reduce red tape, and prevent fee manipulation, stressing that effective implementation requires protecting basic goods and production inputs so living and manufacturing costs remain contained.",
+      "originalTextLength": 2426,
+      "detailsKo": [
+        "새로운 관세 체계는 수입품에 대해 5%의 고정 세율을 적용.",
+        "국내 제조업체는 높은 전기, 연료, 인건비로 인해 가격 경쟁력이 저하될 가능성.",
+        "소비자에게는 전자제품 및 의류 등에서 큰 혜택이 예상됨."
+      ],
+      "reportBullet": "12.8, 이라크 정부, 5% 통합 관세 시행 결정.",
+      "reportSubBullets": [
+        "관세 인하로 소비자 물가 인하 가능성.",
+        "국내 제조업체의 경쟁력 저하 우려."
+      ],
+      "reportImplication": "관세 인하가 소비자에게는 긍정적이나, 국내 산업에 부정적 영향을 미칠 수 있음.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 85,
+      "importance_score": 85,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-08T14:17:54.130Z",
+      "aiInputFingerprint": "edbb13589276315c5e8cc71e02a497bc7d63693fe9fe3d6c17b58bde2beac83b",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
+    },
+    {
       "title": "Iraq's Karbala International Airport enters final stages ahead of January opening - Iraqi News",
       "titleKo": "이라크 카르발라 국제공항, 2027년 개장을 앞두고 최종 단계 진입",
       "summaryKo": "이라크 카르발라 국제공항이 완공에 가까워지고 있으며, 2027년 1월 개장을 위한 시험 운영이 시작될 예정이다.\n공항은 연간 200만에서 300만 명을 수용할 것으로 예상되며, 향후 2000만 명까지 확대 가능성이 있다.\n공항 건설이 최종 단계에 접어들며, 활주로와 터미널, 지원 인프라가 거의 완공됨.\n공항과 카르발라-나자프 고속도로를 연결하는 고가도로는 2026년 10월 말까지 92% 완공될 예정.\n공항 개장은 이라크의 항공 및 관광 산업에 중요한 이정표로 작용할 것.\n공항 개장은 이라크의 관광 및 국제 연결성 증진에 기여할 가능성.\n카르발라는 세계적인 종교적 장소로, 공항이 외국 관광객의 접근성을 높일 것으로 기대.\n이번 주 카르발라 국제공항의 최종 단계 진입은 이라크의 관광 산업에 긍정적인 신호로 작용.\n공항 개장은 이라크 내 관광 및 경제 활동을 활성화할 것으로 예상.\n카르발라 국제공항은 이라크 경제 다각화와 관광 산업 발전에 중요한 투자로 평가됨.",
@@ -13001,6 +13106,41 @@
       "firstSeenAt": "2026-12-03T20:33:11.355Z",
       "aiInputFingerprint": "84b34d61e328e504a3edd6eb3208652f2f67601656abdc65b209144df6bcf016",
       "aiProcessedAt": "2026-12-06T02:19:23.698Z"
+    },
+    {
+      "title": "مصر والعراق وإعادة بناء حائط الصد الشرقي - المصري اليوم",
+      "titleKo": "이집트와 이라크, 동부 방어선 재건",
+      "summaryKo": "이집트와 이라크 간의 협력으로 동부 방어선 재건에 대한 논의가 진행되고 있다.",
+      "source": "المصري اليوم",
+      "publishedAt": "2026-12-03T02:06:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNW1GYW1ma0lrRFJBSGpQS2FKSHFDa2YxRVBHRnZNbkx1c3NoUFV2QnZjY1BidVV2SzhyUW1peFo5NjRmbElJQk5KN2FmWHBWR2Fwa01RNjhJOVYwQ2NB?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "مصر والعراق وإعادة بناء حائط الصد الشرقي المصري اليوم",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.3, 이집트와 이라크, 동부 방어선 재건 협력 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트와 이라크 간의 협력은 지역 안보에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-08T14:17:54.130Z",
+      "aiInputFingerprint": "78aa10bf7a221860d1d5112e56e6a2173f833feb6c9dd28fc00bbad01fa1228d",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
     },
     {
       "title": "أجواء ممطرة ورعدية في سماء العراق حتى صباح الخميس | هذا اليوم",
@@ -16992,18 +17132,18 @@
     {
       "title": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق‌",
       "titleKo": "이라크, 새로운 군사 공군 기지 건설 결정",
-      "summaryKo": "이라크 정부가 새로운 군사 공군 기지를 건설하기로 결정하였다.\n이 기지는 기존의 평화 공군 기지를 대체할 예정이다.\n정부는 알라시드 캠프 프로젝트를 수행하는 회사에 새로운 기지 건설을 의무화함.\n이라크 전역에 최소 15개의 공군 기지가 존재함.\n기존 평화 공군 기지를 대체하는 조치로 해석.\n알라시드 캠프 프로젝트와 관련된 승인 절차 완료 필요.\n새로운 군사 기지 건설은 이라크의 군사 인프라 강화에 기여할 가능성.",
+      "summaryKo": "이라크 정부가 새로운 군사 공군 기지 건설을 결정하였다.\n이 기지는 기존의 평화 공군 기지를 대체할 예정이다.\n정부는 알라시드 캠프 프로젝트를 수행하는 회사에 새로운 기지 건설을 의무화함.\n이라크에는 현재 15개 이상의 공군 기지가 다양한 주에 분포.\n기존 평화 공군 기지를 대체할 기지 건설 필요.\n알라시드 캠프 프로젝트와 관련된 회사의 의무화 조치.\n새로운 군사 기지 건설은 이라크의 군사 인프라 강화에 기여할 전망.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1224",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
-      "cleanText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
+      "cleanText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
-      "originalTextLength": 1056,
+      "fullText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
+      "originalTextLength": 1040,
       "relevanceScore": 50,
       "priority": "high",
       "matchedRules": [
@@ -17016,43 +17156,43 @@
       "sourceType": "iraq-media-direct",
       "detailsKo": [
         "정부는 알라시드 캠프 프로젝트를 수행하는 회사에 새로운 기지 건설을 의무화함.",
-        "이라크 전역에 최소 15개의 공군 기지가 존재함."
+        "이라크에는 현재 15개 이상의 공군 기지가 다양한 주에 분포."
       ],
       "reportBullet": "10.3, 이라크 정부, 새로운 군사 공군 기지 건설 결정.",
       "reportSubBullets": [
-        "기존 평화 공군 기지를 대체하는 조치로 해석.",
-        "알라시드 캠프 프로젝트와 관련된 승인 절차 완료 필요."
+        "기존 평화 공군 기지를 대체할 기지 건설 필요.",
+        "알라시드 캠프 프로젝트와 관련된 회사의 의무화 조치."
       ],
-      "reportImplication": "새로운 군사 기지 건설은 이라크의 군사 인프라 강화에 기여할 가능성.",
+      "reportImplication": "새로운 군사 기지 건설은 이라크의 군사 인프라 강화에 기여할 전망.",
       "politicalActors": [],
       "weeklySignal": "",
       "possibleImpact": "",
       "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
+      "importanceScore": 80,
+      "importance_score": 80,
       "bismayahRelevance": "none",
       "constructionImpact": "high",
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "0c915f6ea894106c3fd0bad283161e5cf911fd9c2feb70e5b7665e077146dae5",
-      "aiProcessedAt": "2026-12-08T06:45:07.356Z"
+      "aiInputFingerprint": "fb2539b0365d269c6c19ea05a11b935de09519b9f3411c80fe21fabf2f765f00",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
     },
     {
       "title": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق‌",
       "titleKo": "이라크, 첫 고속도로 교통 구역 개설",
-      "summaryKo": "이라크 내무부 장관 압델 아미르 샴리, 알안바르주 플루자에서 첫 고속도로 교통 구역 개설.\n현재 7개의 교통 구역이 건설 중이며, 이는 교통 사고 예방을 위한 조치로 해석.\n첫 고속도로 교통 구역은 플루자에 위치.\n교통 사고로 인한 인명 피해를 줄이기 위한 목적.\n현재 7개의 교통 구역이 동시에 건설 중.\n교통 사고 예방을 위한 조치로 해석.\n교통 흐름 개선 및 안전성 강화 필요.\n교통 인프라 개선이 건설 사업에 긍정적 영향을 미칠 가능성.",
+      "summaryKo": "이라크 내무부 장관이 알안바르주 플루자에서 첫 고속도로 교통 구역을 개설하였다.\n이 구역은 현재 건설 중인 7개 구역 중 하나로, 교통 흐름을 개선하고 사고를 예방하기 위한 조치로 해석된다.\n첫 고속도로 교통 구역은 플루자에 위치.\n현재 7개의 교통 구역이 건설 중.\n교통 사고 예방을 위한 주요 조치.\n교통 흐름 개선 조치로 해석.\n사고 예방을 위한 필요성.\n교통 인프라 개선이 지역 안전에 기여할 가능성.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1926",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
-      "cleanText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
+      "cleanText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
-      "originalTextLength": 1308,
+      "fullText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
+      "originalTextLength": 1292,
       "relevanceScore": 50,
       "priority": "high",
       "matchedRules": [
@@ -17065,15 +17205,15 @@
       "sourceType": "iraq-media-direct",
       "detailsKo": [
         "첫 고속도로 교통 구역은 플루자에 위치.",
-        "교통 사고로 인한 인명 피해를 줄이기 위한 목적.",
-        "현재 7개의 교통 구역이 동시에 건설 중."
+        "현재 7개의 교통 구역이 건설 중.",
+        "교통 사고 예방을 위한 주요 조치."
       ],
       "reportBullet": "10.1, 이라크 내무부, 첫 고속도로 교통 구역 개설.",
       "reportSubBullets": [
-        "교통 사고 예방을 위한 조치로 해석.",
-        "교통 흐름 개선 및 안전성 강화 필요."
+        "교통 흐름 개선 조치로 해석.",
+        "사고 예방을 위한 필요성."
       ],
-      "reportImplication": "교통 인프라 개선이 건설 사업에 긍정적 영향을 미칠 가능성.",
+      "reportImplication": "교통 인프라 개선이 지역 안전에 기여할 가능성.",
       "politicalActors": [],
       "weeklySignal": "",
       "possibleImpact": "",
@@ -17085,8 +17225,97 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "bc84bf6f338e57ff189029e002fda36806f9c5df45bed22a06aa40c67f0587d1",
-      "aiProcessedAt": "2026-12-08T06:45:07.356Z"
+      "aiInputFingerprint": "ff7ed3cc05b344fdc841dd5de6d1ef1e83608573a41c3ce52851c87f187a6a07",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
+    },
+    {
+      "title": "فيديو | العراق يعلن قرب استكمال إجراءات توقيع عقود مع شركتي نفط أمريكيتين",
+      "titleKo": "이라크, 미국 석유회사와 계약 체결 임박",
+      "summaryKo": "이라크가 두 개의 미국 석유회사와의 계약 체결 절차를 거의 마무리했다고 발표함.\n미국 석유회사와의 계약 체결은 이라크의 에너지 부문 강화에 기여할 가능성.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-08T14:06:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4278395",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | العراق يعلن قرب استكمال إجراءات توقيع عقود مع شركتي نفط أمريكيتين",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "detailsKo": [],
+      "reportBullet": "12.8, 이라크, 미국 석유회사와 계약 체결 절차 마무리.",
+      "reportSubBullets": [],
+      "reportImplication": "미국 석유회사와의 계약 체결은 이라크의 에너지 부문 강화에 기여할 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-08T14:17:54.130Z",
+      "aiInputFingerprint": "1d98645aae81087475cf26ae5c07ab31c35f526f7b5cdc008a4a1d42d2c9e0d4",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
+    },
+    {
+      "title": "Iraq transit shipments surge over 410% in 2026 as customs modernization gains momentum - Iraqi News",
+      "titleKo": "이라크, 2026년 육상 통관 화물량 410% 증가",
+      "summaryKo": "이라크 일반 세관 당국은 2026년 육상 통관 화물량이 2025년 대비 410% 증가했다고 발표.\n총 28,710건의 표준 통관 화물이 기록되었으며, 이는 지난해 5,629건에서 크게 증가한 수치.\n이라크의 세관 현대화 노력으로 통관 절차가 간소화됨.\n샬람체, 주르바티야, 만달리 세관이 통관 화물량에서 가장 높은 수치를 기록.\nTIR 시스템 하에 8,515건의 화물이 통과.\n세관 현대화와 국경 통관 절차 간소화가 주요 요인.\n이라크의 지리적 위치를 활용한 경제적 기회 확대 전망.\n이라크의 통관 화물량 증가가 건설 및 인프라 프로젝트에 긍정적 영향을 미칠 가능성.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-08T11:35:01.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-transit-shipments-surge-over-410-percent-2026-customs-modernization/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Iraq’s General Authority of Customs reported on Dec 8, 2026, that overland transit shipments jumped more than 410% to 28,710 consignments in 2026, alongside 8,515 TIR-certified freight movements. Development Road Project Baghdad (IraqiNews.com) – Iraq’s General Authority of Customs announced on Tuesday, December 8, 2026, a major surge in overland transit shipments crossing Iraqi territory, recording a growth rate exceeding 410% compared to 2025. Director-General Thamer Qasim Dawood stated that standard transit shipments climbed to 28,710 in 2026—more than five times the 5,629 shipments recorded during the previous year, marking an increase of 23,081 consignments. Speaking to the official Iraqi News Agency (INA), Dawood noted that the Shalamcheh, Zurbatiya, and Mandali customs centers led all border crossings in handling standard transit volume. In addition, Iraq recorded the passage of 8,515 shipments operating under the international road transport (TIR) system since the framework went live in June 2025. Trade corridors extending from the Ibrahim Khalil, Al-Waleed, and Rabia border crossings toward other frontier posts and southern ports accounted for the highest volume of TIR-certified freight. Dawood attributed the sharp expansion to sustained efforts to modernize Iraq’s customs infrastructure, streamline border clearance procedures, and facilitate international trade flows with support from the Ministry of Finance. He affirmed that the authority is executing a strategic vision to leverage Iraq’s geographic position as a sustainable economic driver—positioning the country as a primary hub along regional and global trade corridors while diversifying non-oil state revenues.",
+      "relevanceScore": 45,
+      "priority": "top",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Development Road Project Baghdad (IraqiNews.com) – Iraq’s General Authority of Customs announced on Tuesday, December 8, 2026, a major surge in overland transit shipments crossing Iraqi territory, recording a growth rate exceeding 410% compared to 2025. Director-General Thamer Qasim Dawood stated that standard transit shipments climbed to 28,710 in 2026—more than five times the 5,629 shipments recorded during the previous year, marking an increase of 23,081 consignments. Speaking to the official Iraqi News Agency (INA), Dawood noted that the Shalamcheh, Zurbatiya, and Mandali customs centers led all border crossings in handling standard transit volume. In addition, Iraq recorded the passage of 8,515 shipments operating under the international road transport (TIR) system since the framework went live in June 2025. Trade corridors extending from the Ibrahim Khalil, Al-Waleed, and Rabia border crossings toward other frontier posts and southern ports accounted for the highest volume of TIR-certified freight. Dawood attributed the sharp expansion to sustained efforts to modernize Iraq’s customs infrastructure, streamline border clearance procedures, and facilitate international trade flows with support from the Ministry of Finance. He affirmed that the authority is executing a strategic vision to leverage Iraq’s geographic position as a sustainable economic driver—positioning the country as a primary hub along regional and global trade corridors while diversifying non-oil state revenues.",
+      "articleLead": "",
+      "fullText": "Development Road Project Baghdad (IraqiNews.com) – Iraq’s General Authority of Customs announced on Tuesday, December 8, 2026, a major surge in overland transit shipments crossing Iraqi territory, recording a growth rate exceeding 410% compared to 2025. Director-General Thamer Qasim Dawood stated that standard transit shipments climbed to 28,710 in 2026—more than five times the 5,629 shipments recorded during the previous year, marking an increase of 23,081 consignments. Speaking to the official Iraqi News Agency (INA), Dawood noted that the Shalamcheh, Zurbatiya, and Mandali customs centers led all border crossings in handling standard transit volume. In addition, Iraq recorded the passage of 8,515 shipments operating under the international road transport (TIR) system since the framework went live in June 2025. Trade corridors extending from the Ibrahim Khalil, Al-Waleed, and Rabia border crossings toward other frontier posts and southern ports accounted for the highest volume of TIR-certified freight. Dawood attributed the sharp expansion to sustained efforts to modernize Iraq’s customs infrastructure, streamline border clearance procedures, and facilitate international trade flows with support from the Ministry of Finance. He affirmed that the authority is executing a strategic vision to leverage Iraq’s geographic position as a sustainable economic driver—positioning the country as a primary hub along regional and global trade corridors while diversifying non-oil state revenues.",
+      "originalTextLength": 1507,
+      "detailsKo": [
+        "이라크의 세관 현대화 노력으로 통관 절차가 간소화됨.",
+        "샬람체, 주르바티야, 만달리 세관이 통관 화물량에서 가장 높은 수치를 기록.",
+        "TIR 시스템 하에 8,515건의 화물이 통과."
+      ],
+      "reportBullet": "2026년, 이라크 일반 세관, 육상 통관 화물량 410% 증가.",
+      "reportSubBullets": [
+        "세관 현대화와 국경 통관 절차 간소화가 주요 요인.",
+        "이라크의 지리적 위치를 활용한 경제적 기회 확대 전망."
+      ],
+      "reportImplication": "이라크의 통관 화물량 증가가 건설 및 인프라 프로젝트에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 85,
+      "importance_score": 85,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-08T14:17:54.130Z",
+      "aiInputFingerprint": "d90a4040d244864556196b955e24fbe72e91b4a2e32ef327a6ce91ba2409d544",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
     },
     {
       "title": "المندلاوي: العراق يقترب من توقيع عقود مع \"شيفرون\" و\"إكسون موبيل\" خلال الفترة المقبلة",
@@ -23165,19 +23394,19 @@
     },
     {
       "title": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران‌",
-      "titleKo": "미국 재무부, 이라크 플라이 바그다드 항공사에 제재 부과",
-      "summaryKo": "미국 재무부가 이라크의 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 발표하였다.\n제재 대상에는 이란의 무장단체와 연관된 인물들이 포함되어 있다.\n미국 재무부, 플라이 바그다드 항공사 관련 인물에 제재 발표.\n제재 대상은 이란의 무장단체와 연관된 인물들.\n제재는 정보 수집 및 공격 계획에 연루된 인물들에 대한 것이다.\n제재 대상 인물은 이란의 무장단체와 연관되어 있음.\n제재는 정보 수집 및 공격 계획에 연루된 인물들에 대한 것임.\n이번 주 미국의 제재 발표로 인해 이란과의 관계가 더욱 긴장될 가능성이 있음.\n건설 사업에 대한 투자자들의 신뢰도 저하 가능성이 있음.\n이란의 무장단체와의 연관성이 건설 사업에 미치는 영향이 우려됨.",
+      "titleKo": "미 재무부, 이라크 플라이 바그다드 항공사에 제재 발표",
+      "summaryKo": "미국 재무부가 이라크 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 부과했다.\n제재 대상에는 이란의 무장단체와 연관된 인물들이 포함되어 있다.\n미국 재무부는 하마스와 관련된 인물들에 대한 제재를 발표.\n제재 대상 중 한 명은 이란의 무장단체인 카타이브 헤즈볼라의 주요 인물.\n제재는 이라크 내 미국 및 연합군에 대한 공격과 관련된 인물들에 대한 것이다.\n제재는 하마스와 관련된 인물들에 대한 것으로 해석.\n이란의 무장단체와의 연관성으로 인해 제재 필요.\n이번 주 미국의 제재 발표로 인해 이란과의 연관성이 있는 기업들의 활동에 대한 경계가 강화될 것으로 보임.\n제재로 인해 이라크 내 건설 및 투자 사업에 대한 불확실성이 증가할 수 있음.\n이란과의 연관성이 있는 기업에 대한 제재가 이라크 내 건설 및 투자 환경에 부정적 영향을 미칠 가능성.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1929",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
-      "cleanText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
+      "cleanText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية تعيين محمد حنون عضواً في مجلس مفوضي هيئة الإعلام والاتصالات رصد أحد الأسود الثلاثة الفارة جنوبي بغداد طقس العراق.. استمرار هطول الأمطار الرعدية خلال الأيام المقبلة استكمال إجراءات صرف رواتب المتقاعدين لشهر كانون الأول وزير الدفاع يأمر بإخلاء المدارس ودور النازحين التي تشغلها القطعات العسكرية وزير الداخلية: حققنا انتصارات ونجاحات على صعيد حصر السلاح وضبط الحدود الإطار التنسيقي يؤكد دعمه للقرارات والمطالب الدستورية للحكومة في فرض سيطرتها وبسط السيادة ‏الرئيس الإيراني: يتعذر علينا استيراد السلع والمنتجات الأولية لا تصل للمصنعين © جميع الحقوق محفوظة",
-      "originalTextLength": 2107,
+      "fullText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". العراق يمنع نقل الذهب والهواتف وأجهزة التكنولوجيا إلى مطاري أربيل والسليمانية رصد أحد الأسود الثلاثة الفارة جنوبي بغداد إيران تحيل صحيفة \"فرهيختغان\" إلى القضاء بعد الإساءة للزيدي الزيدي: الحكومة تواصل ملاحقة العناصر الفاسدة التي تستغل مواقعها لسرقة المال العام رئيس الوزراء من ساحة التحرير: سيبقى قرارنا عراقي ولا مكان للفاسدين الزيدي يستقبل الحاجة (أم قصي) ويثمن مواقفها البطولية وزير المالية يوجه بصرف رواتب عقود الـ10 آلاف في البصرة الزيدي يتبرع بإنشاء (1000) دار سكنية للعوائل المتعففة في 19 محافظة اعتقال مفوض سرق كارتات تعبئة بقيمة 50 مليون دينار مخصصة للاستخدام بدائرة الإصلاح في بغداد © جميع الحقوق محفوظة",
+      "originalTextLength": 2091,
       "relevanceScore": 45,
       "priority": "high",
       "matchedRules": [
@@ -23189,19 +23418,22 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "detailsKo": [
-        "미국 재무부, 플라이 바그다드 항공사 관련 인물에 제재 발표.",
-        "제재 대상은 이란의 무장단체와 연관된 인물들.",
-        "제재는 정보 수집 및 공격 계획에 연루된 인물들에 대한 것이다."
+        "미국 재무부는 하마스와 관련된 인물들에 대한 제재를 발표.",
+        "제재 대상 중 한 명은 이란의 무장단체인 카타이브 헤즈볼라의 주요 인물.",
+        "제재는 이라크 내 미국 및 연합군에 대한 공격과 관련된 인물들에 대한 것이다."
       ],
-      "reportBullet": "10.2, 미국 재무부, 플라이 바그다드 항공사 관련 인물 제재 발표.",
+      "reportBullet": "10.2, 미국 재무부, 이라크 플라이 바그다드 항공사 제재 발표.",
       "reportSubBullets": [
-        "제재 대상 인물은 이란의 무장단체와 연관되어 있음.",
-        "제재는 정보 수집 및 공격 계획에 연루된 인물들에 대한 것임."
+        "제재는 하마스와 관련된 인물들에 대한 것으로 해석.",
+        "이란의 무장단체와의 연관성으로 인해 제재 필요."
       ],
-      "reportImplication": "이란의 무장단체와의 연관성이 건설 사업에 미치는 영향이 우려됨.",
-      "politicalActors": [],
-      "weeklySignal": "이번 주 미국의 제재 발표로 인해 이란과의 관계가 더욱 긴장될 가능성이 있음.",
-      "possibleImpact": "건설 사업에 대한 투자자들의 신뢰도 저하 가능성이 있음.",
+      "reportImplication": "이란과의 연관성이 있는 기업에 대한 제재가 이라크 내 건설 및 투자 환경에 부정적 영향을 미칠 가능성.",
+      "politicalActors": [
+        "하마스",
+        "카타이브 헤즈볼라"
+      ],
+      "weeklySignal": "이번 주 미국의 제재 발표로 인해 이란과의 연관성이 있는 기업들의 활동에 대한 경계가 강화될 것으로 보임.",
+      "possibleImpact": "제재로 인해 이라크 내 건설 및 투자 사업에 대한 불확실성이 증가할 수 있음.",
       "reportCategory": "politics",
       "importanceScore": 75,
       "importance_score": 75,
@@ -23210,24 +23442,24 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "c35bbd7ee5cff3ef989cd5a92cc06d24ca24a4c53f45c414ae6f113aa32f2353",
-      "aiProcessedAt": "2026-12-08T06:45:07.356Z"
+      "aiInputFingerprint": "9b68c99e8011e73653948d277c46aa57e5d27be9cfa1046125c62b86fb8c2211",
+      "aiProcessedAt": "2026-12-08T14:17:54.130Z"
     }
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 145,
-    "aiProcessed": 5,
-    "added": 4,
-    "changed": 1,
-    "excluded": 2,
+    "reused": 137,
+    "aiProcessed": 9,
+    "added": 5,
+    "changed": 3,
+    "excluded": 3,
     "failed": 0,
-    "retained": 391,
+    "retained": 401,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-08T08:36:27.505Z",
+  "lastNewArticleAt": "2026-12-08T14:17:54.130Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
