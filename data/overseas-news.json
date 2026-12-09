@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-09T01:17:38.775Z",
+  "generatedAt": "2026-12-09T04:46:32.198Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 556,
+  "count": 558,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,20 +74,20 @@
   ],
   "debug": [
     {
-      "query": "\"بسماية\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 13
-    },
-    {
       "query": "\"بسمايه\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 0
+    },
+    {
+      "query": "\"بسماية\"",
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 15,
+      "afterFilter": 13
     },
     {
       "query": "\"بسمایه\"",
@@ -238,16 +238,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 6
+      "beforeFilter": 19,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 6
+      "beforeFilter": 14,
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -271,7 +271,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -279,22 +279,22 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 9
+      "afterFilter": 10
+    },
+    {
+      "query": "\"العراق\" \"حل أزمة السكن\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 1
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 1
-    },
-    {
-      "query": "\"العراق\" \"حل أزمة السكن\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 1
     },
     {
@@ -310,8 +310,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 7
+      "beforeFilter": 24,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -319,7 +319,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 20,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -334,7 +334,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 13
     },
     {
@@ -406,8 +406,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 3
+      "beforeFilter": 7,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -423,7 +423,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -526,7 +526,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 16,
       "afterFilter": 3
     },
     {
@@ -542,15 +542,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 2
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 21,
       "afterFilter": 3
     },
     {
@@ -560,6 +552,14 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -573,8 +573,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 320,
-      "afterFilter": 11,
+      "beforeFilter": 315,
+      "afterFilter": 10,
       "details": [
         {
           "id": "alrabiaa",
@@ -966,8 +966,8 @@
             }
           ],
           "candidateCount": 15,
-          "parsedCount": 15,
-          "matchedCount": 2
+          "parsedCount": 14,
+          "matchedCount": 0
         },
         {
           "id": "hathalyoum",
@@ -999,8 +999,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 34,
-          "matchedCount": 0
+          "parsedCount": 30,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -5037,6 +5037,49 @@
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
     },
     {
+      "title": "رئيس الوزراء العراقي يتبرع ببناء 1000 دار سكنية للعوائل المتعففة في 19 محافظة - النجاح الإخباري",
+      "titleKo": "이라크 총리, 19개 주에 1,000채 주택 건설 기부",
+      "summaryKo": "이라크 총리가 19개 주에 1,000채의 주택을 건설하기로 기부하였다.\n이는 저소득 가정을 위한 주택 지원 사업의 일환으로 진행된다.\n총리가 저소득 가정을 위한 주택 건설 기부 발표.\n19개 주에서 1,000채의 주택이 건설될 예정.\n주택 지원 사업의 일환으로 진행되는 프로젝트.\n저소득 가정을 위한 주택 지원 조치로 해석.\n19개 주에서의 주택 건설 가능성.\n저소득 가정을 위한 주택 지원 사업 확대 전망.",
+      "source": "النجاح الإخباري",
+      "publishedAt": "2026-12-08T21:56:47.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiSy1WNnAzTzJFeUlSYzZqOUZLTUViWmpGR0VZN2psLURRQndoN1FvWHR1VFVsWjNXdy0xaGJYNWRpZjNkMlVva3RLR19kdDI0bUhzVUx0dldMZktqTHNlZA?oc=5",
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "category": "overseas",
+      "description": "رئيس الوزراء العراقي يتبرع ببناء 1000 دار سكنية للعوائل المتعففة في 19 محافظة النجاح الإخباري",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "총리가 저소득 가정을 위한 주택 건설 기부 발표.",
+        "19개 주에서 1,000채의 주택이 건설될 예정.",
+        "주택 지원 사업의 일환으로 진행되는 프로젝트."
+      ],
+      "reportBullet": "12.8, 이라크 총리, 1,000채 주택 건설 기부.",
+      "reportSubBullets": [
+        "저소득 가정을 위한 주택 지원 조치로 해석.",
+        "19개 주에서의 주택 건설 가능성."
+      ],
+      "reportImplication": "저소득 가정을 위한 주택 지원 사업 확대 전망.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-09T04:46:32.198Z",
+      "aiInputFingerprint": "31ac6fa82fd1a2ccdb3e23745f2c0af6fc3e06226e40372cd7c1272f90294e14",
+      "aiProcessedAt": "2026-12-09T04:46:32.198Z"
+    },
+    {
       "title": "فيديو | د. مهند العماري: الاستثمار السكني في العراق فاشل وبعض الشركات هربت اموال المواطنين لخارج البلاد - هذا اليوم",
       "titleKo": "이라크 주택 투자 실패, 일부 기업 자금 유출",
       "summaryKo": "이라크의 주택 투자 상황이 실패로 평가되며, 일부 기업이 시민의 자금을 해외로 유출한 것으로 나타났다.\n이라크 주택 시장에 대한 신뢰도 저하 가능성.",
@@ -7781,7 +7824,8 @@
       "bismayahRelevance": "none",
       "constructionImpact": "medium",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
     },
     {
       "title": "هيئة استثمار إقليم كوردستان توقف العمل والتعاملات في 35 مشروعاً سكنياً بأربيل - Kurdistan24",
@@ -17503,6 +17547,51 @@
       "aiProcessedAt": "2026-12-09T01:17:38.775Z"
     },
     {
+      "title": "خلافات تؤخر موازنة العراق... والعجز المالي يتسع",
+      "titleKo": "이라크, 2027년 예산 편성에 어려움 겪어",
+      "summaryKo": "이라크 정부는 2027년 예산 편성에 있어 복잡한 재정적 도전에 직면해 있다.\n정부의 의무 증가와 투자 프로젝트 자금 조달 필요성이 커지고 있다.\n2027년 예산 편성을 위한 정부의 재정적 도전.\n투자 프로젝트 자금 조달 필요성 증가.\n정부의 의무 증가로 인한 재정적 압박.\n투자 프로젝트 자금 조달 필요성이 확대 전망.\n재정적 도전이 지속되며 예산 편성 지연 우려.\n건설 프로젝트 자금 조달에 어려움이 예상됨.\n예산 편성 지연이 건설 및 투자 프로젝트에 부정적 영향을 미칠 가능성.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-09T01:42:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4278746",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "تواجه الحكومة العراقية تحديات مالية معقدة في إعداد موازنة عام 2027، في ظل ارتفاع الالتزامات الحكومية والحاجة إلى تمويل المشاريع الاستثمارية....",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "detailsKo": [
+        "2027년 예산 편성을 위한 정부의 재정적 도전.",
+        "투자 프로젝트 자금 조달 필요성 증가."
+      ],
+      "reportBullet": "12.9, 이라크 정부, 2027년 예산 편성 어려움.",
+      "reportSubBullets": [
+        "정부의 의무 증가로 인한 재정적 압박.",
+        "투자 프로젝트 자금 조달 필요성이 확대 전망."
+      ],
+      "reportImplication": "예산 편성 지연이 건설 및 투자 프로젝트에 부정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "재정적 도전이 지속되며 예산 편성 지연 우려.",
+      "possibleImpact": "건설 프로젝트 자금 조달에 어려움이 예상됨.",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-09T04:46:32.198Z",
+      "aiInputFingerprint": "5fcbf62af64bed08aa2f1e1cc8d25c83699aabaed4b05782453ecaf42e9abf4b",
+      "aiProcessedAt": "2026-12-09T04:46:32.198Z"
+    },
+    {
       "title": "طهران: أمن العراق واستقراره جزء لا يتجزأ من أمن إيران واستقرارها",
       "titleKo": "이란 외무장관, 이라크 안보와 안정의 중요성 강조",
       "summaryKo": "이란 외무장관이 이라크의 주권과 통합, 영토 안전의 중요성을 강조하였다.\n이란은 이라크와의 공동 안보 협정에 대한 논의를 진행 중이며, 일부 조항의 이행이 이루어지고 있다고 언급하였다.\n이란과 이라크 간의 공동 안보 협정 논의 진행 중.\n이라크 내 쿠르드 지역의 안전 보장 필요성 강조.\n이라크 정부와 쿠르드 자치정부 간의 관계 개선 필요.\n이란, 이라크와의 공동 안보 협정 이행을 위한 논의 진행.\n쿠르드 지역의 안전 보장과 관계 개선이 필요.\n이번 주 이란과 이라크 간의 안보 협력 논의가 활발히 진행되고 있음.\n이라크 내 안정성이 건설 및 투자 사업에 긍정적인 영향을 미칠 수 있음.\n이란의 이라크 안보에 대한 관심이 지역 안정성에 영향을 미칠 가능성.",
@@ -21821,41 +21910,6 @@
       "publishedDateSource": "publisher"
     },
     {
-      "title": "الياسري لوزير التجارة المصري: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية بالعراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크, 현대 도시 프로젝트에 대한 이집트 기업의 기회",
-      "summaryKo": "이라크에서 현대 도시 프로젝트를 수행할 이집트 기업들에게 유망한 기회가 제공되고 있다.\n이집트 기업의 참여가 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-11-28T17:25:21.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tS2tpV0ZIVDB1Szk4aU9Sc3hTZURqZ0o3UGZLeFdxQS16N01Xa0lBVFNZWVlTbnhyRzJuamR0VnJpbVRkcms0OFBzS0c4d1N3?oc=5",
-      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
-      "category": "overseas",
-      "description": "الياسري لوزير التجارة المصري: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية بالعراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "11.28, 이라크, 현대 도시 프로젝트에 대한 이집트 기업 기회 언급.",
-      "reportSubBullets": [],
-      "reportImplication": "이집트 기업의 참여가 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 72,
-      "importance_score": 72,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-04T19:42:39.847Z",
-      "aiInputFingerprint": "7e7839b1b9ed4c39d7560568a7b1f240ffe43847bd223cb8954cdf2fd9295069",
-      "aiProcessedAt": "2026-12-04T19:42:39.847Z"
-    },
-    {
       "title": "بريطانيا تقرض العراق 29ر12 مليار دولار لتمويل مشاريع للبنى التحتية - كونا",
       "titleKo": "영국, 이라크에 12.9억 달러 대출로 인프라 프로젝트 지원",
       "summaryKo": "영국이 이라크에 12.9억 달러를 대출하여 인프라 프로젝트를 지원한다는 소식이 전해졌다.\n이라크의 인프라 개발에 긍정적인 영향을 미칠 것으로 예상.",
@@ -22635,6 +22689,41 @@
       "constructionImpact": "medium",
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+    },
+    {
+      "title": "الياسري لوزير التجارة المصري: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية بالعراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 현대 도시 프로젝트에 대한 이집트 기업의 기회",
+      "summaryKo": "이라크에서 현대 도시 프로젝트를 수행할 이집트 기업들에게 유망한 기회가 제공되고 있다.\n이집트 기업의 참여가 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-11-23T17:25:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tS2tpV0ZIVDB1Szk4aU9Sc3hTZURqZ0o3UGZLeFdxQS16N01Xa0lBVFNZWVlTbnhyRzJuamR0VnJpbVRkcms0OFBzS0c4d1N3?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "الياسري لوزير التجارة المصري: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية بالعراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.28, 이라크, 현대 도시 프로젝트에 대한 이집트 기업 기회 언급.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트 기업의 참여가 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 72,
+      "importance_score": 72,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-04T19:42:39.847Z",
+      "aiInputFingerprint": "7e7839b1b9ed4c39d7560568a7b1f240ffe43847bd223cb8954cdf2fd9295069",
+      "aiProcessedAt": "2026-12-04T19:42:39.847Z"
     },
     {
       "title": "مجلس بغداد: تحرك لإدراج تشغيل العاطلين عن العمل ضمن خطة مشاريع 2027 | الرابعة",
@@ -23872,24 +23961,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 143,
-    "aiProcessed": 9,
-    "added": 5,
-    "changed": 3,
+    "reused": 150,
+    "aiProcessed": 3,
+    "added": 2,
+    "changed": 0,
     "excluded": 3,
     "failed": 0,
-    "retained": 405,
+    "retained": 406,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-09T01:17:38.775Z",
+  "lastNewArticleAt": "2026-12-09T04:46:32.198Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
