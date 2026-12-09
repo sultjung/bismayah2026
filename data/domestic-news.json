@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-09T16:31:29.523Z",
+  "generatedAt": "2026-12-09T21:44:15.167Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 347,
+  "count": 348,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -60,7 +60,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 29
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -95,20 +95,20 @@
       "afterFilter": 30
     },
     {
+      "query": "\"한화\" \"인프라\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 29
+    },
+    {
       "query": "\"한화\" \"플랜트\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
-    },
-    {
-      "query": "\"한화\" \"인프라\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 13
     }
   ],
   "articles": [
@@ -1230,7 +1230,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "한국주택경제신문",
-      "publishedAt": "2026-11-24T02:07:04.000Z",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xN09tUGJfSk1ldGdDX2VneXY4amVrVDlvVWpmV0xiUWdxZmpJNzJwNXpzOERPS2trenRiQU9HTEhqNzd5eC1mR2VrT1FWN2tiZjEzQVQzS3NVc0oydGtxTTI1WXdwS1JW?oc=5",
       "query": "\"한화 건설부문\"",
       "category": "domestic",
@@ -1243,7 +1243,8 @@
         "제목:한화+주택"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-26T15:08:19.753Z"
+      "firstSeenAt": "2026-11-26T15:08:19.753Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화 건설부문 '한화포레나 지제역' 견본주택 오픈…1098가구 규모 - 뉴스1",
@@ -5073,6 +5074,25 @@
       "summaryKo": "",
       "source": "브릿지경제",
       "publishedAt": "2026-11-24T01:26:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zN3l6cU5tTUk5a3hXMUIwelZuN25lWXdmUkFIMnNuM21NWktVdUtvMFQ0NjhRMVVYX21OOHIzeEtOejBEQmFwYnVGSDdtU2dIYUs2R1FZVQ?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화자산운용, AI 데이터센터 인프라 투자 ETF 출시 브릿지경제",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-09T21:44:15.167Z"
+    },
+    {
+      "title": "한화자산운용, AI 데이터센터 인프라 투자 ETF 출시 - 브릿지경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "브릿지경제",
+      "publishedAt": "2026-11-24T01:26:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jcGdmTGxoOUFXUVlCcGRUZ2N4c2g3TFhWQ3dOaXIyd2xzSXhLMmdOMzZrY3A1cEtrYU5FRmwxbi0zbkoxNWZnaThkVjBybVJqcU5KdEVnWjE3UQ?oc=5",
       "query": "\"한화\" \"인프라\"",
       "category": "domestic",
@@ -5153,7 +5173,8 @@
       "matchedRules": [
         "제목:한화+인프라"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화운용, 'PLUS 글로벌AI병목인프라액티브 ETF' 신규 상장 - 아시아경제",
@@ -6803,22 +6824,22 @@
   "incremental": {
     "reused": 142,
     "aiProcessed": 0,
-    "added": 3,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 202,
+    "retained": 205,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-09T16:31:29.523Z",
+  "lastNewArticleAt": "2026-12-09T21:44:15.167Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
