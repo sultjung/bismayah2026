@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-09T04:46:32.198Z",
+  "generatedAt": "2026-12-09T06:09:57.743Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 558,
+  "count": 561,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,20 +74,20 @@
   ],
   "debug": [
     {
+      "query": "\"بسماية\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 15,
+      "afterFilter": 13
+    },
+    {
       "query": "\"بسمايه\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بسماية\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 15,
-      "afterFilter": 13
     },
     {
       "query": "\"بسمایه\"",
@@ -166,8 +166,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -239,7 +239,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 7
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -263,30 +263,30 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 10
+      "beforeFilter": 21,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 10
+      "beforeFilter": 21,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 1
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 1
     },
     {
@@ -310,16 +310,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 6
+      "beforeFilter": 25,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 10
+      "beforeFilter": 19,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -342,8 +342,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 13
+      "beforeFilter": 24,
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -406,8 +406,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 4
+      "beforeFilter": 4,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -439,7 +439,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -447,7 +447,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -503,7 +503,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -542,7 +542,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -554,18 +562,10 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "ok": true,
       "retries": 1,
       "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 1
     },
@@ -573,8 +573,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 10,
+      "beforeFilter": 322,
+      "afterFilter": 11,
       "details": [
         {
           "id": "alrabiaa",
@@ -720,8 +720,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 41,
+          "matchedCount": 2
         },
         {
           "id": "miliq",
@@ -966,8 +966,8 @@
             }
           ],
           "candidateCount": 15,
-          "parsedCount": 14,
-          "matchedCount": 0
+          "parsedCount": 15,
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -999,7 +999,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
+          "parsedCount": 40,
           "matchedCount": 1
         },
         {
@@ -11677,6 +11677,45 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "رفع كهرباء العراق إلى 30 ألف ميكاواط الصيف المقبل.. الوزارة تعلن خطتها",
+      "titleKo": "이라크, 여름철 전력 생산량 3만 메가와트 목표",
+      "summaryKo": "이라크 전력부가 여름철 전력 생산량을 3만 메가와트로 늘리겠다고 발표.\n이를 위한 구체적인 계획이 수립되었다고 전해짐.\n전력 생산량 증대는 건설 및 인프라 프로젝트에 긍정적 영향을 미칠 가능성.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-09T05:42:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4278785",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "رفع كهرباء العراق إلى 30 ألف ميكاواط الصيف المقبل.. الوزارة تعلن خطتها...",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "detailsKo": [],
+      "reportBullet": "2026.12.09, 이라크 전력부, 여름철 전력 생산량 증대 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "전력 생산량 증대는 건설 및 인프라 프로젝트에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-09T06:09:57.743Z",
+      "aiInputFingerprint": "a9e91e309c7ccc6e7e81e89d17d5a007b697b101b9f8ca99f8460ef87d02f05c",
+      "aiProcessedAt": "2026-12-09T06:09:57.743Z"
+    },
+    {
       "title": "قائد عمليات صلاح الدين يشرف ميدانياً على عودة أهالي العوجة",
       "titleKo": "살라흐딘 작전 사령관, 아우자 지역 주민 귀환 현장 점검",
       "summaryKo": "살라흐딘 작전 사령관이 아우자 지역의 서비스 및 엔지니어링 작업 진행 상황을 점검하였다.\n그는 인프라 복원 및 기본 서비스 제공을 위한 노력을 강조하며, 작업의 신속한 완료와 기술적 기준 준수를 요구하였다.\n작전 사령관이 아우자 지역의 현장 점검을 실시.\n인프라 복원 및 기본 서비스 제공을 위한 작업 진행 상황 확인\n작업의 신속한 완료와 기술적 기준 준수 필요성 강조.\n인프라 복원 작업의 진행 상황을 점검함.\n주민 귀환을 위한 기본 서비스 제공의 중요성을 강조함.\n주민 귀환을 위한 인프라 복원 작업의 중요성이 부각됨.",
@@ -16636,7 +16675,8 @@
       "bismayahRelevance": "none",
       "constructionImpact": "medium",
       "reportUsefulness": "watch",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics"
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
     },
     {
       "title": "“الإعمار”: نسبة المخدومين بمياه الشرب في العراق تبلغ 86%# - عراق اوبزيرفر",
@@ -22691,6 +22731,48 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
     },
     {
+      "title": "اعتماد 10 محطات ضمن مشروع التكسي النهري للاستثمار في بغداد - شبكة 964",
+      "titleKo": "바그다드, 수상 택시 프로젝트에 10개 정류장 승인",
+      "summaryKo": "바그다드에서 수상 택시 프로젝트의 일환으로 10개 정류장이 승인되었다.\n이 프로젝트는 지역 교통 개선을 목표로 하고 있다.\n수상 택시 프로젝트는 바그다드의 교통 혼잡 문제를 해결하기 위한 방안으로 추진됨.\n승인된 정류장은 주요 교통 허브와 연결될 예정.\n프로젝트는 지역 경제 활성화에 기여할 것으로 기대됨.\n프로젝트는 바그다드 내 수상 교통 수단을 확장할 필요를 반영.\n정류장 설치로 지역 주민의 이동 편의성이 향상될 가능성.\n바그다드의 교통 체계 개선과 지역 경제 활성화에 긍정적 영향 예상.",
+      "source": "شبكة 964",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9oWk9ObTZkSmdyWW9MR3RMTTBUdnBEZzNscjgxQXNpSjRJUDZFbUNuV3V2bTVVMFRUS09UMHNZODJyUQ?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "اعتماد 10 محطات ضمن مشروع التكسي النهري للاستثمار في بغداد شبكة 964",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "수상 택시 프로젝트는 바그다드의 교통 혼잡 문제를 해결하기 위한 방안으로 추진됨.",
+        "승인된 정류장은 주요 교통 허브와 연결될 예정.",
+        "프로젝트는 지역 경제 활성화에 기여할 것으로 기대됨."
+      ],
+      "reportBullet": "11.24, 바그다드, 수상 택시 프로젝트 정류장 승인.",
+      "reportSubBullets": [
+        "프로젝트는 바그다드 내 수상 교통 수단을 확장할 필요를 반영.",
+        "정류장 설치로 지역 주민의 이동 편의성이 향상될 가능성."
+      ],
+      "reportImplication": "바그다드의 교통 체계 개선과 지역 경제 활성화에 긍정적 영향 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-09T06:09:57.743Z",
+      "aiInputFingerprint": "d102950303b34785eb288b5178f570df25c3bb20f4421d8e40a90ff3cb4a9b3a",
+      "aiProcessedAt": "2026-12-09T06:09:57.743Z"
+    },
+    {
       "title": "الياسري لوزير التجارة المصري: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية بالعراق - وكالة الانباء العراقية (واع)",
       "titleKo": "이라크, 현대 도시 프로젝트에 대한 이집트 기업의 기회",
       "summaryKo": "이라크에서 현대 도시 프로젝트를 수행할 이집트 기업들에게 유망한 기회가 제공되고 있다.\n이집트 기업의 참여가 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
@@ -23682,6 +23764,48 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
     },
     {
+      "title": "وزير التجارة يدعو شركة بوهلر السويسرية لاستكشاف الفرص الاستثمارية في العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 상무부, 스위스 부흘러사에 투자 기회 탐색 요청",
+      "summaryKo": "이라크 상무부 장관이 스위스 부흘러사에 이라크 내 투자 기회를 탐색할 것을 요청함.\n이 요청은 이라크의 경제 발전을 위한 외국인 투자 유치의 일환으로 해석됨.\n이라크 상무부 장관의 발언.\n부흘러사의 투자 기회 탐색 요청.\n외국인 투자 유치 필요성.\n이 요청은 이라크 경제 발전을 위한 외국인 투자 유치의 일환으로 해석.\n부흘러사의 참여 가능성에 대한 기대감.\n외국인 투자 유치가 이라크 경제에 긍정적 영향을 미칠 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-10-16T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xeHNjTDlVZU9QeFZVVUJ1SFZwVnJTSm51YU43WXNBRVZwSkwxak5FNnRsTHREX0hrcHR5dUpQajQ4ZTZqdEtLZ18xODE0YUxr?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "وزير التجارة يدعو شركة بوهلر السويسرية لاستكشاف الفرص الاستثمارية في العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 상무부 장관의 발언",
+        "부흘러사의 투자 기회 탐색 요청",
+        "외국인 투자 유치 필요성"
+      ],
+      "reportBullet": "10.16, 이라크 상무부, 스위스 부흘러사에 투자 기회 탐색 요청.",
+      "reportSubBullets": [
+        "이 요청은 이라크 경제 발전을 위한 외국인 투자 유치의 일환으로 해석.",
+        "부흘러사의 참여 가능성에 대한 기대감."
+      ],
+      "reportImplication": "외국인 투자 유치가 이라크 경제에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-09T06:09:57.743Z",
+      "aiInputFingerprint": "f3d883913bdd8b1138bb9af487403d896de4821b34acf2b47d22dbc74e7bcab2",
+      "aiProcessedAt": "2026-12-09T06:09:57.743Z"
+    },
+    {
       "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . فيديوغرافيك: مقررات جلسة مجلس الوزراء الاعتيادية الثالثة والعشرين، والتي عقدت برئاسة رئيس مجلس الوزراء السيد علي فالح الزيدي. ••••• المكتب الإعلامي لرئيس مجلس الوزراء 14-تشرين الأول-2026 - Facebook",
       "titleKo": "이라크 내각 정기 회의 결과 발표",
       "summaryKo": "이라크 내각의 정기 회의가 개최되었으며, 주요 결정 사항이 발표되었다.\n이번 주 이라크 내각의 정책 결정이 건설 사업에 미치는 영향에 대한 주목 필요.\n향후 건설 사업에 대한 정부 지원 및 정책 변화 가능성.\n향후 건설 및 인프라 사업에 대한 정책 방향성이 제시될 가능성.",
@@ -23961,24 +24085,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 150,
-    "aiProcessed": 3,
-    "added": 2,
+    "reused": 154,
+    "aiProcessed": 4,
+    "added": 3,
     "changed": 0,
     "excluded": 3,
     "failed": 0,
-    "retained": 406,
+    "retained": 404,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-09T04:46:32.198Z",
+  "lastNewArticleAt": "2026-12-09T06:09:57.743Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
