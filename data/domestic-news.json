@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-09T21:44:15.167Z",
+  "generatedAt": "2026-12-10T06:49:14.108Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 348,
+  "count": 350,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -27,8 +27,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 25
+      "beforeFilter": 24,
+      "afterFilter": 24
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -60,15 +60,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"주택\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 25
+      "beforeFilter": 30,
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -108,7 +108,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     }
   ],
   "articles": [
@@ -1265,6 +1265,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "[이라크] EU 지원으로 180만명 이상 안전한 식수공급 사업 착수 - 워터저널",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "워터저널",
+      "publishedAt": "2026-12-10T01:05:20.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iaC1fQTlzZmc2S20xRU81TDVhY3dSTmlyeHlJam51djZsd3B3RU80Mm9NTXY2eS1aLXNaLWFaWFdHVjF4dHdkbndGNldVa0xSTUZRZEZ4aVgxaGFlV2d0NXpLYWE1R1ZuZlZmYmdZWnJPYVFaTlHSAXZBVV95cUxNYmgtX0E5c2ZnNkttMUVPNUw1YWN3Uk5pcnh5SWpudXY2bHdwd0VPNDJvTU12NnktWi1zWi1hWlhXR1YxeHR3ZG53RjZXVWtMUk1GUWRGeGlYMWhhZVdndDV6S2FhNUdWbmZWZmJnWVpyT2FRWk5R?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "[이라크] EU 지원으로 180만명 이상 안전한 식수공급 사업 착수 워터저널",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+사업",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-10T06:49:14.108Z"
     },
     {
       "title": "대우건설, 이라크 알포 신항만 발판…공군·해군기지 수주 노려 - 굿모닝경제",
@@ -4059,7 +4079,8 @@
         "제목:한화+인프라",
         "제목:한화+플랜트"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화가 짓는 집과 도시…‘포레나’에 담긴 건설 반세기 [건설 브랜드의 역사⑪] - 한국금융신문",
@@ -4854,6 +4875,25 @@
       "firstSeenAt": "2026-11-30T03:54:54.971Z"
     },
     {
+      "title": "한화자산운용, 'PLUS 글로벌AI병목인프라액티브' ETF 신규 상장 - 증권일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "증권일보",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tWHpGMEJqRTBPVXZTNGRpRnk4MjZzQWYzTDRsZjA2aFVzRFRlZk9xNXc2Nk90S29INVNMZXhXS1JJSzlEeENkV0otYnpiWTZOc1BJRzFnQzRrRXBDRXdZUg?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화자산운용, 'PLUS 글로벌AI병목인프라액티브' ETF 신규 상장 증권일보",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-10T06:49:14.108Z"
+    },
+    {
       "title": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 - 딜사이트",
       "titleKo": "",
       "summaryKo": "",
@@ -5191,7 +5231,8 @@
       "matchedRules": [
         "제목:한화+인프라"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화운용, 글로벌 AI 병목 인프라 투자 ETF 신규 상장 - 연합뉴스",
@@ -6824,16 +6865,16 @@
   "incremental": {
     "reused": 142,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 205,
+    "retained": 206,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-09T21:44:15.167Z",
+  "lastNewArticleAt": "2026-12-10T06:49:14.108Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
