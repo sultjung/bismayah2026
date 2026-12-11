@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-10T08:50:05.694Z",
+  "generatedAt": "2026-12-11T00:03:08.596Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -36,7 +36,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 29
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -55,20 +55,20 @@
       "afterFilter": 30
     },
     {
-      "query": "\"이라크\" \"주택\"",
+      "query": "\"이라크\" \"투자\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 26
+      "afterFilter": 28
     },
     {
-      "query": "\"이라크\" \"투자\"",
+      "query": "\"이라크\" \"주택\"",
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 27
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 28,
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -2067,7 +2067,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "인사이트코리아",
-      "publishedAt": "2026-11-10T07:27:35.000Z",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GUDRsam5aLU4tMDBWNE5pSGxYRjNoX1ZENHZaeUc3U1FmUkpGVF9jbmVuWThqUW1BU3o2ejRIMnhSbV9Kdm94TnR3UWdmX1o5X2xJWVQ1SW5WdW5YcThYamZhSGVKUEpTVjBLM042M3ZrU0HSAXdBVV95cUxNc0dsNlZXa3Y5b2RmbTdiYUs2Q0I1bVN5NEhYSnVYZGI1VVJob040c195aF9Hb05fejFlZVpaa1dCbDZFbF9lY3VGLVRyREpjX2tEbU1pUEctdHhHRnZ1ZjdXelhQRG0tNWhsV3RfcTVPWmxFaFpNUQ?oc=5",
       "query": "\"이라크\" \"주택\"",
       "category": "domestic",
@@ -2078,7 +2078,8 @@
         "제목:이라크+건설",
         "제목:이라크 단독"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "미군 떠난 하늘 메우려 사업 당긴 이라크…한국 천궁-II 전력화 속도전 - 글로벌이코노믹",
@@ -3787,7 +3788,8 @@
         "제목:한화+건설",
         "제목:한화+건설부문"
       ],
-      "excludedRules": []
+      "excludedRules": [],
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화 건설부문, 3분기 영업익 35억원…전년比 81.5% 급감 - 뉴스핌",
@@ -6882,7 +6884,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
