@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-11T10:13:37.178Z",
+  "generatedAt": "2026-12-11T14:58:00.281Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -27,8 +27,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 23
+      "beforeFilter": 22,
+      "afterFilter": 22
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -39,7 +39,7 @@
       "afterFilter": 29
     },
     {
-      "query": "\"이라크\" \"사업\"",
+      "query": "\"이라크\" \"건설\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
@@ -47,10 +47,10 @@
       "afterFilter": 30
     },
     {
-      "query": "\"이라크\" \"건설\"",
+      "query": "\"이라크\" \"사업\"",
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -60,7 +60,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 27
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -108,7 +108,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     }
   ],
   "articles": [
@@ -6906,9 +6906,9 @@
     }
   ],
   "incremental": {
-    "reused": 145,
+    "reused": 147,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -6923,7 +6923,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
