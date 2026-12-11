@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-11T14:58:00.281Z",
+  "generatedAt": "2026-12-11T21:26:37.734Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -27,8 +27,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 22
+      "beforeFilter": 23,
+      "afterFilter": 23
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -39,7 +39,7 @@
       "afterFilter": 29
     },
     {
-      "query": "\"이라크\" \"건설\"",
+      "query": "\"이라크\" \"사업\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
@@ -47,10 +47,10 @@
       "afterFilter": 30
     },
     {
-      "query": "\"이라크\" \"사업\"",
+      "query": "\"이라크\" \"건설\"",
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -108,7 +108,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     }
   ],
   "articles": [
@@ -914,7 +914,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "뉴스웨이",
-      "publishedAt": "2026-11-26T04:23:44.000Z",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ja01Ic3dudzBDeUw3emhSSUNSMjBabnZDS3JfMjVSZ1RPODJvcnBab2FkejNZWUZ4MkMyS0c3Vm8xa01GWUF1RkpBN0dycHRvN3ZxMVhjejY5bHNwT0NFclZPNmtaLUlPdGc?oc=5",
       "query": "비스마야",
       "category": "domestic",
@@ -926,7 +926,8 @@
         "제목:한화+건설"
       ],
       "excludedRules": [],
-      "firstSeenAt": "2026-11-26T04:59:12.661Z"
+      "firstSeenAt": "2026-11-26T04:59:12.661Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "이라크, 한화 미수금 지급 절차…멈춘 7만 가구 공사도 재개하나 [핫이슈] - 나우뉴스",
@@ -6425,25 +6426,6 @@
       "publishedDateSource": "rss"
     },
     {
-      "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 하나뉴스",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "하나뉴스",
-      "publishedAt": "2026-11-26T11:47:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VMng5N1VWTjZXNVdVMUNNRl9UMlZ0QWJQdUROWEhnemxHRUQxTHZBWTlzS1pJLTlkSVhFSUVFREM1aDJGWi12b2JfYUFua3ZWZzFVY1JSckJsNWJnMElaWHVBSW5Oci05Ri1jUGh3?oc=5",
-      "query": "\"이라크\" \"주택\"",
-      "category": "domestic",
-      "description": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 하나뉴스",
-      "relevanceScore": 18,
-      "priority": "normal",
-      "matchedRules": [
-        "제목:이라크 단독"
-      ],
-      "excludedRules": [],
-      "firstSeenAt": "2026-11-29T10:20:40.821Z",
-      "publishedDateSource": "rss"
-    },
-    {
       "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 누리일보",
       "titleKo": "",
       "summaryKo": "",
@@ -6554,6 +6536,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-11-27T02:50:42.537Z",
+      "publishedDateSource": "rss"
+    },
+    {
+      "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 하나뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "하나뉴스",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VMng5N1VWTjZXNVdVMUNNRl9UMlZ0QWJQdUROWEhnemxHRUQxTHZBWTlzS1pJLTlkSVhFSUVFREM1aDJGWi12b2JfYUFua3ZWZzFVY1JSckJsNWJnMElaWHVBSW5Oci05Ri1jUGh3?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 하나뉴스",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-29T10:20:40.821Z",
       "publishedDateSource": "rss"
     },
     {
@@ -6906,13 +6907,13 @@
     }
   ],
   "incremental": {
-    "reused": 147,
+    "reused": 149,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 205,
+    "retained": 203,
     "pending": 0,
     "deferred": 0
   },
@@ -6923,7 +6924,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
