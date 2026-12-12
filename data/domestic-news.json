@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-12T07:40:31.393Z",
+  "generatedAt": "2026-12-12T10:31:16.427Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 353,
+  "count": 354,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -33,24 +33,16 @@
     {
       "query": "\"한화\" \"이라크\"",
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
-      "afterFilter": 29
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"사업\"",
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -60,7 +52,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 27
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -3716,6 +3716,26 @@
       "firstSeenAt": "2026-12-04T19:42:39.847Z"
     },
     {
+      "title": "한화 건설부문, 10년 연속 동반성장지수 ‘우수’이상 등급 획득 - 매일일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일일보",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYTZWYnBLODlRYm5fRGphQWVoajVtUXJaNWNmMGdzbGJ2eTNCa192RlVWOVdFdkhERDhuZ2lxX1p0UkRCMEpPbzNjbTFnR1o1SmJFNm44OU5EaXBSMWNMeGRlZ0g?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 10년 연속 동반성장지수 ‘우수’이상 등급 획득 매일일보",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-12T10:31:16.427Z"
+    },
+    {
       "title": "한화 건설부문, 동반성장지수 10년 연속 '우수' 이상 등급 획득 - 파이낸셜뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -6932,18 +6952,18 @@
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 207,
+    "retained": 208,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-12T07:40:31.393Z",
+  "lastNewArticleAt": "2026-12-12T10:31:16.427Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
