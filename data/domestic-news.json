@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-12T10:31:16.427Z",
+  "generatedAt": "2026-12-13T00:01:00.439Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 354,
+  "count": 355,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -33,16 +33,24 @@
     {
       "query": "\"한화\" \"이라크\"",
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"사업\"",
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -55,28 +63,20 @@
       "afterFilter": 27
     },
     {
-      "query": "\"이라크\" \"건설\"",
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 30
-    },
-    {
       "query": "\"이라크\" \"주택\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 28
+      "afterFilter": 29
     },
     {
       "query": "\"이라크\" \"신도시\"",
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 26
+      "beforeFilter": 21,
+      "afterFilter": 21
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -1753,6 +1753,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "대우건설, 이라크 알포 신항만 침매터널 완공…중동 최초 - 아이뉴스24",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "아이뉴스24",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NWWlLX0gwOU83X3Q3X3lxb3otOTY3azY5VWZRVlNMX2FZT1hfcVBBZ1Jvb3FqVDNZOVJFc285QjBJWTA2aUxvZEV1VQ?oc=5",
+      "query": "\"이라크\" \"건설\"",
+      "category": "domestic",
+      "description": "대우건설, 이라크 알포 신항만 침매터널 완공…중동 최초 아이뉴스24",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+건설",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-13T00:01:00.439Z"
     },
     {
       "title": "대우건설, 중동 첫 침매터널 완공…이라크 항만청서 인수증명서 받아 - 뉴스1",
@@ -6946,24 +6966,24 @@
     }
   ],
   "incremental": {
-    "reused": 145,
+    "reused": 148,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 208,
+    "retained": 206,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-12T10:31:16.427Z",
+  "lastNewArticleAt": "2026-12-13T00:01:00.439Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
