@@ -420,8 +420,8 @@ function canonicalKey(item) {
   return urlKey || titleKey;
 }
 
-function googleNewsRssUrl(query, cfg) {
-  const q = `${query} when:${DAYS}d`;
+function googleNewsRssUrl(query, cfg, lookbackDays = DAYS) {
+  const q = `${query} when:${lookbackDays}d`;
   const params = new URLSearchParams({
     q,
     hl: cfg.lang,
@@ -1916,12 +1916,19 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   const all = [];
   const debug = [];
 
-  await mapLimit(cfg.queries, 2, async (query) => {
-    const url = googleNewsRssUrl(query, cfg);
+  // Short windows prevent Google's relevance-ranked, 100-item feed from
+  // hiding new articles behind popular older stories. Keep the archive sweep.
+  const windows = category === "domestic" ? [...new Set([1, Math.min(7, DAYS), DAYS])] : [DAYS];
+  const requests = windows.flatMap(lookbackDays => cfg.queries.map(query => ({query, lookbackDays})));
+  await mapLimit(requests, 2, async ({query, lookbackDays}) => {
+    const url = googleNewsRssUrl(query, cfg, lookbackDays);
 
     try {
       const rss = await requestGoogleRss(url);
-      let items = parseRssItems(rss.text, query, category).slice(0, MAX_PER_QUERY);
+      const parsed = parseRssItems(rss.text, query, category);
+      let items = category === "domestic"
+        ? parsed.sort((a, b) => Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0))
+        : parsed.slice(0, MAX_PER_QUERY);
       const beforeFilter = items.length;
 
       if (category === "domestic") {
@@ -1944,6 +1951,7 @@ async function collectGoogleNews(category, cfg, previous, cache) {
 
       debug.push({
         query,
+        lookbackDays,
         ok: true,
         retries: rss.retries,
         rateLimits: rss.rateLimits,
@@ -1955,6 +1963,7 @@ async function collectGoogleNews(category, cfg, previous, cache) {
     } catch (err) {
       debug.push({
         query,
+        lookbackDays,
         ok: false,
         httpStatus: err.status || null,
         retries: err.retries || 0,
@@ -2133,7 +2142,7 @@ async function main() {
   console.log("Collection complete:", index);
 }
 
-export { scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt };
+export { collectGoogleNews, CATEGORIES, googleNewsRssUrl, parseRssItems, scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main().catch((err) => {
   console.error(err);
