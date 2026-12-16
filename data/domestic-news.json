@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-15T16:45:27.405Z",
+  "generatedAt": "2026-12-16T00:33:56.093Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 520,
+  "count": 533,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -37,7 +37,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 1
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -55,7 +55,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 2
+      "beforeFilter": 2,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -92,7 +92,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 47,
-      "afterFilter": 1
+      "afterFilter": 11
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 0
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 13,
       "afterFilter": 0
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 22,
       "afterFilter": 1
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 1
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 9
     },
     {
@@ -176,22 +176,31 @@
       "afterFilter": 2
     },
     {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 55,
-      "afterFilter": 7
+      "beforeFilter": 53,
+      "afterFilter": 16
     },
     {
-      "query": "\"이라크\" \"신도시\"",
+      "query": "\"한화 건설부문\"",
       "lookbackDays": 7,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 14,
+      "afterFilter": 13
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -200,16 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 61,
-      "afterFilter": 6
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
+      "beforeFilter": 47,
       "afterFilter": 1
     },
     {
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
-      "afterFilter": 40
+      "beforeFilter": 53,
+      "afterFilter": 42
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
-      "afterFilter": 28
+      "beforeFilter": 30,
+      "afterFilter": 27
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -316,8 +316,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 63,
-      "afterFilter": 17
+      "beforeFilter": 62,
+      "afterFilter": 16
     }
   ],
   "articles": [
@@ -3155,6 +3155,186 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문, 하이퍼스케일부터 엣지까지…데이터센터 사업 확대 - 서울경제TV",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "서울경제TV",
+      "publishedAt": "2026-12-16T00:30:18.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wNHNVZ1diSGtrd0UxR0dTZkMySmJJVHE5S19RTnQ5NGNqTUwwQTZ0ejM3cUQtaTBLSExJZTdvaWtHRXJKNnEyNmVBcW1KTGFJTlBJaWdVZWNyZ1FReTFMdDNlM20?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 하이퍼스케일부터 엣지까지…데이터센터 사업 확대 서울경제TV",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 가속화 - 데일리안",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "데일리안",
+      "publishedAt": "2026-12-16T00:25:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVUFLNm9qTFoyZzRHM2c4WkZUbzh4WWRPYXAtSEg3Tm5OSWhNUy0wdEFySEpNTnZuNVduZzdYdmJmWlhVUDRlaWZoUnhxSHJWaHJEdTlQUUtLMXZNcWc2aXdGVlBubEZMZ2dGTjMxQ01vbGl0UE9oWWliQ2VEMWNHU0VFTUpQTy1rZWdhMGI0dW5uUVlYdUgwUWpJSHdWaWtEdzlyY29mTDE4UTlrYnVwVzZYT3IyLUQ2aXdCc3dTbFVlSXE4aVFBMlVqRkdrWmpUSGRpSmI2Zy1oWkEzU3djMjNOQ0tQYVpaNGdRaUJoTFJmQjhqc1I5bkR3WmJfdjZZR0tTN05SNGEyOGlsdzhDcDFyVzVONWc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 가속화 데일리안",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 가속화 - 데일리안",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "데일리안",
+      "publishedAt": "2026-12-16T00:25:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1MVN3bTZkcGRiVjJXVUxuZUpXUkFVaklhOHcyOEZCMzVDYTU2ZS1Vc085c05pa1ZDU0pkR01MRkdXLXdYNmdVRW8tVFU0S1dicmlwdHNMUQ?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 가속화 데일리안",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 고도화 - 아주경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "아주경제",
+      "publishedAt": "2026-12-16T00:23:25.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DMnZWUm9SaGxtdGIxY3BsRUNxdWZYa24tMmkyOHptN3NJa21JUmV5bFFPWGJUa29pZTE3SmdRNHhNQm1hb281enNCTWpnLVRaY3R6OUJMbDRod9IBWEFVX3lxTFBCNS1WbFVDeTJyRkpqb0xUZVpUYVdURG1SVjlTN1NuWEVkZ1FBcnExMV9lSlR4SnV3c29PbVRyYklPS3pOUGdLNm1uU0RNb0hkam44R2J2M18?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 고도화 아주경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설부문, AI 데이터센터 기술력 ‘박차’…도시정비 누적 수주 2.5조 돌파 - 매일경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일경제",
+      "publishedAt": "2026-12-16T00:20:53.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rQWdNZFhNdVU2ZTRkdVAyYjFtWXp2SXdnWkZBNi1Bb2pIVzJyQ1daZXVEemJkQ2FjN0g1aEd0V1c0WU1lSEJERzZOOU1uWkgwZ213N0Etdlk?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, AI 데이터센터 기술력 ‘박차’…도시정비 누적 수주 2.5조 돌파 매일경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "㈜한화 건설부문, 데이터센터 10곳 준공…전력·냉각 기술로 수주 강화 - 뉴스1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-16T00:19:53.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BQnRaNzJlcXg4Qi1wRktjck5IeTdJT2tjbzB3RGRFd3c4ak42WkRuX3ZOTFB2RzdQeGpUeHByYi1zUTBuNDZvanFlVUcxS0xPT240S3lXbUE2c2c?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, 데이터센터 10곳 준공…전력·냉각 기술로 수주 강화 뉴스1",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 확대⋯전력·냉각 기술 경쟁력 강화 - 이투데이",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "이투데이",
+      "publishedAt": "2026-12-16T00:06:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54Y2NQMkM4M09RNnVxWUhwb1FQVi1fQmdScmVKWldXN1lmN2ZOd04yMnNZM0N5Y3g3WWM5bXpSczVYRUlhZ1BFWEd4Nkl5ZXJKcUVkYw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 확대⋯전력·냉각 기술 경쟁력 강화 이투데이",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 사업 확대...시공 역량 앞세워 시장 공략 - 파이낸셜뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-16T00:05:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVnJ3dnpDcHFhLUpkcnR2VENrS0YySlJrRzlQQ3dxOFp1cXptNnkwZFpkeWFlTXhIaWlEOGNvOExPX2tQX3FtZEZFc3lmVWNUcWtTYWV1NWZ2Zw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 사업 확대...시공 역량 앞세워 시장 공략 파이낸셜뉴스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "㈜한화 건설부문, AI 데이터센터 시장 공략 강화…13개 프로젝트 수행 - 헤럴드경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "헤럴드경제",
+      "publishedAt": "2026-12-15T23:51:20.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZaC04bEcwYjRPc3BlbFJRWlAwUTl6OE9yWElfS2sySnBwTThyU053cWFFaU94WFBSUGhaWllnemtoWC0xMElGNm5EREItSTBNNmRQWUZB?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, AI 데이터센터 시장 공략 강화…13개 프로젝트 수행 헤럴드경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
       "title": "[뉴스워커_한화 건설부문] 같은 단지인데 가격 차이 17.7%…‘로얄동·로얄층’의 조건은 - 뉴스워커",
       "titleKo": "",
       "summaryKo": "",
@@ -5011,6 +5191,26 @@
       "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
+      "title": "광명 하안주공 재건축사업…한화 건설부문 1조에 수주 - 매일경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일경제",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxUkw2Y3NJZElvREN1MFE1X1JsMlI5UXNSaGlfektNb24zOHZJYlJOckZ6LWcxUFE4LUZoMHFrN3lzek9LWkhJbFU5aTliTVRBcTdacGJWSjc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "광명 하안주공 재건축사업…한화 건설부문 1조에 수주 매일경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
       "title": "한화 건설부문, 광명 하안주공5단지 수주…정비사업 2.5조원 돌파 - 아주경제",
       "titleKo": "",
       "summaryKo": "",
@@ -6431,6 +6631,26 @@
       "firstSeenAt": "2026-12-14T08:17:48.137Z"
     },
     {
+      "title": "‘하자·부실 시공’ 브랜드 리스크까지… 한화건설, ‘한화포레나지제역’ 대규모 미달 - 경기신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "경기신문",
+      "publishedAt": "2026-11-25T00:59:31.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HN3NWNkV3YkRfMVRRbmRjRkJPWVkzZ3o5M3BiR2g5OVJlUk5OQUJYcFFGa0MyZ0w4aGxFTkZnQ1JWdDg3ZEJjelp3VTB3Z3JxUlBxZVpoeDJYaVJ4bmZZdDdn?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "‘하자·부실 시공’ 브랜드 리스크까지… 한화건설, ‘한화포레나지제역’ 대규모 미달 경기신문",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
       "title": "한화건설, 광명 하안주공5단지 수주… 공사비 1조698억 - 한국건설신문",
       "titleKo": "",
       "summaryKo": "",
@@ -6568,6 +6788,44 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-14T08:17:48.137Z"
+    },
+    {
+      "title": "초대형부터 도심형까지…한화 건설, 데이터센터 사업 영토 넓힌다 - 글로벌이코노믹",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "글로벌이코노믹",
+      "publishedAt": "2026-12-16T00:24:23.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmlzYkhkS0ttdFllcUVyME5ramJTaXlENkxmckhyOW1iR0Ezc2VPUVhBSFFtYzRNamdFanRmMVhDc2dlbzJuLTZlaTdUaHhwa1RFRy04a3h3RGl6eXZHQXFKTzNjN3pDXzdRTWE2NjNTV0RfZEhqdzJzMUQxVVE1MGZwb20?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "초대형부터 도심형까지…한화 건설, 데이터센터 사업 영토 넓힌다 글로벌이코노믹",
+      "relevanceScore": 35,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "한화 건설, 데이터센터 수주 다각화 나서..20여년간 10곳 준공 - 한국정경신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한국정경신문",
+      "publishedAt": "2026-12-15T23:48:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzdXRJbl9BZDBuVnJrd1ZhdGF2cjdiTWFLODZESEJ1YkNsejdoYzZDY0VYWWZCTDNoOHpaa0VObHptMTYzSlVRY2FucXdEZnl5c1E?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설, 데이터센터 수주 다각화 나서..20여년간 10곳 준공 한국정경신문",
+      "relevanceScore": 35,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T00:33:56.093Z"
     },
     {
       "title": "[개장 전 주요 공시] 한화솔루션·한진칼·영원무역·대우건설·셀트리온 등 - 글로벌이코노믹",
@@ -10439,24 +10697,24 @@
     }
   ],
   "incremental": {
-    "reused": 310,
+    "reused": 300,
     "aiProcessed": 0,
-    "added": 3,
+    "added": 13,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 207,
+    "retained": 220,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-15T16:45:27.405Z",
+  "lastNewArticleAt": "2026-12-16T00:33:56.093Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
