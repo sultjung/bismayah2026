@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-16T15:40:14.104Z",
+  "generatedAt": "2026-12-16T16:38:06.118Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 753,
+  "count": 758,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -254,22 +254,22 @@
       "afterFilter": 15
     },
     {
+      "query": "\"العراق\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 13
+    },
+    {
       "query": "\"العراق\" \"مجمع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 6
-    },
-    {
-      "query": "\"العراق\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 14
+      "beforeFilter": 12,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 11
+      "beforeFilter": 20,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 16
+      "beforeFilter": 25,
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 16
+      "beforeFilter": 25,
+      "afterFilter": 17
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 13
     },
     {
@@ -457,7 +457,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 28,
       "afterFilter": 22
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 8
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -497,7 +497,7 @@
       "afterFilter": 18
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -506,11 +506,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"housing project\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -587,15 +587,6 @@
       "afterFilter": 2
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 2
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -605,12 +596,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 7,
+      "afterFilter": 2
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 11,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
-      "afterFilter": 15,
+      "beforeFilter": 315,
+      "afterFilter": 13,
       "details": [
         {
           "id": "alrabiaa",
@@ -816,7 +816,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 5
         },
         {
           "id": "nina",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 4
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 11,
-          "matchedCount": 0
+          "matchedCount": 1
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 6
+          "parsedCount": 31,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -13026,6 +13026,41 @@
       "aiProcessedAt": "2026-12-16T15:40:14.104Z"
     },
     {
+      "title": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 투자위원회, 니나와에서 두 건의 투자 허가 발급",
+      "summaryKo": "이라크 국가투자위원회가 니나와에서 '와탄' 이니셔티브에 따라 두 건의 투자 허가를 발급하였다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-16T14:48:45.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wZGNjV1k5WFdxR0lwSTdUSERyMjlwdWxlMGhhTUl2djRyaTFyRU8wRmtfdnVKalVDSmV2dVNEcTNIVlFua0ZjRmhRTjk?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" وكالة الانباء العراقية (واع)",
+      "relevanceScore": 60,
+      "priority": "normal",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.16, 이라크 국가투자위원회, 니나와에서 두 건의 투자 허가 발급.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T16:38:06.118Z",
+      "aiInputFingerprint": "958d18ed8f5cf0dbd8fb43ff4eea0bc754f3d77f4537e338cd42f6f03194d4a9",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
+    },
+    {
       "title": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" - هذا اليوم",
       "titleKo": "이라크, 니나와에서 '와탄' 이니셔티브에 따른 두 개의 투자 허가 발급",
       "summaryKo": "이라크 국가투자위원회가 니나와에서 '와탄' 이니셔티브에 따라 두 개의 투자 허가를 발급하였다.",
@@ -14258,6 +14293,107 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة",
+      "titleKo": "쿠르드 자치정부, 5% 통일 관세 도입 결정",
+      "summaryKo": "쿠르드 자치정부가 5%의 통일 관세를 도입하기로 결정하였다.\n이 결정은 쿠르드 자치정부의 내각 회의에서 승인되었으며, 회의에서는 또한 중앙 정부와의 대화 및 협력 방안에 대해서도 논의되었다.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-12-16T16:13:35.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/political/62256--5-.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة وافق مجلس وزراء إقليم كردستان، اليوم الأربعاء، على اعتماد التعرفة الجمركية بنسبة 5 بالمئة . وذكرت حكومة إقليم كردستان، في بيان ورد لـ\"ميل\"، أن \"مجلس وزراء إقليم كردستان، عقد اجتماعاً برئاسة رئيس مجلس الوزراء مسرور بارزاني، بحث خلاله عدداً من الملفات المهمة المتعلقة بمشاركة وفد الإقليم في اجتماعات الحوار الوطني بالعاصمة بغداد، وتوحيد التعرفة الجمركية \". وأوضحت أن \"رئيس مجلس الوزراء استعرض، في الفقرة الأولى من الاجتماع، مشاركة وفد الإقليم، الذي ضم رئيس مجلس الوزراء ورئيس الاتحاد الوطني الكردستاني، في جولتي الحوار الوطني اللتين عقدتا في بغداد، بناء على دعوة من رئيس مجلس القضاء الأعلى \". وأشار بارزاني- بحسب البيان- إلى أن \"إقليم كردستان مستعد دائماً لحل جميع المشكلات مع الحكومة الاتحادية بصورة جذرية، من خلال الحوار والتفاوض، وعلى أساس الدستور، مع احترام النظام الاتحادي في العراق \". وفي الفقرة الثانية من الاجتماع، \"بحث وزيرا المالية والاقتصاد والداخلية موضوع توحيد التعرفة الجمركية على جميع البضائع بنسبة 5%، والآثار والنتائج المترتبة على ذلك\"، مشيرة إلى أن مجلس الوزراء وافق على تنفيذ قرار توحيد التعرفة الجمركية، مع الأخذ بنظر الاعتبار الإجراءات الخاصة بحماية المنتج المحلي \". وتابعت أن \"الفقرة الثالثة من الاجتماع، تضمنت مقترحاً قدمه وزير العمل والشؤون الاجتماعية بشأن إعفاء المستفيدين من صندوق دعم المشاريع الصغيرة للشباب ومؤسسة (آيندةي گه‌ش) للقروض الصغيرة (الملغاة)، من نسبة محددة من القروض المتبقية بذمتهم، فضلاً عن إعفائهم من كامل غرامات التأخير، ووافق مجلس الوزراء على المقترح \". جميع الحقوق محفوظة (ميل نيوز)",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة وافق مجلس وزراء إقليم كردستان، اليوم الأربعاء، على اعتماد التعرفة الجمركية بنسبة 5 بالمئة . وذكرت حكومة إقليم كردستان، في بيان ورد لـ\"ميل\"، أن \"مجلس وزراء إقليم كردستان، عقد اجتماعاً برئاسة رئيس مجلس الوزراء مسرور بارزاني، بحث خلاله عدداً من الملفات المهمة المتعلقة بمشاركة وفد الإقليم في اجتماعات الحوار الوطني بالعاصمة بغداد، وتوحيد التعرفة الجمركية \". وأوضحت أن \"رئيس مجلس الوزراء استعرض، في الفقرة الأولى من الاجتماع، مشاركة وفد الإقليم، الذي ضم رئيس مجلس الوزراء ورئيس الاتحاد الوطني الكردستاني، في جولتي الحوار الوطني اللتين عقدتا في بغداد، بناء على دعوة من رئيس مجلس القضاء الأعلى \". وأشار بارزاني- بحسب البيان- إلى أن \"إقليم كردستان مستعد دائماً لحل جميع المشكلات مع الحكومة الاتحادية بصورة جذرية، من خلال الحوار والتفاوض، وعلى أساس الدستور، مع احترام النظام الاتحادي في العراق \". وفي الفقرة الثانية من الاجتماع، \"بحث وزيرا المالية والاقتصاد والداخلية موضوع توحيد التعرفة الجمركية على جميع البضائع بنسبة 5%، والآثار والنتائج المترتبة على ذلك\"، مشيرة إلى أن مجلس الوزراء وافق على تنفيذ قرار توحيد التعرفة الجمركية، مع الأخذ بنظر الاعتبار الإجراءات الخاصة بحماية المنتج المحلي \". وتابعت أن \"الفقرة الثالثة من الاجتماع، تضمنت مقترحاً قدمه وزير العمل والشؤون الاجتماعية بشأن إعفاء المستفيدين من صندوق دعم المشاريع الصغيرة للشباب ومؤسسة (آيندةي گه‌ش) للقروض الصغيرة (الملغاة)، من نسبة محددة من القروض المتبقية بذمتهم، فضلاً عن إعفائهم من كامل غرامات التأخير، ووافق مجلس الوزراء على المقترح \". جميع الحقوق محفوظة (ميل نيوز)",
+      "articleLead": "",
+      "fullText": "كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة كردستان تعتمد التعرفة الجمركية الموحدة بنسبة 5 بالمئة وافق مجلس وزراء إقليم كردستان، اليوم الأربعاء، على اعتماد التعرفة الجمركية بنسبة 5 بالمئة . وذكرت حكومة إقليم كردستان، في بيان ورد لـ\"ميل\"، أن \"مجلس وزراء إقليم كردستان، عقد اجتماعاً برئاسة رئيس مجلس الوزراء مسرور بارزاني، بحث خلاله عدداً من الملفات المهمة المتعلقة بمشاركة وفد الإقليم في اجتماعات الحوار الوطني بالعاصمة بغداد، وتوحيد التعرفة الجمركية \". وأوضحت أن \"رئيس مجلس الوزراء استعرض، في الفقرة الأولى من الاجتماع، مشاركة وفد الإقليم، الذي ضم رئيس مجلس الوزراء ورئيس الاتحاد الوطني الكردستاني، في جولتي الحوار الوطني اللتين عقدتا في بغداد، بناء على دعوة من رئيس مجلس القضاء الأعلى \". وأشار بارزاني- بحسب البيان- إلى أن \"إقليم كردستان مستعد دائماً لحل جميع المشكلات مع الحكومة الاتحادية بصورة جذرية، من خلال الحوار والتفاوض، وعلى أساس الدستور، مع احترام النظام الاتحادي في العراق \". وفي الفقرة الثانية من الاجتماع، \"بحث وزيرا المالية والاقتصاد والداخلية موضوع توحيد التعرفة الجمركية على جميع البضائع بنسبة 5%، والآثار والنتائج المترتبة على ذلك\"، مشيرة إلى أن مجلس الوزراء وافق على تنفيذ قرار توحيد التعرفة الجمركية، مع الأخذ بنظر الاعتبار الإجراءات الخاصة بحماية المنتج المحلي \". وتابعت أن \"الفقرة الثالثة من الاجتماع، تضمنت مقترحاً قدمه وزير العمل والشؤون الاجتماعية بشأن إعفاء المستفيدين من صندوق دعم المشاريع الصغيرة للشباب ومؤسسة (آيندةي گه‌ش) للقروض الصغيرة (الملغاة)، من نسبة محددة من القروض المتبقية بذمتهم، فضلاً عن إعفائهم من كامل غرامات التأخير، ووافق مجلس الوزراء على المقترح \". جميع الحقوق محفوظة (ميل نيوز)",
+      "originalTextLength": 1533,
+      "detailsKo": [
+        "쿠르드 자치정부 내각 회의에서 5% 통일 관세 도입이 승인됨.",
+        "내각 회의에서 중앙 정부와의 대화 및 협력 방안에 대한 논의가 이루어짐.",
+        "소규모 기업 지원을 위한 대출 면제 제안이 내각에서 승인됨."
+      ],
+      "reportBullet": "12.16, 쿠르드 자치정부, 5% 통일 관세 도입 결정.",
+      "reportSubBullets": [
+        "중앙 정부와의 대화 및 협력 방안 논의.",
+        "소규모 기업 지원을 위한 대출 면제 제안 승인."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T16:38:06.118Z",
+      "aiInputFingerprint": "448db97fd4660bcbd36b729094e35d0f85a401763875743a5fd1fb1cb3d96eea",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
+    },
+    {
+      "title": "Iraq signs deals with Chevron, ExxonMobil to develop oil resources - Iraqi News",
+      "titleKo": "이라크, 석유 자원 개발을 위한 쉐브론 및 엑슨모빌과의 계약 체결",
+      "summaryKo": "이라크가 쉐브론 및 엑슨모빌과 석유 자원 및 인프라 개발을 위한 계약을 체결하였다.\n이 계약은 마즈눈 및 웨스트 쿠르나-2 유전의 생산 목표를 설정하며, 마즈눈 유전의 생산량을 하루 970,000 배럴로, 웨스트 쿠르나-2 유전의 생산량을 하루 800,000 배럴로 목표로 하고 있다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-16T16:04:54.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-signs-deals-with-chevron-exxonmobil-to-develop-oil-resources/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Plans to increase Iraq’s oil production have received a fresh boost after signing new deals with major US energy firms. Part of the ceremony held to sign the agreements with Chevron and ExxonMobil on December 16, 2026. Photo: PMO Baghdad (IraqiNews.com) – Plans to increase Iraq’s oil production have received a fresh boost after signing new deals with major US energy firms. Baghdad inked two sets of economic terms agreements on Wednesday with US-based ExxonMobil and Chevron to develop oil resources and infrastructure in Iraq. Under the auspices of Prime Minister Ali al-Zaidi, a ceremony was held in Baghdad to sign the agreements, marking the start of arrangements to develop two major oil fields in the southern part of the country. The agreements set ambitious production targets for the Majnoon and West Qurna-2 oil fields. The development plan for Majnoon aims for an output of 970,000 barrels per day, while the target for the West Qurna-2 field is 800,000 barrels per day. In addition to the development of Iraq’s oil reserves, the agreements involve the execution of a new phase of the Common Seawater Supply Project to secure large volumes of water to be injected into reservoirs and maintain their pressure. The document signed with ExxonMobil aims to develop the Majnoon field in the southern province of Basra, increasing its production capacity to approximately 970,000 barrels per day, up from its current level of nearly 200,000 barrels per day. Majnoon is one of Iraq’s largest oil fields, with a design production capacity of about 450,000 barrels per day. However, only a portion of this capacity is being utilized, following the withdrawal of Shell in 2018 and the subsequent transfer of the field’s management to the state-owned Basra Oil Company (BOC). The arrangements include enhancing oil export capacities through Iraq’s southern terminal to reach 6.6 million barrels per day. The agreement with Chevron outlines procedures for the development of the West Qurna-2 field, with the goal of reaching a production capacity of 800,000 barrels per day. Located about 65 kilometers northwest of Basra, the West Qurna-2 field stands out as one of Iraq’s key oil assets, boasting recoverable reserves estimated at roughly 14 billion barrels. Production at the West Qurna-2 field has ranged between 460,000 and 480,000 barrels per day—accounting for approximately 10 percent of the country’s total output. These agreements support the country’s targets to raise production to 10 million barrels per day by 2032.",
+      "relevanceScore": 50,
+      "priority": "top",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Part of the ceremony held to sign the agreements with Chevron and ExxonMobil on December 16, 2026. Photo: PMO Baghdad (IraqiNews.com) – Plans to increase Iraq’s oil production have received a fresh boost after signing new deals with major US energy firms. Baghdad inked two sets of economic terms agreements on Wednesday with US-based ExxonMobil and Chevron to develop oil resources and infrastructure in Iraq. Under the auspices of Prime Minister Ali al-Zaidi, a ceremony was held in Baghdad to sign the agreements, marking the start of arrangements to develop two major oil fields in the southern part of the country. The agreements set ambitious production targets for the Majnoon and West Qurna-2 oil fields. The development plan for Majnoon aims for an output of 970,000 barrels per day, while the target for the West Qurna-2 field is 800,000 barrels per day. In addition to the development of Iraq’s oil reserves, the agreements involve the execution of a new phase of the Common Seawater Supply Project to secure large volumes of water to be injected into reservoirs and maintain their pressure. The document signed with ExxonMobil aims to develop the Majnoon field in the southern province of Basra, increasing its production capacity to approximately 970,000 barrels per day, up from its current level of nearly 200,000 barrels per day. Majnoon is one of Iraq’s largest oil fields, with a design production capacity of about 450,000 barrels per day. However, only a portion of this capacity is being utilized, following the withdrawal of Shell in 2018 and the subsequent transfer of the field’s management to the state-owned Basra Oil Company (BOC). The arrangements include enhancing oil export capacities through Iraq’s southern terminal to reach 6.6 million barrels per day. The agreement with Chevron outlines procedures for the development of the West Qurna-2 field, with the goal of reaching a production capacity of 800,000 barrels per day. Located about 65 kilometers northwest of Basra, the West Qurna-2 field stands out as one of Iraq’s key oil assets, boasting recoverable reserves estimated at roughly 14 billion barrels. Production at the West Qurna-2 field has ranged between 460,000 and 480,000 barrels per day—accounting for approximately 10 percent of the country’s total output. These agreements support the country’s targets to raise production to 10 million barrels per day by 2032.",
+      "articleLead": "",
+      "fullText": "Part of the ceremony held to sign the agreements with Chevron and ExxonMobil on December 16, 2026. Photo: PMO Baghdad (IraqiNews.com) – Plans to increase Iraq’s oil production have received a fresh boost after signing new deals with major US energy firms. Baghdad inked two sets of economic terms agreements on Wednesday with US-based ExxonMobil and Chevron to develop oil resources and infrastructure in Iraq. Under the auspices of Prime Minister Ali al-Zaidi, a ceremony was held in Baghdad to sign the agreements, marking the start of arrangements to develop two major oil fields in the southern part of the country. The agreements set ambitious production targets for the Majnoon and West Qurna-2 oil fields. The development plan for Majnoon aims for an output of 970,000 barrels per day, while the target for the West Qurna-2 field is 800,000 barrels per day. In addition to the development of Iraq’s oil reserves, the agreements involve the execution of a new phase of the Common Seawater Supply Project to secure large volumes of water to be injected into reservoirs and maintain their pressure. The document signed with ExxonMobil aims to develop the Majnoon field in the southern province of Basra, increasing its production capacity to approximately 970,000 barrels per day, up from its current level of nearly 200,000 barrels per day. Majnoon is one of Iraq’s largest oil fields, with a design production capacity of about 450,000 barrels per day. However, only a portion of this capacity is being utilized, following the withdrawal of Shell in 2018 and the subsequent transfer of the field’s management to the state-owned Basra Oil Company (BOC). The arrangements include enhancing oil export capacities through Iraq’s southern terminal to reach 6.6 million barrels per day. The agreement with Chevron outlines procedures for the development of the West Qurna-2 field, with the goal of reaching a production capacity of 800,000 barrels per day. Located about 65 kilometers northwest of Basra, the West Qurna-2 field stands out as one of Iraq’s key oil assets, boasting recoverable reserves estimated at roughly 14 billion barrels. Production at the West Qurna-2 field has ranged between 460,000 and 480,000 barrels per day—accounting for approximately 10 percent of the country’s total output. These agreements support the country’s targets to raise production to 10 million barrels per day by 2032.",
+      "originalTextLength": 2411,
+      "detailsKo": [
+        "마즈눈 유전의 현재 생산량은 하루 약 200,000 배럴이며, 계약 체결 후 생산 능력을 970,000 배럴로 증가시킬 계획.",
+        "웨스트 쿠르나-2 유전은 하루 800,000 배럴의 생산 목표를 설정하고 있으며, 이 유전의 회수 가능한 매장량은 약 140억 배럴로 추정.",
+        "계약에는 일반 해수 공급 프로젝트의 새로운 단계 실행도 포함되어 있어, 저장소에 주입할 대량의 물을 확보할 계획."
+      ],
+      "reportBullet": "12.16, 이라크, 쉐브론 및 엑슨모빌과 석유 자원 개발 계약 체결.",
+      "reportSubBullets": [
+        "마즈눈 유전의 생산량을 하루 970,000 배럴로 증가시키는 계획 포함.",
+        "웨스트 쿠르나-2 유전의 생산량 목표는 하루 800,000 배럴."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 85,
+      "importance_score": 85,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T16:38:06.118Z",
+      "aiInputFingerprint": "382406ea06c6f50d162d59cff4f105b144e16b9742ba914c3f70359cb9c719f2",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
     },
     {
       "title": "الزيدي يوجه بإعداد هويات اقتصادية للمحافظات تستند إلى مواردها وثرواتها",
@@ -22664,19 +22800,19 @@
     },
     {
       "title": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق‌",
-      "titleKo": "이라크, 새로운 군사 공군 기지 건설 결정",
-      "summaryKo": "이라크 정부가 새로운 군사 공군 기지를 건설하기로 결정하였다.\n이 결정은 이라크 총리실의 공식 발표에 따라 이루어졌으며, 기존의 평화 기지를 대체할 예정이다.",
+      "titleKo": "이라크, 새로운 공군 기지 건설 결정",
+      "summaryKo": "이라크 정부가 새로운 군용 공군 기지를 건설하기로 결정하였다.\n이 결정은 이라크 내 여러 주에 분산된 15개 이상의 공군 기지와 관련이 있다.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1224",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "cleanText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "cleanText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "originalTextLength": 1137,
+      "fullText": "مجلس الوزراء يقرر إنشاء قاعدة جوية جديدة في العراق وكالة اليوم- بغداد قرر مجلس الوزراء، اليوم الثلاثاء، انشاء قاعدة جوية عسكرية جديدة في العراق. وبحسب بيان للمكتب الاعلامي لرئيس مجلس الوزراء، فأن المجلس قرر في جلسته الاعتيادية اليوم \"إلزام الشركة المنفذة لمشروع معسكر الرشيد بإنشاء قاعدة جوية بديلاً عن قاعدة السلام الجوية، بعد استحصال الموافقات اللازمة\". ولدى العراق ما لا يقل عن 15 قاعدة جوية منتشرة في مختلف محافظات البلاد. إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "originalTextLength": 1116,
       "relevanceScore": 50,
       "priority": "high",
       "matchedRules": [
@@ -22688,63 +22824,13 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "detailsKo": [
-        "이라크에는 현재 15개 이상의 군사 공군 기지가 존재한다.",
-        "새로운 기지는 알라시드 캠프 프로젝트를 수행하는 회사에 의해 건설될 예정이다."
+        "정부는 알라시드 캠프 프로젝트를 수행하는 회사에 평화 기지를 대체할 새로운 공군 기지를 건설하도록 의무화하였다.",
+        "필요한 승인 절차를 완료한 후 이행될 예정이다."
       ],
-      "reportBullet": "2023.10.03, 이라크 정부, 새로운 군사 공군 기지 건설 결정.",
+      "reportBullet": "10.3, 이라크 정부, 새로운 군용 공군 기지 건설 결정.",
       "reportSubBullets": [
-        "기존의 평화 기지를 대체하는 형태로 건설될 예정이다.",
-        "필요한 승인 절차가 완료된 후 진행된다."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "7d97e97a899efba8a5e0000e6adbfcb95acac53606947c00917bb9ed0eb95e84",
-      "aiProcessedAt": "2026-12-16T15:40:14.104Z"
-    },
-    {
-      "title": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق‌",
-      "titleKo": "이라크, 첫 고속도로 교통 분기점 개통",
-      "summaryKo": "이라크 내무부 장관 압둘 아미르 샴리, 알안바르주 팔루자에서 첫 고속도로 교통 분기점을 개통.\n현재 7개의 분기점이 건설 중이며, 이는 주요 고속도로의 교통 흐름을 관리하고 사고를 예방하기 위한 조치로 추진됨.",
-      "source": "Today Agency",
-      "publishedAt": "",
-      "publishedDateSource": "unknown",
-      "url": "https://today-agency.net/Details/1926",
-      "query": "iraq-media-site:today-agency",
-      "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "cleanText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "articleLead": "",
-      "fullText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "originalTextLength": 1389,
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발"
-      ],
-      "excludedRules": [],
-      "language": "ar",
-      "country": "Iraq",
-      "collection_method": "iraq-media-direct",
-      "sourceType": "iraq-media-direct",
-      "detailsKo": [
-        "첫 고속도로 교통 분기점은 '킬로 28'에 위치.",
-        "교통 사고로 인한 인명 피해를 줄이기 위한 노력의 일환으로 개통됨.",
-        "내무부 장관과 경찰 관련 고위 관계자들이 참석하여 개통식 진행."
-      ],
-      "reportBullet": "10.1, 이라크 내무부, 첫 고속도로 교통 분기점 개통.",
-      "reportSubBullets": [
-        "첫 분기점은 팔루자에 위치하며, 교통 안전을 위한 조치로 설계됨.",
-        "현재 7개의 추가 분기점이 건설 중."
+        "알라시드 캠프 프로젝트 수행 회사에 새로운 기지 건설 의무화.",
+        "기존 평화 기지를 대체하는 형태로 진행."
       ],
       "reportImplication": "",
       "politicalActors": [],
@@ -22758,8 +22844,158 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "1b07a3d4810f347200d76d94643eee44c137b60080c060faba0026cc71f24c48",
-      "aiProcessedAt": "2026-12-16T15:40:14.104Z"
+      "aiInputFingerprint": "9c648ca9f2619920bbf4726e08a1b86da1c60abf47cc48029d29f1f9e3db898d",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
+    },
+    {
+      "title": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق‌",
+      "titleKo": "이라크, 첫 고속도로 교통 구역 개통",
+      "summaryKo": "이라크 내무부 장관 압델 아미르 샴리, 알안바르주 팔루자에서 첫 고속도로 교통 구역 개통.\n현재 7개의 교통 구역이 건설 중이며, 이 구역은 교통 흐름을 관리하고 사고를 예방하기 위한 조치의 일환으로 개통됨.",
+      "source": "Today Agency",
+      "publishedAt": "",
+      "publishedDateSource": "unknown",
+      "url": "https://today-agency.net/Details/1926",
+      "query": "iraq-media-site:today-agency",
+      "category": "overseas",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "cleanText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "articleLead": "",
+      "fullText": "الشمري يفتتح أول قاطع مرور للطرق السريعة في العراق افتتح وزير الداخلية، عبد الامير الشمري، اليوم الاحد، أول قاطع مرور للطرق السريعة في العراق بمدينة الفلوجة ضمن 7 قواطع يتم إنشاؤها حالياً. وذكرت وزارة الداخلية في بيان تلقته /وكالة اليوم/ أن \"وزير الداخلية عبد الأمير الشمري افتتح قاطع مرور الطريق السريع (كيلو 28) في مدينة الفلوجة بمحافظة الأنبار، ويعد أول قاطع مرور في العراق للطرق السريعة، ورافق سيادته وكيل الوزارة لشؤون الشرطة وعدد من القادة في الوزارة وممثلون عن المحافظة\". وأضافت أن \"افتتاح هذا القاطع يأتي من ضمن 7 قواطع يتم إنشاؤها حالياً، في ظل اهتمام الوزارة بالطرق السريعة الرئيسة ولمتابعة حركة السير ومنع وقوع الحوادث التي يذهب ضحيتها العشرات خلال الحوادث المرورية\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "originalTextLength": 1368,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "첫 고속도로 교통 구역은 팔루자에 위치.",
+        "교통 구역 개통은 교통 사고를 줄이기 위한 노력의 일환.",
+        "현재 7개의 교통 구역이 동시에 건설 중."
+      ],
+      "reportBullet": "10.1, 이라크 내무부, 첫 고속도로 교통 구역 개통.",
+      "reportSubBullets": [
+        "교통 구역은 팔루자에 위치.",
+        "교통 흐름 관리 및 사고 예방을 목표로 함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-11-30T03:54:54.971Z",
+      "aiInputFingerprint": "dabe583c11836903c3030b180b20b3ec8c4eb6b750a458a924e1b1ba46c5c235",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
+    },
+    {
+      "title": "وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي",
+      "titleKo": "이라크 내무장관, 이란 대사와의 회담에서 국가 주권 강화 의지 표명",
+      "summaryKo": "이라크 내무장관 야세르 말리키가 이란 대사와의 회담에서 이라크 정부가 국가 주권을 강화하고 모든 영토에 대한 권한을 확립할 것이라고 밝혔다.\n또한, 정치적 및 안보적 상황에 대한 논의가 이루어졌으며, 지역의 안정과 안보를 위한 외교적 대화의 중요성을 강조했다.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-12-16T16:16:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/political/62257--.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي أكد وزير الداخلية ياسر المالكي، اليوم الأربعاء، أن الحكومة العراقية ماضية في تنفيذ رؤيتها الرامية إلى ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي العراقية . وذكر بيان لمكتبه الإعلامي ورد لـ\"ميل\"، أن \"وزير الداخلية استقبل السفير الإيراني لدى العراق محمد كاظم آل صادق لبحث مستجدات الأوضاع العامة في المنطقة، وتبادل وجهات النظر بشأن التطورات السياسية والأمنية وانعكاساتها على أمن المنطقة واستقرارها \". وأكد المالكي أن \"الحكومة العراقية ماضية في تنفيذ رؤيتها الرامية إلى ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي العراقية، بما يضمن حماية أمن البلاد وصون استقرارها، ويعزز دور المؤسسات الدستورية والأجهزة الأمنية في أداء مسؤولياتها \". وأشار إلى أن \"اللقاء تناول أهمية استمرار الحوار والتواصل الدبلوماسي، بما يسهم في تعزيز التفاهم المتبادل، وتغليب مسارات التهدئة والحلول السياسية، ودعم الجهود الرامية إلى تجنيب المنطقة مزيداً من التوتر والتصعيد \". جميع الحقوق محفوظة (ميل نيوز)",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي أكد وزير الداخلية ياسر المالكي، اليوم الأربعاء، أن الحكومة العراقية ماضية في تنفيذ رؤيتها الرامية إلى ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي العراقية . وذكر بيان لمكتبه الإعلامي ورد لـ\"ميل\"، أن \"وزير الداخلية استقبل السفير الإيراني لدى العراق محمد كاظم آل صادق لبحث مستجدات الأوضاع العامة في المنطقة، وتبادل وجهات النظر بشأن التطورات السياسية والأمنية وانعكاساتها على أمن المنطقة واستقرارها \". وأكد المالكي أن \"الحكومة العراقية ماضية في تنفيذ رؤيتها الرامية إلى ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي العراقية، بما يضمن حماية أمن البلاد وصون استقرارها، ويعزز دور المؤسسات الدستورية والأجهزة الأمنية في أداء مسؤولياتها \". وأشار إلى أن \"اللقاء تناول أهمية استمرار الحوار والتواصل الدبلوماسي، بما يسهم في تعزيز التفاهم المتبادل، وتغليب مسارات التهدئة والحلول السياسية، ودعم الجهود الرامية إلى تجنيب المنطقة مزيداً من التوتر والتصعيد \". جميع الحقوق محفوظة (ميل نيوز)",
+      "articleLead": "",
+      "fullText": "وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي وزير الداخلية للسفير الإيراني: الحكومة العراقية ماضية في ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي أكد وزير الداخلية ياسر المالكي، اليوم الأربعاء، أن الحكومة العراقية ماضية في تنفيذ رؤيتها الرامية إلى ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي العراقية . وذكر بيان لمكتبه الإعلامي ورد لـ\"ميل\"، أن \"وزير الداخلية استقبل السفير الإيراني لدى العراق محمد كاظم آل صادق لبحث مستجدات الأوضاع العامة في المنطقة، وتبادل وجهات النظر بشأن التطورات السياسية والأمنية وانعكاساتها على أمن المنطقة واستقرارها \". وأكد المالكي أن \"الحكومة العراقية ماضية في تنفيذ رؤيتها الرامية إلى ترسيخ سيادة الدولة وبسط سلطتها على جميع الأراضي العراقية، بما يضمن حماية أمن البلاد وصون استقرارها، ويعزز دور المؤسسات الدستورية والأجهزة الأمنية في أداء مسؤولياتها \". وأشار إلى أن \"اللقاء تناول أهمية استمرار الحوار والتواصل الدبلوماسي، بما يسهم في تعزيز التفاهم المتبادل، وتغليب مسارات التهدئة والحلول السياسية، ودعم الجهود الرامية إلى تجنيب المنطقة مزيداً من التوتر والتصعيد \". جميع الحقوق محفوظة (ميل نيوز)",
+      "originalTextLength": 1090,
+      "detailsKo": [
+        "이라크 정부는 국가 주권을 강화하고 모든 영토에 대한 권한을 확립할 계획.",
+        "정치적 및 안보적 상황에 대한 논의가 이란 대사와의 회담에서 이루어짐.",
+        "외교적 대화와 상호 이해 증진의 중요성이 강조됨."
+      ],
+      "reportBullet": "12.16, 이란 대사, 이라크 내무장관과 회담.",
+      "reportSubBullets": [
+        "이라크 정부의 국가 주권 강화 계획 논의.",
+        "지역 안정과 안보를 위한 외교적 대화의 중요성 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "야세르 말리키"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T16:38:06.118Z",
+      "aiInputFingerprint": "d6508329d32503073728d6d31a20097bf58c47b5167a3f5974a54e8a07b2852d",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
+    },
+    {
+      "title": "معهد القرار الكوردستاني يتجه لتدويل الخلافات بين بغداد وأربيل ويدعو إلى قرار أممي لحلها",
+      "titleKo": "쿠르드스탄 결정 연구소, 바그다드와 아르빌 간의 갈등 국제화 추진",
+      "summaryKo": "쿠르드스탄 결정 연구소의 사르다르 압둘라 소장이 바그다드와 아르빌 간의 갈등을 해결하기 위한 포괄적인 프로젝트를 준비 중이라고 발표.\n이 프로젝트는 1400페이지 이상의 역사적 및 법적 문서에 기반하고 있으며, 유엔 안전보장이사회의 결정을 촉구하고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-16T16:12:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4283478",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- السليمانية أعلن رئيس معهد القرار الكوردستاني، سردار عبد الله، يومالأربعاء، إعداد مشروع متكامل لمعالجة الخلافات بين إقليم كوردستان والحكومةالاتحادية، يستند إلى دراسة أكثر من 1400 صفحة من الوثائق التاريخية والقانونية،داعياً مجلس الأمن الدولي إلى إصدار قرار ملزم وتعيين مبعوث أممي خاص للإشر...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "detailsKo": [
+        "사르다르 압둘라, 갈등 해결을 위한 프로젝트 발표.",
+        "프로젝트는 1400페이지 이상의 문서에 기반.",
+        "유엔 안전보장이사회에 결정을 요청."
+      ],
+      "reportBullet": "12.16, 쿠르드스탄 결정 연구소, 바그다드-아르빌 갈등 해결 프로젝트 발표.",
+      "reportSubBullets": [
+        "갈등 해결을 위한 포괄적인 접근 방식 제안.",
+        "역사적 및 법적 문서 분석을 통한 근거 마련."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "사르다르 압둘라"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T16:38:06.118Z",
+      "aiInputFingerprint": "b92e04f75715c6e432db6cffec73c7b9cb5dd8f8b20ef0c8ac811c8d7510fc34",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
     },
     {
       "title": "فيديو | العراق وأمريكا.. اختبار الانتقال من الاتفاقيات إلى التنفيذ | #المؤشر",
@@ -23374,16 +23610,16 @@
       "aiProcessedAt": "2026-12-16T11:42:47.372Z"
     },
     {
-      "title": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق - elghad.news",
-      "titleKo": "세계은행, 이라크 1047km 철도 현대화 프로젝트 승인",
-      "summaryKo": "세계은행이 이라크의 1047km 철도 현대화 프로젝트를 승인하였다.",
-      "source": "elghad.news",
+      "title": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق - بوابة الغد",
+      "titleKo": "세계은행, 이라크 철도 현대화 프로젝트 승인",
+      "summaryKo": "세계은행이 이라크의 1,047km 철도 현대화 프로젝트를 승인하였다.",
+      "source": "بوابة الغد",
       "publishedAt": "2026-12-16T09:44:51.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA2XzU4b2Z4SlhMNkltOTNNbXdLejUxYW9pU0hfY0UxQjU1RTVQUzIyLVRLVlFCdzcwRVlpUU15ZUU?oc=5",
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
       "category": "overseas",
-      "description": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق elghad.news",
+      "description": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق بوابة الغد",
       "relevanceScore": 45,
       "priority": "high",
       "matchedRules": [
@@ -23401,12 +23637,12 @@
       "importanceScore": 70,
       "importance_score": 70,
       "bismayahRelevance": "none",
-      "constructionImpact": "medium",
+      "constructionImpact": "high",
       "reportUsefulness": "include",
       "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-12-16T10:40:25.915Z",
-      "aiInputFingerprint": "527cffba52211c0c74a33237d68e13e65c68f626fa75cceed5c9c5f1d4c59d6f",
-      "aiProcessedAt": "2026-12-16T10:40:25.915Z"
+      "aiInputFingerprint": "379d02b7734501c7c4c245297e04cb961e7ddea03258a6b4c2de0fd1a323b05d",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
     },
     {
       "title": "بالوثيقة.. رئيس مجلس ديالى يطالب بتحديد موعد لعودة مهجّري المقدادية",
@@ -32520,18 +32756,18 @@
     {
       "title": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران‌",
       "titleKo": "미국 재무부, 이라크 플라이 바그다드 항공사에 제재 발표",
-      "summaryKo": "미국 재무부가 이라크 플라이 바그다드 항공사와 관련된 인물에 대해 제재를 발표하였다.\n제재 대상에는 이란 혁명수비대와 연관된 인물들이 포함되어 있으며, 이들은 이라크 내 미국 및 연합군에 대한 공격에 연루된 것으로 알려졌다.",
+      "summaryKo": "미국 재무부가 이라크 플라이 바그다드 항공사와 관련된 개인에 대해 새로운 제재를 발표했다.\n제재 대상에는 이란 혁명수비대와 연관된 인물들이 포함되어 있다.",
       "source": "Today Agency",
       "publishedAt": "",
       "publishedDateSource": "unknown",
       "url": "https://today-agency.net/Details/1929",
       "query": "iraq-media-site:today-agency",
       "category": "overseas",
-      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "cleanText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
+      "description": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية لا تنتمي الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "cleanText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
       "articleLead": "",
-      "fullText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار هيئة الإعلام والاتصالات تقرر استمرار حجب \"تلغرام\" في العراق حتى إشعار آخر الإعلام الأمني: لن يكون هناك أي تساهل مع مستهدفي أمن العراق ومقدراته الاقتصادية أياً كانت هويتهم © جميع الحقوق محفوظة",
-      "originalTextLength": 2188,
+      "fullText": "الخزانة الأمريكية تصدر عقوبات على شركة فلاي بغداد للطيران أظهر الموقع الإلكتروني لوزارة الخزانة الأمريكية، اليوم الاثنين أن الولايات المتحدة أصدرت عقوبات جديدة، تستهدف أفرادا مرتبطين بحركة المقاومة الإسلامية (حماس) وشخصا له علاقة بشركة فلاي بغداد للطيران العراقية. وذكرت الوزارة في بيان نشرته على موقعها، أن\"حسين مؤنس العبودي، المعروف علناً باسم حسين مؤنس هو عضو بارز في كتائب حزب الله ويشغل حالياً منصب رئيس حزب كتائب حقوق السياسي، حركة حقوق\". وأضافت، أن\"مؤنس كان سابقًا رئيسًا للعلاقات الحكومية في كتائب حزب الله، وبهذه الصفة كان مشاركًا في العديد من جوانب أنشطة كتائب حزب الله، بما في ذلك خطط كتائب حزب الله لجمع معلومات استخباراتية عن العراقيين الذين تم تحديدهم على أنهم يعملون مع الولايات المتحدة أو اختطافهم أو حتى اغتيالهم وكذلك التخطيط لهجمات على أهداف مدنية بمساعدة فيلق القدس التابع للحرس الثوري الإيراني\". وأشارت إلى\"فرض عقوبات على رياض علي حسين العزاوي\"، وذكرت أنه\"متخصصا في المركبات الجوية بدون طيار (UAV) ومهندس في مديرية المعدات الفنية التابعة للجنة الحشد الشعبي (DTE)، والتي يرأسها كتائب حزب الله السابق المصنفة على لائحة الإرهاب الأمريكية المسؤول صلاح مهدي حنتوش المكصوصي وأدرج مكتب مراقبة الأصول الأجنبية المكصوصي على قائمة العقوبات في عام 2012 لتورطه في هجمات كتائب حزب الله على القوات الأمريكية وقوات التحالف في العراق\". وبينت، أن\"العزاوي و PMC DTE يحتفظ بعلاقات مع كتائب حزب الله ويشاركون في تدريب المقاتلين العراقيين على مجموعة واسعة من الأسلحة المشتراة أو المصنعة وعثر على بصمات العزاوي على صاروخ إيراني أطلق في محيط القوات الأمريكية في العراق عام 2021\". إقليم كردستان يعطل الدوام الرسمي ليوم غد بمناسبة عيد النصر اعتقال رئيس اتحاد نقابات العمال في العراق بتهم فساد ورشوة شرقي بغداد وزير التربية يوجه باستمرار الدوام الحضوري وعدم التحول إلى التعليم الإلكتروني التجارة: إطلاق تجهيز الحصة الثامنة من مادة الطحين ضمن مفردات البطاقة التموينية النزاهة تطيح برئيس الاتحاد العام لنقابات العمال على خلفيَّة تسلُّم رشوةٍ الخارجية الأميركية: تمديد مهمة توم باراك مبعوثا خاصا إلى العراق وسوريا لـ 6 أشهر أخرى جهاز مكافحة الإرهاب يضبط 6 طائرات مسيرة بمحركات نفاثة في المثنى الزيدي يوجه بإيجاد هوية اقتصادية منتجة خاصة بكل محافظة بحسب مواردها وثرواتها النزاهة تضبط مسؤولاً في بلديَّة العمارة تستَّر على تجاوزٍ عقاريٍّ بقيمة ملياري دينار © جميع الحقوق محفوظة",
+      "originalTextLength": 2167,
       "relevanceScore": 45,
       "priority": "high",
       "matchedRules": [
@@ -32543,54 +32779,53 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "detailsKo": [
-        "미국 재무부는 하산 무니스 알아부디를 제재 대상으로 지정하였으며, 그는 카타이브 헤즈볼라의 주요 인물로 알려져 있다.",
-        "리야드 알리 후세인 알아자위도 제재를 받았으며, 그는 드론 전문 엔지니어로 카타이브 헤즈볼라와의 관계가 확인되었다.",
-        "제재 대상들은 이라크 내 미국 및 연합군에 대한 공격 계획에 관여한 것으로 보인다."
+        "제재 대상 중 한 명은 하산 무니스 알 아부디로, 그는 카타이브 헤즈볼라의 주요 인물로 알려져 있다.",
+        "또 다른 제재 대상인 리야드 알리 후세인 알 아자위는 드론 기술 전문가로, 카타이브 헤즈볼라와의 관계가 확인되었다."
       ],
-      "reportBullet": "M.D, 미국 재무부, 이라크 플라이 바그다드 항공사에 제재 발표.",
+      "reportBullet": "10.2, 미국 재무부, 이라크 플라이 바그다드 항공사 제재 발표.",
       "reportSubBullets": [
-        "제재 대상에는 카타이브 헤즈볼라와 연관된 인물들이 포함됨.",
-        "이들은 이라크 내 미국 및 연합군에 대한 공격 계획에 연루됨."
+        "제재는 이란 혁명수비대와의 연관성을 이유로 하였다.",
+        "제재 대상 인물들은 미국 및 동맹군에 대한 공격 계획에 관여한 것으로 알려져 있다."
       ],
       "reportImplication": "",
       "politicalActors": [
-        "하산 무니스 알아부디",
-        "리야드 알리 후세인 알아자위"
+        "하산 무니스 알 아부디",
+        "리야드 알리 후세인 알 아자위"
       ],
       "weeklySignal": "",
       "possibleImpact": "",
       "reportCategory": "politics",
-      "importanceScore": 75,
-      "importance_score": 75,
+      "importanceScore": 70,
+      "importance_score": 70,
       "bismayahRelevance": "none",
       "constructionImpact": "low",
       "reportUsefulness": "watch",
       "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
-      "aiInputFingerprint": "109d57ecdc57dddb82d9eeba4bb3cdd576afa552e0ac6876c577de5cca9ae806",
-      "aiProcessedAt": "2026-12-16T15:40:14.104Z"
+      "aiInputFingerprint": "7861e76b45df8c4bab5c689b22dd1d2d701e977f0f185a233c3b8f3b43c8a8c1",
+      "aiProcessedAt": "2026-12-16T16:38:06.118Z"
     }
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 171,
-    "aiProcessed": 13,
-    "added": 8,
-    "changed": 3,
-    "excluded": 3,
+    "reused": 181,
+    "aiProcessed": 9,
+    "added": 5,
+    "changed": 4,
+    "excluded": 2,
     "failed": 0,
-    "retained": 571,
+    "retained": 568,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T15:40:14.104Z",
+  "lastNewArticleAt": "2026-12-16T16:38:06.118Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
