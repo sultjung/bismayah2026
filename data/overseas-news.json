@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-16T01:35:28.657Z",
+  "generatedAt": "2026-12-16T02:40:13.601Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -218,7 +218,7 @@
       "afterFilter": 4
     },
     {
-      "query": "\"Hanwha\" \"Bismayah\"",
+      "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -227,11 +227,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Hanwha\" \"Iraq\"",
+      "query": "\"Hanwha\" \"Bismayah\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 30,
       "afterFilter": 13
     },
     {
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 11
     },
     {
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 11
+      "beforeFilter": 27,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 25,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 15
+      "beforeFilter": 26,
+      "afterFilter": 17
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,16 +448,25 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 5
+    },
+    {
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 29,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 28,
       "afterFilter": 23
     },
     {
@@ -466,15 +475,6 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
-    },
-    {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 14
     },
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 22
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 330,
-      "afterFilter": 8,
+      "beforeFilter": 315,
+      "afterFilter": 7,
       "details": [
         {
           "id": "alrabiaa",
@@ -945,8 +945,8 @@
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 0
             }
           ],
           "list": [
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 6
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 1
+          "parsedCount": 31,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -30853,13 +30853,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 176,
-    "aiProcessed": 1,
+    "reused": 171,
+    "aiProcessed": 0,
     "added": 0,
-    "changed": 1,
+    "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 536,
+    "retained": 542,
     "pending": 0,
     "deferred": 0
   },
@@ -30870,7 +30870,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

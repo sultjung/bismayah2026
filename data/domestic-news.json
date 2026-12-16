@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-16T01:35:28.657Z",
+  "generatedAt": "2026-12-16T02:40:13.601Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 554,
+  "count": 572,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
-      "afterFilter": 25
+      "beforeFilter": 50,
+      "afterFilter": 43
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 25
+      "beforeFilter": 43,
+      "afterFilter": 42
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -110,7 +110,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 13,
-      "afterFilter": 0
+      "afterFilter": 1
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -118,8 +118,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 1
+      "beforeFilter": 18,
+      "afterFilter": 2
     },
     {
       "query": "비스마야",
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 9
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
-      "afterFilter": 30
+      "beforeFilter": 54,
+      "afterFilter": 46
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 28
+      "beforeFilter": 47,
+      "afterFilter": 45
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,17 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
-      "afterFilter": 5
-    },
-    {
-      "query": "\"한화\" \"플랜트\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 46,
-      "afterFilter": 2
+      "beforeFilter": 60,
+      "afterFilter": 6
     },
     {
       "query": "비스마야",
@@ -230,13 +221,22 @@
       "afterFilter": 21
     },
     {
+      "query": "\"한화\" \"플랜트\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 46,
+      "afterFilter": 3
+    },
+    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
-      "afterFilter": 32
+      "beforeFilter": 46,
+      "afterFilter": 31
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 58
+      "beforeFilter": 60,
+      "afterFilter": 59
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 95,
-      "afterFilter": 82
+      "beforeFilter": 93,
+      "afterFilter": 80
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 69,
-      "afterFilter": 62
+      "afterFilter": 63
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -1333,6 +1333,27 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 사업 확대… AI 인프라 시장 공략 가속 - Korea IT Times",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Korea IT Times",
+      "publishedAt": "2026-12-16T02:22:56.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdThLZGVsakxKNHlTdkhnRlBybk1DdzlNTlBYVzV2UWVSUXdSR3JGVVU5UVV0Mm4tWDJYcEFxRkFrUEh1YTBrM3QyVmoxYXhsOXhvME9zbmpBbnMzdlo1NDV6RF9lZFBHdEJGaFJ1R1c?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 사업 확대… AI 인프라 시장 공략 가속 Korea IT Times",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
     },
     {
       "title": "[굿모닝! 30일 건설업계 소식] 현대건설·롯데건설·SK에코플랜트·한화 건설부문·호반건설·중흥그룹·LH - 굿모닝경제",
@@ -3195,6 +3216,226 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문, 데이터센터 10곳 준공…전력·냉각 기술로 수주 경쟁력 강화 - 오피니언뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "오피니언뉴스",
+      "publishedAt": "2026-12-16T02:36:24.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QRGswWDVYMzVNV21VVFlTcjdRSjRsRnJtQjVoZVpwcTVWd1dVdThsTkZ1SWh3NmJLd0NfY1RlYkNTMVdVRnhZbi1FMDl3TmxZSHY1N2M5bFEydWlTQ0Y3NHhQMkVQNWF5QzM1dlNsLWQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 10곳 준공…전력·냉각 기술로 수주 경쟁력 강화 오피니언뉴스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화한다 - 매일일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일일보",
+      "publishedAt": "2026-12-16T02:27:47.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16a3ZwTXJOcFNyXzVvdUVRZzhqdmRRbVVBTkxkVEJYbm11TmRRdk1IN25lVjViLV9MRUNCWDdjVDJhZ280NDBfN0E1cEN3YXVFTlI2eHQxUXVZYU9tWDd3REJZNkY?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화한다 매일일보",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 공략 강화…전력·냉각 역량 다졌다 - 중소기업신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "중소기업신문",
+      "publishedAt": "2026-12-16T02:12:50.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nWTBQZGtfUFNGVlhkdEVGQjc3OER5aGFKVWFIc3hJOFNnaG9Wd1hnSG5hUUxYUXdKR2ZURC1UQzJXMGFNQ05VTjVrRGpUUXVTQ1A0TGN1cWQyemdSWGJORTVrem45M2EzT1ZfOQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 공략 강화…전력·냉각 역량 다졌다 중소기업신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 경쟁력 확보 - 미디어파인",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "미디어파인",
+      "publishedAt": "2026-12-16T02:04:17.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHNXJoeFJEVGRFbm82ZlQwSTY5bm9GU1pfbmxsLUtMQVFZSEc5dWlEcmVUSFl6NU95NkhGVXZ0VklJQ2lYTElhblNyLWZFcTlnZ3hYMWVZanZiVkNSRXAwLWFLaENpNmF0OHhoU3lB?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 경쟁력 확보 미디어파인",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 속도 - 뉴스포스트",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스포스트",
+      "publishedAt": "2026-12-16T01:58:32.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42NkxQUHBabHpDZURQSHdyQktvZDRyeTg2M3hVUzFVUGtKbmdEamJtWmhyX3RxbHU0UjRreE1hY3pvdk9qak9UZ1cyR0xyWmN0czZ0dUxreHZhQUFCNHNBN3JrZmt4X1ND?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 속도 뉴스포스트",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "㈜한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 고도화 - 브릿지경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "브릿지경제",
+      "publishedAt": "2026-12-16T01:53:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OZjM0VUYzRjZPT1cxRXFuMWNwNjV3cjhraHZsenZkU25JYmVpVUtNSTdtbmFBTEgxc3Nra3FHVXZLTElLNG5DT2V0b29WWlBBUG9IWnVxOVpkZw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 고도화 브릿지경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 직류·액체냉각 기술로 데이터센터 승부 - www.fetv.co.kr",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "www.fetv.co.kr",
+      "publishedAt": "2026-12-16T01:42:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwU2V5WjBNYmZIR2J2a2dMOVFONlNvbFdzb0xBcEZ3YjVtYXZHYzloRXBHQ2dycnl3VUVuLVRhZVB6ci0zQ2NXc3hYamJQbFdhaDlLRlBRNy1WaTRzbk5QQjY0Sk1IdVdk?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 직류·액체냉각 기술로 데이터센터 승부 www.fetv.co.kr",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화…하이퍼스케일부터 엣지까지 - 공감신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "공감신문",
+      "publishedAt": "2026-12-16T01:37:10.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BZ3lkQldhMVpnZGI3T3htd0VZM3hlTWo3MnhhTVNoUHhoUlFrR1dyNUJMV1hBbC0yYTdEQ19OSUV4VWhnd181bl9wMzQtWkR0VUpxZ1c5b0FQM1IzU0NWSlN6VjdadVlz?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화…하이퍼스케일부터 엣지까지 공감신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "[건설브리핑] 한화 건설부문, 데이터센터 사업 경쟁력 강화 외 - 서울파이낸스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-16T01:33:10.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZ29GVndNdG1iWFcyUkMybnNQT2IzdDV5N3AxbnpvUGdFLVdYMjFxWEVCZVE4VEVmRWJrazFCSXQtMlhKblFPMjV0Z1pOZi0xNk9WMXFJNG40QmwzcndITmxIWWhWbkJOV1E?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[건설브리핑] 한화 건설부문, 데이터센터 사업 경쟁력 강화 외 서울파이낸스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "[건설업계 동향] 한화 건설부문ㆍ일신건영ㆍSH (12.16) - 위클리오늘",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "위클리오늘",
+      "publishedAt": "2026-12-16T01:30:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKSF93bThaQmlnRDRXdFlQTXRXbm9PSG9nTUhnNE4wR3Q5WWZjVGZiVHg3ZHU4WG01akFoNWxJN1dsV084MUoxQW80elpjNFN5MHE2OTBNR2cwckdOYmItZE14TWVLVmVvazNvS09R?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[건설업계 동향] 한화 건설부문ㆍ일신건영ㆍSH (12.16) 위클리오늘",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술력 높인다 - 전기신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "전기신문",
+      "publishedAt": "2026-12-16T01:27:50.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84YkFiVWE2M2NKczZ1UEJ1OVBIQlk1WnJwM25WbXRFYTU1ZXlPbFBVOFBEZGk2cnNQMWtIcjE4ZHgwS29pUjk0R0hWbUpXRGhWbUd0alZ0NTR2MlZxcUlZUzRzV20za2UtYXpqRNIBcEFVX3lxTE9fMzRJVWtrRFhCd05GSXZ6ZmQ1c1pvQ0tRZS10UVptcjExR1Fha1BySGZ4LUZhZFRCc3ZnUjV2TGhLeXFVT04zYTctQWNFaVJCREJaQlN1M2NhTVh0ZXFfZFJ0TlhKUXFHbm95NHRQVHo?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술력 높인다 전기신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
       "title": "“초대형부터 도심형까지”… 한화 건설부문, ‘데이터센터’ 시장 공략 - 뉴스웰",
       "titleKo": "",
       "summaryKo": "",
@@ -3213,6 +3454,46 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T01:35:28.657Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화 - 메트로신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "메트로신문",
+      "publishedAt": "2026-12-16T01:21:25.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MVpQNFBZTzdEb1RFUUp6LWpqV21pMGp2Uzk3cFptRzZkNlBHelkxajZpbEFKdXB4dTllV0lyaGRsTU5qbWNWWk5QX080SDdJcTBVbkdySW13bEpiNWdMYg?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화 메트로신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "신축부터 리모델링까지…한화 건설부문, 데이터센터 시장 공략 - 신아일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "신아일보",
+      "publishedAt": "2026-12-16T01:21:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wMnZzai1SRld0alFKNXZ2MjBPZUE3YzZDaVAweUhPYnJxeUpTVzFyVUhrUVJoRTZ1a1VOMjlnQ25UemNfam1GazJkYWU1VjFkbnJOU1JnTlNSdDF1TV9wWV9wa1QxUDVXQmRzT1dIN0Q?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "신축부터 리모델링까지…한화 건설부문, 데이터센터 시장 공략 신아일보",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
     },
     {
       "title": "한화 건설부문 \"22년 데이터센터 노하우\" 시장 공략 가속 - 프라임경제",
@@ -3273,6 +3554,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T01:35:28.657Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화 - www.kscnews.co.kr",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "www.kscnews.co.kr",
+      "publishedAt": "2026-12-16T01:09:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lVk9VT2JvSnFQaTlOSDRNTjQ4alc0b2piQlAyMlhuNW1maExOMndlODFjdk1MRnRDcE1jLWtfcW0yV0E3MjZoVXNKakR6VFFDUjZwU1lHQ1pVSTI5Qlg0Q216bkhNNkdRSGZR?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화 www.kscnews.co.kr",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
     },
     {
       "title": "한화 건설부문, 통합 공사 역량으로 데이터센터 공략 - CNB뉴스",
@@ -3475,6 +3776,26 @@
       "firstSeenAt": "2026-12-16T01:35:28.657Z"
     },
     {
+      "title": "한화 건설부문, 데이터센터 수주 확대 박차…전력·냉각 기술도 강화 - 포인트데일리",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "포인트데일리",
+      "publishedAt": "2026-12-16T00:34:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuWFc0MVB6cC1UTmRKb0dhT25sZmI5SlBZdTNCWWZWZFFEamxpdTEwcENhSFI5MUZsYUpSMmszdDQyVGh4a0tJUmpSLVp1U2ZQUEJQWlZjNVR0eXRaUDVmN2dkRzR0UlJhUUNqeFRuVzTSAXRBVV95cUxQZjRrY0FndkRBX25YbHdyUWVmTUF5UDlUVlhEN1BRLWlVR283cnpleVQ0bkppTUxTejkyTlVZNUc3U1Nwd2JzMk9mM0J5XzlXTDAxWmtLWVJpOGtqVWd0M2FuRll1V0FLN19tWk5hWnBhZ1RCNw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 수주 확대 박차…전력·냉각 기술도 강화 포인트데일리",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
       "title": "한화 건설부문, 하이퍼스케일부터 엣지까지…데이터센터 사업 확대 - 서울경제TV",
       "titleKo": "",
       "summaryKo": "",
@@ -3573,6 +3894,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T01:35:28.657Z"
+    },
+    {
+      "title": "한화 건설부문, AI 데이터센터 기술력 ‘박차’…도시정비 누적 수주 2.5조 돌파 - 매일경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일경제",
+      "publishedAt": "2026-12-16T00:20:53.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ENy1fdzQyRGd2OVpaYnRRcDB2T0tCRC1fT0VHSFlCQWxmTy1Fb0lhcDEyNW9ERFJyWll3LUNIWUNzU240dlE?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, AI 데이터센터 기술력 ‘박차’…도시정비 누적 수주 2.5조 돌파 매일경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
     },
     {
       "title": "한화 건설부문, AI 데이터센터 기술력 ‘박차’…도시정비 누적 수주 2.5조 돌파 - 매일경제",
@@ -7226,6 +7567,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T00:33:56.093Z"
+    },
+    {
+      "title": "[코스피·코스닥, 삼성중공업 한신공영 한화시스템 계룡건설 머큐리 스페코 에이피알 한솔홀딩스등 15일 주요공시] - 퍼블릭타임스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "퍼블릭타임스",
+      "publishedAt": "2026-12-15T22:39:23.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3U0VGdlBaVkdGeWlYbXd0OEhTekF2cWpnN0duY0hBU3lrbnBIR3NOVUstMzZmRHJ1RXMxNThSNkRSYmRZMEVpWldpd1R3X2twbVd6Tlk1eFZNMGt4MTM0TW0ybEVqTEhBclHSAW5BVV95cUxNOEt5NVFmYmVoWjl2WEhVZ3B2VEZ5NzJJQXdaSWc3NmN2N3hzRmdxZE9MalgzOUVXSDJ3TzA5S19vcDZrTVZvcl9zdXd1aURUZWp6NlB0VVo0RVdYRW5kY1dBYVdIaTh0Z2ZDRm9JZw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[코스피·코스닥, 삼성중공업 한신공영 한화시스템 계룡건설 머큐리 스페코 에이피알 한솔홀딩스등 15일 주요공시] 퍼블릭타임스",
+      "relevanceScore": 35,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T02:40:13.601Z"
     },
     {
       "title": "[개장 전 주요 공시] 한화솔루션·한진칼·영원무역·대우건설·셀트리온 등 - 글로벌이코노믹",
@@ -11116,24 +11476,24 @@
     }
   ],
   "incremental": {
-    "reused": 304,
+    "reused": 308,
     "aiProcessed": 0,
-    "added": 21,
+    "added": 18,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 229,
+    "retained": 246,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T01:35:28.657Z",
+  "lastNewArticleAt": "2026-12-16T02:40:13.601Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
