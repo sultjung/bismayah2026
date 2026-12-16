@@ -1,13 +1,13 @@
 {
   "category": "weeklyContext",
   "label": "이라크 주간 보고서 참고자료",
-  "generatedAt": "2026-12-16T09:11:56.415Z",
+  "generatedAt": "2026-12-16T21:41:33.424Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 80,
   "translatedBy": "openai",
   "weeklyContextMinScore": 35,
-  "count": 1237,
+  "count": 1276,
   "queries": [
     "\"العراق\" \"مجلس الوزراء\"",
     "\"العراق\" \"السوداني\"",
@@ -54,7 +54,7 @@
       "afterFilter": 29
     },
     {
-      "query": "\"العراق\" \"الانتخابات\"",
+      "query": "\"العراق\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -63,11 +63,11 @@
       "afterFilter": 30
     },
     {
-      "query": "\"العراق\" \"البرلمان\"",
+      "query": "\"العراق\" \"الانتخابات\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -105,7 +105,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"تظاهرات\"",
@@ -114,7 +114,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 8
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"النفط\" \"أوبك\"",
@@ -149,8 +149,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 28
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"العراق\" \"مشاريع البنى التحتية\"",
@@ -158,17 +158,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 19
-    },
-    {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 27
+      "beforeFilter": 25,
+      "afterFilter": 25
     },
     {
       "query": "\"Iraq\" \"Council of Ministers\"",
@@ -177,7 +168,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 6,
-      "afterFilter": 5
+      "afterFilter": 4
+    },
+    {
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 28,
+      "afterFilter": 28
     },
     {
       "query": "\"Iraq\" \"Al-Sudani\"",
@@ -221,8 +221,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"Iraq\" \"budget\"",
@@ -230,8 +230,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 3
+      "beforeFilter": 4,
+      "afterFilter": 4
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -253,6 +253,82 @@
     }
   ],
   "articles": [
+    {
+      "title": "العراق يمنح مقاتلي الألوية الملغاة بالحشد الشعبي 72 ساعة للالتحاق بالمعسكرات - بوابة الأهرام",
+      "titleKo": "이라크, 해체된 민병대 전투원에게 72시간 내 캠프 합류 명령",
+      "summaryKo": "이라크 정부가 해체된 민병대 전투원들에게 72시간 내로 지정된 캠프에 합류할 것을 명령하였다.",
+      "source": "بوابة الأهرام",
+      "publishedAt": "2026-12-16T21:27:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NSEUxVXBIYU51Q21ibUZIbDhzSXZ3dWI5N0Y2Si00ZTJhUDFQdHlidW9SU1NjMFBrc19nTFF5NWZPQXIyejlCTWJVU25CZ2dCWE1TTk1B?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "العراق يمنح مقاتلي الألوية الملغاة بالحشد الشعبي 72 ساعة للالتحاق بالمعسكرات بوابة الأهرام",
+      "relevanceScore": 75,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.12.16, 이라크 정부, 해체된 민병대 전투원 합류 명령.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "f2c8e797b1cbf456605ce5015129acfecf3f2f6ac0acdf17d99c24b7d7d48961",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "قرار إلغاء ألوية كتائب حزب الله وإعادة تنظيم الحشد الشعبي في العراق - annahar.com",
+      "titleKo": "이라크, 하시드 샤비 조직 재편성 결정",
+      "summaryKo": "이라크에서 하시드 샤비 조직의 재편성 및 하시드 샤비의 일부 부대 해체 결정이 내려졌다.",
+      "source": "annahar.com",
+      "publishedAt": "2026-12-16T09:56:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPLWk4eWo5elE0aVhONEoxZEdKNHd0NnZWZmx5R2trOVljYkIwUW02QzZUblA4YktiOFozcW5la3FqdEdPNVBKclVHYnd1b1ZXQkRwemluQ05WOGs0YUZHalNNa21TMUl0c2xpVjZMb25fR2VjSE1LTGoxUE1lc01KUUNCMV9kTndxWjU5dFlwc0lRTUZyTF9NUVdDRGI4WWpMYzNpenhIaFdzS1gtTFoyUkliM2plN2ZYRjcwN3pueV9RTFNRclFDd1NNMDZZQkdJVmtnN1hZRXBmU2syOXBmR2UwbVdKbkRnQ2FURlhyNGY5THFvaGpuTWI1b0V5TURhRU14U3FMeXFfc25fNU9kcTRzZHdtTVVUd2t6Y3VlTkZ4WmVGNXpmbTFhU0tGWTMwc2U4WTgxbXc3QnBYQlRmX1haNTJoR2hITjl6MDNtZWtXczBVSm5QNHdoR1lDdGtGTG9rTHBKbjUzM0lkTTdmUFRhSjh0bjZNbEZUT0tZWmV3bjNtNWJXazlidmUyRUwwbFJRdE9oMUFQNWZPUEVKcUR0SGJSUDNmR1ZyakNaS0h5ajZJLVdQVEdpT3A5c2VyWlMzUVllbnpOY2dfRlRHVklCdTFKSDNSUTFZbUdBSkRFU2xaRVE?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "قرار إلغاء ألوية كتائب حزب الله وإعادة تنظيم الحشد الشعبي في العراق annahar.com",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 정부가 하시드 샤비의 부대 중 일부를 해체하기로 결정함.",
+        "조직 재편성의 목적은 하시드 샤비의 효율성을 높이기 위함."
+      ],
+      "reportBullet": "2026-12-16, 이라크 정부, 하시드 샤비 조직 재편성 결정.",
+      "reportSubBullets": [
+        "하시드 샤비의 일부 부대 해체.",
+        "조직의 효율성 증대를 위한 재편성."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "ac845e0ecb9e495ca456d7b33db39c29bd2bd802221e2599e2e1c5cacdcf9de3",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
     {
       "title": "العراق.. الحشد الشعبي يحدد 3 معسكرات لاستقبال مقاتلي ألوية \"كتائب حزب الله\" الملغاة - الشرق",
       "titleKo": "이라크, 하샤드 샤비가 '카타이브 헤즈볼라' 전투원 수용을 위한 3개 캠프 지정",
@@ -748,6 +824,47 @@
       "firstSeenAt": "2026-12-16T03:38:12.418Z",
       "aiInputFingerprint": "0bb41ef3299fa127269ee69376cd18590426c38db2510cb8292a9127915466c2",
       "aiProcessedAt": "2026-12-16T03:38:12.418Z"
+    },
+    {
+      "title": "العراق يفكك ألوية تابعة لكتائب حزب الله.. الزيدي يمنح الحشد الشعبي 72 ساعة لتنفيذ القرار - البوابة نيوز",
+      "titleKo": "이라크, 하샤드 샤비 군대에 72시간 내 결정을 이행하라 지시",
+      "summaryKo": "이라크 정부가 하샤드 샤비에 소속된 특정 군대를 해체하기로 결정하였다.\n이 결정은 하샤드 샤비에게 72시간 이내에 이행할 것을 요구하고 있다.",
+      "source": "البوابة نيوز",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TeXd6U1JxMFJtODd4QkttaU0wQnh5UzJYb3o5TkE5X295bzJYcDJmQWsxUzJGcFVtYjlCbXpaX1I0dlZBT0h3SWZXX2Y?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "العراق يفكك ألوية تابعة لكتائب حزب الله.. الزيدي يمنح الحشد الشعبي 72 ساعة لتنفيذ القرار البوابة نيوز",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 정부, 하샤드 샤비 소속 군대 해체 결정",
+        "하샤드 샤비에 72시간 이행 요구"
+      ],
+      "reportBullet": "12.15, 이라크 정부, 하샤드 샤비 군대 해체 결정.",
+      "reportSubBullets": [
+        "하샤드 샤비에 소속된 특정 군대 해체 지시.",
+        "이행 기한으로 72시간 설정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "b6c5a79373a542719a1c40f8e44db3e5be02a63bdc1ec071c37f2255c104cb35",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "العراق يلغي 3 ألوية بالحشد الشعبي وكتائب حزب الله تصف القرار بـ\"الانفعالي\" - الجزيرة نت",
@@ -2717,48 +2834,6 @@
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
-      "title": "العراق يقضي بالمؤبد على فرنسي من الفريق الإعلامي لـ\"داعش\" - اندبندنت عربية",
-      "titleKo": "이라크, IS 미디어 팀원 프랑스인에게 무기징역 선고",
-      "summaryKo": "이라크 법원이 IS의 미디어 팀에 속한 프랑스인에게 무기징역을 선고하였다.\n이 사건은 이라크 내 IS 관련 범죄에 대한 법적 조치의 일환으로 해석된다.\n이라크 법원, IS 미디어 팀원에 대한 무기징역 선고.\n프랑스인 피고, IS와의 연관성으로 기소됨.\n이라크 내 IS 관련 범죄에 대한 강력한 법적 대응.\n이 사건은 이라크 내 IS 범죄에 대한 법적 조치로 해석.\nIS와의 연관성 있는 외국인에 대한 법적 대응 필요.\n이라크 정부의 IS 관련 범죄에 대한 강력한 법적 대응이 지속될 것으로 예상.",
-      "source": "اندبندنت عربية",
-      "publishedAt": "2026-11-30T13:50:03.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNSWZ2Z3hWXzZtUm1ES3BrWEVpOGt0M0E4TUNTVk5aM213V1NUZVRFNzR3aWtPX2ZzWXZFY29LR21HT3d1ZEZzWjItbHo4VlhTa3hHUktmY21UWFJvN2lIRnM3Qkc5b2Zvc3A3bm9XMnFsYXRlczhLVGVCZlpSV1JqS2tqc1Z1aG0waFN4T0JqS0hyNngxYkMwVHJsRU9HVWZNRWc3aURYOEpRY3VwQjRVdXNYTEt3Yno4YzNIV1VqQU10cmZSNjE2UFcxVTZQdXpSZERYZENXMnpvLWc5c0ZWb0dTbmlua19aNUVrakQtS2Njb1Y0RkVhRThZYUdyUUdjUlU4bGgzczVaSHlWQV9DRWc3QjVDaXNzNmJOLUs4MDJRY2RGSWZobWdtbHExcDZkWHRXSml5MlhmWWdCbF9jcGtXM3lJVWhHOXlmdWZSZEFlUGltU0drQ0xNX3pKTlpNWm9Jdk1haXgtRXRZQVJDME5relp6Y3ZiTldscVlmdXpUWXZSUk5Jd1ktclliUWFPV1FaRnd3WFRUN1k3anRHNW5ET25vb3dwTlU0NkQwTVpRdFUwVTdIY0tkUXl6a2lGSFFTSklxcUdNNlZobndWTFZwNW81M0YtclJpTzBKcXBaYWYwNmduQmgtYkZ6cXpNWGR4WUZjOHdFTlhuYTdkQXppWlRyNHJGaVU2YTdNQ1puNmRNcGc?oc=5",
-      "query": "\"العراق\" \"داعش\"",
-      "category": "weeklyContext",
-      "description": "العراق يقضي بالمؤبد على فرنسي من الفريق الإعلامي لـ\"داعش\" اندبندنت عربية",
-      "relevanceScore": 75,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 안보/테러"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "이라크 법원, IS 미디어 팀원에 대한 무기징역 선고.",
-        "프랑스인 피고, IS와의 연관성으로 기소됨.",
-        "이라크 내 IS 관련 범죄에 대한 강력한 법적 대응."
-      ],
-      "reportBullet": "2026-11-30, 이라크 법원, IS 미디어 팀원에 무기징역 선고.",
-      "reportSubBullets": [
-        "이 사건은 이라크 내 IS 범죄에 대한 법적 조치로 해석.",
-        "IS와의 연관성 있는 외국인에 대한 법적 대응 필요."
-      ],
-      "reportImplication": "이라크 정부의 IS 관련 범죄에 대한 강력한 법적 대응이 지속될 것으로 예상.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "security",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-01T09:23:54.684Z",
-      "aiInputFingerprint": "11724b5526724f19efbaf8715dea40d0d2a582b74b908feebc32c22231e9e1d0",
-      "aiProcessedAt": "2026-12-01T09:23:54.684Z"
-    },
-    {
       "title": "\"المؤبد\" في العراق لعناصر من داعش أحدهم أعلن تبنّي هجوم نيس - الاتحاد للأخبار",
       "titleKo": "이라크, 다수의 IS 구성원에 대한 종신형 선고",
       "summaryKo": "이라크에서 IS 구성원 중 한 명이 니스 공격을 자백하며 종신형을 선고받았다.\n이 사건은 이라크 내 IS의 위협을 다시 한번 부각시켰다.\nIS 구성원 중 한 명이 니스 공격을 자백\n이라크 법원에서 종신형 선고\nIS의 위협이 여전히 존재함을 시사\nIS의 위협 지속 가능성\n테러리즘 대응 필요성\n이 사건은 이라크 내 IS의 지속적인 위협을 강조.",
@@ -3116,6 +3191,48 @@
       "firstSeenAt": "2026-12-15T14:58:51.465Z",
       "aiInputFingerprint": "6a48e56a09efe96a91b200634029d37c78dec4ab1b32468a2a87538d1838341e",
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
+    },
+    {
+      "title": "العراق يقضي بالمؤبد على فرنسي من الفريق الإعلامي لـ\"داعش\" - اندبندنت عربية",
+      "titleKo": "이라크, IS 미디어 팀원 프랑스인에게 무기징역 선고",
+      "summaryKo": "이라크 법원이 IS의 미디어 팀에 속한 프랑스인에게 무기징역을 선고하였다.\n이 사건은 이라크 내 IS 관련 범죄에 대한 법적 조치의 일환으로 해석된다.\n이라크 법원, IS 미디어 팀원에 대한 무기징역 선고.\n프랑스인 피고, IS와의 연관성으로 기소됨.\n이라크 내 IS 관련 범죄에 대한 강력한 법적 대응.\n이 사건은 이라크 내 IS 범죄에 대한 법적 조치로 해석.\nIS와의 연관성 있는 외국인에 대한 법적 대응 필요.\n이라크 정부의 IS 관련 범죄에 대한 강력한 법적 대응이 지속될 것으로 예상.",
+      "source": "اندبندنت عربية",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNSWZ2Z3hWXzZtUm1ES3BrWEVpOGt0M0E4TUNTVk5aM213V1NUZVRFNzR3aWtPX2ZzWXZFY29LR21HT3d1ZEZzWjItbHo4VlhTa3hHUktmY21UWFJvN2lIRnM3Qkc5b2Zvc3A3bm9XMnFsYXRlczhLVGVCZlpSV1JqS2tqc1Z1aG0waFN4T0JqS0hyNngxYkMwVHJsRU9HVWZNRWc3aURYOEpRY3VwQjRVdXNYTEt3Yno4YzNIV1VqQU10cmZSNjE2UFcxVTZQdXpSZERYZENXMnpvLWc5c0ZWb0dTbmlua19aNUVrakQtS2Njb1Y0RkVhRThZYUdyUUdjUlU4bGgzczVaSHlWQV9DRWc3QjVDaXNzNmJOLUs4MDJRY2RGSWZobWdtbHExcDZkWHRXSml5MlhmWWdCbF9jcGtXM3lJVWhHOXlmdWZSZEFlUGltU0drQ0xNX3pKTlpNWm9Jdk1haXgtRXRZQVJDME5relp6Y3ZiTldscVlmdXpUWXZSUk5Jd1ktclliUWFPV1FaRnd3WFRUN1k3anRHNW5ET25vb3dwTlU0NkQwTVpRdFUwVTdIY0tkUXl6a2lGSFFTSklxcUdNNlZobndWTFZwNW81M0YtclJpTzBKcXBaYWYwNmduQmgtYkZ6cXpNWGR4WUZjOHdFTlhuYTdkQXppWlRyNHJGaVU2YTdNQ1puNmRNcGc?oc=5",
+      "query": "\"العراق\" \"داعش\"",
+      "category": "weeklyContext",
+      "description": "العراق يقضي بالمؤبد على فرنسي من الفريق الإعلامي لـ\"داعش\" اندبندنت عربية",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 법원, IS 미디어 팀원에 대한 무기징역 선고.",
+        "프랑스인 피고, IS와의 연관성으로 기소됨.",
+        "이라크 내 IS 관련 범죄에 대한 강력한 법적 대응."
+      ],
+      "reportBullet": "2026-11-30, 이라크 법원, IS 미디어 팀원에 무기징역 선고.",
+      "reportSubBullets": [
+        "이 사건은 이라크 내 IS 범죄에 대한 법적 조치로 해석.",
+        "IS와의 연관성 있는 외국인에 대한 법적 대응 필요."
+      ],
+      "reportImplication": "이라크 정부의 IS 관련 범죄에 대한 강력한 법적 대응이 지속될 것으로 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T09:23:54.684Z",
+      "aiInputFingerprint": "11724b5526724f19efbaf8715dea40d0d2a582b74b908feebc32c22231e9e1d0",
+      "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
       "title": "القضاء العراقي يصدر أحكاماً بحق 10 فرنسيين بتهمة الانتماء إلى داعش الإرهابي - TRT عربي",
@@ -5100,16 +5217,16 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
-      "title": "العراق يعزز \"مكافحة الإرهاب\" بالمسيرات.. والزيدي يرفض السلاح المنفلت - الشرق للأخبار",
+      "title": "العراق يعزز \"مكافحة الإرهاب\" بالمسيرات.. والزيدي يرفض السلاح المنفلت - الشرق",
       "titleKo": "이라크, 드론으로 테러 대응 강화",
-      "summaryKo": "이라크가 드론을 활용하여 테러 대응을 강화하고 있다.\n또한, 알자이디는 무기 통제를 주장하며 무기 사용의 자율성을 거부하고 있다.\n드론을 통한 테러 대응 강화 조치\n알자이디의 무기 사용 통제 주장\n드론 활용으로 테러리즘 대응 능력 향상.\n무기 사용 자율성 거부로 안전성 확보 필요.\n이번 주 이라크의 안보 강화 조치가 주목받고 있음.\n건설 및 투자 사업에 대한 안정성 증가 가능성.\n드론 기술 도입으로 이라크의 안보 상황 개선 가능성.",
-      "source": "الشرق للأخبار",
+      "summaryKo": "이라크가 드론을 활용하여 테러 대응을 강화하고 있다.\n알 자이디는 무기 통제를 주장하며 무기 사용의 자율성을 거부했다.",
+      "source": "الشرق",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQcVhaZ2dVWkM1Y2ZPNkY3UEV1MVJMVU9seW5ydFJOUE1RWmdNUU5HU0FqeVFOWm5DcjFLZUZhV3R1bUMwU0RpX2w4T3V5dGN3UW5FVFQ4ZXEwb2c4ZXNTOERnU1VmcHR4TkNkb19GVU9leTdZWGF6SDB2WjRPb0E0emZRa2NVWVUtUTgxdUlOV2ZVWk5NemRnX0I5ZDctbzBuZDdkMXQyN1JyM2xSZ3dvUGNCQ3JfWUJfang4X3N1TTVlckFoZ1JHQy1WY3pKQjFtb3BNNy0tWGlyZGpHb1o5WnctUmFHTGVycE03VGZELVRQclF3Q0QzeDZFSkNqNXVFN2t3b1ZaZEZUQUFpd2REN3ByUmZvelU5MERPQmZKRDBLdllvWVNQUVJHZHFseXo5aFBaUlNkWWF4N0QtSkxadjM1OTJBUTFMSVRLM3JiYzk3bnRsUUVrcnBWclZrRTZTRlNEVUIxMm5ENmhnMHJ3a2JkOEpmcDhhUW5UclQ4Z3NIN1A1LVFwVWRMZUJKQUxPODFRaTNOYWFJc1BH?oc=5",
       "query": "\"العراق\" \"الوضع الأمني\"",
       "category": "weeklyContext",
-      "description": "العراق يعزز \"مكافحة الإرهاب\" بالمسيرات.. والزيدي يرفض السلاح المنفلت الشرق للأخبار",
+      "description": "العراق يعزز \"مكافحة الإرهاب\" بالمسيرات.. والزيدي يرفض السلاح المنفلت الشرق",
       "relevanceScore": 75,
       "priority": "high",
       "matchedRules": [
@@ -5117,30 +5234,30 @@
       ],
       "excludedRules": [],
       "detailsKo": [
-        "드론을 통한 테러 대응 강화 조치",
-        "알자이디의 무기 사용 통제 주장"
+        "이라크 정부가 드론을 통해 테러리즘에 대한 대응을 강화하고 있음.",
+        "알 자이디는 무기 사용의 자율성을 거부하며 무기 통제를 강조함."
       ],
-      "reportBullet": "11.17, 이라크 정부, 드론을 통한 테러 대응 강화.",
+      "reportBullet": "2026-11-17, 이라크 정부, 드론을 통한 테러 대응 강화.",
       "reportSubBullets": [
-        "드론 활용으로 테러리즘 대응 능력 향상.",
-        "무기 사용 자율성 거부로 안전성 확보 필요."
+        "드론을 활용한 테러 대응 전략이 추진되고 있음.",
+        "알 자이디는 무기 사용의 자율성을 거부하며 무기 통제를 주장함."
       ],
-      "reportImplication": "드론 기술 도입으로 이라크의 안보 상황 개선 가능성.",
+      "reportImplication": "",
       "politicalActors": [
-        "알자이디"
+        "알 자이디"
       ],
-      "weeklySignal": "이번 주 이라크의 안보 강화 조치가 주목받고 있음.",
-      "possibleImpact": "건설 및 투자 사업에 대한 안정성 증가 가능성.",
+      "weeklySignal": "",
+      "possibleImpact": "",
       "reportCategory": "security",
-      "importanceScore": 75,
-      "importance_score": 75,
+      "importanceScore": 70,
+      "importance_score": 70,
       "bismayahRelevance": "none",
       "constructionImpact": "low",
       "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-12-06T01:40:49.790Z",
-      "aiInputFingerprint": "287f23a48c4381cc3a968517d411c9a2f180ed9573e1b9bafacb0db8e59e4845",
-      "aiProcessedAt": "2026-12-06T01:40:49.790Z"
+      "aiInputFingerprint": "c216ab05643d59f6dca70cf6ed6098136f8504c12a6b5443fd7cedcf2045e604",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "الحشد الشعبي يعلن اعتقال عنصر في داعش خلال عملية أمنية بالأنبار - وكالة بغداد اليوم الاخبارية",
@@ -5845,6 +5962,48 @@
       "firstSeenAt": "2026-12-02T16:06:40.326Z",
       "aiInputFingerprint": "b0ffd06dfdfbba01d1368754a5538994547b9afcf4de599eac21c04d092da5d6",
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
+    },
+    {
+      "title": "هجوم بطائرة مسيّرة يستهدف حقل غاز في كردستان العراق ويتسبّب بقطع الإمدادات - Euronews.com",
+      "titleKo": "이라크 쿠르드 지역, 드론 공격으로 가스 공급 중단",
+      "summaryKo": "이라크 쿠르드 지역에서 드론 공격이 발생하여 가스 공급이 중단되었다.\n이 사건은 지역 에너지 공급에 영향을 미칠 것으로 보인다.",
+      "source": "Euronews.com",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcFJ6ejl3aTJHV0l5Y1hGWE9XSzNnSVNha3F2cHp5QUp5UjVEdzhSN3RuT1dvWGJ4ZENzY1VsZlo1WTdnVE8zZGtySDktcUpUUFZzV1h0bGdjX182YVlyVVBfWjdySk1zNktyaWNYQlBZLTc0UFc1RmpOV0lTMVFWQkRDcmhlRDBZU09fUF9pNGZTaHQwQnBXVnNHV1dFTVNmbnNtdFg4VUpjRXdXakRjZ3p3QlR1dUxtcUdIcnJMLXdmeDA?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "هجوم بطائرة مسيّرة يستهدف حقل غاز في كردستان العراق ويتسبّب بقطع الإمدادات Euronews.com",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러",
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "드론 공격이 특정 가스 시설을 목표로 하여 발생함.",
+        "공급 중단으로 인해 지역 에너지 상황에 변화가 예상됨."
+      ],
+      "reportBullet": "2026-11-09, 이라크 쿠르드 지역, 드론 공격 발생.",
+      "reportSubBullets": [
+        "공격으로 인해 가스 공급이 중단됨.",
+        "지역 에너지 공급에 부정적 영향 예상."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "af9a9d454e1b3f865504d8e86470569aaf601c03784f79526f8f630e7e2387f5",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "العراق: هجوم بمسيّرة يوقف إنتاج الغاز في حقل كورمور، وتفاهمات مع واشنطن بشأن تصدير النفط عبر هرمز - BBC",
@@ -7010,6 +7169,41 @@
       "firstSeenAt": "2026-12-07T01:52:00.270Z",
       "aiInputFingerprint": "25985818644a9960ede9c1035ca17eab6109a83149fdd0c4658d3028aec3ef65",
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
+    },
+    {
+      "title": "القضاء العراقي: السجن لـ7 فرنسيين أُدينوا بالانتماء إلى «داعش» - الشرق الأوسط",
+      "titleKo": "이라크, 7명의 프랑스인 IS 가입 혐의로 징역형 선고",
+      "summaryKo": "이라크 법원이 7명의 프랑스인을 이슬람 국가(IS) 가입 혐의로 유죄 판결하고 징역형을 선고하였다.",
+      "source": "الشرق الأوسط",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxQZ2hiUnRvcUo5Z0tqQUgzdU5GcDFUV24xRno5ZF9KNUtMa2podmhsLTJkVDNZck1tVnBLdDV3NjZuNW40SXJGbUZCNTQ5UllLSE5UZWdzcVFyMFhZR3FxeHFtdFh5WlMyLTNNSkRfQUx0WlZ1czhRcXljR09YT0dJdXpMQTZONFg5cFpZN1ZJMUtveVhZSC1ndDRDdXI1YmNhZzdHbUg3QmhLMGpkbktEY2xyNXh4U3hRTmRKSUJKdHVEOTJtdnhYX2FmamlKb1BPRkZlLWs4QXl0VEZoaU1qNW5RQ1ppdl8tdklPSkpRVmx2NG5NMEdJbkI5RDdHcWRfVWFvNkIySzFzNm5JVDVtRGUxa0RjcDBwZXQ1aFRZYXVVR1R3VDZ4M05rRTNlYjAxYm94eG9WS0xMbjB4ckU2QnVweENIc2NWR0t5NTJOQ0dweF9oX3dWQTFiUDVmb0s4ZndHSkRmV0Z3dW05RHdWeHlnT1ZTdjhVX1N6RFRXc0N2UlRITUppWVhfYTItQlhEMUwxbkh3UUpabjJ0OHhvcVR2NUZXUEpkYmEtOEZfdk00MlJIOVRKeEFCYVRNdm8taUJ0dG54LWhDTEFCcE5lVG9mYlJNdENUV0FJbldzYS1id28yYTVTMURLLTZPTkpmZzNYVnExeDNKTnRCR0JSVDFZa0hwb0lXcEgwaVNnNnpINDZhSnN6WU5FTmZETm5jSDZWY2N6TllrNHZIeUVyNXJGT1FRczN5NUpZZUZvZmZKYkdQdDVTSGpqVS1leEZCMVA3Rlg2RmYwcGtfWlZySlBxV2EzZ3FXRXN2TVNTdy13RVVkTVNpVmROaHFlOEhrQUh4eHpXNTZmWG1qWFliNkZlVWdxTjEyTlU1YWRBNnRjdw?oc=5",
+      "query": "\"بغداد\" \"داعش\"",
+      "category": "weeklyContext",
+      "description": "القضاء العراقي: السجن لـ7 فرنسيين أُدينوا بالانتماء إلى «داعش» الشرق الأوسط",
+      "relevanceScore": 75,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.10.27, 이라크 법원, 7명의 프랑스인 IS 가입 혐의로 징역형 선고.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "315653fb501828b290ea4870decc2c533573052ed667dd677e6ae6b43e65bd8a",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "الشرع: حدودنا مع العراق آمنة وتهديدات داعش تقلصت - العربية",
@@ -8804,6 +8998,118 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
     },
     {
+      "title": "الحكومة العراقية: الاتفاق مع كردستان \"شبه مُكتمل\" والتصويت على الموازنة السبت المقبل - Masrawy",
+      "titleKo": "이라크 정부, 쿠르드 자치정부와의 협정 '거의 완료' 및 예산 투표 예정",
+      "summaryKo": "이라크 정부는 쿠르드 자치정부와의 협정이 거의 완료되었다고 발표하였다.\n또한, 다음 주 토요일에 예산에 대한 투표가 예정되어 있다.",
+      "source": "Masrawy",
+      "publishedAt": "2026-12-16T20:32:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxPSGprQVk3eW52VEE4bTZVa3J5LXFtQWx6azFLM0JmbkRoN1pQcG11NUNZbFVMY1pGZG9IOHZYNW1lZ2NNMF9zU2JEN0R0c3daN2tFNG1weHc3SEQ1dzVVZWNlcVpLdFIwZ3MwbEttcjY1NFhadXpnbHRhTmE4ZG90b0RRNjVKUURwTjc0a2UxTk9tYklmdTJPbTF4SGtnMTJfS0g2RWQ5Qm1IVC1adVdXMGIwblh4WWpjNmlDbXNSbTE4R3M3QzJod2F3S2pncERhUWhhM25CajZkYXlxV2xfRXIyenRxNXo4bm1QZTU2MGhDU01ocTcyY1RTMDRubW5mMTlKS2stNE51WFp6cW1wNk9tTUotczFtUFdqRERRaExnd092TGNjWmljWm9kLUR5LUZxMXFUOTNYNmNNN3FDd0tldGVjZGl2VWZ3WkJhcW9KeENBWVBmY1dIZ3JmUk1NdFkwU1FNXzlrcWttcUhFMjlVVUNyZWROeDB5SzR4Wmh3cGFmNXhLbzI5QWZiSmdmUkNMcm45S0xVRG4wNU41N2hNYTdrdElnc2l2M1Y2UmVfc0dvUzdDQ2NaREphNjE5dHB2OEZfd1FtemFodFo3S25XUDktNmhhYTdlcTlLRkI2Nlg1Wm9hSFF6ZGZJbVJoOGRTSUhJUlhXcXVuSkFxR3B2d29TRFBqYVR6SThPb200RnVRekVlU0hONFo3cUNyQXEzM2MtaExqSzN2a0ZsN3BSa29JeS02cFk2NGRIWVJXTzlxdXlJNzROVkhaM0FMc0xnVDZsQ2V5MFlxc2dCX2JkSkhLX2dBc0trZzNkZk1aZmJVSjV6eG9HRDgybFZERmgzM2k0Q3NqRTZkbXI0eExOcGpUempsTHotdlBwbkpfdkExYWlueHViVjhVTFdhRTZtcU9mY1bSAb4FQVVfeXFMTTUxdXl1TEhSdWl0UWRaZXBpWUo4Y1FDbjZsbXRzUnJ6eC1DMGZJUG5ScXZlYWtaVk5PNWptVmFYbzY2MHJIOGt4TjBGSm9Zb0M2MGFMOEY3Q2Y3amppMXlXbEhmTkswZE5Sb096d2pSLU1LaV9MbWNKYVozX19FSDZ4VEJWOXJCMWxoU3l2TFZ3NmE0a3lNdWkyOHhEeWwzcVZkc1ZMcTdIQjROSHdySllaU19pd2R0WFNFZFZMWlJjdXFiNDVyS3VFNTYwOEk0aHFlZENPcWdhZTIwT0EydkYtNngtT2lYX1E0SzMtLXU2aVhvTzZBOHotNHdXaXBYSTQ3cnhzdG84NENpYlZjTHdNQVNPSUpJUnNmeGRIR1VFdGpvSjJyN0s3RHNtUzB3Qk5PSzJWbTJMS0JEWW9PTnpsUWs0RjVVd1lpdlV4bTZYLURNV3pMTnU5VlpNZmdXMzNJM2VHU2RMTkFqdy1TTjBiQVBWQ2t6MmwwVXlUVVZiemNURE4tR0VHdi1JV3VFbDRQWTA4VDBjMFcxMXJmVjlrZDlGdWNYWkZmTmtqa0h4ckJUQ3l6ZG1VbmZCWXhpZkFSWkU5aE9seHBCQjZpMUhycGdWOVI2UmhHWkZZZmU1ODBha2dDQW1aS2ZRM0RZMnhVaWJGM0hGTTE1MHhrUTVJRUR0U0RtLVBlT01NdEVXV3hseEozVVg0cjRPQ3BqUjdGNktOMVhEY3RhS0t4VGx4RlZSOV9qVnBVYjcwQy1UbXhhRHNMME1xWlZIM25TYXVBZUZsNVZ1S2JBT25kYnV4UE5uQktMdGx5WnZTTXJQcWYzamszYl91SG5yenNqQkZJRmdDUmVZQ1RjdjgzNFJjcU9wemZuT1Z6VnJZbnNqcWNpSE1BMFpKNElpaUpFLU1HeWdPZjk2U1BmcWpn?oc=5",
+      "query": "\"العراق\" \"الموازنة\"",
+      "category": "weeklyContext",
+      "description": "الحكومة العراقية: الاتفاق مع كردستان \"شبه مُكتمل\" والتصويت على الموازنة السبت المقبل Masrawy",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 정부와 쿠르드 자치정부 간의 협정이 거의 완료됨.",
+        "예산 투표가 다음 주 토요일에 예정됨."
+      ],
+      "reportBullet": "12.16, 이라크 정부, 쿠르드 자치정부와의 협정 거의 완료.",
+      "reportSubBullets": [
+        "쿠르드 자치정부와의 협정 내용은 구체적으로 언급되지 않음.",
+        "예산 투표 일정은 확정됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "d1ca2448cc9827c295ecfd3f3f9e18fbd4f494e108e7e6de2b65b6d9dd42e1d3",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يرعى مراسم توقيع شروط التعاقد مع شركتي إكسون موبيل وشيفرون الأمريكيتين. - Facebook",
+      "titleKo": "이라크 총리, 엑슨모빌 및 쉐브론과 계약 조건 서명식 주관",
+      "summaryKo": "이라크 총리가 엑슨모빌과 쉐브론과의 계약 조건 서명식을 주관하였다.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-16T15:36:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPMnRxdEhpaFV5YmdaQmZRd0xMaHh3S2s1OG5pWFQ0a2M4d0hwVjR0REs5am1pRXV0VTllM052RGRMT1JScERPd3lUWkF5a2hnbmdfRjNreVBHVnYtYnJhdS01NC1nWTFwRTR1WWRwWkJEcmdnSl9hVmFZVkhZd1ZPXzEyM0JkWXpYUDFfY3g0MmxWVS1Cbk1wanFFSVVZS2RKRHNfT1RtTWhjQzdYdWNkckJNMGVkWmp5LUkxSTFzcHB5WWdZWVFmY1ZFMlhaRF9KTFJPY3NRamlaamc2Y2hGaXdTNGp5bWxXS2FmZ0tyNm01TXZ5M21zbVc1NjhsOWV1cGJ5LWZNUC14TGRUcTl4WWc0WjZNZWFKNHFUUU5JWlNER2dNc1FTbThUelpIanB3dms1MzA0SlhFV2xzTXNrQ19hNG9QWTNFVk1RTmVaV2dzUGMwMFR1aHZSODZZcV9rLTZRcE1aVEFkV3hLM1ZSSmpfcjZjQndxSF9LVlY4ZWI5dU9wMEtpckMyRWs2SmRxWVpXbkczek1UeTA0N0w2MW9DdlV6WXI1eWZ6cWdERGxvYzg3SVg3VEtBNzVPMFZ3NGd1SktfNGVQc1JaWWFPZjM5SndzTmFtSGg0SGE2Q2VSZktNTlQtVnc0amxJSlA2dDZtYTdDRmdEZVhBcXA2NzJ0MnFwRHl6MGhRWGhUeURLaVJ6Y21mSmd0cmZQb1BtcTBhZjBhbGxHU2VjMEI0emEySVBxc0hLWDNNMHg4aWNla3ZrWFd0ZEc2TTlJQ2dHUmdZNnBaRXVjSjdMZTRJT0xqMjkwN3FRT043SHpaQ0hNMUI5RXFZU0V1ajlCdUxQV2pKUHR0eFNwWHJKR2Z0UFJDVGU?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يرعى مراسم توقيع شروط التعاقد مع شركتي إكسون موبيل وشيفرون الأمريكيتين. Facebook",
+      "relevanceScore": 70,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-16, 이라크 총리, 엑슨모빌 및 쉐브론과 계약 조건 서명식 주관.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "36a3b2e6b31481744c8be28cc791694b3452003f7f31dad097de0ba51471351c",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "قيادي في الإعمار والتنمية يكشف سر لقاء السوداني وأحمد الشرع ولماذا أُخفي عن العراقيين - المسلة الحدث كما حدث",
+      "titleKo": "이라크 건설 및 발전 리더, 수단과 알샤르의 회동 비밀 공개",
+      "summaryKo": "이라크 건설 및 발전 분야의 한 리더가 수단 총리와 알샤르의 회동 비밀을 공개하였다.\n이 회동의 내용은 이라크 국민에게 숨겨진 이유에 대해 설명하였다.",
+      "source": "المسلة الحدث كما حدث",
+      "publishedAt": "2026-12-16T15:18:51.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82elE2c3owaWVoT1NwVnFjWEs1blMyQTI4Wms0WktsT290dGFFSkhyWWNDR0tmQ19KSzVsMVFjSEp0S1ZRY2k5QkswT1poZw?oc=5",
+      "query": "\"العراق\" \"السوداني\"",
+      "category": "weeklyContext",
+      "description": "قيادي في الإعمار والتنمية يكشف سر لقاء السوداني وأحمد الشرع ولماذا أُخفي عن العراقيين المسلة الحدث كما حدث",
+      "relevanceScore": 70,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-16, 이라크 건설 및 발전 리더, 회동 비밀 공개.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "26da08d9d51ccbe9015630d2fdca2121cbde6ec5d677ecd606c171471d3cb3d9",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "فيديو | الخالدي: للمرة الاولى في العراق نشاهد تظاهرات تخرج لتأييد الحكومة وليس لرفض قراراتها - هذا اليوم",
       "titleKo": "이라크, 정부 지지를 위한 시위 발생",
       "summaryKo": "이라크에서 처음으로 정부를 지지하는 시위가 발생하였다.\n이는 정부의 결정을 반대하는 것이 아닌 지지하는 방향으로 진행된 사례로 주목받고 있다.",
@@ -9700,49 +10006,6 @@
       "aiProcessedAt": "2026-12-09T04:46:32.198Z"
     },
     {
-      "title": "رئيس مالية البرلمان العراقي يكشف لـ«العين الإخبارية» عن كواليس الموازنة وخلافات كردستان - العين الإخبارية",
-      "titleKo": "이라크 의회 재정위원장, 예산 및 쿠르드 지역 갈등에 대한 비하인드 공개",
-      "summaryKo": "이라크 의회 재정위원장이 예산 편성과 관련된 내부 갈등을 설명.\n쿠르드 지역과의 갈등이 주요 이슈로 부각됨.\n예산 편성 과정에서의 갈등 요소 분석\n쿠르드 지역과의 협상 상황 설명\n재정위원회의 역할 및 중요성 강조\n예산 편성 과정에서의 주요 갈등 요소로 쿠르드 지역 문제 지적.\n재정위원회의 역할이 예산 협상에서 중요하다는 점 강조.\n이번 주 예산 갈등이 이라크 정치에 미치는 영향이 주목받고 있음.\n예산 갈등이 건설 및 인프라 프로젝트의 자금 조달에 영향을 줄 수 있음.\n예산 갈등이 향후 건설 및 투자 사업에 영향을 미칠 가능성.",
-      "source": "العين الإخبارية",
-      "publishedAt": "2026-12-07T17:06:32.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43dHZ1d0RJdHl5M2dKVjNfMUh2THY2NjgyYV9GWkJseDFCdXllRTN4TjJyZTE4aTd5YzlQUy10QzUyOUN3N1FSbzFqSGRRQnNEbDI0N3lwWktEVXpCTVptT3dkcklCbmgyeTBubg?oc=5",
-      "query": "\"العراق\" \"الموازنة\"",
-      "category": "weeklyContext",
-      "description": "رئيس مالية البرلمان العراقي يكشف لـ«العين الإخبارية» عن كواليس الموازنة وخلافات كردستان العين الإخبارية",
-      "relevanceScore": 70,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 정국/정부",
-        "이라크 경제/유가/예산"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "예산 편성 과정에서의 갈등 요소 분석",
-        "쿠르드 지역과의 협상 상황 설명",
-        "재정위원회의 역할 및 중요성 강조"
-      ],
-      "reportBullet": "12.7, 이라크 의회 재정위원회, 예산 갈등 상황 설명.",
-      "reportSubBullets": [
-        "예산 편성 과정에서의 주요 갈등 요소로 쿠르드 지역 문제 지적.",
-        "재정위원회의 역할이 예산 협상에서 중요하다는 점 강조."
-      ],
-      "reportImplication": "예산 갈등이 향후 건설 및 투자 사업에 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "이번 주 예산 갈등이 이라크 정치에 미치는 영향이 주목받고 있음.",
-      "possibleImpact": "예산 갈등이 건설 및 인프라 프로젝트의 자금 조달에 영향을 줄 수 있음.",
-      "reportCategory": "economy",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-08T06:45:07.356Z",
-      "aiInputFingerprint": "2ce5f8f64df7d1ae4aaeecf78228b41ce2336718d7e72ee29830634081ea9c6a",
-      "aiProcessedAt": "2026-12-08T06:45:07.356Z"
-    },
-    {
       "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل وفد مجلس الأعمال العراقي الأمريكي. - Facebook",
       "titleKo": "이라크 총리, 미국-이라크 비즈니스 위원회 대표단 접견",
       "summaryKo": "이라크 총리 알리 파흘리 알자이디가 미국-이라크 비즈니스 위원회 대표단을 접견하였다.\n이번 만남은 양국 간의 경제 협력 강화를 위한 논의가 이루어진 것으로 보인다.\n총리와 비즈니스 위원회 간의 경제 협력 논의\n미국 기업의 이라크 시장 진출 가능성 탐색\n양국 간 경제 협력 확대 필요.\n이라크 시장에 대한 미국 기업의 관심 증가 가능성.\n이라크와 미국 간의 경제 협력 강화가 건설 및 투자 사업에 긍정적 영향을 미칠 수 있음.",
@@ -9782,43 +10045,6 @@
       "firstSeenAt": "2026-12-08T06:45:07.356Z",
       "aiInputFingerprint": "5fbe164a86841e6ed5cd7867e0914a0c9ef718c2252758bd7c49881f6108e120",
       "aiProcessedAt": "2026-12-08T06:45:07.356Z"
-    },
-    {
-      "title": "السوداني: ذكرى النصر تجديد للعهد بالمحافظة على وحدة العراق » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크 통합 유지 다짐",
-      "summaryKo": "이라크 총리가 국가 통합을 유지하겠다는 의지를 표명함.\n이라크의 승리 기념일을 맞아 통합의 중요성을 강조.\n이번 주 이라크 정부의 통합 의지가 강조됨.\n건설 및 투자 사업에 긍정적인 영향을 미칠 가능성.\n이라크 정부의 통합 의지가 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-07T14:04:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTjJCLXRZWWVKZTIwUVl4YzRXTnBXaGNCWEtzTHgzdjhzRjRBR1NnMUhtd1FlT1Q4ZGt4aGN4aHhLVEN4Yk1xUGxTZEhpOEUyVGc?oc=5",
-      "query": "\"العراق\" \"السوداني\"",
-      "category": "weeklyContext",
-      "description": "السوداني: ذكرى النصر تجديد للعهد بالمحافظة على وحدة العراق » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 70,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 정국/정부"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.10, 이라크 총리, 국가 통합 유지 다짐.",
-      "reportSubBullets": [],
-      "reportImplication": "이라크 정부의 통합 의지가 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
-      "politicalActors": [
-        "이라크 총리"
-      ],
-      "weeklySignal": "이번 주 이라크 정부의 통합 의지가 강조됨.",
-      "possibleImpact": "건설 및 투자 사업에 긍정적인 영향을 미칠 가능성.",
-      "reportCategory": "politics",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-12T10:31:16.427Z",
-      "aiInputFingerprint": "f6738480ce0cf3f0481750ac8a2d5bbed45de0d13443eaf89c6a473dad28409b",
-      "aiProcessedAt": "2026-12-12T10:31:16.427Z"
     },
     {
       "title": "أزمة السكن في العراق.. مجمعات استثمارية بأسعار تفوق قدرة المواطنين والبرلمان يتحرك - شبكة الساعة",
@@ -9864,6 +10090,86 @@
       "aiProcessedAt": "2026-12-08T06:45:07.356Z"
     },
     {
+      "title": "رئيس مالية البرلمان العراقي يكشف لـ«العين الإخبارية» عن كواليس الموازنة وخلافات كردستان - العين الإخبارية",
+      "titleKo": "이라크 의회 재정위원장, 예산 및 쿠르드 지역 갈등에 대한 비하인드 공개",
+      "summaryKo": "이라크 의회 재정위원장이 예산 편성과 관련된 내부 갈등을 설명.\n쿠르드 지역과의 갈등이 주요 이슈로 부각됨.\n예산 편성 과정에서의 갈등 요소 분석\n쿠르드 지역과의 협상 상황 설명\n재정위원회의 역할 및 중요성 강조\n예산 편성 과정에서의 주요 갈등 요소로 쿠르드 지역 문제 지적.\n재정위원회의 역할이 예산 협상에서 중요하다는 점 강조.\n이번 주 예산 갈등이 이라크 정치에 미치는 영향이 주목받고 있음.\n예산 갈등이 건설 및 인프라 프로젝트의 자금 조달에 영향을 줄 수 있음.\n예산 갈등이 향후 건설 및 투자 사업에 영향을 미칠 가능성.",
+      "source": "العين الإخبارية",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43dHZ1d0RJdHl5M2dKVjNfMUh2THY2NjgyYV9GWkJseDFCdXllRTN4TjJyZTE4aTd5YzlQUy10QzUyOUN3N1FSbzFqSGRRQnNEbDI0N3lwWktEVXpCTVptT3dkcklCbmgyeTBubg?oc=5",
+      "query": "\"العراق\" \"الموازنة\"",
+      "category": "weeklyContext",
+      "description": "رئيس مالية البرلمان العراقي يكشف لـ«العين الإخبارية» عن كواليس الموازنة وخلافات كردستان العين الإخبارية",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "예산 편성 과정에서의 갈등 요소 분석",
+        "쿠르드 지역과의 협상 상황 설명",
+        "재정위원회의 역할 및 중요성 강조"
+      ],
+      "reportBullet": "12.7, 이라크 의회 재정위원회, 예산 갈등 상황 설명.",
+      "reportSubBullets": [
+        "예산 편성 과정에서의 주요 갈등 요소로 쿠르드 지역 문제 지적.",
+        "재정위원회의 역할이 예산 협상에서 중요하다는 점 강조."
+      ],
+      "reportImplication": "예산 갈등이 향후 건설 및 투자 사업에 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "이번 주 예산 갈등이 이라크 정치에 미치는 영향이 주목받고 있음.",
+      "possibleImpact": "예산 갈등이 건설 및 인프라 프로젝트의 자금 조달에 영향을 줄 수 있음.",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-08T06:45:07.356Z",
+      "aiInputFingerprint": "2ce5f8f64df7d1ae4aaeecf78228b41ce2336718d7e72ee29830634081ea9c6a",
+      "aiProcessedAt": "2026-12-08T06:45:07.356Z"
+    },
+    {
+      "title": "السوداني: ذكرى النصر تجديد للعهد بالمحافظة على وحدة العراق » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 통합 유지 다짐",
+      "summaryKo": "이라크 총리가 국가 통합을 유지하겠다는 의지를 표명함.\n이라크의 승리 기념일을 맞아 통합의 중요성을 강조.\n이번 주 이라크 정부의 통합 의지가 강조됨.\n건설 및 투자 사업에 긍정적인 영향을 미칠 가능성.\n이라크 정부의 통합 의지가 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-05T14:04:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTjJCLXRZWWVKZTIwUVl4YzRXTnBXaGNCWEtzTHgzdjhzRjRBR1NnMUhtd1FlT1Q4ZGt4aGN4aHhLVEN4Yk1xUGxTZEhpOEUyVGc?oc=5",
+      "query": "\"العراق\" \"السوداني\"",
+      "category": "weeklyContext",
+      "description": "السوداني: ذكرى النصر تجديد للعهد بالمحافظة على وحدة العراق » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.10, 이라크 총리, 국가 통합 유지 다짐.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 정부의 통합 의지가 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [
+        "이라크 총리"
+      ],
+      "weeklySignal": "이번 주 이라크 정부의 통합 의지가 강조됨.",
+      "possibleImpact": "건설 및 투자 사업에 긍정적인 영향을 미칠 가능성.",
+      "reportCategory": "politics",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-12T10:31:16.427Z",
+      "aiInputFingerprint": "f6738480ce0cf3f0481750ac8a2d5bbed45de0d13443eaf89c6a473dad28409b",
+      "aiProcessedAt": "2026-12-12T10:31:16.427Z"
+    },
+    {
       "title": "القائم بالأعمال المؤقت يستقبل نائباً في البرلمان الأوكراني – سفارة جمهورية العراق في كييف - وزارة الخارجية العراقية",
       "titleKo": "이라크 대리대사, 우크라이나 의원 접견",
       "summaryKo": "이라크 대리대사가 우크라이나 국회의원을 접견하였다.\n이 만남은 양국 간의 관계를 강화하기 위한 노력으로 해석된다.",
@@ -9899,41 +10205,6 @@
       "aiProcessedAt": "2026-12-05T02:26:12.121Z"
     },
     {
-      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يوجّه خطاباً إلى الشعب العراقي. - Facebook",
-      "titleKo": "이라크 총리, 국민에게 연설",
-      "summaryKo": "이라크 총리 알리 파흘리 알자이디가 국민에게 연설을 진행하였다.\n해당 연설은 정부의 정책과 비전 등을 설명하는 내용으로 구성되었다.",
-      "source": "Facebook",
-      "publishedAt": "2026-12-04T12:50:20.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPb2JQOC13cUVoclZzY0pPZkx1ZjFnNEpDczBVYk0zTlRWd2padGdFaTd6RU95RU91UnBienRFSHFqN2pXZURPNW1PX0M1TENhQXNhSl9zaUxseDFBYlRZcm03UDl4M2E1YnIzUndjT1pQdngwOUNkUzgxN01yMTBocUNCVVhNZzdCeXdWd1YxZm9WSXYzX1Z0NThlNTRlOVZjWnh5OEFvX3VMbHZWNUZwYmpUTnp1bGNIWXhRcjhIMXQ3STl4SGxZRFlTbFJtZkJFRTJKcGN1OW42M0tCdVpRcHdrNEJyMUp4bG9KYmtoQ24wTWw4MFlWRFpXT0JrU1ZpVFVrR1lMOURRc3JHaUFIY3diTzU5bEp5aVU3Z3hGWlFyNmh0M0U1QlBpNEtFWExwVUFuOGNZS0MwLWpRSEdzRmVfb2NhdlpYbm1BZm15U0FmXzRydC1vT081VzJwUnJlTUxtSjVKU0NPLXBlZ0pQcUpPTFVlelMxdW5ndURnZ2wtMmJiOWFtVEg1bzA3MHlFUzF3TlB6dVpKNkZQcXgwcUJ5M1lZSk9HdGlwc29SVkVnQ0ZLR0VyRXVVZ2o4NkZ5cHIzRWRWdGl3TVhMck0xaGNFRXdGcUpYTjRCOFltdmRXTml1VDZ1ZVB1WTlXN2lubEFXUFRwZF9jWGJFRlUtc3ptX183NW1ZUTVscVN0OHFDVmpOdGhPaFNBalN6N3Z0Q2RBSU5aWHhCSmJKNlJsazFwMUpaZThrZERGem5qbUd0cThoTExBWUVNalhUd1BKci1nbFd5Tk5XTjN3dlBxNFRvOElLbXVfVGN1VGtpaHA2eXN0SlAzYldnTWRfZld2RlpqbXQ4SWpWc1lKSUZxS3Zjbw?oc=5",
-      "query": "\"العراق\" \"مجلس الوزراء\"",
-      "category": "weeklyContext",
-      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يوجّه خطاباً إلى الشعب العراقي. Facebook",
-      "relevanceScore": 70,
-      "priority": "watch",
-      "matchedRules": [
-        "이라크 정국/정부"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "2026-12-04, 이라크 총리, 국민에게 연설.",
-      "reportSubBullets": [],
-      "reportImplication": "정부의 정책 방향과 비전이 국민에게 전달됨.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "politics",
-      "importanceScore": 30,
-      "importance_score": 30,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "exclude",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-07T01:52:00.270Z",
-      "aiInputFingerprint": "418c40e74ee1d57ef16ec334361d0b654f4944028bd3b9a272b34bc4412672be",
-      "aiProcessedAt": "2026-12-07T01:52:00.270Z"
-    },
-    {
       "title": "العراق.. زعيم ائتلاف الوطنية يعلن استقالته من عضوية البرلمان - www.alghad.tv",
       "titleKo": "이라크, 국가연합 지도자 의회 사퇴 발표",
       "summaryKo": "이라크의 국가연합 지도자가 의회에서 사퇴를 발표하였다.\n이로 인해 정치적 변화가 예상된다.\n정치적 변화가 이라크 정세에 미치는 영향 주목.\n정치적 불안정성이 증가할 가능성.",
@@ -9967,6 +10238,41 @@
       "firstSeenAt": "2026-12-04T13:42:24.635Z",
       "aiInputFingerprint": "45f8fd112fbcccecd9d7273801d7db071a5314a680d6ed0f730e401651aae374",
       "aiProcessedAt": "2026-12-04T13:42:24.635Z"
+    },
+    {
+      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يوجّه خطاباً إلى الشعب العراقي. - Facebook",
+      "titleKo": "이라크 총리, 국민에게 연설",
+      "summaryKo": "이라크 총리 알리 파흘리 알자이디가 국민에게 연설을 진행하였다.\n해당 연설은 정부의 정책과 비전 등을 설명하는 내용으로 구성되었다.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPb2JQOC13cUVoclZzY0pPZkx1ZjFnNEpDczBVYk0zTlRWd2padGdFaTd6RU95RU91UnBienRFSHFqN2pXZURPNW1PX0M1TENhQXNhSl9zaUxseDFBYlRZcm03UDl4M2E1YnIzUndjT1pQdngwOUNkUzgxN01yMTBocUNCVVhNZzdCeXdWd1YxZm9WSXYzX1Z0NThlNTRlOVZjWnh5OEFvX3VMbHZWNUZwYmpUTnp1bGNIWXhRcjhIMXQ3STl4SGxZRFlTbFJtZkJFRTJKcGN1OW42M0tCdVpRcHdrNEJyMUp4bG9KYmtoQ24wTWw4MFlWRFpXT0JrU1ZpVFVrR1lMOURRc3JHaUFIY3diTzU5bEp5aVU3Z3hGWlFyNmh0M0U1QlBpNEtFWExwVUFuOGNZS0MwLWpRSEdzRmVfb2NhdlpYbm1BZm15U0FmXzRydC1vT081VzJwUnJlTUxtSjVKU0NPLXBlZ0pQcUpPTFVlelMxdW5ndURnZ2wtMmJiOWFtVEg1bzA3MHlFUzF3TlB6dVpKNkZQcXgwcUJ5M1lZSk9HdGlwc29SVkVnQ0ZLR0VyRXVVZ2o4NkZ5cHIzRWRWdGl3TVhMck0xaGNFRXdGcUpYTjRCOFltdmRXTml1VDZ1ZVB1WTlXN2lubEFXUFRwZF9jWGJFRlUtc3ptX183NW1ZUTVscVN0OHFDVmpOdGhPaFNBalN6N3Z0Q2RBSU5aWHhCSmJKNlJsazFwMUpaZThrZERGem5qbUd0cThoTExBWUVNalhUd1BKci1nbFd5Tk5XTjN3dlBxNFRvOElLbXVfVGN1VGtpaHA2eXN0SlAzYldnTWRfZld2RlpqbXQ4SWpWc1lKSUZxS3Zjbw?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يوجّه خطاباً إلى الشعب العراقي. Facebook",
+      "relevanceScore": 70,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-04, 이라크 총리, 국민에게 연설.",
+      "reportSubBullets": [],
+      "reportImplication": "정부의 정책 방향과 비전이 국민에게 전달됨.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-07T01:52:00.270Z",
+      "aiInputFingerprint": "418c40e74ee1d57ef16ec334361d0b654f4944028bd3b9a272b34bc4412672be",
+      "aiProcessedAt": "2026-12-07T01:52:00.270Z"
     },
     {
       "title": "مراسلنا: المحكمة الاتحادية بالعراق تُثبّت نتائج الانتخابات البرلمانية - www.alghad.tv",
@@ -10194,49 +10500,6 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
-      "title": "بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. - Facebook",
-      "titleKo": "이라크 총리, 바그다드 경제 도시 건설 논의",
-      "summaryKo": "이라크 총리가 바그다드에서 경제 도시 건설을 위한 회의를 진행하였다.\n이 회의에는 타라트 무스타파 그룹의 CEO가 참석하였다.\n총리와 CEO 간의 회의에서 경제 도시 건설 계획이 논의됨.\n바그다드 지역의 경제 발전을 위한 프로젝트로 해석.\n타라트 무스타파 그룹의 역할이 강조됨.\n경제 도시 건설을 통한 지역 경제 활성화 필요.\n타라트 무스타파 그룹의 참여로 프로젝트 확대 가능성.\n바그다드 지역의 경제 발전을 위한 건설 프로젝트가 본격화될 가능성.",
-      "source": "Facebook",
-      "publishedAt": "2026-12-03T14:25:44.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNdVRUMXZrMlB1Rlh5SWNXYVRiYktjR0ZsWEdfUjAyY21vOFhzN3djYjA3R1FBZDNrcmxlcU4zS0NKbkhZNExobXUtZXZUMV95eVU1SmZiUV9hT0taUnZJYTZHVWFoc29PQ29LZWQtZjcxWmtnNVhCS1lNSmk3aG03bkdaenpGTk1UY1Nua1VJbDFnZTItWHk1cFBjM1kyQUY0TkJVWWlMVmM4aWo1N21TdEF5UWZBOUFMMjdjLXotR2JhLWpkSkIxM3VjdzhMSkRpbGZyUzdpTWpzODNaUm5zNDJkNEZMeHY1c1E5ZlFqay1sTmxqZTB6QUxJZlJVYXA2ZXFpRjlaSHlNWmNDdE0zVW1FSnI3RnBTYllPLURleG84dVViQ192Y1gxTW1kVGlIOFF2dkVQR2VKOWtKWUJtQ21Xbm16SW1MUjR2ay1DZm91UlRNOHU0WGdfRE9PWVdvaE1wWU96V2d4b0ZSRVNsM2R3NVAxblE0dkE0bEstVkUxV3ZxV0NzQzhwcmFScnE3c1pDT3VvVXBvOFBMV1A2dEhLRmVfVkowbXg1a2xDbDA4RzNXcnNkY29FQndVQldubUVLOHpfLWhITjJJaEtfZnhEU1EtckVqdVhxYzdrSkdlQnVlZVF5N0o4cmdjZVBmcVhZSGxBSmo3MEMxMjF4SV9TdHNKV1dYcEJXN2RZVTYzOTdiMmVYMjVfcE5JUXlaZDNLNmROZ3ZIMkY4Y29sS3lwQ3docVBYYjNvb0x3REZ5TEVLeVZLUkNBNmR3eVZoMjN5cGVBSGRmUnpqOVFsRjk5alM4bFg3NFFmekNHaGdJMDNjbXREOUd2TENQZ3oyN1JJZjZyd1lkRVZ2S2JIWkpocHcySVJC?oc=5",
-      "query": "\"العراق\" \"مجلس الوزراء\"",
-      "category": "weeklyContext",
-      "description": "بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. Facebook",
-      "relevanceScore": 70,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 정국/정부",
-        "이라크 경제/유가/예산"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "총리와 CEO 간의 회의에서 경제 도시 건설 계획이 논의됨.",
-        "바그다드 지역의 경제 발전을 위한 프로젝트로 해석.",
-        "타라트 무스타파 그룹의 역할이 강조됨."
-      ],
-      "reportBullet": "12.3, 이라크 총리, 바그다드 경제 도시 건설 논의.",
-      "reportSubBullets": [
-        "경제 도시 건설을 통한 지역 경제 활성화 필요.",
-        "타라트 무스타파 그룹의 참여로 프로젝트 확대 가능성."
-      ],
-      "reportImplication": "바그다드 지역의 경제 발전을 위한 건설 프로젝트가 본격화될 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-03T20:33:11.355Z",
-      "aiInputFingerprint": "a525b5b96ce8fe9ed5dc8ee0d171ae6c50fd19f9c751167d0376fbeb1226c22c",
-      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
-    },
-    {
       "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. - Facebook",
       "titleKo": "이라크 총리, 바그다드 경제 도시 건설 논의",
       "summaryKo": "이라크 총리가 바그다드에서 경제 도시 건설을 위한 타라트 무스타파 그룹 CEO를 만났다.\n이번 회의는 이라크의 경제 발전을 위한 중요한 논의로 평가된다.\n타라트 무스타파 그룹 CEO와의 회의 진행\n바그다드 경제 도시 건설 계획 논의\n경제 도시 건설을 통한 이라크 경제 발전 필요.\n타라트 무스타파 그룹의 참여 가능성.\n이라크의 경제 도시 건설은 향후 건설 및 투자 사업에 긍정적인 영향을 미칠 전망.",
@@ -10277,6 +10540,92 @@
       "firstSeenAt": "2026-12-04T13:42:24.635Z",
       "aiInputFingerprint": "b00f8d6e11d5ccaa96e2e4ff37cc5ce4171f333bb82d8e932205a4a5f52533c4",
       "aiProcessedAt": "2026-12-04T13:42:24.635Z"
+    },
+    {
+      "title": "رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل رئيس وأعضاء تجمع ذوي الإعاقة في العراق •••••••••• استقبل رئيس مجلس الوزراء السيد علي فالح الزيدي، اليوم الخميس، رئيس تجمع ذوي الإعاقة في العراق السيد موفق الخفاجي، وأعضاء التجمع، وذلك بمناسبة اليوم العالمي للأشخاص ذوي الإعاقة. وأكد سيادته حرص الحكومة على تطوير الخدمات الصحية والتأهيلية، وتوسيع برامج التعليم، وتوفير المستلزمات والأجهزة المساعدة، بما يسهم في تحسين جودة حياة الأشخاص ذوي الإعاقة وتخفيف الأعباء عن أسرهم، مشدداً على أن هذه الشريحة تمثل طاقات وطنية وقدرات إبداعية تستحق التمكين، وتوفير الفرص التي تتيح لها المشاركة الفاعلة في بناء الدولة والمجتمع. ووجّه السيد رئيس مجلس الوزراء مؤسسات الدولة بتهيئة المباني والمرافق العامة ووسائل النقل، وتوفير مترجمي لغة الإشارة، وإزالة الحواجز التي تحول دون وصول الأشخاص ذوي الإعاقة إلى الخدمات، والعمل على إيجاد بيئة حضرية وخدمية ميسّرة تضمن لهم سهولة التنقل والحصول على احتياجاتهم. كما اوعز سيادته بشمول الأشخاص ذوي الإعاقة بـ \"مبادرة وطن\" لمنحهم قطع أراضٍ ضمن مشروع المليون قطعة أرض سكنية، بما - Facebook",
+      "titleKo": "이라크 총리, 장애인 단체 대표와 면담",
+      "summaryKo": "이라크 총리 알리 파흘리 알자이디가 장애인 단체 대표와 면담을 진행하였다.\n정부는 장애인에 대한 건강 및 재활 서비스 개선과 교육 프로그램 확대를 약속하였다.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQM0Y1SVdfNFZrdEVDZXdVOXdOaEdXcWNrNnZDYkpQRnhnU3RiSjZuTURJVUk5RFpEMFBuV3NSdEI3cVJ2NEJORnluVmpDd3g1M0J2b2RYN2I1d3VfTXJPd2UzaUFpRFhFanpJMGpNckpLRzB1X20yQ3ZoR2ZEQ0k5YzVoQU45NjdKVGZPcUJIWURWZ293aTZSZTI3R2xSbW1EVjVpbHNvWEcxbDdPYUZ2UXN3Q3ZDdGp4ZmxHMDNuUXpGYzhsY1NTWTliTkwyMmVMWEo1ay1qR2RpenEzQ0JGUEc4RTk5a1pBSkdFUExFOUlNeTFyVV9INGN4b1BWcWNCNWF6amRsZlVzVjkxT3V0Q0diZzZUVXpoU2pGdi15V3JtSVNzdl9nbXlkWFFlMHkyZWdjZWlBX0l5SFRSVHY4cTZRcjJpMktlYjMwMkJ6a2s0dEt2UUVYcjhpbEtud2ZBV1hRTTFCOHluMktVOHRGXzUxRktHZmtRU284VV9sV0luMEt1WmVXc19FXzlPcEE5VlQzbXVidXpfYmFfQU5xZFRQeTQzTFhTYVJubEREdTdfUmROUDVIaGlFbGl0NFdOOHRfX1hLeU10RFlRd3dERU5OSnV6WkVUbTduUXltSVp3UzQyNUhkWU9jNkxvUktOMmVOZ1Nub3lUVDBnUWVXZmJhMVdjWlg2X1RINEkyRkV3czhsaC1oRUtXUTYxcm5jdzVaNDdXRFVPUm8xQkIzQUlMR085RTROa3FBQWUwMER5QmZOcVJtUC1xZ0s0bDVGUFNySmhwek1JanQ3bmwwVmpVbGtCQ2Z6cUo5TnNWWTFYNENhS2hGNjkzVk0tUGxvd0F6ZjRXVFFOMnBt?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل رئيس وأعضاء تجمع ذوي الإعاقة في العراق •••••••••• استقبل رئيس مجلس الوزراء السيد علي فالح الزيدي، اليوم الخميس، رئيس تجمع ذوي الإعاقة في العراق السيد موفق الخفاجي، وأعضاء التجمع، وذلك بمناسبة اليوم العالمي للأشخاص ذوي الإعاقة. وأكد سيادته حرص الحكومة على تطوير الخدمات الصحية والتأهيلية، وتوسيع برامج التعليم، وتوفير المستلزمات والأجهزة المساعدة، بما يسهم في تحسين جودة حياة الأشخاص ذوي الإعاقة وتخفيف الأعباء عن أسرهم، مشدداً على أن هذه الشريحة تمثل طاقات وطنية وقدرات إبداعية تستحق التمكين، وتوفير الفرص التي تتيح لها المشاركة الفاعلة في بناء الدولة والمجتمع. ووجّه السيد رئيس مجلس الوزراء مؤسسات الدولة بتهيئة المباني والمرافق العامة ووسائل النقل، وتوفير مترجمي لغة الإشارة، وإزالة الحواجز التي تحول دون وصول الأشخاص ذوي الإعاقة إلى الخدمات، والعمل على إيجاد بيئة حضرية وخدمية ميسّرة تضمن لهم سهولة التنقل والحصول على احتياجاتهم. كما اوعز سيادته بشمول الأشخاص ذوي الإعاقة بـ \"مبادرة وطن\" لمنحهم قطع أراضٍ ضمن مشروع المليون قطعة أرض سكنية، بما Facebook",
+      "relevanceScore": 70,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "정부는 장애인 지원을 위한 다양한 프로그램을 확대할 계획이다.",
+        "장애인 접근성을 높이기 위해 공공시설과 교통수단 개선을 지시하였다.",
+        "장애인을 위한 주택 제공을 포함한 '국민 이니셔티브'를 추진할 예정이다."
+      ],
+      "reportBullet": "12.3, 이라크 총리, 장애인 단체 대표와 면담.",
+      "reportSubBullets": [
+        "장애인 지원을 위한 건강 및 재활 서비스 개선 약속.",
+        "공공시설 접근성 향상을 위한 지시."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "a77cef7e8d3dec50c0bc61639e78b652470b78280dc89b33a8032fa29702e8ea",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. - Facebook",
+      "titleKo": "이라크 총리, 바그다드 경제 도시 건설 논의",
+      "summaryKo": "이라크 총리가 바그다드에서 경제 도시 건설을 위한 회의를 진행하였다.\n이 회의에는 타라트 무스타파 그룹의 CEO가 참석하였다.\n총리와 CEO 간의 회의에서 경제 도시 건설 계획이 논의됨.\n바그다드 지역의 경제 발전을 위한 프로젝트로 해석.\n타라트 무스타파 그룹의 역할이 강조됨.\n경제 도시 건설을 통한 지역 경제 활성화 필요.\n타라트 무스타파 그룹의 참여로 프로젝트 확대 가능성.\n바그다드 지역의 경제 발전을 위한 건설 프로젝트가 본격화될 가능성.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNdVRUMXZrMlB1Rlh5SWNXYVRiYktjR0ZsWEdfUjAyY21vOFhzN3djYjA3R1FBZDNrcmxlcU4zS0NKbkhZNExobXUtZXZUMV95eVU1SmZiUV9hT0taUnZJYTZHVWFoc29PQ29LZWQtZjcxWmtnNVhCS1lNSmk3aG03bkdaenpGTk1UY1Nua1VJbDFnZTItWHk1cFBjM1kyQUY0TkJVWWlMVmM4aWo1N21TdEF5UWZBOUFMMjdjLXotR2JhLWpkSkIxM3VjdzhMSkRpbGZyUzdpTWpzODNaUm5zNDJkNEZMeHY1c1E5ZlFqay1sTmxqZTB6QUxJZlJVYXA2ZXFpRjlaSHlNWmNDdE0zVW1FSnI3RnBTYllPLURleG84dVViQ192Y1gxTW1kVGlIOFF2dkVQR2VKOWtKWUJtQ21Xbm16SW1MUjR2ay1DZm91UlRNOHU0WGdfRE9PWVdvaE1wWU96V2d4b0ZSRVNsM2R3NVAxblE0dkE0bEstVkUxV3ZxV0NzQzhwcmFScnE3c1pDT3VvVXBvOFBMV1A2dEhLRmVfVkowbXg1a2xDbDA4RzNXcnNkY29FQndVQldubUVLOHpfLWhITjJJaEtfZnhEU1EtckVqdVhxYzdrSkdlQnVlZVF5N0o4cmdjZVBmcVhZSGxBSmo3MEMxMjF4SV9TdHNKV1dYcEJXN2RZVTYzOTdiMmVYMjVfcE5JUXlaZDNLNmROZ3ZIMkY4Y29sS3lwQ3docVBYYjNvb0x3REZ5TEVLeVZLUkNBNmR3eVZoMjN5cGVBSGRmUnpqOVFsRjk5alM4bFg3NFFmekNHaGdJMDNjbXREOUd2TENQZ3oyN1JJZjZyd1lkRVZ2S2JIWkpocHcySVJC?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. Facebook",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "총리와 CEO 간의 회의에서 경제 도시 건설 계획이 논의됨.",
+        "바그다드 지역의 경제 발전을 위한 프로젝트로 해석.",
+        "타라트 무스타파 그룹의 역할이 강조됨."
+      ],
+      "reportBullet": "12.3, 이라크 총리, 바그다드 경제 도시 건설 논의.",
+      "reportSubBullets": [
+        "경제 도시 건설을 통한 지역 경제 활성화 필요.",
+        "타라트 무스타파 그룹의 참여로 프로젝트 확대 가능성."
+      ],
+      "reportImplication": "바그다드 지역의 경제 발전을 위한 건설 프로젝트가 본격화될 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-03T20:33:11.355Z",
+      "aiInputFingerprint": "a525b5b96ce8fe9ed5dc8ee0d171ae6c50fd19f9c751167d0376fbeb1226c22c",
+      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
       "title": "الرئيس العراقي: إجراء الانتخابات في موعدها «مطلب شعبي» - www.alghad.tv",
@@ -10991,6 +11340,86 @@
       "firstSeenAt": "2026-12-12T10:31:16.427Z",
       "aiInputFingerprint": "972faaa6b2b065347dc7f426811b1ddadb45c5b2e4789d74bad8922758931ad5",
       "aiProcessedAt": "2026-12-12T10:31:16.427Z"
+    },
+    {
+      "title": "الجيش السوداني يعزز دفاعاته في الدمازين... وقوات «تأسيس» تتقدم نحو المدينة/أستراليا تفرض عقوبات على شخصين مرتبطين بالحرس الثوري الإيراني/العراق.. بدء تنفيذ خطة معالجة تهريب النفط والسيطرة على الحدود - بوابة الحركات الاسلامية",
+      "titleKo": "이라크, 석유 밀수 방지 및 국경 통제 계획 실행 시작",
+      "summaryKo": "이라크에서 석유 밀수 방지 및 국경 통제를 위한 계획의 실행이 시작되었다.",
+      "source": "بوابة الحركات الاسلامية",
+      "publishedAt": "2026-11-27T10:09:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BLWt5QjktZnllb1FaMVhDdk15UnR3Z3VhV3c0S05WamRmX1dvaUJsdVRfNU1qd1hZZnBMc1RXOTZWcFhMRXJYaXVKLXA1MzZRQ3c?oc=5",
+      "query": "\"العراق\" \"السوداني\"",
+      "category": "weeklyContext",
+      "description": "الجيش السوداني يعزز دفاعاته في الدمازين... وقوات «تأسيس» تتقدم نحو المدينة/أستراليا تفرض عقوبات على شخصين مرتبطين بالحرس الثوري الإيراني/العراق.. بدء تنفيذ خطة معالجة تهريب النفط والسيطرة على الحدود بوابة الحركات الاسلامية",
+      "relevanceScore": 70,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산",
+        "중동 정세와 이라크 영향"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-27, 이라크 정부, 석유 밀수 방지 및 국경 통제 계획 실행.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "c431d1f988581219907072db34e87b43dc888b349655f8485b7ebef45b0a4366",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "ترامب: ندعم جهود رئيس الوزراء العراقي لوقف تهريب النفط وحصر السلاح - العربية",
+      "titleKo": "트럼프: 이라크 총리의 석유 밀수 방지 노력 지원",
+      "summaryKo": "도널드 트럼프 미국 대통령이 이라크 총리의 석유 밀수 방지 및 무기 통제 노력을 지지한다고 밝혔다.",
+      "source": "العربية",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOUjZsRlJidGRrUXZZdFYyYzJxeFBhUDZ4ekNRVkdBd2Iyc25NSFBBbnl3M2t1eTVsV0hHbXZTY3dBQWR4NmVnNWFKT3psWGJBS2VRdGl2Z2QzemYyVlIwOFEzMDVnOEJJbjRMc2o3MVV3YkQzeTFCTGxqdlRCZjh5SVNDa2lBQjJPcFJ2TGprOE5adkdkX0xSUWE0V2l4ZURkQXZEbzRwcVpMcWFTS3VsSElwY0JVQXRSV0lxSk5XNXNfcE11QUg0X0J6by1MbEFWZjI0bmw0TnlBa2ZGU1M2ZVZtWW9YamtkRXpaX08xM0xWQmZNLWNaM0NQRkdWMjJ6R2xlLVBudUU3M1BCSWZjRWQxTHFhTDloZ3hGM2lmUDNFUTFLc2tyWGs3MHQtRjJYZWthUnB5cUpqODBGcFhsY09TYk9WV0lGbjh1ZVFxMmlaWXI5TF9oU0lsY1FJdkVrZXUwZDhwRlpiaVR0NG1ieXFTN0FXQlBQZ0c4c19QLVI5WXJWS2dJbWs0UTZZVFZIQ1BMM01PUkJvQUVQT0d1RWxZQUNNM0phUmltU3lJZ1BuaTZJNW9fSklDaDhRbElsSmpqVU1ac1E5ajFIMlhlQXhSX1A2UlJ2d1pmczlRSkhiLU5fellPNEJEdG0tRUlwUFEwUGFJMUxDWERtVjI4em1XSk43cENha0ZqWWs3SWtfclhhazU5NVdhUy1WNzhvclpFQmFxalhWUk5ZLXJ5R1duUGJCdFVNTDR2X2Z5bml6QnhaTmowb9IBzgRBVV95cUxPbUxhOTNQT3dXaXlMV0xuUExTNlpHRzhvUXBZd0tTbW4tZng4WFdUVG5Wa1Bnc0R6MmxkV0lqWWtFbWpQVGZMVHBXSEFxdmpRbDZfOENINTBScm13dHlMN1YyZzl4YzcyU0pfaFA4amxUbm1UeTFkNnVqdllETjhpSDFEQi00ZjZpVGdaMzNJcUxFT1lieGdNLW53WTJmNVpxOVVhbXltWUFlOHc2ZWZaTHd1WFg5ZHpfeklVOXZfZmRQQVhQSTljN29mbEc5cDZ4cE9RV2tob1hjSzNaZE9UNndxZEREMGxKb0lmZXZRQmUzcXhWb0h2UzVVbnQwRGoxaVBkVzBqbS1xWjlSQnA2NWpTNmtoa29zUE92aDdjc2lpOUg0aDkwNE1QVms1Y19JYlUySlBoVnllQkxDUWRfazUwa05CQnJDcDVMMm5ac3kweHJCRzA5eG16NkgydGRPU3dPX19hQVNQVXJLN3BqLXQ1ajBpaHlMS3FPeHJFSVBVeGNyeWtkT3llQnZkMnhEbVgwQUxwbk8wOWNneDlBZkw1WVItZ2ZTeDZTRUx0VER3OTlvNGhtN19xZzZ4d2luUnplRkpEWTUtTWlJVXM1UDBBMng3QkU0emNDMXZuYTZyY1J2aFQ2UkhvZ0Q4U2tuYXhiREwwd0lWeGI3UThVRG9YOEdqVlVmSU1ydjJoMkNWSkl2WS1tX3U4LU9lOW0yVW8tSi1lUGkwdHVjczIxSFBtampuWmtEa2ZSN0cybk9McnZaOXhBa1JFd19QZw?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "ترامب: ندعم جهود رئيس الوزراء العراقي لوقف تهريب النفط وحصر السلاح العربية",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산",
+        "중동 정세와 이라크 영향"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "트럼프 대통령은 이라크의 석유 밀수 방지와 무기 통제에 대한 지원 의사를 표명.",
+        "이라크 정부의 안정성을 높이기 위한 미국의 지속적인 지원 강조."
+      ],
+      "reportBullet": "11.27, 미국, 이라크 총리의 석유 밀수 방지 노력 지원.",
+      "reportSubBullets": [
+        "트럼프 대통령의 발언은 이라크 정부의 정책을 지지하는 의미.",
+        "미국의 지원은 이라크의 경제 안정화에 기여할 것으로 예상."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "8b64a66acfb1d92f2261aa907c26949f9979bc6eac33878d58efb55faac6ec79",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل سفراء الاتحاد الأوروبي لدى العراق. - Facebook",
@@ -12720,6 +13149,44 @@
       "aiInputFingerprint": "7faead7b1fac64955cfc022e8ee7315c5dbb4844cc2e22199beac81a1e08cb0f",
       "aiProcessedAt": "2026-11-26T02:50:37.503Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل السفير البريطاني في العراق. - Facebook",
+      "titleKo": "이라크 총리, 영국 대사 접견",
+      "summaryKo": "이라크 총리 알리 파흘 알자이디가 영국 대사를 접견하였다.",
+      "source": "Facebook",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQZjFYVHVVRzJfZXB6ZWFkWDVjazhwUmtBQTJYa3BOcUNET3l4WkdMNTFVV2t0Y0JrR2h1NGw5MzBia3l2MElwVlBpclhtNzBUdElBOUlucWNES1pJZUtERHFmZnBWTTAySGhxUzBxS29GeU1rZ2wzWDNSbzh5QWZDNE9pT3ZmUUdvSk9UNEpsWmYzZTlDdFpOSkxPbkJKVkFGOFVBbjdfM3JqQzZ0UlVkV2dhU0tRbmFaMEhubE5jaGhYSjIyQ05oTk14aElMbzctU0ZHbUJDaUF3bjdHNDlMUGNPOHN0ZDVrbnVwYV9ZUXZJaXEyRTh3OXFmYmdZaWY4cWNNN3ZYS1R1RzEyVTRGb2hjeXRycDdFUzFaMEpreGlmZEx5LWVxdWIyZzMzVkM0cVVoTWtNX0w0bDVfTTB1RE5Dbko1WXZrVmxBcVJTQ0xnWmxzY0w3VHdyU1RUbzl5c2JPdnVQUGJ5MVplTDNUSzNPYmU3RS13YzVzODBUVXdVcHl3LVljMUdXa0xtMTFFWmRmUmk1WUI5cVB0ZWgzbTlRUi1yQmlUYTN2aE9CYXpTMlJIT25TNThkZkRSUGNGYmphMklpU2lIRzdhdkthMk5MYjFJMllqUW5SQW9kRkd3eWZHN1ZWVkh3UTQ3RnVmb2t1R1hxc2RYM04xOHJNTnljWUF2Vlo0WmxLdlNrVEpHaDMxVEg0UWhDSXB3Vjh5STdhV2NEVmE3b21hRjlScC10dTZ3S0RkU21Ta1VpQ3hyY1FFNm9IaDNabjg4ZC1VR0h6elFtWUpmTGZUa21WdEVuN2xXUENUampXLWF3VmdxWmVWWEltZTIyTzUyeHpxVHdPeEJjbG9OYy0wWUNfSDVpX0xHblZma1E?oc=5",
+      "query": "\"العراق\" \"الموازنة\"",
+      "category": "weeklyContext",
+      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل السفير البريطاني في العراق. Facebook",
+      "relevanceScore": 70,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-14, 이라크 총리, 영국 대사 접견.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 파흘 알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 20,
+      "importance_score": 20,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "a66c7f018ca3fe370f780c4d86dc3738d29bf9eb3e9eccd014e15eef7adcb3ef",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "السوداني: حصر السلاح بيد الدولة استحقاق وطني وليس مطلباً غربياً » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
@@ -15286,6 +15753,48 @@
       "aiProcessedAt": "2026-12-05T02:26:12.121Z"
     },
     {
+      "title": "مخاض تشكيل حكومة كردستان العراق: عامان من الخلاف على النفوذ - العربي الجديد",
+      "titleKo": "이라크 쿠르드 정부 형성의 진통: 권력 갈등 2년",
+      "summaryKo": "이라크 쿠르드 지역에서 정부 형성을 둘러싼 권력 갈등이 2년째 지속되고 있다.\n이로 인해 정치적 불안정성이 커지고 있으며, 지역 내 다양한 세력 간의 갈등이 심화되고 있다.",
+      "source": "العربي الجديد",
+      "publishedAt": "2026-10-24T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxORnpvV3dFNGV4bWZaWlZWeUVpVUNCQkRhRXU0SmEtbG1RNmpFcXU2ZWlYZ2k2Ql9aNzBKOG5ZdHh3ZjNyOXJkZnViOWo1c0dLNzQwSGdVQW9aUWVjTWllQzVjdlNCWnc2SWlyRElJaTVVWEtXRl9SZXFTSmZnSTRpMm85dE1raUlhc0dJMlFESDFDVGh0MEs1Y0RxM2FvNWJjXzZmU3U4Tm1ZSmZlbUFNRERZTlpYZGlyWnZLV3RZdExQNjRvMFRqbTFOallfbHlJUlZDenY5V2pCUTVhamY0OEFZcFdOSm5LV1Q2NENwSlJ6aUw5YWc5aTc3Zks3ckZhekREQ3NrdXZ2VDc1U1Y1MFBjMW9mdjBQdmVVU3VVRV9HbkRzVHVIVGFveFlnUFRzNV93ek85bjFmRVVGSmI5V19FTUhaXzcweUZ2bU1xb0pFMlNmY2ppaGctYjBnQk9DeVR2Q0huZWJ6YTFPcXk3YXI4b3VsNnh3MXRvZUZ6STl0RTRUby1kRnBvTU4tN0JHOFNOTW5pU2dpTFNaUGtPSHRPZnR2MW14aEMtbk5jTDlYMG1kVkw3dk5PYkdRWkVzd3NjYWZwTUZTc29ZT0F6Mll1OGJFd1ZfOGVYeEZZY9IB5ANBVV95cUxOdHlIRFFaSVNmaGpfUVBwdTZTZ05SU0E3SDN5Y19QRXkyTXRJNzNhS0M1QlhqSFhxWEZCalUtbFpFYXZhUEN2eUNHRUdVdFh4LVFtNE5NaXl6cWxUM2c2TVE4d1J0WGFvOFRKbV9UbDBUTWwwQm0tTFdyMmgzQnFXTFYwQ3M0NTFBay1tWll3Z3BEVEQ0bC1JSkVzMEtuRkdQYXd6X3Q5Nll0S1oxNFd0UmZxdmw5UjZTbnoxM0lCZVBfaWlaR2hQVmszMHBheDRjeXJOUEV2bzBONktIclRDckp6WnVxN2s5UnZMR1RhTlpIWjRoWFBoVWo2V0w0Q2NHbG5xbVhRRW5HYy1DTldXbUVtY0pWSWxMU0lSQm5kOWNWSDJuSWRuRXZsZjlkc0drUzJBa0xCVldiWDlQUmJCTFp6TkI5aWNIbWkzSU5jVTRnMXNXS2VUdVlrQUdteVdsSVZuQ1l0S2hJMFM2V3VEYWZicVZMWm8xSDJTYmxyNlgyaEZlMFM1QWprZUpWaWNpc25VWGJ6d0FHb2dCMjUzVW1aOF8zN2ZCN3Z2SDNRQzB2ek11eVJ1VUl5eU1hRDMwUGE4SThaQmpiNVFDdm15S09sd3hrMGFBS01iT3U5emREQWFy?oc=5",
+      "query": "\"العراق\" \"البرلمان\"",
+      "category": "weeklyContext",
+      "description": "مخاض تشكيل حكومة كردستان العراق: عامان من الخلاف على النفوذ العربي الجديد",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "쿠르드 지역 내 정치 세력 간의 권력 분배 문제로 갈등이 발생.",
+        "정부 형성 지연으로 인해 지역 경제와 사회 안정성에 부정적 영향.",
+        "정치적 불안정성이 지속되면서 외부 투자 유치에 어려움."
+      ],
+      "reportBullet": "2026.10.24, 이라크 쿠르드 지역, 정부 형성 갈등 지속.",
+      "reportSubBullets": [
+        "권력 갈등이 2년째 이어지며 정치적 불안정성 증가.",
+        "외부 투자 유치에 부정적 영향을 미치고 있음."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "3a33694e7667ddaceb72c65f0d9a76f6cb22390619eb7b17cd10e8064704c173",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "دروس بوش وحرب العراق.. ماذا ينتظر إيران بعد انتخابات الكونغرس؟ - العين الإخبارية",
       "titleKo": "부시의 교훈과 이라크 전쟁.. 의회 선거 후 이란의 미래는?",
       "summaryKo": "부시의 교훈과 이라크 전쟁에 대한 논의가 진행됨.\n이란의 향후 정치적 상황에 대한 전망이 제기됨.",
@@ -17192,6 +17701,205 @@
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
     },
     {
+      "title": "العراق يبحث مع شركات تركية تنفيذ مشاريع بنى تحتية لمدن اقتصادية - Anadolu Ajansı",
+      "titleKo": "이라크, 터키 기업과 경제 도시 인프라 프로젝트 협의",
+      "summaryKo": "이라크가 터키 기업들과 경제 도시를 위한 인프라 프로젝트를 논의 중이다.",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-16T21:16:35.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQekZEVU1RQlFZOUhBT0tVMF9hMXdwRWZhRXB0YTdhMGRNUG9RTHZONU1jWlpLYmdoZW9yMG45M1ZrX0NfYlFZSGRqM1ZsZEtfMHlhcnpJaFRkLTk5cEtZendTelhNRjBvNGpDYWR3RF9PNDY2MmdWWkRPak14M1VGVmlHUVJ6S1EwZEdQbGN3RXVLUWZVNWM1U0xoNW5mRXBBMnpmUVdGVW1lVW90U1ZPbzlfWlY0dVBZMjBaaVVqNWxvZUlNcTZKSmhGZ1YwUV9WOWFxcnlGS1oyQjJJWGt6RXBEZk1rMXkyZ2c4WDA5M19DUC1SalY2ZDNlQ3ZJWWUzbGxZUE5BOVg2X0ZrWnRTMXBnWXpObjRtT0VaeUtRcTVPYUF0WkEzS2pMclJDc2gtenJLSEhZRGFILTRncmxCcERvV0M5dzF2VTZWa2FSYjZNRjNrYS0taE1ZQ2lfMS1mNm5xR3Y2c28wU0hZeFFfRTIxVlZDSzljbFAycGNWVkg2ZVdoUmhXVzZrdDJMZURJb08xeTBkZHgtUnlFS2lXSnVBQzJwMFhaemhOQWNINHlGWUJJemxHaXF0WnZLRGk2UndRa0NfeDdMOGs0YjVyZmRmSjZyVG5OUzdsTHVfUzctV2F5OUNMdURqVDFkMWNqUWdjNFQyVjk0VnpDOXZXWUVqZUh0V0VGQVJQc290WDZFbFFYQXdIazBPNE5oSU0?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "العراق يبحث مع شركات تركية تنفيذ مشاريع بنى تحتية لمدن اقتصادية Anadolu Ajansı",
+      "relevanceScore": 68,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.12.16, 이라크, 터키 기업과 인프라 프로젝트 협의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "13b5f26aa68b0c990a04fc06fcaa8519fc162bd981d8ba079be761d8dba7203e",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "الزيدي يبحث مع شركات تركية تنفيذ مشاريع المدن الاقتصادية في العراق - شبكة الساعة",
+      "titleKo": "이라크, 터키 기업과 경제 도시 프로젝트 논의",
+      "summaryKo": "이라크의 알자이디가 터키 기업들과 경제 도시 프로젝트의 실행에 대해 논의하였다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-16T19:18:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxOT3hfaGZmcXZPa2F2aFRYLVJmb1F2Ymk1NjdadUpLVUYtR0Z1SlVoRkU2M2RKUHJIX1hsNWlFNWpUVDdfWkN6aGVhMWFYNTdoYkFsRVJVdGgtc09OV1dBem5MNG1qcmFfbXRpUmxPTkFoMjd2SU5HZ0JXZE9PUmVhNURvVEJQRTNxVjR1Rkg0YnNxS2h6UDNTTnBrM1p5MnBiYzdDcjQ2UE15aXJpTkRzTS1HQ0djamFlTjVoSVpxWVhTMEtFMlNFNDFwVF9GcnM3VXZucFN6TnQyVDBVX2g0NWQ0VXJERGZRTWtrTm4wZXduRVlrY1dveERmWWR2dVNWUlpldlUtMl9HU3VhV2Q2VzQ1d0swb3hMa1dacENOM0hnYlVra0dPYlBKRlhEMS03UnBHS0hkRXlQdnZsOTBxSGp4UXUwdGtwbHF0REhCWEdpdml4VmpyYjVqaHNDQzM4Y24za2ZjRFVFdXkyN1A2aDhRX0JhOUhkeWJEN2ZBenVxVHFITmpuUTlVX05CTGlQRFJweUZzVFU2Sno4dWhxd0lYeksxSXJKNWVua0xGclV5RXpsZGFKRzFKamk2dDRfMGw4ODRPN0t3dWtOeEx2bThaMkNOZlhKcGFiZFVkS3ZVVEp5ZjZRRVhONktPdGlFVWR1dnZLSEVISWhqY0hJaWtxQ1JIQklfWmJxSGUtN2RWQnRsclV3ZA?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "الزيدي يبحث مع شركات تركية تنفيذ مشاريع المدن الاقتصادية في العراق شبكة الساعة",
+      "relevanceScore": 68,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 경제/유가/예산",
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "알자이디가 터키 기업들과의 협력을 통해 이라크 내 경제 도시 프로젝트를 추진할 계획을 밝혔다.",
+        "이번 논의는 이라크의 경제 발전을 위한 중요한 단계로 평가된다."
+      ],
+      "reportBullet": "2026-12-16, 이라크, 터키 기업과 경제 도시 프로젝트 논의.",
+      "reportSubBullets": [
+        "알자이디가 터키 기업들과의 협력을 통해 경제 도시 프로젝트를 추진할 계획을 밝혔다.",
+        "이 프로젝트는 이라크의 경제 발전에 기여할 것으로 기대된다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "a5297b0b139a127c14575fa8441b7dc040781f12071244968a43c3adeac123ad",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "الزيدي يبحث مع شركات تركية تنفيذ مشاريع البنى التحتية في العراق - شفقنا العراق",
+      "titleKo": "이라크, 터키 기업과 인프라 프로젝트 논의",
+      "summaryKo": "이라크의 알자이디가 터키 기업들과 인프라 프로젝트 실행에 대해 논의하였다.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-12-16T19:05:25.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RR2wwaG1rM1lqT0pnbTRFWm5LZEZZTTJyOTRTY2tUYXRqVXN6NVJwZERjY0dfLTJGQXJXWDlxZ0s1UnBiWmpBNVpsSDA?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "الزيدي يبحث مع شركات تركية تنفيذ مشاريع البنى التحتية في العراق شفقنا العراق",
+      "relevanceScore": 68,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "알자이디는 터키 기업들과의 협력을 통해 이라크의 인프라 개선을 목표로 하고 있다.",
+        "이번 논의는 이라크의 건설 및 인프라 발전을 위한 중요한 단계로 평가된다."
+      ],
+      "reportBullet": "12.16, 이라크, 터키 기업과 인프라 프로젝트 논의.",
+      "reportSubBullets": [
+        "알자이디는 터키 기업들과의 협력을 통해 이라크의 인프라 개선을 목표로 하고 있다.",
+        "이번 논의는 이라크의 건설 및 인프라 발전을 위한 중요한 단계로 평가된다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "7d4412e8f6fd5163ed56bd5b5357fa049dacb6b95435ed12ac8b354dffd036db",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "الرئيس الزيدي يلتقي شركات تركية متخصصة بالإنشاءات والبنى التحتية: حريصون على دعم الشركات الأجنبية العاملة في العراق لجذب المزيد من الاستثمارات - عراق اوبزيرفر",
+      "titleKo": "이라크, 터키 건설 기업과의 협력 강화",
+      "summaryKo": "이라크 대통령이 터키의 건설 및 인프라 전문 기업들과 회의를 가졌다.\n이라크 정부는 외국 기업의 투자를 유치하기 위해 지원을 아끼지 않겠다고 밝혔다.",
+      "source": "عراق اوبزيرفر",
+      "publishedAt": "2026-12-16T18:33:37.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPRl85MDlYX1AwMVJhMWxObHBkT1l2N0Q4TGFlNmhuUmRQV2JsNnpwdzVUM3ZmQzdzOVQ0aUZ6M19IYjY4TGNkWUlQM21VNEtGVmF5UzBldS1BOWV2UEJhX2xhMVBIQlJxal9NcjFvU29palZTaUVsTGVpa0djMUJXb2pGZUFCeDlIV3JqTDhzRzF6NkFWeW9VOWZ5aGhkZGtYUDJFbWpidkxVMHhZX3JCZUNfeXA5QzhBNHVoSWpIRmxEVGJGbEFsRmhOT1FjeDJQOF9RTWU1X19wVEdWbGNlMTNWVERZUUxKVVJhSTk1OUhVZE8xY2xjdHZLUkFXcDA1YXlsUzVUUTQzMFJVb1dDWjM5b05ia0htcXVLWXVCOFp5QXM4NFhPa29GMlBFV1VVR0dfZXZXb3V1dkVGcEt4RWw3b1hVZw?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "الرئيس الزيدي يلتقي شركات تركية متخصصة بالإنشاءات والبنى التحتية: حريصون على دعم الشركات الأجنبية العاملة في العراق لجذب المزيد من الاستثمارات عراق اوبزيرفر",
+      "relevanceScore": 68,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 대통령이 터키 기업과의 협력 의지를 표명.",
+        "외국 기업의 이라크 내 투자 유치를 위한 지원 방안 논의."
+      ],
+      "reportBullet": "12.16, 이라크 대통령, 터키 건설 기업과 회의.",
+      "reportSubBullets": [
+        "이라크 정부는 외국 기업의 투자 유치를 위해 지원을 강화할 계획."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "abf45ef8b90290b48b6a005a3534a3c1e4fb8cf4be2b1d7159085a13b25d1f58",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "تحالف تركي أذربيجاني عراقي يعرض 6 مشاريع استراتيجية بينها مطار بغداد الجديد وطريق التنمية - شبكة الساعة",
+      "titleKo": "이라크, 터키-아제르바이잔 연합의 6개 전략 프로젝트 발표",
+      "summaryKo": "터키-아제르바이잔-이라크 연합이 바그다드 신공항과 개발 도로를 포함한 6개의 전략 프로젝트를 발표함.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-16T11:46:36.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMitgVBVV95cUxQUHNMbTVrWm5CQlhMUk5vTkJGM2xMSnlrLUE4VUU3RmtsREdOdy14RzFTaGo2TkVtZnFzTm9GV1g3anFjejZDMFprX3JicC02S2owWmVXN2J3WkRidGd5ekRGVlNXTUJKQ2Jkc3BHRUpSWW9sNDdNQXozNWFMLXJfUGR2N2VDc2ZORjUzRE4xWHYyYk5aMkVNMzRhdFd1cWNsM2JtRG1PYlhuaEQ5b1VaZ1VYVllzUkIzS1RRVmg5czRHdGl4M0Q1YVB5OC0yX3RxWVF6TGY5LVUzSFhzRGd6cGJmaDZhajFhelhlSU9xb2dScVE0LV90bHhQblJPM3pXRHNmMXJ2SHBaU1FfMFZ5V0dXZFl4cE5FWkpvRUlZNGVGeWZNbVNvd2lfYUI1MUw0bm16UFBzcG5Ld2loVmZBalRMc0htSHd2dEtFSmMyNzFra3Vua01Td0JWQXlkRS1mVWpiTzRWeDhMRTYwQW1ISjh5eGpqUHpXWEo4eTI5MG53TEk5cDJENU1lMXdfWVBvQ2ZWSDFLS2x2UHRGdmtOdVhqM2w2TUFINlFrWTFwOUZkU1hLaUE3eU9xbnpFNXROOURadUxBRXBzejJ1bm4tcWFnc2VvRE13Tk9hSW1KTmZ3bDBNOU1NM0laSG9taEpQWlRaemRtNDBrQUxvSklKRVVhMDdQU0F4bHNxeDh0aExIa194c3libkxraVdNZ2xfNWV0dnNlYXlLbGhRMXE1N0lROVFOQ1RSSVlXdDdnZ2FBWmZVQXM0UVhCdHQxVmlUZlJKR2hWVEJnMDJLSTFHWlZVTEtsa1ZXb0lWYV9VUEQ1UHZvbi1uVVJ5dDluSjV4dHFSMGNJY1Y2bExpSFZTOVJuTnJBZEs1ZV9Hd2p1Z3VVeFAzWkhuS1hmQkV2T3dkbjRLaXBR?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "تحالف تركي أذربيجاني عراقي يعرض 6 مشاريع استراتيجية بينها مطار بغداد الجديد وطريق التنمية شبكة الساعة",
+      "relevanceScore": 68,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "프로젝트에는 바그다드 신공항 건설이 포함됨.",
+        "개발 도로 프로젝트도 제안됨."
+      ],
+      "reportBullet": "2026-12-16, 터키-아제르바이잔-이라크 연합, 6개 전략 프로젝트 발표.",
+      "reportSubBullets": [
+        "바그다드 신공항 건설 포함.",
+        "개발 도로 프로젝트 제안."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "1e4f5d4ed66b3af37171c3d71418e91a06de4b3f4dde5c253cf9beb9900a56db",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "مناقصات وزارة الاعمار والاسكان والبلديات العامة – القنصلية العامة لجمهورية العراق في مونتريال - وزارة الخارجية العراقية",
       "titleKo": "이라크 건설부, 몬트리올 총영사관 관련 입찰 발표",
       "summaryKo": "이라크 건설부와 주택부, 지방자치부의 입찰이 발표되었다.\n이와 관련된 정보는 몬트리올 총영사관을 통해 제공된다.",
@@ -17838,7 +18546,7 @@
       "titleKo": "이라크, 백만 주택용 토지 프로젝트 전자 플랫폼 출시",
       "summaryKo": "이라크에서 백만 개 주택용 토지에 대한 신청을 위한 전자 플랫폼이 출시되었다.\n이 플랫폼은 시민들이 쉽게 신청할 수 있도록 설계되었다.\n백만 개 주택용 토지 프로젝트의 전자 플랫폼이 공식 출시됨.\n시민들이 온라인으로 신청할 수 있는 시스템 구축.\n프로젝트는 주택 부족 문제 해결을 목표로 함.\n시민들의 신청 편의성을 고려한 시스템으로 해석.\n주택 부족 문제 해결을 위한 필요성이 강조됨.\n주택 공급 증가로 건설 시장 활성화 가능성.\n주택 공급 확대를 위한 정책적 노력이 지속되고 있음을 시사.",
       "source": "شفق نيوز",
-      "publishedAt": "2026-12-05T13:26:46.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOcmZWaTdCNnVxcl9tYXB2dFVRaGV3LTc4X3BSUnRlOTllRVlMUWlCX1Z4Q0JWdGxIQVNqWExsSDQ0OHpWdGU5eHBRVTBzMmU2d2tsSzV1TWUxNVd0LWRlb0FLUWt4UmJLbHV1MXVMNUJMcGh0b2t5NXZVY083dkV6VUUycHV1aUpzNmxHQU5HeHFxYWpVcFBSMm9ubHZadEV2RE1XRVZYMnZRTm5xQ0ZzeUY1ZXZta3ladFBmMUU2SEc4U0xrZ2IxZXU5RlY0R3cxV1loZHlfVGNlY3VvMTd2ZmZhY3BmN0ZYcFRKUmRHSm5IdFpiaGRsZU5GbXlhSG9nNkJnTTNhWEEybmlLeTMyRm5xTERMU3RhaWFmcHVtbTVJQzJwY0N1OVo3c3NZLXQyYlFTaURXclF4dW1lOVl4YmF6dUljRWdBVV8tUTNoaGZWZHNNS05JNEdPSVpaYWk5cEs2aEZhTkd5WUV3emd5a0VUdFkxcXlYdkRISmdZeUw3b3hNMmlRM0VOdzhrX2h1NzRBZ3puTlE4cjlVOUptNGJEdm5nYzFIbTRMcU82U3FQSGZncEI1TnBndkd4Y3cwcDRFanpHTmhfSWpHZjJGU1FQUnZSNDR1REJxMWt2TjE5QlpYYzBYOV9PMVlmY1NhRTdIeGVIUm9nY1o1OTRPZ0VHRldKRENoOTRNU3ZobEhZSmlOWmc1Y2N1SlN0OG9DX2c?oc=5",
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -18528,6 +19236,47 @@
       "aiInputFingerprint": "729c0087430b2dd5c4b691052cae4ec10cfdc1947cff770b0fd71e4876f57514",
       "aiProcessedAt": "2026-11-30T01:55:57.865Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "الإعمار العراقية لرووداو: فتح باب التقديم على قروض الإسكان الشهر المقبل باستثناء إقليم كوردستان - rudawarabia.net",
+      "titleKo": "이라크, 다음 달 주택 대출 신청 접수 시작",
+      "summaryKo": "이라크에서 다음 달 주택 대출 신청 접수가 시작된다.\n단, 쿠르드스탄 지역은 제외된다.",
+      "source": "rudawarabia.net",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxQYWRueGlCSHVHZksyYzFrTVFKVjh1Z0dfOHZNMEYwcXEweVg5MGN4OHR2MTVkUFZWTThkMXR6QXByT25kTDJmamRZYVMxUGpRWkx2WkN2cUhZMEdHakRwU25RVnZjZVB0ZlNkSHBTU3hnQ1RMc25ZVzZHY28telJpbkRpbUhNN01ZaUpIN09xSG1kN2lZY1Rsd0ZUMktXNWt5QnByWHpzZVJNdjI1angxWFMyTWlNTFFubHpidUwydEt2TEtOOFUwdXVjSFM2cjZFZDUyU3dNMmkwNFlxSkkzMk1JTzE3aWZlNEViY3JZN3hOWGdiLUI5ckI1M1E0MDVDdUFhTWpicGhkc3BRa21WTnNjN0Vqa3dNSkFPR2FpOERBY09EQ0dadExLNDlKOE9kM3ZDcVcwZHNCb0U1YW90blFCRU9acF9YOVd4czFQcHRXWjNjSU1tRmlJa3FfRWdZZTVOdlRPQUNGNDNHWmZvOWtMb3N0RGw1RVNuVTgwSnI0T0U5UWN3NC1OaWpRU0VfcFdJX0tJNEJ4NklfYzh0NW5xSUNHa2ZhY2V4RVowNG52WldoQlJ2d01LRE1uSFZkSUFmN1ZydTM5NGM2LTdzT3ZLV0E4RUxfNnpMYXY4Vk5zbUtOcnBCNmhPeXpsZ244ZmVjQXBEZzc5SDVaX1p0dU0wenBiUGlVS2VvNm1MREw1eGJVdVNVNmJIRWxBQ2FwV3ZORjdmWHN4b0p3M2lEczB3cVBWa0FSX1BVLXBfeTFINUs0TzN5VzM2UE1MSmlHR3gwX3JjU2VXVFVFSy13OTlMbEgtOFVueFJVdVMwNFFRQjJRTzRlSUZEbXhVUEpjdWNDSjdpYzVEM00td2RnWHNaaFBpV2w5SldOWnhoWmtzZlk4V0NsSEIxLVNjZUgxRDZlQnoteXU5V2JZeWNDTFF3?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار\"",
+      "category": "weeklyContext",
+      "description": "الإعمار العراقية لرووداو: فتح باب التقديم على قروض الإسكان الشهر المقبل باستثناء إقليم كوردستان rudawarabia.net",
+      "relevanceScore": 68,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "주택 대출 신청 접수는 다음 달부터 시작됨.",
+        "쿠르드스탄 지역은 대출 신청 대상에서 제외됨."
+      ],
+      "reportBullet": "2026-12, 이라크, 주택 대출 신청 접수 시작.",
+      "reportSubBullets": [
+        "주택 대출 신청은 다음 달부터 가능.",
+        "쿠르드스탄 지역은 대출 신청에서 제외됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "4989ab5182cfc30864aba3051f9d617d5dd16657c4187d5f9a9456e278d6a698",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "بكين تعزز شراكتها الاقتصادية مع بغداد .. السفير الصيني : مشاريع استراتيجية جديدة وتعاون يتجاوز قطاع النفط - وكالة موازين نيوز",
@@ -19835,25 +20584,31 @@
       "aiProcessedAt": "2026-12-14T08:58:48.114Z"
     },
     {
-      "title": "العراق يحتاج إلى 8.5 مليار دولار شهريا والخلاف مع أربيل يعرقل الموازنة - الشرق بلومبرغ",
-      "titleKo": "이라크, 월 85억 달러 필요 및 에르빌과의 갈등으로 예산 차질",
-      "summaryKo": "이라크는 매달 85억 달러가 필요하나, 에르빌과의 갈등으로 인해 예산이 지연되고 있다.",
-      "source": "الشرق بلومبرغ",
-      "publishedAt": "2026-12-13T20:56:07.000Z",
+      "title": "العراق يواصل مباحثاته مع \"أوبك\" لزيادة حصته النفطية وينفي عزمه الانسحاب من المنظمة - الجزيرة نت",
+      "titleKo": "이라크, OPEC과의 회담 지속 및 탈퇴 의사 부인",
+      "summaryKo": "이라크가 OPEC과의 회담을 지속하며 석유 할당량 증가를 논의하고 있다.\n이라크 정부는 OPEC 탈퇴 의사가 없음을 명확히 했다.",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-12-13T18:24:00.000Z",
       "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPM3BjVHFtYXlCY1d4UzZDWUZPNmhQaXFERVBkWl9NUnJuVHlKejJiUlZ3SkcwbjlGV1NLYVVKSGRQZXduaTJwb1hETzliMG1uV2ZfM1R0alFJU2I2T1ZJMDhPVlhZRHBGS0pyY0dKSGdtMmFKd0Vlbk5ySDVxWGdzMHdiS1FsTDdPRVNablRLUF9KaFRwTC05cFd3VUpYSExUYTM1X1hlUlNxQmU5TEx1NF8zSTUzZVZUdGdsM0tfQWVGTWswNllzc0VKZ3QwLWNKU19ZSUhzbTJYTUloUG9xWGozeGRLeWxLcmszU3VKcUE2dHB4MUYtYXRfSV9DeDNqWERlTEp6SF90MzF4T05QckVndUUyTVVvVUJwTzFIZ3BBODdIU1htNWxucW1BUnV3SDcyUUdlcG1BVFEwbEJZNTZjSVYzeU5Nd3ZXdg?oc=5",
-      "query": "\"العراق\" \"الموازنة\"",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxONjZuM3NoN1BrbUNjazZtUnBTMW9Ndm90R01tbnEzcWtuVzczaTkwSXFrSmJtTzM3eHNveXdBbGl6MkdSMU9WMm5yVWhPcGJrSUxnUUhZTUJ3ZVJlamtpODBXUkx5NWVtWnF6WFotWDhoeGZwV3dhV3dldldXZWYtZEtTemFXall1SGFZWkpWSUFUNHZ1bGRFRGYwMHptLUZZb0VLOGNjRk0tc2dEYm80bjgzT09MVnlyWW1iSi1pMUUzUHQwTG1abUxkX2N4NjRRMXI1aGNCOGRyb1JrQkRRZG5Jak9hR0taczJLZmQya3pzNjV1c20tYkx2a3FPbHBSVzZacFcxWkpnWG1YYU0xMExkLXdKdUJGcEFyaEVFOGNuMVdHMGh5NG5wTUw0T3M2d0Zkc0h4djB4cFdtZ3J5NzhCMVJFS1BiOXhrWlVNLTM4NG8?oc=5",
+      "query": "\"العراق\" \"النفط\" \"أوبك\"",
       "category": "weeklyContext",
-      "description": "العراق يحتاج إلى 8.5 مليار دولار شهريا والخلاف مع أربيل يعرقل الموازنة الشرق بلومبرغ",
+      "description": "العراق يواصل مباحثاته مع \"أوبك\" لزيادة حصته النفطية وينفي عزمه الانسحاب من المنظمة الجزيرة نت",
       "relevanceScore": 62,
       "priority": "high",
       "matchedRules": [
         "이라크 경제/유가/예산"
       ],
       "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "2026-12-13, 이라크, 월 85억 달러 필요.",
-      "reportSubBullets": [],
+      "detailsKo": [
+        "이라크는 OPEC과의 협의를 통해 석유 생산량을 늘리기 위한 방안을 모색 중.",
+        "이라크 정부는 OPEC 탈퇴에 대한 계획이 없음을 공식적으로 발표."
+      ],
+      "reportBullet": "12.13, 이라크 정부, OPEC과의 회담 지속 및 탈퇴 의사 부인.",
+      "reportSubBullets": [
+        "이라크는 석유 할당량 증가를 위한 협의를 진행 중.",
+        "OPEC 탈퇴 의사가 없음을 공식적으로 확인."
+      ],
       "reportImplication": "",
       "politicalActors": [],
       "weeklySignal": "",
@@ -19863,11 +20618,11 @@
       "importance_score": 70,
       "bismayahRelevance": "none",
       "constructionImpact": "low",
-      "reportUsefulness": "watch",
+      "reportUsefulness": "include",
       "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-14T08:58:48.114Z",
-      "aiInputFingerprint": "43b5beb5d542c26b774062119ab9f1b19c5c35a4d78cf4315a794b359d8e7a67",
-      "aiProcessedAt": "2026-12-16T03:38:12.418Z"
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "8daf9db49f8cbb8322df45333642b4acd9ea47f51596a15249e37c989061daf4",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "العراق يواصل مباحثاته مع \"أوبك\" لزيادة حصته النفطية وينفي عزمه الانسحاب من المنظمة - الجزيرة نت",
@@ -20928,47 +21683,6 @@
       "aiProcessedAt": "2026-12-08T06:45:07.356Z"
     },
     {
-      "title": "تمهيداً لنقل الطاقة إلى العراق.. مصر توسّع شبكة الكهرباء في سيناء - شفق نيوز",
-      "titleKo": "이라크로 에너지 전송을 위한 이집트 전력망 확장",
-      "summaryKo": "이집트가 이라크로 에너지를 전송하기 위해 시나이 반도에서 전력망을 확장하고 있다.\n이 조치는 이라크의 에너지 수급에 긍정적인 영향을 미칠 것으로 예상된다.\n이집트의 전력망 확장 계획은 이라크의 에너지 수급을 지원하기 위한 것이다.\n시나이 반도에서의 전력망 확장은 이라크와의 에너지 협력을 강화하는 조치로 해석된다.\n이라크 에너지 수급 지원 가능성.\n이집트와 이라크 간의 에너지 협력 확대 전망.\n이집트의 전력망 확장은 이라크의 에너지 안정성에 기여할 것으로 보인다.",
-      "source": "شفق نيوز",
-      "publishedAt": "2026-12-02T07:47:15.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOeVNiZFlQOGlCVnJicGpBLTZDWlBCT0d4T2hZZWx4NVc1cmtWYUw5TDhxWHQtVUREeVBJMGdraVF2X1R4Y0lhRG1sTWxMNGJ2SFFZU3FsZzMtSE9laFV1N2k1NlhGb1A4SnltejdwbERtSDJiN2ZrUVNBRnE2OXhaRnVrWmQ0UjEwTE9zMmVlRExWc3Z2c2Q0c1Z3WHFGMGt5NWFveVNxVGNRYkxZUVYwQm11Mi1LcXUxcjBobUd5VHNwQU9MZjFVMGREaXREcnlQMG9QSVhUSlhNbm84V2F6eWFaUFkyNGQwSU14bWFOMk9TZnBXbllRcnBIY2daTUROX1pXX3J4OU5aYVRhSWdvZUZVbmJxTFZXUVV2Ql9weUVtcEl0NWt3dWVLZEdydkFZemw2clR4Y3l2cENCa0hNSUhlcV82R3pYa3oyektGZm1oQTJXaV9KS2V4bDNNQjliRzA0UnVKU2RKOHpwMy0waFIwVXYyeHJEcnk3cy1odUNuMVB6M2owakE0SzZONGdCN1B1VC1hUU5kZnVPWXhDZ1VjR0VNeGhLTldMVkYzZ0kyWlYwSGRrRG9Sdms5d0ljV0NzTW5hUFVob05QNm13RGtnUmt4MkNfNHdYSENfWk9oVktoeHhkRFVfRnoyU2VwZGNKeUNmM1pXRXpqck5uaGtn?oc=5",
-      "query": "\"العراق\" \"الكهرباء\"",
-      "category": "weeklyContext",
-      "description": "تمهيداً لنقل الطاقة إلى العراق.. مصر توسّع شبكة الكهرباء في سيناء شفق نيوز",
-      "relevanceScore": 62,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 경제/유가/예산"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "이집트의 전력망 확장 계획은 이라크의 에너지 수급을 지원하기 위한 것이다.",
-        "시나이 반도에서의 전력망 확장은 이라크와의 에너지 협력을 강화하는 조치로 해석된다."
-      ],
-      "reportBullet": "M.D, 이집트, 전력망 확장.",
-      "reportSubBullets": [
-        "이라크 에너지 수급 지원 가능성.",
-        "이집트와 이라크 간의 에너지 협력 확대 전망."
-      ],
-      "reportImplication": "이집트의 전력망 확장은 이라크의 에너지 안정성에 기여할 것으로 보인다.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "economy",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-02T16:06:40.326Z",
-      "aiInputFingerprint": "b0376e6a13970afb06f23e7054e9555bb9a0881866be6a09062654b1447bee65",
-      "aiProcessedAt": "2026-12-02T16:06:40.326Z"
-    },
-    {
       "title": "إيران تستثني العراق من قيود هرمز... وتطالبه بديون الغاز - الشرق الأوسط",
       "titleKo": "이란, 이라크에 대한 호르무즈 제약 면제",
       "summaryKo": "이란이 이라크를 호르무즈 해협의 제약에서 제외하고, 이라크에 대한 가스 부채를 요구하고 있다.\n이란의 결정은 이라크의 에너지 수급에 긍정적인 영향을 미칠 가능성.",
@@ -21163,6 +21877,47 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-02T16:06:40.326Z",
       "aiInputFingerprint": "3f0ed1dc1158f8cdd107d6b978cda01b379af87274a07b68b9241d59471734c9",
+      "aiProcessedAt": "2026-12-02T16:06:40.326Z"
+    },
+    {
+      "title": "تمهيداً لنقل الطاقة إلى العراق.. مصر توسّع شبكة الكهرباء في سيناء - شفق نيوز",
+      "titleKo": "이라크로 에너지 전송을 위한 이집트 전력망 확장",
+      "summaryKo": "이집트가 이라크로 에너지를 전송하기 위해 시나이 반도에서 전력망을 확장하고 있다.\n이 조치는 이라크의 에너지 수급에 긍정적인 영향을 미칠 것으로 예상된다.\n이집트의 전력망 확장 계획은 이라크의 에너지 수급을 지원하기 위한 것이다.\n시나이 반도에서의 전력망 확장은 이라크와의 에너지 협력을 강화하는 조치로 해석된다.\n이라크 에너지 수급 지원 가능성.\n이집트와 이라크 간의 에너지 협력 확대 전망.\n이집트의 전력망 확장은 이라크의 에너지 안정성에 기여할 것으로 보인다.",
+      "source": "شفق نيوز",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOeVNiZFlQOGlCVnJicGpBLTZDWlBCT0d4T2hZZWx4NVc1cmtWYUw5TDhxWHQtVUREeVBJMGdraVF2X1R4Y0lhRG1sTWxMNGJ2SFFZU3FsZzMtSE9laFV1N2k1NlhGb1A4SnltejdwbERtSDJiN2ZrUVNBRnE2OXhaRnVrWmQ0UjEwTE9zMmVlRExWc3Z2c2Q0c1Z3WHFGMGt5NWFveVNxVGNRYkxZUVYwQm11Mi1LcXUxcjBobUd5VHNwQU9MZjFVMGREaXREcnlQMG9QSVhUSlhNbm84V2F6eWFaUFkyNGQwSU14bWFOMk9TZnBXbllRcnBIY2daTUROX1pXX3J4OU5aYVRhSWdvZUZVbmJxTFZXUVV2Ql9weUVtcEl0NWt3dWVLZEdydkFZemw2clR4Y3l2cENCa0hNSUhlcV82R3pYa3oyektGZm1oQTJXaV9KS2V4bDNNQjliRzA0UnVKU2RKOHpwMy0waFIwVXYyeHJEcnk3cy1odUNuMVB6M2owakE0SzZONGdCN1B1VC1hUU5kZnVPWXhDZ1VjR0VNeGhLTldMVkYzZ0kyWlYwSGRrRG9Sdms5d0ljV0NzTW5hUFVob05QNm13RGtnUmt4MkNfNHdYSENfWk9oVktoeHhkRFVfRnoyU2VwZGNKeUNmM1pXRXpqck5uaGtn?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "تمهيداً لنقل الطاقة إلى العراق.. مصر توسّع شبكة الكهرباء في سيناء شفق نيوز",
+      "relevanceScore": 62,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이집트의 전력망 확장 계획은 이라크의 에너지 수급을 지원하기 위한 것이다.",
+        "시나이 반도에서의 전력망 확장은 이라크와의 에너지 협력을 강화하는 조치로 해석된다."
+      ],
+      "reportBullet": "M.D, 이집트, 전력망 확장.",
+      "reportSubBullets": [
+        "이라크 에너지 수급 지원 가능성.",
+        "이집트와 이라크 간의 에너지 협력 확대 전망."
+      ],
+      "reportImplication": "이집트의 전력망 확장은 이라크의 에너지 안정성에 기여할 것으로 보인다.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-02T16:06:40.326Z",
+      "aiInputFingerprint": "b0376e6a13970afb06f23e7054e9555bb9a0881866be6a09062654b1447bee65",
       "aiProcessedAt": "2026-12-02T16:06:40.326Z"
     },
     {
@@ -22338,47 +23093,6 @@
     {
       "title": "العراق يسعى إلى زيادة إنتاجه النفطي في \"أوبك\" إلى 5.9 مليون برميل يومياً - العربية",
       "titleKo": "이라크, OPEC에서 석유 생산량 590만 배럴로 증가 목표",
-      "summaryKo": "이라크는 OPEC에서 석유 생산량을 590만 배럴로 늘리려는 계획을 세움.\n이 목표는 이라크의 경제 성장과 관련된 중요한 요소로 작용할 가능성이 있음.\nOPEC에서의 생산량 증가 목표 설정\n경제 성장에 미치는 영향 고려\n석유 생산량 증가는 이라크 경제에 긍정적 영향을 미칠 가능성.\nOPEC의 생산량 조정이 필요할 수 있음.\n이라크의 석유 생산량 증가는 경제 성장에 기여할 것으로 예상.",
-      "source": "العربية",
-      "publishedAt": "2026-11-30T08:15:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOY010aEs1QmVlTGNPY1ZLQ1A2Q21LWlN6d09oRDZKazV6eVJIVjBYMDk2cFMzRXdJaXhjbjRvNnJDcmhrX3lDbXZmUDdtVG9ZMjFTQnVqeEN2YUtzcS1BUEVrQml6cjFjeHZNZ3J6R1FweFFJcFNxUllPcGR2Zi1vbUxrOUp6TVZneVVGcU56aWx5eVQ5c3NPWjZkMTZ5MFViNDZsOEJsYmkyWVdEeEJuaWhqVmtlbG5OMGkxU2RmaUE3YlRFOUFHS1FHbmlOblJWV3I0OElqS1YtUHI0clA5RWJNN2NaUC01N0J1VDlBNTQzS3Faa0doc3B3TjU0TFBtTEtkM1pxdjhNdFZxX212TGR4dWxVNUpPS0FNWWNKdGtza2gzd1BCLTZMQzNzOThJeTdDb2JxLWpWbDVRNVNCRVp5dzRIX3lHUWhFMWtMUi1LeENiMEszRkxZYzNDaWhITVdBRTlEd0RmTllGS2t0Ykh0QjNkeDdjdFVyeWRITmxvWTRGV2Zqak1scjYxVEZOeC15dUtyS0RJZjVzWmNJRlNreW5BXzNuZElfc2xnb1lUTkRWTFZtbE41MHpOcjdDeUl6Z0JoMGszMFdTNGxsWXdCRFFMOXVfaFVDMGRhTHA0dUQ0OThDeGQ2RUI2QXAyNm1XRDFkeFIxVENiYXB1THJQaGJxMHVBRXlBdkh3RGI5bkRsMEJrRFhCVmw4R0dobDVIYThNTFJHQdIBrwRBVV95cUxQSVZmQlhKWllrTVRoekJlMHdoQ1NmeFVKZU80M1lCUWFmME9xOE5JOGtFMTk2VFlnUnV4U2l3ZTJxQlpqajJQNWUxYU5NNkdYZUJLSlJrTVdkSzJjM1pCQ2pCeEFrOGROSklhRGJqTkJwemktNmNNWHdIM2h2LVVzZXpOOTYtTVZmUE9YWEg3VkZxaG9yX3JsUTZvVm13TDVjMmpFNHJPb2g3UVFaTGw5WUd6OWIyVVR5N2RtZ3VRSndvQmRrZFp4bjB5ajRVSlE5SjJpcTcyUVVmenF6V3kyb2dRZjg0MTNVMEt0OS1FT1FOSzk0UjNMRS1JN2pKcGRhV1NibElqWE1QS1ROWXUzZE10UzhGZTRnYTMxRlROSnpTUTFQakRBYWZpS19VaWpsN0tpbHRTMUZnemppMFVMX1B1b3Vnc0dGX0wxVF9IdjhraWF4TEhESGJqb2FIMjlndWdndmRLdlZISjVNQnNFcDNzZlJfV2ppSTA1WVBtUHg1alg3ZjllMmIwRTB3YXJIV3VXamIyS2RXYVN5WXFYcmliQnBvVExIdkNZT3R0VlZYVW1qWXRLVmZycEtkOURCWVhuRjIxcTFKSHIyUWdMUElsTVUtdVd4dVNsWVpCb2w1cjRheEZqU3N1TnhKa2loRG0ycEhfX2paNVk5b2xsd08wdXMtQnk5V1JtNENtYlNwYUdjdmVJXzZ5V0ZCc1BDOWwxelRyaXhweXZKOXhr?oc=5",
-      "query": "\"العراق\" \"النفط\" \"أوبك\"",
-      "category": "weeklyContext",
-      "description": "العراق يسعى إلى زيادة إنتاجه النفطي في \"أوبك\" إلى 5.9 مليون برميل يومياً العربية",
-      "relevanceScore": 62,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 경제/유가/예산"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "OPEC에서의 생산량 증가 목표 설정",
-        "경제 성장에 미치는 영향 고려"
-      ],
-      "reportBullet": "2026-11-30, 이라크, OPEC에서 석유 생산량 증가 목표 설정.",
-      "reportSubBullets": [
-        "석유 생산량 증가는 이라크 경제에 긍정적 영향을 미칠 가능성.",
-        "OPEC의 생산량 조정이 필요할 수 있음."
-      ],
-      "reportImplication": "이라크의 석유 생산량 증가는 경제 성장에 기여할 것으로 예상.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "economy",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-04T13:42:24.635Z",
-      "aiInputFingerprint": "2dba676650db75f718f76e565950014da77dd2cc20fb75a89e1ed02579fdcb43",
-      "aiProcessedAt": "2026-12-04T13:42:24.635Z"
-    },
-    {
-      "title": "العراق يسعى إلى زيادة إنتاجه النفطي في \"أوبك\" إلى 5.9 مليون برميل يومياً - العربية",
-      "titleKo": "이라크, OPEC에서 석유 생산량 590만 배럴로 증가 목표",
       "summaryKo": "이라크는 OPEC에서 석유 생산량을 하루 590만 배럴로 늘리려는 계획을 세움.\n이 목표는 이라크의 경제 성장에 중요한 영향을 미칠 것으로 예상됨.\nOPEC 회의에서 생산량 증대 논의\n석유 생산량 증가가 경제 성장에 기여할 가능성\nOPEC의 생산량 조정에 따른 이라크의 전략적 대응 필요.\n석유 수출 증가로 인한 재정적 안정성 확대 전망.\n이라크의 석유 생산량 증가는 경제 회복에 긍정적인 신호로 작용할 가능성.",
       "source": "العربية",
       "publishedAt": "2026-11-30T08:15:00.000Z",
@@ -22857,6 +23571,47 @@
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
+      "title": "العراق يسعى إلى زيادة إنتاجه النفطي في \"أوبك\" إلى 5.9 مليون برميل يومياً - العربية",
+      "titleKo": "이라크, OPEC에서 석유 생산량 590만 배럴로 증가 목표",
+      "summaryKo": "이라크는 OPEC에서 석유 생산량을 590만 배럴로 늘리려는 계획을 세움.\n이 목표는 이라크의 경제 성장과 관련된 중요한 요소로 작용할 가능성이 있음.\nOPEC에서의 생산량 증가 목표 설정\n경제 성장에 미치는 영향 고려\n석유 생산량 증가는 이라크 경제에 긍정적 영향을 미칠 가능성.\nOPEC의 생산량 조정이 필요할 수 있음.\n이라크의 석유 생산량 증가는 경제 성장에 기여할 것으로 예상.",
+      "source": "العربية",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOY010aEs1QmVlTGNPY1ZLQ1A2Q21LWlN6d09oRDZKazV6eVJIVjBYMDk2cFMzRXdJaXhjbjRvNnJDcmhrX3lDbXZmUDdtVG9ZMjFTQnVqeEN2YUtzcS1BUEVrQml6cjFjeHZNZ3J6R1FweFFJcFNxUllPcGR2Zi1vbUxrOUp6TVZneVVGcU56aWx5eVQ5c3NPWjZkMTZ5MFViNDZsOEJsYmkyWVdEeEJuaWhqVmtlbG5OMGkxU2RmaUE3YlRFOUFHS1FHbmlOblJWV3I0OElqS1YtUHI0clA5RWJNN2NaUC01N0J1VDlBNTQzS3Faa0doc3B3TjU0TFBtTEtkM1pxdjhNdFZxX212TGR4dWxVNUpPS0FNWWNKdGtza2gzd1BCLTZMQzNzOThJeTdDb2JxLWpWbDVRNVNCRVp5dzRIX3lHUWhFMWtMUi1LeENiMEszRkxZYzNDaWhITVdBRTlEd0RmTllGS2t0Ykh0QjNkeDdjdFVyeWRITmxvWTRGV2Zqak1scjYxVEZOeC15dUtyS0RJZjVzWmNJRlNreW5BXzNuZElfc2xnb1lUTkRWTFZtbE41MHpOcjdDeUl6Z0JoMGszMFdTNGxsWXdCRFFMOXVfaFVDMGRhTHA0dUQ0OThDeGQ2RUI2QXAyNm1XRDFkeFIxVENiYXB1THJQaGJxMHVBRXlBdkh3RGI5bkRsMEJrRFhCVmw4R0dobDVIYThNTFJHQdIBrwRBVV95cUxQSVZmQlhKWllrTVRoekJlMHdoQ1NmeFVKZU80M1lCUWFmME9xOE5JOGtFMTk2VFlnUnV4U2l3ZTJxQlpqajJQNWUxYU5NNkdYZUJLSlJrTVdkSzJjM1pCQ2pCeEFrOGROSklhRGJqTkJwemktNmNNWHdIM2h2LVVzZXpOOTYtTVZmUE9YWEg3VkZxaG9yX3JsUTZvVm13TDVjMmpFNHJPb2g3UVFaTGw5WUd6OWIyVVR5N2RtZ3VRSndvQmRrZFp4bjB5ajRVSlE5SjJpcTcyUVVmenF6V3kyb2dRZjg0MTNVMEt0OS1FT1FOSzk0UjNMRS1JN2pKcGRhV1NibElqWE1QS1ROWXUzZE10UzhGZTRnYTMxRlROSnpTUTFQakRBYWZpS19VaWpsN0tpbHRTMUZnemppMFVMX1B1b3Vnc0dGX0wxVF9IdjhraWF4TEhESGJqb2FIMjlndWdndmRLdlZISjVNQnNFcDNzZlJfV2ppSTA1WVBtUHg1alg3ZjllMmIwRTB3YXJIV3VXamIyS2RXYVN5WXFYcmliQnBvVExIdkNZT3R0VlZYVW1qWXRLVmZycEtkOURCWVhuRjIxcTFKSHIyUWdMUElsTVUtdVd4dVNsWVpCb2w1cjRheEZqU3N1TnhKa2loRG0ycEhfX2paNVk5b2xsd08wdXMtQnk5V1JtNENtYlNwYUdjdmVJXzZ5V0ZCc1BDOWwxelRyaXhweXZKOXhr?oc=5",
+      "query": "\"العراق\" \"النفط\" \"أوبك\"",
+      "category": "weeklyContext",
+      "description": "العراق يسعى إلى زيادة إنتاجه النفطي في \"أوبك\" إلى 5.9 مليون برميل يومياً العربية",
+      "relevanceScore": 62,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "OPEC에서의 생산량 증가 목표 설정",
+        "경제 성장에 미치는 영향 고려"
+      ],
+      "reportBullet": "2026-11-30, 이라크, OPEC에서 석유 생산량 증가 목표 설정.",
+      "reportSubBullets": [
+        "석유 생산량 증가는 이라크 경제에 긍정적 영향을 미칠 가능성.",
+        "OPEC의 생산량 조정이 필요할 수 있음."
+      ],
+      "reportImplication": "이라크의 석유 생산량 증가는 경제 성장에 기여할 것으로 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-04T13:42:24.635Z",
+      "aiInputFingerprint": "2dba676650db75f718f76e565950014da77dd2cc20fb75a89e1ed02579fdcb43",
+      "aiProcessedAt": "2026-12-04T13:42:24.635Z"
+    },
+    {
       "title": "ارتفاع أسعار النفط وخلافات العراق مع أوبك في نوفمبر 2026 - annahar.com",
       "titleKo": "이라크, 2026년 11월 석유 가격 상승 및 OPEC와의 갈등",
       "summaryKo": "이라크의 석유 가격이 상승하고 있으며, OPEC과의 갈등이 지속되고 있다.\n이로 인해 이라크의 경제 상황에 부정적인 영향을 미칠 가능성이 있다.\n석유 가격 상승이 이라크 경제에 미치는 영향\nOPEC과의 갈등으로 인한 정책 변화 가능성\n석유 가격 상승으로 예산 수입 증가 가능성.\nOPEC과의 갈등이 장기적으로 이라크의 석유 생산에 영향을 미칠 수 있음.\n이번 주 이라크의 석유 가격 상승과 OPEC과의 갈등이 경제에 미치는 영향이 주목받고 있음.\n석유 가격 상승이 건설 및 투자 사업에 긍정적인 영향을 미칠 수 있음.\nOPEC과의 갈등이 지속될 경우, 이라크의 석유 정책에 대한 재조정 필요.",
@@ -22896,6 +23651,41 @@
       "firstSeenAt": "2026-12-01T09:23:54.684Z",
       "aiInputFingerprint": "53ee72967ff86ff31d1e185d606fce7f7ced9e5f4bfac30658bffa2172e76e81",
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
+    },
+    {
+      "title": "العراق يدرس تعليق عضويته في «أوبك» وسط خلاف حول القدرة الإنتاجية - صحيفة الخليج",
+      "titleKo": "이라크, OPEC 회원 자격 일시 중단 검토",
+      "summaryKo": "이라크가 OPEC 회원 자격을 일시 중단하는 방안을 검토 중이다.\n이는 생산 능력에 대한 논란과 관련이 있다.",
+      "source": "صحيفة الخليج",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPVEdNcXIxZFBLVXdOMjVnWk5TTFI4M29lT0t4T283b01Ba0hMd0hLcUNkVU9yQ0gwQW1OYlhFVEJHZ0ZZUVdnN0FEenJwa2hEZWp3U1B3THlmR2VlWS1MRC1kMmJFVTFEdkEydFMxV0h5Q1B1ajFKTkY4aTFPeExRcGg4VzRrWE5iVDd4VG13MzRWaGFKY3NaYXdWNlBWbGdlbUIxMWRvOF9UeWU4SUZic3RwTnpabFRiV2hoNmhGNlctZkh5R05GM2R0TUNad2dHRVU2RHBMUldsdzdBLXZmekFYMkJlSl8wZHQ2a0duQ1NNRUxVWFlpdWdkeUdnWDMyNmlBYnFLTENEXzhLOTBudlZhelhDMUdSRkVBZjFEWDRyWEh3OXFRR0ZOSERxYU9uWGMxSlpHakNiLW5xYTBmVVlhT2t4MWtUeFNLQ2dIaDgzV1I2SlJ3U1RPNWFxcExWUkFQWGVzaHA4ZTg3dEdFZUtnVS1ocE5kbHFQU0NWWGtRUEQyMUlKOG1OanZiLXd3cDlxZDVRTjI0WkR5bFZ0NzdhN1JvX08wYUJWdExqU3NVcnBSZklITHJDaHQ3RlFkVUhfRHpyalZjaXpiUlNkY3RzU0pON25OYVRuN2dBVWZGbXY4STVzdnF6LW5ZZFNpbTJKdnFQRXoxYXFXTUI1YWVGWmxjNlYxZDNEd09EUXJjbXF4VndtVHUyVHN5V2d5Rk5ubnBoYnM0a0RZeFNLRlY2SkpkWloweFFwelBlZEhTcHdJOUd4UVZnZTVld1VILTZnakdEQ3NiTWxrMHlRNENsSlhIZ3RqWnZ1T3ZIcDI1TjVncjZvQldBTHZMNGdBT1FfTDBQa2RPNWdXek9qY3BBRVpkaFVGclRBTUpVQk5ZX3pXT20zaHBmeHdObk9vVFpRaXFtOA?oc=5",
+      "query": "\"العراق\" \"النفط\" \"أوبك\"",
+      "category": "weeklyContext",
+      "description": "العراق يدرس تعليق عضويته في «أوبك» وسط خلاف حول القدرة الإنتاجية صحيفة الخليج",
+      "relevanceScore": 62,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-30, 이라크, OPEC 회원 자격 일시 중단 검토.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "2483ff8d76d5252479ed97ed5eb4fafb9406746b5f4f1258616d5da417bf4f95",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "العراق ينفي التوجه لتعليق عضويته في «أوبك» بسبب القدرة الإنتاجية - إرم بزنس",
@@ -27165,6 +27955,48 @@
       "aiProcessedAt": "2026-12-07T11:30:35.971Z"
     },
     {
+      "title": "الزيدي يثير القلق في إيران.. ندوة تتهمه بإضعاف القوة العسكرية العراقية - العربية",
+      "titleKo": "이라크 군사력 약화 주장, 이란의 우려를 불러일으킴",
+      "summaryKo": "이라크 군사력 약화에 대한 논의가 이란에서 우려를 일으키고 있다.\n관련 세미나에서 이라크 군사력의 감소가 지적되었다.",
+      "source": "العربية",
+      "publishedAt": "2026-12-16T11:52:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxQMWo2VVRTdkZJNTBUQXZGUWItcmNDMmx0VmljUE5aTVlCMG82RU11LV94djF2N1FGRmo3U05lQmRrLWxWQjJqVGc5T0J3TEhFa3N6VFZ2ZlZJNWE0eF85dFpNazFvc09pZmNWaUFZdUtUQllPOEl6bWxDMEQzNDNHOUdPTHlsRjZIUW9pbEJsVWZ1T3Q5bTIycFlyTk8zQUozX09lN0lUV1ZiNjJCSktZQXBDdE9WOVhiMmVLM2tqUmQ2SXExakc4eE1xMmdwZG01c0Z0Ym9zMjBwUmhKX3FSZ1E4V09wRnoxaGpBb2hOLWFPRlQyU1hjczRyUENNUV9wT0JobloybWtQeDRMR2U5Q1pfSGhJR0s1eEpRZzRDQVpTcmE0UW1FeHNFODlxeVFITV9wRkxfVU1ReXQ2UnpNTkRMYVo0aXdYbGU0YzlXVS1YalpRX2pxOU9jSXFsZDI3Y0FNY0lRUURCQUVJdHlfX2NNMDQ4VkpmdHk5ekRjcmJNQWxRRHA1aEktRmh5U1RfX1JSX2hXUmJMSE9iUkt1MDEtOWlHcFBCbENWeDdSbllucEJtbVhaSUg4YTNRcmdndFhWRTdVcVFCN1FibUk2aTFZRXUxYVZGSjRJMWhnTjVnTzZTX3phU21iZjRqbGRlb0VYNWR2Y0dmS29Sb0dBUWxyUTJIeWpkRUdkZzdZQVhRdHU3Umx6NzR5NGNIT2JrajlZanE3SHhTSkNnUlo3YWstYzFDNEdWTmdub25VbUlfamhLaEHSAcsEQVVfeXFMTTFRaXo2a0QtUDBpR0hPc1NJamZCVUF3QWZ5UVpCaUEwOXhfNko1WExld3M4bHpRNHNOWTE2ZW5WWlpnQ0dtYjd4OWZVNkN2V0ptdW5uTVhnZURtcmx4VFZINGpiaVpnNVdnSTk1bDVGQWRxZENDazhEaDNZWDEzcVJzQlplTlNEQlVhUzBFX0tTTm11R0dsenc2U3hCNzR5T21aejJ4VzRidEphSDlkVTdDNzd6NGtQZnZNRVBUQk1RbmY1R0hwNk1Sc3Vqc3Z6ZDRkX3ozVm96RHFXUW9lNkt2T2lvR2VsQTNtODhQRHlGakE1QmpTMTFyd2NiMDlzcmRDT05mOGFwRW5UTkFoSjlxdjJ6RHhoamtzbmhVMUh3YXQ2UVhMbENtUjBBcTdEU3dDc29wM2FkOHJjR1plMDBHaUx4LS12MWtlb1FKNF81NzkzT0ZoODB5Q1podHhtUzljUlZNbEVRWTk0Z3Q2ZVZiSzF5bVp1V3ZIbV9YZC13WU9ZU3FBWlQzdlRrNk1PMElHZHVkWnQ4LThnelpsUlNhZGdyRGxrNl93OG5RTVgtcVl2a3cxWlR6VHpyQkowUmhQYWRMbnhiZFQ4YVBLM09LUnVZQ1VCMFhRQ0ZqakFuN0l0NHZnTmlzTlFqR3JLWWtFa3lWbTRFbU5VZ1c4TkMzMW9tWWJQVHVZcnBzRlZ1RWRLSFYwYjBYYktXYkNHWmRldl9SbXNFX2ZfLVNrWThIZUN3dktweWdmZW1LdS1NSFlTU2t3QVU0cEU?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "الزيدي يثير القلق في إيران.. ندوة تتهمه بإضعاف القوة العسكرية العراقية العربية",
+      "relevanceScore": 55,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 안보/테러",
+        "중동 정세와 이라크 영향"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 군사력 약화에 대한 세미나 개최",
+        "이란에서의 이라크 군사력 문제에 대한 우려 표명"
+      ],
+      "reportBullet": "2026-12-16, 이란, 이라크 군사력 약화 우려 표명.",
+      "reportSubBullets": [
+        "이란에서 이라크 군사력 약화에 대한 세미나가 열림.",
+        "이란 측에서 이라크 군사력 감소에 대한 우려가 제기됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "882df2516ded03b16f781a0cad2286071c20989df6d73850d076b94ab71b5849",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "ترامب يؤكد دعم الزيدي لكبح النفوذ الإيراني في العراق - صحيفة الخليج",
       "titleKo": "트럼프, 이라크에서 이란 영향력 억제를 위한 자이디 지원 확인",
       "summaryKo": "트럼프가 이란의 영향력을 억제하기 위해 이라크의 자이디를 지원한다고 밝혔다.\n이란의 영향력이 이라크 내에서 증가하고 있는 상황에서, 미국의 지원이 중요한 역할을 할 것으로 예상된다.\n트럼프의 발언은 이란의 영향력에 대한 우려를 반영.\n자이디의 정치적 입지가 강화될 가능성.\n미국의 지원이 이라크 정치에 미치는 영향.\n이란의 영향력 억제를 위한 미국의 전략적 지원.\n자이디의 정치적 입지 강화 가능성.\n이번 주 이란의 영향력에 대한 미국의 대응이 주목받고 있음.\n이라크 내 정치적 변화가 건설 및 투자 사업에 영향을 미칠 가능성.\n미국의 지원이 이라크 내 정치적 역학에 중대한 영향을 미칠 것으로 예상.",
@@ -27697,6 +28529,124 @@
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
     },
     {
+      "title": "إلغاء 3 ألوية بالحشد العراقي.. إعادة هيكلة أمنية أم ضغط على السلاح الإستراتيجي؟ - الجزيرة نت",
+      "titleKo": "이라크, 하샤드 3개 여단 해체 결정",
+      "summaryKo": "이라크에서 하샤드의 3개 여단이 해체되었다.\n이는 보안 재구성의 일환으로 해석되며, 전략적 무기에 대한 압박으로도 여겨진다.",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-12-16T19:03:12.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNbTBQWTFvcm0ycXpGZzVYMjV4V2NOS3VjVERnZDY2M0ZtaHg5dDhWdzllR2tTelFYTm5WOGlrZ1pyOVhEdkVjVHFUcmdldG16QmVpdE03WVFGVUJ5QTJ6Q3ZBNDNna29nTWt1OVZZbWl0NDBJMDhnRG1RRS1jbm1feGZTSURuZW9xOU1GekJNUDc5Q1dhVEJERlN3LTJGUVozNjBKWktPdHN3WFY2cHBBa2l2WG5tX2xQalhPd0JZVV9CcnhIbnl5UTdOd1VKR2lGNVhJcjdfai1PRXhYYUNHS3RCa0tQT2V5YzZad3FtUDkzNFc1QS1lLUlfWmtOT21IZUhWamZWY1M3cHhfM1lzZ2drRVpHQ3NjZXo2U3I2SWpuRzNPUGowN2ZWd18yN1R6WnJhOGM2SG1JeEZPQW1VTHBn?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "إلغاء 3 ألوية بالحشد العراقي.. إعادة هيكلة أمنية أم ضغط على السلاح الإستراتيجي؟ الجزيرة نت",
+      "relevanceScore": 54,
+      "priority": "high",
+      "matchedRules": [
+        "검색어 보조:이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "하샤드의 3개 여단 해체 결정",
+        "보안 재구성의 일환으로 해석",
+        "전략적 무기에 대한 압박 가능성"
+      ],
+      "reportBullet": "12.16, 이라크 정부, 하샤드 3개 여단 해체 결정.",
+      "reportSubBullets": [
+        "보안 재구성의 일환으로 해석됨.",
+        "전략적 무기에 대한 압박으로 여겨짐."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "3a097f00a33d42e186c86c6d7d290f92e3715a5f7f395b69af56ab76a4941853",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "مهلة 72 ساعة.. كيف سيتعامل الزيدي مع رفض كتائب حزب الله تسليم سلاحها؟ - الجزيرة نت",
+      "titleKo": "72시간의 기한.. 자이디가 하즈볼라의 무기 반납 거부에 어떻게 대응할까?",
+      "summaryKo": "이라크의 자이디가 하즈볼라의 무기 반납 거부에 대해 72시간의 기한을 설정하였다.",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-12-16T17:07:13.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQQ21jQUNkRjc2anN2Vmkxa3NCbEVQaFlTUWlvcHdwVjBnOHJpWG5BMlNCZlVzZnFyblplQ1ZRYUY2RElXdzl2MmpwdHd6dzdUN2FXTmkxemlhLVVkQUY4bXBiYUQ1eTRQTnpWem94YnZqdUFaVFBFamh5b0NVQkVnd01zcVgxSXd5U2ViUDZMcWxOM3ZWN3pwN0lPbDk3Z3J2b3VxbjlQUzZuUXNhU1BVbWd1cUlFQnp1SG1IU1JJTzFMUm5JQm5idmhIZHd0WkpKWmtjUXJGLW1oS1VIS0hSV2hkZ0NWQWN6czAtejVKMWFxeTIzN09BQjZmbXNhT0VPOWhYNGhvdUhXMDNIWFhsb1FWdGM3OTRuc2gxMTRnckJLSkl3ejA3cW5jNEpIaUhmbHZaU3BfRnhkbUtETURTZE1HMXdTR1lPY3F0RldR?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "مهلة 72 ساعة.. كيف سيتعامل الزيدي مع رفض كتائب حزب الله تسليم سلاحها؟ الجزيرة نت",
+      "relevanceScore": 54,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-16, 자이디, 하즈볼라 무기 반납 거부에 대한 대응 기한 설정.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "70113d8bbb96f87e2c93a5b1c7d5002ba2eeef108651e4e51f428434515687bd",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "بين الدعم وتراجع طهران.. عوامل نجاح خطة بغداد ضد الفصائل المسلحة - الجزيرة نت",
+      "titleKo": "이라크, 무장단체에 대한 바그다드 계획의 성공 요인",
+      "summaryKo": "이라크 바그다드의 무장단체에 대한 대응 계획의 성공 요인에 대한 논의가 진행됨.\n이란의 지원 감소가 주요 요인으로 언급됨.",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-12-16T13:56:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPaXo2VzdlUXdIYVVKTjRRa3I3QmpqSHpoVGZtbzJsTHdWeDBQT1ZSOExuNzFlczFkTHY1TnI3Ujc3Z1hsalJlbmlRYVpiQXNaOEJpVXk5RVZnY3NxN294ZTNjWnNWbFZZVW5nRkZlM05SQ0VzbEd3NGNHNElyWUpaYWRJQklpQXpVZDNLMDVVcnRLYjd2Mkh4T3puSnFYUEFKSGpMeHNJbU1sN0xlaXRMT1pjVU9NTFYtdUw5TmxuUU1mMWxtOEg5ZUZ5N1ltTjFZQkdtT19zVG9Gc2pJdlZPV3hFaDIxWDNLZW5hdFVuMFlfUkVycHVadF9VZXQ0bWZIQ2hIS3lVZXdIejV0QjlISzJaNEJPMkcyN1JTTVByUXZKSjBDYllkZWJXZlNMOVFhQlpkYWY0Y1ZrZ2ZpcGMyOUxtcjFKZWtHZUhvUTBMMmZsb202YjNOMzV3?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "بين الدعم وتراجع طهران.. عوامل نجاح خطة بغداد ضد الفصائل المسلحة الجزيرة نت",
+      "relevanceScore": 54,
+      "priority": "high",
+      "matchedRules": [
+        "검색어 보조:이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "바그다드의 무장단체 대응 계획이 이란의 지원 감소와 관련이 있음.",
+        "무장단체에 대한 대응 전략의 효과가 분석됨."
+      ],
+      "reportBullet": "2026.12.16, 이라크, 무장단체 대응 계획 성공 요인 분석.",
+      "reportSubBullets": [
+        "이란의 지원 감소가 무장단체 대응에 긍정적인 영향을 미침.",
+        "바그다드의 전략적 접근이 효과를 보고 있음."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "669855681a4454c13708ab27a334996e3695f8ef8bc13e00749e92b8a27f76c3",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "تحذير من التحريض بعد قرار الزيدي فك ارتباط عناصر كتائب حزب الله العراقي بألويتهم ودمج عناصرها في تشكيلات تابعة للحشد الشعبي - BBC",
       "titleKo": "이라크 하시드 샤비와 관련된 경고",
       "summaryKo": "이라크 하시드 샤비의 일부 요소가 통합되면서 발생할 수 있는 자극에 대한 경고가 제기됨.",
@@ -27925,7 +28875,7 @@
       "titleKo": "이라크, 자이드가 하즈볼라 3개 여단 해체 명령",
       "summaryKo": "이라크의 자이드가 하즈볼라의 3개 여단을 해체하라는 명령을 내렸다.",
       "source": "سكاي نيوز عربية",
-      "publishedAt": "2026-12-15T17:33:21.000Z",
+      "publishedAt": "2026-12-15T17:03:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPQ2JkWWpBYWRmeEx5QVAzZkNiQUdpekRTcHhPMUp3LXpoWlBhaG5xWkFmVWZrUFdzM05QMHh3UWJhNWsxS011TDhLUjN4c3B0RGhmZkhqVFFFMjdBTDlIT0pWVWoyTU54cHo5VjR6UmZ6VW9qLUlTOFJZcTBwSGlZaExkbUdzZzNSLTcyM21NX1h6QmlQd1dEeUpOYjZlemtOMEN4azZBdUJ0REVXd0VFdG9mTEh6ZnlFZXZZMEhmSi13MUZIakNYblNoaVBKM0w5cVcyVUt1LXJkcHd0TTZwdHp6emxrZ2xSeDlyRVE0dkJHSkNRSUtmTDVNVl9YWERKRGhoZlVJUzBmeTNiQVFrMGUzQllBYm1vbVBzNTQwV25lSkRzOG9kcVdhSDEtV0dURTN2Nmh2VU5YX1Q1RlNJY1k4Um9obllWMjNTaGpiZ3otbUR4cW5MYUJGY2lVS1N5NHlySlFnVjdhZVRKNTR6bzVTejdFSjR6QW0xTTFsQ1ktNjZPc1NwLVJJQdIBkANBVV95cUxNMFJhZ0hHaHlqV1M3VDJ0aUJNY29lSXMyMUJDLU9MWGxSTl9yRWc5Q0s3dV9aejUyLUFndTBRYktSak9wM1pRNzRTYjFQcjRNSXN5dzhxMlIwemNnYzVBc05ORzhvdlJNQTJ3Z04tWnF3bFJsVzR5NENwYnNoNmpPMVZ5azlXUFBIOWZJNTBDd1hQano5ZkE2cGUzX0Z5UXkyYXF1S1hXS2RoQVRVYjVUcmQxdjh1NE9CaTBXSTRFanZ3a05YckFQeXktV3piUXkwTDkzMUo0UW5JR0RTWXBETXdzXzRUY2FOYTdaX1JvRnZLSFAyNkRpdmRzM29CbnBUSzNIakcwdzhGaGstczhWQWRtSWVPWUtkQzYtRzVKSlRDT05vTUwzV05zZzN3WUZvXzh0b3VaUGVDanNabGZxLU5kQ0RoNVdRTmV4enNwQTNWdmlNNnpkX3ZNRlBpQkxOdmtOS3JaSVVsdklGMVFMQjFCcGtObHhzZXBweUctLVhReWMxSXZ2TTlGQ3ZKeWhD?oc=5",
       "query": "\"العراق\" \"الحشد الشعبي\"",
@@ -32279,6 +33229,41 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل ممثلي عدد من الشركات التركية. - Facebook",
+      "titleKo": "이라크 총리, 터키 기업 대표들과 회담",
+      "summaryKo": "이라크 총리 알리 파흘리 자이디가 여러 터키 기업의 대표들과 만났다.\n회담의 구체적인 내용은 확인되지 않았다.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-16T18:46:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxNTmF1Y0c5d1Vwc2FJMWRPUjlyTE51MzVPUlJHTm1xc3k2Y0FOTnhqVldWNGo0UTNwVUVhSkNjZ0VrdldFQTM1WW9aTzBVc25ucDdaVzRSbkxldmdoT1BnaTFROGFrUnFpM1ptN3B4c2JDLV9UZUdkWTQzazRXSGVaODhUVmhpTHRTa2lfclNIWjlrSm9sV2k1Q2wyY210aDVUdHBEWFY0TXNQN1d6VDg3OWtwYS1WQnR0bHpjTU94SkM4eV9wMk9SSXF1MC1vTXhrc3BLM1BDWnB3X2dtdl9Na0ptbEFxWjR3ZnVQS05tUkctSE9HSWhUVW9SQjR2V2g0SGZwdEc3Ym8xby14OVptX1gxUGxUdHpEZFYycG9mbTJ1SHB0MXg3aXgwTDJwOV80Y2U2dE52c2hNUjhBcHcwOThWQmdoUkNHbmpDeEZiTlhkUmNvMGtqN1p6QVE3U1ljTmRvSEh2YnRZTTRNaFV1YW1kWEMzTGRWWm5sQ045b1I3MUdMYzVNc2h4N0ZZV3dTTVVIRm9xNy1KMnRJRVZzSnUtaUVkVE5kVGJ3VjBoNDkxUE5lMXJOSHMzZUQ5MGZ2SzkyNWJyZ0hla3pyX0JkZ1FMWGI5RDZVMHNRSTU0TDVRSFpIQVhnaVNmbDNuU1JUZ1Jfdy1VWmhPTW9rQlVUZkVuR2NWc2MxNnlzRUY1dDA4YVhtdXVUeWRReXVDakxRLTlvbG5mMkR5WEpoTmdSdnBZenVJVjNkYlZKMi1icUY3UUFsbGxwUzZ5eTZ3dDU4bEstWXlBZGtOcVVFUWhPZTJDUzRFTVQyZ1BzNE5GTDVLYTNXZ2pBQTIyTG1PLVUxbDZZYlNpSEM0Yml6YW84R19HTQ?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل ممثلي عدد من الشركات التركية. Facebook",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-16, 이라크 총리, 터키 기업 대표들과 회담.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "6f0e52afdf5622bd0c7288bd0dd381b37ee0ab87e12ff4419118dd7d5fe0d99a",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "رسائل هامة للدكتور مصطفى مدبولي، رئيس مجلس الوزراء، خلال افتتاح المرحلة الأولى من مركز مجدي يعقوب العالمي للقلب بالقاهرة.. نتعرف عليها في سياق الفيديو التالي: #المركز_الإعلامي_لمجلس_الوزراء #رئاسة_مجلس_الوزراء - Facebook",
       "titleKo": "이집트 카이로, 세계 심장 센터 개소식에서의 주요 메시지",
       "summaryKo": "이집트 카이로에서 세계 심장 센터의 첫 번째 단계가 개소되었다.\n이 자리에서 드러난 주요 메시지들이 소개되었다.",
@@ -35405,6 +36390,41 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "المؤتمر الصحفي مع رئيس مجلس وزراء جمهورية العراق - الموقع الرسمي لرئاسة الجمهورية",
+      "titleKo": "이라크 총리와의 기자회견",
+      "summaryKo": "이라크 총리와의 기자회견이 개최되었다.\n기자회견의 구체적인 내용은 확인되지 않았다.",
+      "source": "الموقع الرسمي لرئاسة الجمهورية",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQanFyRzRCWkEzamtzU3FCMXlQaEdXTUticE9oYTZDSGdzN3VLbk1lNzUwT3g1Smt2NkZfMFFRTkZtc0FPMjhRLWpveFRXN18wbGUySkxmdW9uLVlBQS1Pd3hLQzRhc1EwbHhLOXRMRHloUGVuU0RFczFEUVdGMkhoSWFkVzBfV2JFVjAyelVaaVRGanV0RmE0bXg1MHBpRzhQcms1MlJyTzh2eG9FNHV3eHVTVUZ5NTVRVmRsSnlsS2J2MUhrZDcxYkZTalA5ZmQ3LUhlRG5WcFRTS0dMNWc?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "المؤتمر الصحفي مع رئيس مجلس وزراء جمهورية العراق الموقع الرسمي لرئاسة الجمهورية",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-23, 이라크 총리, 기자회견 개최.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "a23d80bdf6f5c88123f2533aa5d734028982d553a61e8b7b4f311448bade6001",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "رئيسا وزراء مصر والعراق يشهدان مراسم توقيع عدد من الوثائق بين البلدين - اليوم السابع",
       "titleKo": "이집트와 이라크, 양국 간 문서 서명식 개최",
       "summaryKo": "이집트와 이라크의 총리가 양국 간 여러 문서의 서명식을 지켜보았다.\n이번 서명식은 양국 간 협력 강화를 위한 중요한 이정표로 평가된다.\n이집트와 이라크 간의 협력 관계 강화 조치.\n양국 간의 경제적 협력 확대 가능성.\n문서 서명식의 정치적 의미.\n양국 간의 협력 관계 강화 조치로 해석.\n경제적 협력 확대 가능성.\n정치적 의미가 강조됨.\n이라크의 외교적 관계 강화가 건설 및 투자 사업에 긍정적 영향을 미칠 가능성.",
@@ -36997,6 +38017,41 @@
       "aiProcessedAt": "2026-11-26T02:50:37.503Z"
     },
     {
+      "title": "من الأغلبية النسبية إلى الأغلبية الانتخابية المباشرة نحو إصلاح ديمقراطي لنظام الحكم في العراق - جريدة المدى",
+      "titleKo": "이라크의 민주적 개혁을 위한 직접 선거제도 도입",
+      "summaryKo": "이라크의 정치 체제 개혁을 위한 논의가 진행되고 있다.\n상대 다수제에서 직접 선거제로의 전환이 주요 내용으로 언급되고 있다.",
+      "source": "جريدة المدى",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JcjhpVG9VQ3hNbXpkcVducm1ya1hnYzZlWkE3Qjk3cW5IVVFuNmhHaVhIR2V4ZEJCT1lUYUt6ZHVzZEhlX1E?oc=5",
+      "query": "\"العراق\" \"الانتخابات\"",
+      "category": "weeklyContext",
+      "description": "من الأغلبية النسبية إلى الأغلبية الانتخابية المباشرة نحو إصلاح ديمقراطي لنظام الحكم في العراق جريدة المدى",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-16, 이라크 정치, 직접 선거제 도입 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "348ace7f6c9780567309247e39f5b1317f1968e92e053c1f57366669bc5e2147",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "تحذير من وجود ذخائر كيميائية داخل منشآت للجيش السوداني - سكاي نيوز عربية",
       "titleKo": "수단 군 시설 내 화학 무기 존재 경고",
       "summaryKo": "수단 군 시설에서 화학 무기가 발견될 가능성이 경고되었다.\n이와 관련된 추가 정보는 확인되지 않았다.",
@@ -38456,6 +39511,43 @@
       "aiProcessedAt": "2026-12-06T01:40:49.790Z"
     },
     {
+      "title": "حزب طالباني يلجأ للقضاء للطعن بجلسة برلمان كردستان - القدس العربي",
+      "titleKo": "탈레반당, 쿠르드 의회 회의에 대한 법적 대응",
+      "summaryKo": "탈레반당이 쿠르드 의회의 회의에 대해 법원에 이의를 제기하였다.",
+      "source": "القدس العربي",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPLTVqMWZEcWtBbHZXZFMtLWh2LU9GTXM4ZDFIME1vNVVxcVcyYWtWLUtHMWdtZmNoQkNHb3FzS1lNWGpiVWJxY2JWWDZhcU5LdTdSNEY1MDlTeEI0a0FBRFRaQjd2blpwaTU2VGRWSGx5YjJEdFdhcnhBZ2hlRWJhZm5BMnU4dHZvS2JPMDNENnNpNHBPQVpkRVVsdG1VYTQ2NnpIUHdQbm9IcTFrdVloM2lBb3lUSjBWMzRYRFAweWs3OGdjcUZFUWh2blFlUE5SdExMdVhRY3RwSVFpZnlENWdTTWRaVmVjdDNkZndMcmZTZUVzTnBLbWZ0dDZMVkJVYXVnd1Fjb2ZrbklvRm1jSi1YUTYzNlMzZy0yOVFpSTVoTkJVNmFuWERyMDhWcFg4RG03bEpNN3c4NWh3em96aGN3RElGTGs?oc=5",
+      "query": "\"العراق\" \"البرلمان\"",
+      "category": "weeklyContext",
+      "description": "حزب طالباني يلجأ للقضاء للطعن بجلسة برلمان كردستان القدس العربي",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-05, 탈레반당, 쿠르드 의회 회의에 대한 법적 대응.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [
+        "탈레반당"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "0c57eb707d4d78411786996683f08a78ec86fde58a821afff2584de4e651e237",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "هل يصبح الكونغرس كابوس ترامب؟.. حسابات جديدة بعد الانتخابات - سكاي نيوز عربية",
       "titleKo": "트럼프에게 의회가 악몽이 될까? - 스카이 뉴스 아라비아",
       "summaryKo": "트럼프 전 대통령의 정치적 입지가 의회 선거 결과에 따라 위협받을 가능성이 제기됨.\n새로운 정치적 계산이 필요하다는 분석이 나옴.",
@@ -39806,6 +40898,41 @@
       "firstSeenAt": "2026-12-16T09:11:56.415Z",
       "aiInputFingerprint": "dab41e3d5671a9a4ff389979fcfdce339ffb5b4ce1bc6d6ce83d39c9bdd2d8a3",
       "aiProcessedAt": "2026-12-16T09:11:56.415Z"
+    },
+    {
+      "title": "عامان على انتخابات كردستان… البرلمان والحكومة معطلان - القدس العربي",
+      "titleKo": "이라크 쿠르드 자치정부, 의회 및 정부 기능 정지 2년 경과",
+      "summaryKo": "이라크 쿠르드 자치정부의 의회와 정부가 2년 동안 기능을 정지한 상태이다.",
+      "source": "القدس العربي",
+      "publishedAt": "2026-10-22T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRmZRcFFwQkZSdktXeXFtcUdrZVBpb3ZQZkV5RDl4T0M3a0dQVGVZQ3JNVXR1R2xLLWdCN0xzNVJsRDJySHpnbDFsX3M2QlBHd3Z4d3RPdGNiWkNhTlJlNnJIM3VMUGstUjFMQW8yVkRGcmE5TmpkSUx5MXNvaGc4Y0FOSUVHMWNOU0poRkhjQnloLUd6QnpDS3BfeDRvYXFBdFBNWlFRZElXTF9QZ3N1cW1VR0RXUVZGbjVzMXBiei0ydnpTZndHWFpUVnV6UHZTUFJ4dFZGa1piMXY5dGE1azJtZVZGQ2tCTGVEY3NUT0sxR3h6eDFnQ1hrYmkwM09adWpJSjBIZUhreXp0cmtaYkJ1dVQ1NHNBSmVva0lfX2xxaVdZQVN0NEFMcjRIM1RYRllVa21JZmgxUlJiYWljNzVWX294QQ?oc=5",
+      "query": "\"العراق\" \"الانتخابات\"",
+      "category": "weeklyContext",
+      "description": "عامان على انتخابات كردستان… البرلمان والحكومة معطلان القدس العربي",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.10.22, 이라크 쿠르드 자치정부, 의회 및 정부 기능 정지.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "6452b7f149bcfb13dda290bfac2d1c31054c0a9bbf983ef3bb016c7fc3be190d",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "قراءة في الصحف العربية - صحيفة الشرق الأوسط: العراق والسعي نحو استقرار المنطقة - مونت كارلو الدولية",
@@ -41162,6 +42289,160 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "aiInputFingerprint": "dc02cf49ad9b979203ac9bae80b033df208e5d98e7a3a27c30f5a5d95b76474d",
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
+    },
+    {
+      "title": "الزيدي يبحث مع شركات تركية تنفيذ مشاريع للبنى التحتية والاستثمار في المدن الاقتصادية - وكالة فيديو الإخبارية",
+      "titleKo": "이라크, 터키 기업과 인프라 프로젝트 논의",
+      "summaryKo": "이라크의 알자이디가 터키 기업들과 인프라 프로젝트 및 경제 도시 투자에 대해 논의하였다.",
+      "source": "وكالة فيديو الإخبارية",
+      "publishedAt": "2026-12-16T18:23:43.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2SHRNZ0RhcjJ5UE5WV0xEX1paaGExdzJrcGxveHhaTnJBUGx4eVdMREJUSmtfT2pBaVpSTUFHc3BVcW91REZZUzA3X1RzVTNx?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "الزيدي يبحث مع شركات تركية تنفيذ مشاريع للبنى التحتية والاستثمار في المدن الاقتصادية وكالة فيديو الإخبارية",
+      "relevanceScore": 49,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산",
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "알자이디가 터키 기업들과의 협력을 통해 인프라 프로젝트를 추진할 계획임.",
+        "경제 도시 개발을 위한 투자 방안도 함께 논의됨."
+      ],
+      "reportBullet": "12.16, 이라크, 터키 기업과 인프라 프로젝트 논의.",
+      "reportSubBullets": [
+        "알자이디가 터키 기업과의 협력을 통해 인프라 프로젝트를 추진할 계획.",
+        "경제 도시 개발을 위한 투자 방안도 논의됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "9c4597bbcd588fc4565d766d0d3b2649a65e0a782f028f8b1b99f2cfa316dbd0",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "مبادرة الأراضي تفتح الباب أمام انخفاض تدريجي في أسعار العقارات - شفقنا العراق",
+      "titleKo": "토지 이니셔티브, 부동산 가격 하락의 길 열어",
+      "summaryKo": "이라크에서 토지 이니셔티브가 부동산 가격의 점진적인 하락을 가능하게 할 것으로 보인다.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-12-16T14:16:17.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IYlhMZXpTeFNrazIweWFZQ01JNDhabnRrd1pfMlNNM3FFWUVqdjR1U1NfR0JRSVZJQ0wtd2NlbHJaYk5kdjNPeS1tbjY?oc=5",
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "category": "weeklyContext",
+      "description": "مبادرة الأراضي تفتح الباب أمام انخفاض تدريجي في أسعار العقارات شفقنا العراق",
+      "relevanceScore": 49,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.12.16, 이라크, 토지 이니셔티브 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "9667729c664348ade0a65dd655fa44a820463c5e8d4fabf89e06a6af66437387",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "الكهرباء: الربط الخليجي سيدعم المنظومة بـ 500 ميغاواط في مرحلته الأولى - شبكة الساعة",
+      "titleKo": "전력 연결, 첫 단계에서 500MW 지원",
+      "summaryKo": "이라크 전력 시스템이 첫 단계에서 500MW의 전력을 지원받을 예정이다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-16T11:47:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQYkJJSmh0UmRzTWNLZW8yZzJSVnZYZ1BHcGFuWkZ1Q1A2Z051c1liUUp3b2I0V0Y3RFQyVHNjWXdhRi12N19sTGZnTjlqcWhyTXdYX0I0ZElpbmtUR25ud3dhRTlSZ0dLekgtWlNnT2h4MmMyLTJzaG5ZTUJtUlJOdEVCTXpTYzhHY0JRbzFKRFF3QkQ4UERYVFIwQjdESG92Q08xdW52Q3ZsOXlvOGVXV0FGMDNxUjRlYktYdzlMbVFVVGl4VWxOUmhtWDFOeDVhcG13MTIyR214T2FDVFVSTFNhd0ZabUp5RFg4SWJ4YkJKS1JDbjhNRndBcGp4VXo1ZHA4aklyS1Roa01QaDg5bENnR3BiN2RDcWVvMW9wRUtaQk1hX0RyVHA4dGdhTVdMbUs3NkNRVzlLa2dKZW4teXc0U3lXZDlMb2xjVnd0MkdvXzh3Qzc1VVh0NjFoVmpxcEFQSDh5YWdpTzktU0JYUXdUWHJ4Y3pZcjQ5YjdKZHpIMGxFUmxtbDUyQUYycW1RUF9OaTVHbEVYS0hTbE1LQm1XMnFPOTNvcVVkQ2M1R0dJWmJmZF9Kbko0SlRvZ25qbE5LbDNvUjVDZFNXMFhLOHQ5REt2cUxWYXF3aUJITzh2elBpR3lwdjVXTURVNW44LUNueWlic1lQMkYwaTBqSXVFeU1YZ0o0S01SOVZrYURTSVhOOUVMY1cwNko?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "الكهرباء: الربط الخليجي سيدعم المنظومة بـ 500 ميغاواط في مرحلته الأولى شبكة الساعة",
+      "relevanceScore": 49,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산",
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "전력 연결 프로젝트가 진행 중이며, 이란과의 협력이 포함됨.",
+        "해당 프로젝트는 이라크의 전력 공급 안정성을 높이는 데 기여할 것으로 예상됨."
+      ],
+      "reportBullet": "M.D, 전력 연결, 전력 공급 안정성 증대.",
+      "reportSubBullets": [
+        "이란과의 전력 연결 협력으로 전력 공급이 개선될 전망.",
+        "첫 단계에서 500MW의 전력이 지원될 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "935ddb8171dbc9f57dddf31527ecc1b7af56c851ae0017d54f6593b24aedc7fd",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "إعلان مناقصة Tender Announcement – سفارة جمهورية العراق في روما - وزارة الخارجية العراقية",
+      "titleKo": "이라크 로마 대사관 입찰 공고",
+      "summaryKo": "이라크 외무부에서 로마 대사관 관련 입찰 공고를 발표하였다.",
+      "source": "وزارة الخارجية العراقية",
+      "publishedAt": "2026-12-16T08:52:49.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NV0s5cTMtRmMtZ2dYYTlwSklseDlUUWlodU9sUnJCS1RmREx0TldQZ19MbkNjb2twY0gzOFhBNVI3aUhVQ1lr?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار\"",
+      "category": "weeklyContext",
+      "description": "إعلان مناقصة Tender Announcement – سفارة جمهورية العراق في روما وزارة الخارجية العراقية",
+      "relevanceScore": 49,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-16, 이라크 외무부, 로마 대사관 입찰 공고 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "009bb5df537e800689d9316f0b66303cc7499d6d57447dbf6aafd671a85d10c0",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "الإعمار تحدد نقاط المفاضلة والفئات ذات الأولوية لقروض الإسكان - شبكة الساعة",
@@ -43072,6 +44353,47 @@
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
     },
     {
+      "title": "الإعمار: مبادرة الـ \"مليون قطعة\" تشمل 15 محافظة.. وهذه شروطها - موقع كلمة الإخباري",
+      "titleKo": "이라크, '백만 주택' 프로젝트 15개 주 포함",
+      "summaryKo": "이라크에서 '백만 주택' 프로젝트가 15개 주에서 시행될 예정이다.\n이 프로젝트는 특정 조건을 충족해야 하며, 자세한 내용은 아직 공개되지 않았다.",
+      "source": "موقع كلمة الإخباري",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91dHROREVwaHdkSWVCa2k5QXpmd0NaVUo0MUhNSWthdndmSThQUEpaUGsxTkktYXpCUkVvRHBXVlUwQlBjR0JsY3NhaVZZVGN6?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار\"",
+      "category": "weeklyContext",
+      "description": "الإعمار: مبادرة الـ \"مليون قطعة\" تشمل 15 محافظة.. وهذه شروطها موقع كلمة الإخباري",
+      "relevanceScore": 49,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "프로젝트는 15개 주에서 진행될 예정.",
+        "참여를 위한 조건이 설정되어 있음."
+      ],
+      "reportBullet": "2026.11.02, 이라크 정부, '백만 주택' 프로젝트 발표.",
+      "reportSubBullets": [
+        "프로젝트는 15개 주에서 시행될 예정.",
+        "참여를 위한 조건이 설정되어 있음."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "0fb8c3af2013542259ee5c664f574255c27c8eaa63d9284e2cdcca7fb53be328",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "“الإعمار”: نسبة المخدومين بمياه الشرب في العراق تبلغ 86%# - عراق اوبزيرفر",
       "titleKo": "이라크의 음용수 공급 비율 86% 도달",
       "summaryKo": "이라크의 음용수 공급 비율이 86%에 달하는 것으로 나타났다.\n이는 국가의 인프라 개선 노력의 일환으로 해석된다.\n이라크의 음용수 공급 비율이 86%에 도달.\n국가의 인프라 개선 노력 반영.\n음용수 접근성 향상 가능성.\n인프라 개선 조치로 해석.\n음용수 공급 증가가 건설 및 인프라 사업에 긍정적 영향을 미칠 전망.",
@@ -43195,6 +44517,47 @@
       "firstSeenAt": "2026-12-02T16:06:40.326Z",
       "aiInputFingerprint": "ef3f8e33e4bd42ba5559274500dc08a4d5c6fefe8d2d73d6926c177e7c5d2da0",
       "aiProcessedAt": "2026-12-04T13:42:24.635Z"
+    },
+    {
+      "title": "برلماني عراقي: الاستثمار السكني أصبح حكراً على المليارديرات.. وسلم الرواتب طوق نجاة للكادحين - Kurdistan24",
+      "titleKo": "이라크 의원: 주택 투자, 억만장자 전유로 전락",
+      "summaryKo": "이라크 의원이 주택 투자가 억만장자들만의 전유가 되었다고 주장함.\n저소득층에게는 월급이 생존의 유일한 희망이라고 언급.",
+      "source": "Kurdistan24",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52dDJXRjBLckRoNVJFZDZTMlRzQXI4SUFnOU5xVFhHZWR3WV9xS3docmRJSXVBMjg1ZFppLS1LNnVvY05RR1JwZ244bmkyZXpFRkh4a2R3?oc=5",
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "category": "weeklyContext",
+      "description": "برلماني عراقي: الاستثمار السكني أصبح حكراً على المليارديرات.. وسلم الرواتب طوق نجاة للكادحين Kurdistan24",
+      "relevanceScore": 49,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "주택 투자에 대한 접근성이 극도로 제한됨.",
+        "저소득층의 생계가 월급에 의존하고 있음."
+      ],
+      "reportBullet": "10.30, 이라크 의원, 주택 투자 억만장자 전유 주장.",
+      "reportSubBullets": [
+        "주택 투자 접근성 제한에 대한 우려 표명.",
+        "저소득층의 생계가 월급에 의존하고 있다는 점 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "a457fbef9088313a4401bd55a74d4bf8b7698540f122b9220569cc3c4e08fe8b",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "بكلفة 1.4 تريليون دينار.. الإعلان عن إنشاء \"مدينة موطن البصرة\" السكنية - شفق نيوز",
@@ -43521,6 +44884,41 @@
       "firstSeenAt": "2026-12-05T02:26:12.121Z",
       "aiInputFingerprint": "68e51a4897e90abca9907a2cd06a0d453f03c552739da60c4f07b6b44219e438",
       "aiProcessedAt": "2026-12-06T01:40:49.790Z"
+    },
+    {
+      "title": "زيدان يبحث مع وزير الإعمار الرأي القانوني لعقود الوزارة في تنفيذ المشاريع - موقع كلمة الإخباري",
+      "titleKo": "지단, 건설부 장관과 프로젝트 계약 법적 의견 논의",
+      "summaryKo": "지단이 건설부 장관과 함께 프로젝트 실행을 위한 계약의 법적 의견을 논의함.",
+      "source": "موقع كلمة الإخباري",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9icV9zZk9kc2l1X2Ftc1Jaa3prR0tfWWZrWmpjS1A4bXB2MFRBY1c0d3pZanU2aTVPeHdpMzY2UFMyS0RvZmZRUzRodmJtSFJV?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار\"",
+      "category": "weeklyContext",
+      "description": "زيدان يبحث مع وزير الإعمار الرأي القانوني لعقود الوزارة في تنفيذ المشاريع موقع كلمة الإخباري",
+      "relevanceScore": 49,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "10.20, 지단, 건설부 장관과 계약 법적 의견 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "4bbaf9172b9d84d91da4a23de399359cfd40e6a1b5399e763fec7c8601c0c341",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "{مبادرة وطن}.. أحلام الملايين » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
@@ -44192,6 +45590,41 @@
       "firstSeenAt": "2026-12-14T08:58:48.114Z",
       "aiInputFingerprint": "6f60ccb6e9b31e6bf92fb1e737fc49b2ba769ec95f564032d2f202990bc83b9f",
       "aiProcessedAt": "2026-12-14T08:58:48.114Z"
+    },
+    {
+      "title": "العراق يحتاج إلى 8.5 مليار دولار شهرياً.. والخلاف مع أربيل يعرقل موازنة 2027 - الشرق بلومبرغ",
+      "titleKo": "이라크, 월 85억 달러 필요.. 아르빌과의 갈등이 2027년 예산에 차질",
+      "summaryKo": "이라크는 매달 85억 달러가 필요하다고 보고됨.\n아르빌과의 갈등이 2027년 예산 수립에 영향을 미치고 있음.",
+      "source": "الشرق بلومبرغ",
+      "publishedAt": "2026-12-13T20:56:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPM3BjVHFtYXlCY1d4UzZDWUZPNmhQaXFERVBkWl9NUnJuVHlKejJiUlZ3SkcwbjlGV1NLYVVKSGRQZXduaTJwb1hETzliMG1uV2ZfM1R0alFJU2I2T1ZJMDhPVlhZRHBGS0pyY0dKSGdtMmFKd0Vlbk5ySDVxWGdzMHdiS1FsTDdPRVNablRLUF9KaFRwTC05cFd3VUpYSExUYTM1X1hlUlNxQmU5TEx1NF8zSTUzZVZUdGdsM0tfQWVGTWswNllzc0VKZ3QwLWNKU19ZSUhzbTJYTUloUG9xWGozeGRLeWxLcmszU3VKcUE2dHB4MUYtYXRfSV9DeDNqWERlTEp6SF90MzF4T05QckVndUUyTVVvVUJwTzFIZ3BBODdIU1htNWxucW1BUnV3SDcyUUdlcG1BVFEwbEJZNTZjSVYzeU5Nd3ZXdg?oc=5",
+      "query": "\"العراق\" \"الموازنة\"",
+      "category": "weeklyContext",
+      "description": "العراق يحتاج إلى 8.5 مليار دولار شهرياً.. والخلاف مع أربيل يعرقل موازنة 2027 الشرق بلومبرغ",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.12.13, 이라크, 월 85억 달러 필요.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-14T08:58:48.114Z",
+      "aiInputFingerprint": "d9d957ecb38f45e9c385a1b144ae601d39d852ac231dbc2ccd6447c8a635b788",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "العراق يحتاج لـ8.5 مليار دولار شهريا لتغطية نفقاته الأساسية - شبكة تواصل الإخبارية",
@@ -45067,48 +46500,6 @@
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
-      "title": "الحرائق الكهربائية \"ثقوب سوداء\" في بيوت العراقيين - اندبندنت عربية",
-      "titleKo": "이라크 가정의 전기 화재 문제",
-      "summaryKo": "이라크 가정에서 전기 화재가 빈발하고 있으며, 이는 심각한 안전 문제로 지적되고 있다.\n전기 설비의 노후화와 관리 부족이 주요 원인으로 분석된다.\n전기 화재로 인한 피해 사례 증가\n노후 전기 설비의 위험성\n전기 안전 관리 체계의 필요성\n전기 화재로 인한 인명 피해 우려.\n안전 관리 체계 개선 필요.\n전기 안전 관리 체계 강화가 필요.",
-      "source": "اندبندنت عربية",
-      "publishedAt": "2026-11-29T12:04:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPN1Utalo2N1hiT1NLcmtIUksxa3VsMmZhb242V2J5NlVJUlF1UXVBQm5adXlvZlBTLWNPelZ1V2xKOVNyT1FPY3VsRUdjRDJXM0ZZeldWaTJTMnFHOVBtay0tMjdkd0tGWUFadmJNSG4xei1UZ3hTTnZxZDN5cU9Dd3ZjTkZRTzNhY184SzJzel9saEVTelBzaENoeG1TcUlOZkNTNTNabjFqVmpTTFlYNGZlNjJzV2hkb1VreFFVcGt0S0JkdnFfbnRfanFuS1NGTjk4dk5fMlc0Wmt1RmJCamhJY1I2aWJPZGZFc3BrMVU3SEdWMjdITHBWUVlEOHhnRi00MlJOaDV1RHo2bHV2NzJDTjB0YmY3QUpsT3huSmx2azhaanZZWTZoRHNaWEd1bjhXY1dic094OGhSMmdHdXhaVHBFOHR6NFA4R1FFWFIzcEYtU3ZkMEpOQ09xbE93aGItVzIzTi1zUmNoSjc0UHpfbTZPVElmVlpsZVlEelFIcGZ5OGU0M1ZQZ3pveVNvN20ybDVpYmhzMW4xanR1N3l4d0dhQlRUU2VONkIzWEtYdmduZHd3cVFRaTdna2I4Q08xNGFHVFNSUzg2cUtSREpCNWdJZ24tVFpNeElZa1BabzNoSE1IQXBDQl9FRDM1RkY4N2lheDdUNDdyZmsyWkNIRU8?oc=5",
-      "query": "\"العراق\" \"الكهرباء\"",
-      "category": "weeklyContext",
-      "description": "الحرائق الكهربائية \"ثقوب سوداء\" في بيوت العراقيين اندبندنت عربية",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "검색어 보조:이라크 경제/유가/예산"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "전기 화재로 인한 피해 사례 증가",
-        "노후 전기 설비의 위험성",
-        "전기 안전 관리 체계의 필요성"
-      ],
-      "reportBullet": "2026-11-29, 이라크 가정, 전기 화재 문제 심각.",
-      "reportSubBullets": [
-        "전기 화재로 인한 인명 피해 우려.",
-        "안전 관리 체계 개선 필요."
-      ],
-      "reportImplication": "전기 안전 관리 체계 강화가 필요.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "other",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-11-30T01:55:57.865Z",
-      "aiInputFingerprint": "408394e332504465d505cdd00fa5b5e08897f053a4921598df7f57ede9d4187c",
-      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
-      "publishedDateSource": "rss"
-    },
-    {
       "title": "رويترز: «أوبك+» يميل إلى تثبيت أهداف إنتاج النفط مطلع 2027 - إرم بزنس",
       "titleKo": "OPEC+, 2027년 초 석유 생산 목표 유지 경향",
       "summaryKo": "OPEC+가 2027년 초 석유 생산 목표를 유지할 가능성이 높아지고 있다.\n이는 이라크 경제에 중요한 영향을 미칠 수 있다.\nOPEC+의 생산 목표 유지 결정 가능성\n이라크 경제에 미치는 영향 분석\n석유 생산 목표 유지로 이라크 경제 안정 가능성.\n국제 유가 변동성에 대한 대응 필요.\n이번 주 OPEC+의 결정이 이라크 경제에 미치는 영향 주목.\n석유 생산 목표 유지가 건설 및 투자 사업에 긍정적 영향을 미칠 가능성.\n석유 생산 목표 유지가 이라크 경제에 긍정적인 영향을 미칠 것으로 예상.",
@@ -45216,6 +46607,48 @@
       "firstSeenAt": "2026-11-30T01:55:57.865Z",
       "aiInputFingerprint": "6768250cd777fccba486adb4f4fe2a3f19a72f11b07d4af3a7d8634ef44ea16b",
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
+    },
+    {
+      "title": "الحرائق الكهربائية \"ثقوب سوداء\" في بيوت العراقيين - اندبندنت عربية",
+      "titleKo": "이라크 가정의 전기 화재 문제",
+      "summaryKo": "이라크 가정에서 전기 화재가 빈발하고 있으며, 이는 심각한 안전 문제로 지적되고 있다.\n전기 설비의 노후화와 관리 부족이 주요 원인으로 분석된다.\n전기 화재로 인한 피해 사례 증가\n노후 전기 설비의 위험성\n전기 안전 관리 체계의 필요성\n전기 화재로 인한 인명 피해 우려.\n안전 관리 체계 개선 필요.\n전기 안전 관리 체계 강화가 필요.",
+      "source": "اندبندنت عربية",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPN1Utalo2N1hiT1NLcmtIUksxa3VsMmZhb242V2J5NlVJUlF1UXVBQm5adXlvZlBTLWNPelZ1V2xKOVNyT1FPY3VsRUdjRDJXM0ZZeldWaTJTMnFHOVBtay0tMjdkd0tGWUFadmJNSG4xei1UZ3hTTnZxZDN5cU9Dd3ZjTkZRTzNhY184SzJzel9saEVTelBzaENoeG1TcUlOZkNTNTNabjFqVmpTTFlYNGZlNjJzV2hkb1VreFFVcGt0S0JkdnFfbnRfanFuS1NGTjk4dk5fMlc0Wmt1RmJCamhJY1I2aWJPZGZFc3BrMVU3SEdWMjdITHBWUVlEOHhnRi00MlJOaDV1RHo2bHV2NzJDTjB0YmY3QUpsT3huSmx2azhaanZZWTZoRHNaWEd1bjhXY1dic094OGhSMmdHdXhaVHBFOHR6NFA4R1FFWFIzcEYtU3ZkMEpOQ09xbE93aGItVzIzTi1zUmNoSjc0UHpfbTZPVElmVlpsZVlEelFIcGZ5OGU0M1ZQZ3pveVNvN20ybDVpYmhzMW4xanR1N3l4d0dhQlRUU2VONkIzWEtYdmduZHd3cVFRaTdna2I4Q08xNGFHVFNSUzg2cUtSREpCNWdJZ24tVFpNeElZa1BabzNoSE1IQXBDQl9FRDM1RkY4N2lheDdUNDdyZmsyWkNIRU8?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "الحرائق الكهربائية \"ثقوب سوداء\" في بيوت العراقيين اندبندنت عربية",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "전기 화재로 인한 피해 사례 증가",
+        "노후 전기 설비의 위험성",
+        "전기 안전 관리 체계의 필요성"
+      ],
+      "reportBullet": "2026-11-29, 이라크 가정, 전기 화재 문제 심각.",
+      "reportSubBullets": [
+        "전기 화재로 인한 인명 피해 우려.",
+        "안전 관리 체계 개선 필요."
+      ],
+      "reportImplication": "전기 안전 관리 체계 강화가 필요.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-11-30T01:55:57.865Z",
+      "aiInputFingerprint": "408394e332504465d505cdd00fa5b5e08897f053a4921598df7f57ede9d4187c",
+      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "OPEC+ To Keep Oil Output Unchanged For First 3 Months Of 2027 Amid Iran War - شبكة تواصل الإخبارية",
@@ -45775,6 +47208,41 @@
       "aiProcessedAt": "2026-11-26T02:50:37.503Z"
     },
     {
+      "title": "في العراق | شركة تكنولوجيا الطاقة Omterra - omterra.com",
+      "titleKo": "이라크, Omterra 에너지 기술 회사 관련 소식",
+      "summaryKo": "Omterra 에너지 기술 회사가 이라크에서 활동 중임을 확인할 수 있다.",
+      "source": "omterra.com",
+      "publishedAt": "2026-11-24T11:46:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ldm5RNmtlY1Z1RnBOcTRhM3VWd3d2WXE4WWlWREgzcHVJYjdxZzhMbnBSNm1YazN6UUNKcGxaeURGYmdGSm43bnN6QU9tN3JO?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "في العراق | شركة تكنولوجيا الطاقة Omterra omterra.com",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-24, Omterra, 이라크에서 에너지 기술 사업 진행.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 20,
+      "importance_score": 20,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "1bdc1de1d647bc96480b1f03c8bd963eca1251f45cbb5bdaa02fb09f577260c8",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
       "title": "مقتل 4 أشخاص وإصابة 35 في حريق بمحطة كهرباء جنوب العراق - شبكة يافا الإخبارية",
       "titleKo": "이라크 남부 전력소 화재로 4명 사망, 35명 부상",
       "summaryKo": "이라크 남부의 한 전력소에서 발생한 화재로 4명이 사망하고 35명이 부상하였다.",
@@ -45808,47 +47276,6 @@
       "aiInputFingerprint": "a0b2d8dc01e264dacbc809bb6209f02812016befd0cf0d1f40bbe51b9eaa6b16",
       "aiProcessedAt": "2026-11-26T02:50:37.503Z",
       "publishedDateSource": "rss"
-    },
-    {
-      "title": "العراق.. ضحايا ومصابون في حريق محطة كهرباء بمحافظة البصرة - الشرق للأخبار",
-      "titleKo": "이라크 바스라 전력소 화재로 인한 피해 발생",
-      "summaryKo": "바스라에서 전력소 화재로 인해 사상자와 부상자가 발생하였다.\n이 사건은 이라크 전력 공급에 부정적인 영향을 미칠 것으로 예상된다.\n바스라 전력소에서 화재 발생\n사상자 및 부상자 발생\n전력 공급에 미치는 영향 우려\n화재로 인한 피해 규모 파악 필요.\n전력 공급 안정성에 대한 우려 확대.\n이번 주 전력 공급 문제로 인한 사회적 불만 증가 신호.\n전력 공급 불안정성이 건설 프로젝트 일정에 영향을 미칠 수 있음.\n전력 공급의 불안정성이 건설 및 투자 환경에 부정적 영향을 미칠 가능성.",
-      "source": "الشرق للأخبار",
-      "publishedAt": "2026-11-21T08:24:24.000Z",
-      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQRk02Y3hoQ0Y0N05mTkp3dDV6c1VDdTRESnVzaVdMZXp6NExxOTFMZU05eGFEV3JlMmthMUhmSU1rQWdxTHhDV0JDUFR2TTZjb0lFMU5FSThBMEV5QUNESVNZZUlqOEZOd1NEQUU0dkRKZjJkSVFQdXI5NnFTb1JwUTdoeUlfM0dUZ3hzakFqVlgzRmtYQXBTRzR0Q0FLU0JSNGtZZjhxWnltYWVzeUVxTm5XalFnY1NJVjZRcWY0cmVjZG1yTUlVOGpodndoUTdFdmIzVTJNRVhPSlFqNFB4TDMxYkM2N1hRUFMtS2llWGRCWnRleUdxY2cxc0N5TkNlNkxyeUlZMlFsMHYxbUxubE1WSTZ0SV81V1FvdHVJWE5PcFhLVmxZbUdBRFhsMzUzNjJGTjBlb2w5bVNSMGFpT2JuckxwUXlsVUpjRlV2RVFPdDZvUWFCMkJTeHdmdGg4TzE4NEtndGNoUzVVVGhvbXZZbEpYQTQwVHNjNkR5b2szbm04dVB3YS1rZHNBQXVGd19yMDFqd2UxMEQ2ekM2d2lzbUZ2OG9vVk5GYlZnbHNRTUhHN3ljS0hLcG15aFlzVXV5Z2pMelN2bjVvVHc?oc=5",
-      "query": "\"العراق\" \"الكهرباء\"",
-      "category": "weeklyContext",
-      "description": "العراق.. ضحايا ومصابون في حريق محطة كهرباء بمحافظة البصرة الشرق للأخبار",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "검색어 보조:이라크 경제/유가/예산"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "바스라 전력소에서 화재 발생",
-        "사상자 및 부상자 발생",
-        "전력 공급에 미치는 영향 우려"
-      ],
-      "reportBullet": "11.21, 바스라, 전력소 화재 발생.",
-      "reportSubBullets": [
-        "화재로 인한 피해 규모 파악 필요.",
-        "전력 공급 안정성에 대한 우려 확대."
-      ],
-      "reportImplication": "전력 공급의 불안정성이 건설 및 투자 환경에 부정적 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "이번 주 전력 공급 문제로 인한 사회적 불만 증가 신호.",
-      "possibleImpact": "전력 공급 불안정성이 건설 프로젝트 일정에 영향을 미칠 수 있음.",
-      "reportCategory": "economy",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-11-26T02:50:37.503Z",
-      "aiInputFingerprint": "dee3c8693fb6224cb0c1e5fe726f982409ef8c64ec908f116fa5ca58b367d4cb",
-      "aiProcessedAt": "2026-11-26T02:50:37.503Z"
     },
     {
       "title": "النيران امتدت إلى المنازل.. قتلى وجرحى في حريق بمحطة كهرباء جنوب العراق - دنيا الوطن",
@@ -45926,6 +47353,41 @@
       "aiInputFingerprint": "766cdfa3764fefe8d5c6c3a700ae2a82e3da917acd9e8fb349643c914c65d9f9",
       "aiProcessedAt": "2026-11-26T02:50:37.503Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "العراق.. ضحايا ومصابون في حريق محطة كهرباء بمحافظة البصرة - الشرق",
+      "titleKo": "이라크 바스라 전력소 화재로 인한 사상자 발생",
+      "summaryKo": "이라크 바스라에서 전력소 화재로 인해 사상자가 발생하였다.\n구체적인 피해 규모와 원인은 확인되지 않았다.",
+      "source": "الشرق",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQRk02Y3hoQ0Y0N05mTkp3dDV6c1VDdTRESnVzaVdMZXp6NExxOTFMZU05eGFEV3JlMmthMUhmSU1rQWdxTHhDV0JDUFR2TTZjb0lFMU5FSThBMEV5QUNESVNZZUlqOEZOd1NEQUU0dkRKZjJkSVFQdXI5NnFTb1JwUTdoeUlfM0dUZ3hzakFqVlgzRmtYQXBTRzR0Q0FLU0JSNGtZZjhxWnltYWVzeUVxTm5XalFnY1NJVjZRcWY0cmVjZG1yTUlVOGpodndoUTdFdmIzVTJNRVhPSlFqNFB4TDMxYkM2N1hRUFMtS2llWGRCWnRleUdxY2cxc0N5TkNlNkxyeUlZMlFsMHYxbUxubE1WSTZ0SV81V1FvdHVJWE5PcFhLVmxZbUdBRFhsMzUzNjJGTjBlb2w5bVNSMGFpT2JuckxwUXlsVUpjRlV2RVFPdDZvUWFCMkJTeHdmdGg4TzE4NEtndGNoUzVVVGhvbXZZbEpYQTQwVHNjNkR5b2szbm04dVB3YS1rZHNBQXVGd19yMDFqd2UxMEQ2ekM2d2lzbUZ2OG9vVk5GYlZnbHNRTUhHN3ljS0hLcG15aFlzVXV5Z2pMelN2bjVvVHc?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "العراق.. ضحايا ومصابون في حريق محطة كهرباء بمحافظة البصرة الشرق",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-21, 바스라, 전력소 화재 발생.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-11-26T02:50:37.503Z",
+      "aiInputFingerprint": "6ecb1b2055130f61ef0da834ecb0e53b2641324747f092773420771832828349",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "وزارة المالية تعلن اكتمال موازنة 2027 » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
@@ -46461,6 +47923,41 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "aiInputFingerprint": "a51aaeb2e12103ecec8ff201f400e37a09e8583dba73387aef2ede35858c7552",
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
+    },
+    {
+      "title": "\"دانة غاز\" تعلن توقف الإنتاج في حقل كور مور بالعراق - العربية",
+      "titleKo": "다나 가스, 이라크 코르 모르 유전 생산 중단 발표",
+      "summaryKo": "다나 가스가 이라크 코르 모르 유전에서의 생산을 중단한다고 발표하였다.",
+      "source": "العربية",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQLXN6cnRYdDd1RW5VZGFvb24zeXd1TWVyOV9zSTRIRHM5RlVNQU9FR05nLW40UjJHR00yS09XNTdiMmRHNUhfVGJoOVBBU3FIT2lxcWI3bjNVSUpfTmZTdTk3SUo3Q0QwOE00TnhxWFpXUHgyazRyOUhud2xxMEZyTVpMX2FlZzVFaUVnSHJQSm5Bb0I3QjIyRjR0RV9YbjJQTU5ZRjF2SGh3eHR0MGxUNzRzMDZ1UUo4U21WdFVIY3B6YWExN3BEYU1OZ25sQndJY19Qc3ItTmdiR25RckZUMTBXLWhLMUJGa0dWc1c1UzFtU01OOXBia0Uwb1c4UEtaeVVPNTIzWGNSSVhST0o4ZENoXzNicXNmdjkxX3hlUWFJU0J4eGdwcHdXRFMtQTFKUDdQLWxCQ1JEQUwzcGkxa3c3dVJmVU9uOWd1MVJCMFRSYmU1eVphZk1GZjI5QXBGM2JiQ0VyX0VGbDY2bU1seUhnSloxZXZ0TDhsOFp0Mzd5TGhsUkJqWTZvbkM5WEhsTFRfZUNTSTd5WFp5b1I5R0VLQS1FNkY5OW9ZRE05LWwzRGRSaHFfLXZvU3Q4VUhoMUxILTUyVUljckt1eVk0emt0SXIzanBXUWU5elY4X3RlaDNDUEdKSkxESlNrYzF2RWZiclR0YTV0a0hSa3k3MDVmaFFBQTJjSmVZN0tDUXk1Sk52ZDlN0gGcBEFVX3lxTFB5V2lDYUVUZVd2NUlob0ZrTXhYNUVkc3NEeDRzWk1nVWRZZmhDdkwtN3pmdkVYbDJ3T28xcTVxdVlmMUEzQk44RjFCalRyOXFhWjhzdDRzeHlwbmxBUXhyY2E3U1BNQXlFUUIzVUhGaUtpbVFuWFpMcEE3aktBdE5iX21ZQWNtNGgtUU51amhfZlZSTlRJbGtyODNxZmFXVWVMS1BCNXhqUkx3ZXBTakVQWTlqOHJCa2c2QTNrUkFWZkpqUTBFVmtKTFJUTUQ4LUdZTjlkanpkSm1YVGtRXzVuS0FMQUxwamd1S2pRUU5sbkdfVWU2VXN4VURMNlFBY1M5bEJxSEw2ajVIT3NiRnowc1BkVGU1WEg4d1RjdzZhYzJ3VURBV1puNmNvRGRaRFpWV3QyQlcwYTRyTW5qVWFRZHM5Mk5ac19lSVVCX0RzUE5Ia1ZUZks3UHVQMDMtMVAwMlJLd3pSYV9JTWlUZ2xYcUZ2U2FhNUhZUjZ4ZzFxSkhkTld1T3VGOFN1ejU4NDFDOVlGbVQwWjdka1MwWHppVVhaUVNoamlpOUR0NmoyLURTcXpTWE92c0lYd1NhY2hab1lkb0lOZnl2NzIyWkZVT0VubjY3X3VVWGgyZkxaQXRaQVV2WEJKdzM4ODA1dHg4dUowc3lBY0pPOG5iaGhUTnktTjNCZ09vOVpzYVdmVFZHcnZJeE1Nbm9aUQ?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "\"دانة غاز\" تعلن توقف الإنتاج في حقل كور مور بالعراق العربية",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-11-09, 다나 가스, 코르 모르 유전 생산 중단.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "211fc66b62e0aaa4861c1017ec9b16bf0e7b4a4a0451152168ca78b4fc247016",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
       "title": "Budget Saudi Q3 Net Profit Falls 11% to SAR 72 Mln - صحيفة مال",
@@ -48344,13 +49841,13 @@
     }
   ],
   "incremental": {
-    "reused": 384,
-    "aiProcessed": 22,
-    "added": 21,
-    "changed": 1,
+    "reused": 371,
+    "aiProcessed": 42,
+    "added": 39,
+    "changed": 3,
     "excluded": 0,
     "failed": 0,
-    "retained": 831,
+    "retained": 863,
     "pending": 0,
     "deferred": 0
   },
@@ -48361,7 +49858,7 @@
     "sourceFailed": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T09:11:56.415Z",
+  "lastNewArticleAt": "2026-12-16T21:41:33.424Z",
   "collectionStatus": "ok",
   "apiError": ""
 }
