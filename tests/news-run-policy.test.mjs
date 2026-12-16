@@ -26,6 +26,8 @@ test('independent heartbeat recovers stale hourly feeds and overdue full feeds',
   assert.deepEqual(collectionPlan({event:'push',now,index}),{run:true,mode:'hourly'});
   index.categories.weeklyContext.generatedAt=iso(t('01:00'));
   assert.deepEqual(collectionPlan({event:'push',now,index}),{run:true,mode:'full'});
+  // A recent update from the previous slot must not hide a missing hour.
+  assert.equal(collectionPlan({event:'push',now:t('14:37'),index:indexAt(t('13:55'))}).run,true);
 });
 
 test("a normal zero-article update prevents a second collection", async () => {
