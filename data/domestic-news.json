@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-16T13:39:11.724Z",
+  "generatedAt": "2026-12-16T14:35:58.308Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 639,
+  "count": 642,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,7 +46,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
+      "beforeFilter": 3,
       "afterFilter": 0
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 81,
-      "afterFilter": 79
+      "beforeFilter": 84,
+      "afterFilter": 81
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 81,
-      "afterFilter": 79
+      "beforeFilter": 85,
+      "afterFilter": 82
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 15,
       "afterFilter": 2
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 84
+      "beforeFilter": 91,
+      "afterFilter": 85
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 83
+      "beforeFilter": 89,
+      "afterFilter": 84
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 65,
-      "afterFilter": 10
+      "beforeFilter": 64,
+      "afterFilter": 11
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -253,7 +253,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 93,
+      "beforeFilter": 92,
       "afterFilter": 79
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 59,
-      "afterFilter": 45
+      "afterFilter": 46
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -290,16 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 98
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 100,
-      "afterFilter": 100
+      "afterFilter": 99
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -311,12 +302,21 @@
       "afterFilter": 66
     },
     {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 100,
+      "afterFilter": 100
+    },
+    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 68,
+      "beforeFilter": 67,
       "afterFilter": 17
     }
   ],
@@ -3278,6 +3278,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문, 데이터센터 수주 확대…리모델링·전력 기술 강화 - 코리아리포트",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "코리아리포트",
+      "publishedAt": "2026-12-16T14:06:41.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUDQ5LVZuVUV6c3ZJZWdlRlFmS0hsWjV4eVMyamw1czJKZ1BSNkN0QjRUcm1PeEp6MkgzWjhocGNMSGVSTHo0OHFuN0lEZ056dXNVa2Z4OTBHX2RZbGdSQ05QNFhTWnRVbVZhOHZQOGc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 수주 확대…리모델링·전력 기술 강화 코리아리포트",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T14:35:58.308Z"
+    },
+    {
       "title": "AI 데이터센터, 이제는 전력·냉각 싸움···한화 건설부문 \"기술 경쟁력 키운다\" - 스마트비즈",
       "titleKo": "",
       "summaryKo": "",
@@ -3496,6 +3516,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T08:34:57.433Z"
+    },
+    {
+      "title": "한화 건설부문, 전력·냉각 기술로 데이터센터 시장 공략 - 화이트페이퍼",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "화이트페이퍼",
+      "publishedAt": "2026-12-16T06:38:18.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42Sm9ZZTFSNWVtSk45WUQ2SHp0anAwRkZXcm5JWlltcnlKQk95T0FTSUR5ajk0T25SVTg0aG5pRHhJbUhxQnRpSUZRZENmYVZ2cDhzVmptT2xtRzFxajBydzFfNWhyOE9WR2hoOUo3QdIBc0FVX3lxTE1udG5ycEtUeFV5MHhjMjZzeGFDUWJRWTV1bEx5TGVNRWhOQXZEWDRSNGJmYUhzU3ZoZzBqaU5zUlN5LTB4Wmd5WHA2Wk1TZkdKQmNjUjVmRnNRTzVEc2o1bU41NGwyZE9pbFhDemhIX3h0SDQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 전력·냉각 기술로 데이터센터 시장 공략 화이트페이퍼",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T14:35:58.308Z"
     },
     {
       "title": "한화 건설부문, 전력·냉각 기술로 데이터센터 시장 공략 - 화이트페이퍼",
@@ -12329,6 +12369,25 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 프레스뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "프레스뉴스",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zUGgwbVZXRmwzTS1uaEREdkdzVDZHZE43T1FhQTBab3JyRUJpbTVZUXRwZUxsNW13U09tSlRzR2Fpam1vNm9mcHk4ZnV4YjN5M1ZZdjlxYVhpa3hhN25mMWhUYVhVMnpPU1djMNIBUkFVX3lxTE9wZkRLNjE1WUxNWEhMUllIbWF0dWdjQVotZm9Bb2toVlV1bHJZNGtXNzZpWU5hUFB0WXM4RW5mcXdOV2pHSDZrMDdhWW1UV1NJYWc?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 프레스뉴스",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T14:35:58.308Z"
+    },
+    {
       "title": "정의혜 외교부 차관보, 이라크 방문 및 현지 진출 우리 기업 간담회 개최 - 하나뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -12811,24 +12870,24 @@
     }
   ],
   "incremental": {
-    "reused": 356,
+    "reused": 359,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 282,
+    "retained": 280,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T13:39:11.724Z",
+  "lastNewArticleAt": "2026-12-16T14:35:58.308Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
