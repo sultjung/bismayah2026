@@ -27,7 +27,7 @@ permissions:
 
 concurrency:
   group: collect-bncp-news
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   collect-news:
