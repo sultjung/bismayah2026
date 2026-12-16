@@ -79,6 +79,7 @@ async function processFile(filename) {
 
   let changed = 0;
   const articles = data.articles.map((item) => {
+    if (data.incremental && item.aiProcessedAt !== data.generatedAt) return item;
     const nextSummary = buildImportantSummary(item);
     // Keep a summary if all its lines were also stored as analysis; a fresh
     // source-based translation is needed rather than publishing an empty card.
