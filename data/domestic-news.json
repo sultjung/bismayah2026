@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-16T08:34:57.433Z",
+  "generatedAt": "2026-12-16T09:11:56.415Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 631,
+  "count": 632,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -41,6 +41,15 @@
       "afterFilter": 1
     },
     {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
+      "afterFilter": 0
+    },
+    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
@@ -48,15 +57,6 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 1
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 2,
-      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -95,22 +95,22 @@
       "afterFilter": 78
     },
     {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 80,
-      "afterFilter": 78
-    },
-    {
       "query": "\"한화\" \"인프라\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 7
+    },
+    {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 80,
+      "afterFilter": 78
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 85,
-      "afterFilter": 81
+      "beforeFilter": 84,
+      "afterFilter": 79
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 80
+      "beforeFilter": 82,
+      "afterFilter": 78
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
+      "beforeFilter": 62,
       "afterFilter": 9
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
+      "beforeFilter": 48,
       "afterFilter": 31
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 92,
-      "afterFilter": 79
+      "beforeFilter": 95,
+      "afterFilter": 81
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 44
+      "beforeFilter": 60,
+      "afterFilter": 45
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 99
+      "afterFilter": 98
     },
     {
       "query": "\"한화 건설부문\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 71,
-      "afterFilter": 65
+      "beforeFilter": 70,
+      "afterFilter": 64
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -4496,6 +4496,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T02:40:13.601Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화 - 국토경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "국토경제",
+      "publishedAt": "2026-12-16T01:07:30.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44dkRnYkV6bXN3dGlFVmJjMjZ5VWtWbFRHWlk2SjFseEJpWjE1OENCTDBXSy1DenpMTnJCRTY5dkQ4cHNBLUI5ZjZLYnJ1Mk11SmNmM0tyMEdKZml0bHlNZV9uXzFzUEZ4V3fSAW5BVV95cUxPZFJkTGtCcmpkYW1ORndqZWZxczFtU3pnVElnamRpTVZzbWNiTDVOR3pNbmNnbjQxclY0cUE5SGJWUGhrUkZJT3JKTEVoTW1pckRjd2dWaEFTQ0hDZUdwRDJpSDBCMWJERGR0NldXdw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 시장 공략 강화 국토경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-16T09:11:56.415Z"
     },
     {
       "title": "한화 건설부문, 통합 공사 역량으로 데이터센터 공략 - CNB뉴스",
@@ -12654,16 +12674,16 @@
   "incremental": {
     "reused": 351,
     "aiProcessed": 0,
-    "added": 7,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 273,
+    "retained": 280,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T08:34:57.433Z",
+  "lastNewArticleAt": "2026-12-16T09:11:56.415Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
