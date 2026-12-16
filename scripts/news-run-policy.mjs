@@ -28,7 +28,7 @@ export function hasHourlyUpdate(index, slot, now) {
 export function collectionPlan({ event, schedule, inputMode, recoverySlot, index, now = Date.now() }) {
   let slot = collectionSlot(now);
   if (event === "push") {
-    if (hasHourlyUpdate(index, now - MAX_HOURLY_AGE, now)) return { run: false, reason: "Independent heartbeat found fresh data." };
+    if (hasHourlyUpdate(index, slot, now)) return { run: false, reason: "Independent heartbeat found this hour's collection." };
     const fullFeeds = ["weeklyContext", "politicalActors"];
     const fullDue = fullFeeds.some(category => {
       const time = Date.parse(index?.categories?.[category]?.generatedAt || "");
