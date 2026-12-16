@@ -27,7 +27,15 @@ export function hasHourlyUpdate(index, slot, now) {
 
 export function collectionPlan({ event, schedule, inputMode, recoverySlot, index, now = Date.now() }) {
   let slot = collectionSlot(now);
-  if (event === "workflow_dispatch" && recoverySlot) {
+  if (event === "push") {
+    if (hasHourlyUpdate(index, now - MAX_HOURLY_AGE, now)) return { run: false, reason: "Independent heartbeat found fresh data." };
+    const fullFeeds = ["weeklyContext", "politicalActors"];
+    const fullDue = fullFeeds.some(category => {
+      const time = Date.parse(index?.categories?.[category]?.generatedAt || "");
+      return !Number.isFinite(time) || now - time >= 12 * HOUR;
+    });
+    return { run: true, mode: fullDue ? "full" : "hourly" };
+  } else if (event === "workflow_dispatch" && recoverySlot) {
     const requestedSlot = Date.parse(recoverySlot);
     if (inputMode !== "hourly" || !Number.isFinite(requestedSlot) ||
         requestedSlot > slot || collectionSlot(requestedSlot) !== requestedSlot ||

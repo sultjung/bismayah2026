@@ -19,6 +19,15 @@ test("hours are anchored to :17, including across midnight", () => {
   assert.equal(collectionSlot(t("00:00")), Date.parse("2026-12-04T23:17:00Z"));
 });
 
+test('independent heartbeat recovers stale hourly feeds and overdue full feeds',()=>{
+  const now=t('14:47');
+  assert.equal(collectionPlan({event:'push',now,index:indexAt(t('14:20'))}).run,false);
+  const index=indexAt(t('12:20'),{weeklyContext:{generatedAt:iso(t('10:00'))},politicalActors:{generatedAt:iso(t('10:00'))}});
+  assert.deepEqual(collectionPlan({event:'push',now,index}),{run:true,mode:'hourly'});
+  index.categories.weeklyContext.generatedAt=iso(t('01:00'));
+  assert.deepEqual(collectionPlan({event:'push',now,index}),{run:true,mode:'full'});
+});
+
 test("a normal zero-article update prevents a second collection", async () => {
   const now = t("01:47");
   const index = indexAt(t("01:21"));

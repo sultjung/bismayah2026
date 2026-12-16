@@ -1754,9 +1754,7 @@ function cleanAiSummary(value = "") {
 
 function buildSummaryFromAiFields(parsed = {}) {
   const candidates = [
-    ...cleanAiSummary(parsed.summaryKo).split(/\n+/),
-    ...normalizeAiArray(parsed.detailsKo, 5),
-    ...normalizeAiArray(parsed.reportSubBullets, 3)
+    ...cleanAiSummary(parsed.summaryKo).split(/\n+/)
   ];
 
   const seen = new Set();
@@ -1824,7 +1822,7 @@ async function enrichArticleKorean(item) {
       "반드시 JSON 객체만 출력하세요. 마크다운 코드블록, 설명문, 주석은 금지합니다.",
       "필수 키:",
       "titleKo: 자연스러운 한국어 기사 제목 1개",
-      "summaryKo: 본문에 근거가 충분한 중요도 71점 이상 기사는 5~6개의 짧은 줄(최대 10줄), 제목만 있는 기사는 확인된 사실 1~2문장으로 요약. 제목 반복 금지",
+      "summaryKo: 본문에서 확인되는 주요 사실을 3~6줄로 요약하되 근거가 적으면 더 짧게 작성. 제목만 있는 기사는 확인된 사실 1~2문장만 작성. 반복이나 자체 해석으로 줄 수를 채우지 마세요.",
       "detailsKo: 핵심 세부내용 1~3개 배열",
       "reportBullet: 기존 보고서 문체의 본문 bullet 1개. 반드시 '· M.D, 주체, 핵심행위 명사형.' 형태",
       "reportSubBullets: 세부 설명 bullet 0~2개 배열. 각 항목은 '* ...'에 들어갈 문장",
@@ -1892,7 +1890,7 @@ async function enrichArticleKorean(item) {
         bismayahRelevance: normalizeRelevanceValue(parsed.bismayahRelevance, ["direct", "indirect", "none"]),
         constructionImpact: normalizeRelevanceValue(parsed.constructionImpact, ["high", "medium", "low", "none"]),
         reportUsefulness,
-        aiSummaryVersion: "report-structured-v2-fulltext-politics",
+        aiSummaryVersion: "source-facts-only-v3",
         priority: importanceScore >= 85 ? "top" : importanceScore >= 70 ? "high" : importanceScore >= 50 ? "normal" : "watch"
       };
     }
