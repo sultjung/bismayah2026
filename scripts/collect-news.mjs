@@ -85,7 +85,6 @@ const DOMESTIC_EXCLUDE_RULES = [
   { terms: ["손흥민"], label: "손흥민" },
   { terms: ["이라크전"], label: "축구 이라크전" },
   { terms: ["이라크", "대표팀"], label: "이라크 대표팀" },
-  { terms: ["경기"], label: "스포츠 경기" },
   { terms: ["라드브록스"], label: "베팅/스포츠" },
   { terms: ["ladbrokes"], label: "베팅/스포츠" }
 ];
@@ -1757,10 +1756,7 @@ function buildSummaryFromAiFields(parsed = {}) {
   const candidates = [
     ...cleanAiSummary(parsed.summaryKo).split(/\n+/),
     ...normalizeAiArray(parsed.detailsKo, 5),
-    ...normalizeAiArray(parsed.reportSubBullets, 3),
-    cleanAiText(parsed.weeklySignal || ""),
-    cleanAiText(parsed.possibleImpact || ""),
-    cleanAiText(parsed.reportImplication || "")
+    ...normalizeAiArray(parsed.reportSubBullets, 3)
   ];
 
   const seen = new Set();
@@ -1832,23 +1828,23 @@ async function enrichArticleKorean(item) {
       "detailsKo: 핵심 세부내용 1~3개 배열",
       "reportBullet: 기존 보고서 문체의 본문 bullet 1개. 반드시 '· M.D, 주체, 핵심행위 명사형.' 형태",
       "reportSubBullets: 세부 설명 bullet 0~2개 배열. 각 항목은 '* ...'에 들어갈 문장",
-      "reportImplication: 시사점 1문장. '☞'에 들어갈 문장",
+      "reportImplication: 반드시 빈 문자열. 별도 의견이나 시사점을 작성하지 마세요.",
       "reportCategory: bismayah/construction/politics/security/economy/regional/other 중 하나",
       "importanceScore: 0~100 정수. 주간보고서 반영 필요성이 높을수록 높게 평가",
       "bismayahRelevance: direct/indirect/none 중 하나",
       "constructionImpact: high/medium/low/none 중 하나",
       "reportUsefulness: include/watch/exclude 중 하나",
       "politicalActors: 기사에 등장한 이라크 정치세력/정당/주요 인물 한국어 배열. 없으면 []",
-      "weeklySignal: 이번 주 정세 흐름을 읽는 데 필요한 신호 1문장. 없으면 빈 문자열",
-      "possibleImpact: 건설·투자사업 또는 현장운영 영향 1문장. 없으면 빈 문자열",
+      "weeklySignal: 반드시 빈 문자열",
+      "possibleImpact: 반드시 빈 문자열",
       "보고서 문체 기준:",
       "- 일반 서술형 종결 금지: '~하였다', '~했다', '~하고 있다', '~하기로 결정하였다' 사용 금지.",
       "- 사건 제목은 '· 7.1, 이라크 의회, NIC 의장 심문 결정.'처럼 '날짜, 주체, 행위 명사형'으로 작성.",
-      "- 세부 설명은 '... 조치로 해석', '... 가능성', '... 필요', '... 확대 전망' 등 보고서형 종결 사용.",
+      "- 제목·요약·세부내용은 기사에 명시된 주요 사실만 전달하세요. 작성자 의견, 권고, 자체 해석, 사업 영향 추정, 일반적인 후속 확인 문구를 추가하지 마세요. 원문 인물의 의견·전망은 발언자를 명시해 전달하세요. 줄 수를 채우기 위한 반복은 금지합니다.",
       "판단 기준:",
       "- 기사 원문/본문이 있으면 그 내용을 우선하고, 없으면 제목에 명시된 사실만 사용하세요.",
       "- 비스마야, 한화, NIC, COM, 국가투자위원회, 이라크 주택사업, 건설·인프라, 바그다드 치안, IS, PMF, 의회, 내각회의, 국제유가, 이란·시리아·이스라엘 정세는 중요도 상향.",
-      "- 조정프레임워크, 법치국가연합/말리키, 알수다니 측, 사드르계, PMF/친이란 세력, 수니·쿠르드 정당 활동은 politics로 분류하고 weeklySignal을 작성.",
+      "- 이라크 정치세력·정당 활동은 politics로 분류하되 자체 해석을 추가하지 마세요.",
       "- 단순 사건사고, 스포츠, 일반 범죄, 사업 영향이 약한 단신은 importanceScore를 낮추고 reportUsefulness를 watch 또는 exclude로 설정하세요.",
       "- 기사에 없는 사실, 숫자, 인과관계는 절대 만들지 마세요.",
       "- 내각/국무회의 결의·결정 보도(مجلس الوزراء, مقررات/قرارات مجلس الوزراء)는 중요 정책 뉴스로 평가하고, 원문 본문에서 확인되는 결의 항목을 5~8개 핵심사항으로 구체적으로 요약하세요. 특히 법안 의결 및 국회 회부, 주택·인프라 사업, 예산·재정, 자산 회수 등 사업·정책 관련 결정을 우선 포함하고, 회의당 반복 보도는 같은 회의로 식별하세요.",
@@ -1861,7 +1857,7 @@ async function enrichArticleKorean(item) {
       "반드시 JSON 객체만 출력하세요.",
       "titleKo, summaryKo, detailsKo, reportBullet, reportSubBullets, reportImplication, reportCategory, importanceScore, bismayahRelevance, constructionImpact, reportUsefulness, politicalActors, weeklySignal, possibleImpact를 모두 포함하세요.",
       "한국어 필드에는 아랍어 문자가 절대 포함되면 안 됩니다.",
-      "기사에 없는 내용은 만들지 마세요."
+      "기사에 없는 내용은 만들지 마세요. 의견·권고·자체 전망을 추가하지 말고 reportImplication, weeklySignal, possibleImpact는 빈 문자열로 두세요."
     ].join("\n")
   ];
 
@@ -1886,10 +1882,10 @@ async function enrichArticleKorean(item) {
         detailsKo: normalizeAiArray(parsed.detailsKo, 3),
         reportBullet: cleanAiText(parsed.reportBullet),
         reportSubBullets: normalizeAiArray(parsed.reportSubBullets, 2),
-        reportImplication: cleanAiText(parsed.reportImplication),
+        reportImplication: "",
         politicalActors: normalizeAiArray(parsed.politicalActors || item.politicalActors, 8),
-        weeklySignal: cleanAiText(parsed.weeklySignal),
-        possibleImpact: cleanAiText(parsed.possibleImpact),
+        weeklySignal: "",
+        possibleImpact: "",
         reportCategory,
         importanceScore,
         importance_score: importanceScore,
@@ -2142,7 +2138,7 @@ async function main() {
   console.log("Collection complete:", index);
 }
 
-export { collectGoogleNews, CATEGORIES, googleNewsRssUrl, parseRssItems, scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt };
+export { collectGoogleNews, CATEGORIES, googleNewsRssUrl, parseRssItems, scoreDomesticArticle, scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt, buildSummaryFromAiFields };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main().catch((err) => {
   console.error(err);
