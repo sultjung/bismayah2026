@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-16T00:33:56.093Z",
+  "generatedAt": "2026-12-16T01:35:28.657Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -101,6 +101,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 6
+    },
+    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -108,15 +117,6 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
-    },
-    {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 6
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -218,7 +218,7 @@
       "afterFilter": 4
     },
     {
-      "query": "\"Hanwha\" \"Iraq\"",
+      "query": "\"Hanwha\" \"Bismayah\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -227,11 +227,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Hanwha\" \"Bismayah\"",
+      "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 15
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 6
     },
     {
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 11
     },
     {
@@ -335,6 +335,15 @@
       "afterFilter": 5
     },
     {
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 16,
+      "afterFilter": 5
+    },
+    {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
@@ -344,22 +353,13 @@
       "afterFilter": 14
     },
     {
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 16,
-      "afterFilter": 5
-    },
-    {
       "query": "\"العراق\" \"توزيع الاراضي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 15
+      "beforeFilter": 25,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 17
+      "beforeFilter": 24,
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 13
     },
     {
@@ -457,17 +457,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 29,
       "afterFilter": 23
-    },
-    {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -475,6 +466,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 13
+    },
+    {
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 14
     },
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 22
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
+      "beforeFilter": 330,
       "afterFilter": 8,
       "details": [
         {
@@ -945,8 +945,8 @@
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": true,
-              "count": 0
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             }
           ],
           "list": [
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 1
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 45,
           "matchedCount": 1
         },
         {
@@ -21917,16 +21917,16 @@
       "aiProcessedAt": "2026-12-16T00:33:56.093Z"
     },
     {
-      "title": "العراق.. الحشد يحدد 3 معسكرات لاستقبال مقاتلي الألوية الملغاة",
-      "titleKo": "이라크, 하슈드, 해체된 여단 전투원 수용을 위한 3개 캠프 지정",
-      "summaryKo": "이라크 하슈드가 살라딘, 디얄라, 카르발라 주에 3개의 캠프를 지정하였다.\n이는 총리의 명령에 따라 해체된 여단 전투원들을 '하즈볼라'와의 연계를 끊고 다른 하슈드 조직에 통합하기 위한 조치이다.",
+      "title": "العراق.. الحشد يحدد 3 معسكرات لاستقبال مقاتلي الألوية الملغاة | هذا اليوم",
+      "titleKo": "이라크, 하샤드, 해체된 여단 전투원 수용을 위한 3개 캠프 지정",
+      "summaryKo": "이라크 하샤드가 해체된 여단 전투원 수용을 위해 3개의 캠프를 지정하였다.\n이 조치는 총리의 명령에 따라 '하즈볼라 여단' 전투원들을 다른 하샤드 조직에 통합하기 위한 것이다.",
       "source": "Hath Alyaoum",
       "publishedAt": "2026-12-15T23:57:01.000Z",
-      "publishedDateSource": "rss",
+      "publishedDateSource": "publisher",
       "url": "https://hathalyoum.net/articles/4283024",
-      "query": "iraq-media-rss:hathalyoum",
+      "query": "iraq-media-site:hathalyoum",
       "category": "overseas",
-      "description": "- الهيئة حددت 3 معسكرات في محافظات صلاح الدين وديالى وكربلاء وشكلت لجنة لمتابعة تنفيذ القرار - الخطوة تأتي تنفيذا لأمر رئيس الوزراء بفك ارتباط مقاتلي الألوية الثلاثة بـ\"كتائب حزب الله\" ودمجهم في تشكيلات أخرى بالحشد...",
+      "description": "الهيئة حددت 3 معسكرات في محافظات صلاح الدين وديالى وكربلاء وشكلت لجنة لمتابعة تنفيذ القرار الخطوة تأتي تنفيذا لأمر رئيس الوزراء بفك ارتباط مقاتلي الألوية ال... العراق.. الحشد يحدد 3 معسكرات لاستقبال مقاتلي الألوية الملغاة A - الهيئة حددت 3 معسكرات في محافظات صلاح الدين وديالى وكربلاء وشكلت لجنة لمتابعة تنفيذ القرار - الخطوة تأتي تنفيذا لأمر رئيس الوزراء بفك ارتباط مقاتلي الألوية الثلاثة بـ\"كتائب حزب الله\" ودمجهم في تشكيلات أخرى بالحشد لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: وكالة الأناضول",
       "relevanceScore": 45,
       "priority": "normal",
       "matchedRules": [
@@ -21937,20 +21937,24 @@
       "language": "ar",
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
+      "cleanText": "العراق.. الحشد يحدد 3 معسكرات لاستقبال مقاتلي الألوية الملغاة A - الهيئة حددت 3 معسكرات في محافظات صلاح الدين وديالى وكربلاء وشكلت لجنة لمتابعة تنفيذ القرار - الخطوة تأتي تنفيذا لأمر رئيس الوزراء بفك ارتباط مقاتلي الألوية الثلاثة بـ\"كتائب حزب الله\" ودمجهم في تشكيلات أخرى بالحشد لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: وكالة الأناضول",
+      "articleLead": "",
+      "fullText": "العراق.. الحشد يحدد 3 معسكرات لاستقبال مقاتلي الألوية الملغاة A - الهيئة حددت 3 معسكرات في محافظات صلاح الدين وديالى وكربلاء وشكلت لجنة لمتابعة تنفيذ القرار - الخطوة تأتي تنفيذا لأمر رئيس الوزراء بفك ارتباط مقاتلي الألوية الثلاثة بـ\"كتائب حزب الله\" ودمجهم في تشكيلات أخرى بالحشد لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: وكالة الأناضول",
+      "originalTextLength": 342,
       "detailsKo": [
-        "하슈드가 지정한 캠프는 살라딘, 디얄라, 카르발라 주에 위치.",
-        "총리의 지시에 따라 해체된 여단 전투원들의 통합 작업이 진행 중."
+        "하샤드는 살라딘, 디얄라, 카르발라 주에 3개 캠프를 지정함.",
+        "결정 이행을 위한 위원회가 구성됨."
       ],
-      "reportBullet": "12.15, 하슈드, 해체된 여단 전투원 수용을 위한 캠프 지정.",
+      "reportBullet": "12.15, 하샤드, 해체된 여단 전투원 수용 캠프 지정.",
       "reportSubBullets": [
-        "캠프는 살라딘, 디얄라, 카르발라 주에 위치.",
-        "해체된 여단 전투원들은 다른 하슈드 조직에 통합될 예정."
+        "캠프는 살라딘, 디얄라, 카르발라 주에 위치함.",
+        "위원회가 결정 이행을 감독함."
       ],
       "reportImplication": "",
       "politicalActors": [],
       "weeklySignal": "",
       "possibleImpact": "",
-      "reportCategory": "politics",
+      "reportCategory": "security",
       "importanceScore": 60,
       "importance_score": 60,
       "bismayahRelevance": "none",
@@ -21958,8 +21962,8 @@
       "reportUsefulness": "watch",
       "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-12-16T00:33:56.093Z",
-      "aiInputFingerprint": "dea9cb10e851a005463fd4d4b0f18f031b65f56353b6ba578e3a30956a14ec4a",
-      "aiProcessedAt": "2026-12-16T00:33:56.093Z"
+      "aiInputFingerprint": "1b016b0a38c89632a85af1637f31894113398c38a3c81625a9e2412fe30f2a2a",
+      "aiProcessedAt": "2026-12-16T01:35:28.657Z"
     },
     {
       "title": "مجلس الوزراء يحدد موعد التصويت على موازنة 2027",
@@ -28361,7 +28365,7 @@
       "titleKo": "이라크, 이집트 기업에 현대 도시 프로젝트 기회 제공",
       "summaryKo": "이라크가 이집트 기업들에게 현대 도시 프로젝트를 수행할 기회를 제공하고 있다.\n이로 인해 양국 간의 경제 협력이 강화될 것으로 기대된다.\n이집트 기업의 참여로 이라크 건설 시장의 활성화 가능성.",
       "source": "E C O N O M Y - N E W S",
-      "publishedAt": "2026-11-30T15:00:48.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SQm0tNG9VYUVsZ1VuM2pFRy1WRGw5THZmUzJtaTFjY0Y1Q2dITUk3Zm1EMXhvYTNmbERvQWNqZFJKejRXY24wb0hUdEdRcVp0NnpmZWdTZmhULXN5LUE?oc=5",
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
@@ -30849,13 +30853,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 164,
-    "aiProcessed": 9,
-    "added": 6,
-    "changed": 3,
+    "reused": 176,
+    "aiProcessed": 1,
+    "added": 0,
+    "changed": 1,
     "excluded": 2,
     "failed": 0,
-    "retained": 540,
+    "retained": 536,
     "pending": 0,
     "deferred": 0
   },
