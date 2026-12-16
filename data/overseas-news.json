@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-16T09:34:19.234Z",
+  "generatedAt": "2026-12-16T10:40:25.915Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 722,
+  "count": 725,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 19
+      "beforeFilter": 21,
+      "afterFilter": 20
     },
     {
       "query": "\"بسمايه\"",
@@ -151,8 +151,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"ماء بسماية\"",
@@ -169,17 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
-    },
-    {
-      "query": "\"العراق\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 9
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -187,8 +178,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 9,
+      "afterFilter": 8
+    },
+    {
+      "query": "\"العراق\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 9
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -245,6 +245,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 22,
+      "afterFilter": 15
+    },
+    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -254,22 +263,13 @@
       "afterFilter": 14
     },
     {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 21,
-      "afterFilter": 15
-    },
-    {
       "query": "\"العراق\" \"مجمع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 6
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -278,7 +278,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 11
     },
     {
@@ -331,7 +331,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 5
     },
     {
@@ -340,17 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 16,
       "afterFilter": 5
-    },
-    {
-      "query": "\"العراق\" \"توزيع الأراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +350,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
+    },
+    {
+      "query": "\"العراق\" \"توزيع الأراضي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 17
+      "beforeFilter": 24,
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -403,7 +403,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 6
     },
     {
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 13
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 7,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 9
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 24
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 15,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 335,
-      "afterFilter": 10,
+      "beforeFilter": 318,
+      "afterFilter": 8,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 0
+          "matchedCount": 1
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 5
+              "count": 4
             }
           ],
-          "candidateCount": 5,
-          "parsedCount": 5,
+          "candidateCount": 4,
+          "parsedCount": 4,
           "matchedCount": 0
         },
         {
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 5
+              "count": 6
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 15,
-          "parsedCount": 15,
+          "parsedCount": 14,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 30,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -1134,6 +1134,42 @@
     }
   ],
   "articles": [
+    {
+      "title": "البيئة تنصب محطة لمراقبة جودة الهواء في بسماية لرصد الملوثات - شبكة الساعة",
+      "titleKo": "비스마야에 공기 질 모니터링 기지 설치",
+      "summaryKo": "비스마야에 공기 질을 모니터링하기 위한 기지가 설치되었다.\n이 기지는 오염 물질을 감시하는 역할을 한다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-16T10:27:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNTTdrZlFWZXJoc0dvN0lZWklJX01mUHFZVFJkTGhMX3BrZFVQSzk0TmV2Z0VZcDMtT0VqMk5NWlBHVHZYMUVqeFpEMGluVFpSWkUxUXB2NmVueEEyaEY3VGRfWFM4anRqNkYydlJOWENZdnRvdGc5dC04SjNBb2FoSlZORVV6UVg5T0tfbmhPRjhoRVZ5UUN5Y0NGc1daMXZOajBKTjlBZV9KYjh5QmlWS1dvSVhkcVNwQVg0Wjg3cC1oUy1ZQWUxczVKYjA3eDlfenlhZ2RURW9mbXJmQWwwSDdSdV9qS3lIdkF1dzl0NThEZ0RoaGFGWVhIQjY0RS1RSVZUaF8tRFZCelJNcER5V3ZHam8zeEVQR0wxc09IZ3JTbEJMUDhadUR5V2NEV0Q5TWc4R253RFFwdGdSQThMTlAtTTFQMkN2dnRDLXJmMkNYUVRfcXVNZzhJc05TTllfUUVkcXh5VDV2RnNJMWNQbVhXMW96YzBzak1SX3FMSkZURmhpN2J1YkZheV9sLW0ySjhGbHA5RGtYOVVIQmZqdWFhQzNTZ2s3eUhWWnhkV0QtYWlFVXk4RG9PWTh4alRwa2dZMnZseENzM0xkeXMtTXB0SXFDN3BTRjFmS1UzbURlMFItSXUzZWV4a3lULUU?oc=5",
+      "query": "\"بسماية\"",
+      "category": "overseas",
+      "description": "البيئة تنصب محطة لمراقبة جودة الهواء في بسماية لرصد الملوثات شبكة الساعة",
+      "relevanceScore": 100,
+      "priority": "watch",
+      "matchedRules": [
+        "비스마야 직접 언급",
+        "비스마야 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.16, 환경부, 비스마야에 공기 질 모니터링 기지 설치.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T10:40:25.915Z",
+      "aiInputFingerprint": "96a9d4f48daad8c7e27fe8f89a3a4bea0a5288e12f7d800d1386cbdd10a87416",
+      "aiProcessedAt": "2026-12-16T10:40:25.915Z"
+    },
     {
       "title": "هواء بسماية تحت المراقبة.. البيئة تبدأ بنصب محطة جديدة لرصد التلوث - شبكة 964",
       "titleKo": "비스마야, 새로운 오염 모니터링 기지 설치",
@@ -4104,6 +4140,42 @@
       "firstSeenAt": "2026-12-07T11:30:35.971Z",
       "aiInputFingerprint": "6a21f9bd22c6c12cd0c8987aef95943fb68dc702d876d39068e3b84aa0b56262",
       "aiProcessedAt": "2026-12-07T11:30:35.971Z"
+    },
+    {
+      "title": "وزير الاستثمار يبحث مع رئيس الهيئة الوطنية للاستثمار العراقية تعزيز التعاون - بوابة أخبار اليوم الإلكترونية",
+      "titleKo": "이라크 투자부 장관, 국가투자위원회 의장과 협력 강화 논의",
+      "summaryKo": "이라크 투자부 장관이 국가투자위원회 의장과의 회담을 통해 협력 강화를 논의하였다.",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "publishedAt": "2026-11-30T17:30:15.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPejI1Y0hDVWdzU1NJcUdsRmx4TGNfY0R0b2JXbEpxSW8ydGdkYUV2VU1Tb09KQVlVb0Q5TE92VjFkZlF0aU9rRV9mMHNWX2g2dXBFSUpZajlQVEJFa1ZzR0haZUM5c3FQZnR6WEF6N2lITGdvMkx0b3owc0RqenkxYVRFNDRPNHlYQ3NNd0d2V2NQTG9TNlliNDV1ZzdoX1BJWTVUT0VoS3VrVnFYdkpoRDR6YWwzUmtmVTVxbnFMejB1eThTMEpybElldnVwdXlYSUR1UTdVajg2QzFQbmM2dDVxWW9XdzEzRFl1RGxiOTlKLUJzQVJnRG9JRzFJNzVKaEZFZlQ4ZW85Z05nWkt5Vm5CWUloUllKRE9zemNRSDV1VkhLVEstWXJ3a0FTLUNpZklVZ0JDS1NocnNUUU95TmlWOXljVmoweS1ibUJUbjl1Z0l3VHpDT3ptczVvTnVsaVhWMU5NMC1oUFhLbnZFOW1DWEZNOUU?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "وزير الاستثمار يبحث مع رئيس الهيئة الوطنية للاستثمار العراقية تعزيز التعاون بوابة أخبار اليوم الإلكترونية",
+      "relevanceScore": 78,
+      "priority": "watch",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "NIC/투자위원장 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이라크 투자부, 국가투자위원회 의장과 협력 강화 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T10:40:25.915Z",
+      "aiInputFingerprint": "fee656245b69705d782fd403bcd41e3af381bf0ce657316a6c45465987fcdeaf",
+      "aiProcessedAt": "2026-12-16T10:40:25.915Z"
     },
     {
       "title": "وزير الاستثمار يبحث مع رئيس الهيئة الوطنية للاستثمار العراقية تعزيز التعاون - بوابة أخبار اليوم الإلكترونية",
@@ -22066,6 +22138,41 @@
       "aiProcessedAt": "2026-12-16T08:34:57.433Z"
     },
     {
+      "title": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق - elghad.news",
+      "titleKo": "세계은행, 이라크 1047km 철도 현대화 프로젝트 승인",
+      "summaryKo": "세계은행이 이라크의 1047km 철도 현대화 프로젝트를 승인하였다.",
+      "source": "elghad.news",
+      "publishedAt": "2026-12-16T09:44:51.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA2XzU4b2Z4SlhMNkltOTNNbXdLejUxYW9pU0hfY0UxQjU1RTVQUzIyLVRLVlFCdzcwRVlpUU15ZUU?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق elghad.news",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.16, 세계은행, 이라크 철도 현대화 프로젝트 승인.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T10:40:25.915Z",
+      "aiInputFingerprint": "527cffba52211c0c74a33237d68e13e65c68f626fa75cceed5c9c5f1d4c59d6f",
+      "aiProcessedAt": "2026-12-16T10:40:25.915Z"
+    },
+    {
       "title": "بالوثيقة.. رئيس مجلس ديالى يطالب بتحديد موعد لعودة مهجّري المقدادية",
       "titleKo": "디얄라 주 의장, 맥디디아 귀환 일정 요청",
       "summaryKo": "디얄라 주 의장인 오마르 마안 알쿠로이는 경찰 및 군 당국에 맥디디아 지역의 이주민 귀환 일정을 요청하였다.\n이는 총리의 지시에 따른 것으로, 이주민들이 고향으로 돌아갈 수 있는 환경을 조성하기 위한 조치이다.",
@@ -26855,41 +26962,6 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
-      "title": "طلعت مصطفى تبحث تنفيذ مدينة اقتصادية في العراق على مساحة تتجاوز 4 آلاف فدان - جريدة حابي",
-      "titleKo": "탈랏 무스타파, 이라크에 4천 에이커 규모의 경제 도시 건설 논의",
-      "summaryKo": "탈랏 무스타파 그룹이 이라크에서 4천 에이커 이상의 면적을 가진 경제 도시 건설을 검토하고 있다.\n이라크 내 경제 개발 프로젝트 확대 가능성.",
-      "source": "جريدة حابي",
-      "publishedAt": "2026-12-03T15:43:23.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNVzBtMGtQaGtISjVzTTNmMXd0N1FBWW9RdkdxdFhjaUVIRExJSU05Q0FxbjNzbzM3eVN1a1FMbnVHcDFnTEpKTEwwdWlCaGFpb0U1bVhwY0ZuSVA1bjR1VWI5ZF9oenVHSnYxV0psSWU2bjZsSmxBa2VqcHBaSjA0ZW5JT2tpNlFZM1BPMzFpWEduTHRHX2NHRGlSc2RRUFQxRlBDYWVZMC1Cc2tBQkJqU1I3Z0lya2tPLTRMMUFleXRQTXVQZDRUNUFzRWY3Y1VXU3FrQm14QXgzM195ZXlzVzdpZEhxMTdTV3VNSFFJbUFxek1yYW83YWdmM0J0dXNueF9Jc094VDNOQ09YeHhzTzYzTW91SDJzeGgydzdJS1lIbEZRbUFhMVNmdXlXemFhMEtackdzU1RuaHY3eWtGY1lNZlE1eUR0X2ZfbXNtS0dUcUY0?oc=5",
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "category": "overseas",
-      "description": "طلعت مصطفى تبحث تنفيذ مدينة اقتصادية في العراق على مساحة تتجاوز 4 آلاف فدان جريدة حابي",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.3, 탈랏 무스타파, 이라크 경제 도시 건설 논의.",
-      "reportSubBullets": [],
-      "reportImplication": "이라크 내 경제 개발 프로젝트 확대 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-03T20:33:11.355Z",
-      "aiInputFingerprint": "6c5f91aafa0a434f38e6f6d98389bbb24575412a11a9816a3018ce049fdd0009",
-      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
-    },
-    {
       "title": "موظفو غرب القرنة 2 يطالبون بصرف مستحقاتهم المالية المتأخرة",
       "titleKo": "서부 카르나 2 직원, 체불 임금 지급 요구",
       "summaryKo": "서부 카르나 2 유전의 직원들이 체불된 임금 지급을 요구하고 있으며, 이로 인해 생산 중단 가능성을 경고하고 있다.\n직원들은 1207명으로, 계약에 따라 지급이 이루어져야 하지만 6개월이 지나도 첫 지급이 이루어지지 않았다.\n직원들은 15년 이상 근무했으나, 러시아 기업의 제재로 인해 고용주가 변경되었다.\n직원들은 지급 지연에 대한 행정적 이유에 불만을 표명하고 있다.\n즉각적인 정부의 개입을 요구하고 있다.\n직원들은 체불 임금 지급을 위한 즉각적인 조치를 요구.\n생산 중단 가능성에 대한 경고로 해석.\n이번 주 에너지 부문에서의 임금 문제로 인한 불만이 고조되고 있음.\n체불 임금 문제는 건설 및 투자 사업에 부정적인 영향을 미칠 수 있음.\n체불 임금 문제는 이라크의 에너지 생산에 부정적 영향을 미칠 수 있음.",
@@ -27085,6 +27157,41 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-03T20:33:11.355Z",
       "aiInputFingerprint": "14ca658e21e4299d6d0a24b7ce1dd678c0851faeb457248b557629d0693b26df",
+      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
+    },
+    {
+      "title": "طلعت مصطفى تبحث تنفيذ مدينة اقتصادية في العراق على مساحة تتجاوز 4 آلاف فدان - جريدة حابي",
+      "titleKo": "탈랏 무스타파, 이라크에 4천 에이커 규모의 경제 도시 건설 논의",
+      "summaryKo": "탈랏 무스타파 그룹이 이라크에서 4천 에이커 이상의 면적을 가진 경제 도시 건설을 검토하고 있다.\n이라크 내 경제 개발 프로젝트 확대 가능성.",
+      "source": "جريدة حابي",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNVzBtMGtQaGtISjVzTTNmMXd0N1FBWW9RdkdxdFhjaUVIRExJSU05Q0FxbjNzbzM3eVN1a1FMbnVHcDFnTEpKTEwwdWlCaGFpb0U1bVhwY0ZuSVA1bjR1VWI5ZF9oenVHSnYxV0psSWU2bjZsSmxBa2VqcHBaSjA0ZW5JT2tpNlFZM1BPMzFpWEduTHRHX2NHRGlSc2RRUFQxRlBDYWVZMC1Cc2tBQkJqU1I3Z0lya2tPLTRMMUFleXRQTXVQZDRUNUFzRWY3Y1VXU3FrQm14QXgzM195ZXlzVzdpZEhxMTdTV3VNSFFJbUFxek1yYW83YWdmM0J0dXNueF9Jc094VDNOQ09YeHhzTzYzTW91SDJzeGgydzdJS1lIbEZRbUFhMVNmdXlXemFhMEtackdzU1RuaHY3eWtGY1lNZlE1eUR0X2ZfbXNtS0dUcUY0?oc=5",
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "category": "overseas",
+      "description": "طلعت مصطفى تبحث تنفيذ مدينة اقتصادية في العراق على مساحة تتجاوز 4 آلاف فدان جريدة حابي",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.3, 탈랏 무스타파, 이라크 경제 도시 건설 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 내 경제 개발 프로젝트 확대 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-03T20:33:11.355Z",
+      "aiInputFingerprint": "6c5f91aafa0a434f38e6f6d98389bbb24575412a11a9816a3018ce049fdd0009",
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
@@ -31228,23 +31335,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 176,
-    "aiProcessed": 2,
-    "added": 1,
+    "aiProcessed": 4,
+    "added": 3,
     "changed": 0,
-    "excluded": 4,
+    "excluded": 3,
     "failed": 0,
-    "retained": 545,
+    "retained": 546,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T09:34:19.234Z",
+  "lastNewArticleAt": "2026-12-16T10:40:25.915Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
