@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-17T11:41:00.378Z",
+  "generatedAt": "2026-12-17T12:33:09.803Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 661,
+  "count": 663,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 1
+      "beforeFilter": 6,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -77,6 +77,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
@@ -84,15 +93,6 @@
       "rateLimits": 0,
       "beforeFilter": 44,
       "afterFilter": 4
-    },
-    {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"한화 건설부문\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 1
     },
     {
@@ -145,8 +145,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 8
+      "beforeFilter": 24,
+      "afterFilter": 10
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 20,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -156,15 +165,6 @@
       "rateLimits": 0,
       "beforeFilter": 18,
       "afterFilter": 7
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 19,
-      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -185,22 +185,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 90,
+      "afterFilter": 84
+    },
+    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 82
-    },
-    {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 90,
-      "afterFilter": 84
+      "beforeFilter": 87,
+      "afterFilter": 83
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 43,
+      "beforeFilter": 45,
       "afterFilter": 3
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 58
+      "beforeFilter": 60,
+      "afterFilter": 59
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 63,
-      "afterFilter": 46
+      "beforeFilter": 62,
+      "afterFilter": 44
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 25
+      "beforeFilter": 31,
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 99
+      "afterFilter": 98
     },
     {
       "query": "\"한화 건설부문\"",
@@ -302,15 +302,6 @@
       "afterFilter": 100
     },
     {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 73,
-      "afterFilter": 66
-    },
-    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
@@ -318,6 +309,15 @@
       "rateLimits": 0,
       "beforeFilter": 62,
       "afterFilter": 17
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 75,
+      "afterFilter": 68
     }
   ],
   "articles": [
@@ -11793,6 +11793,25 @@
       "firstSeenAt": "2026-12-17T00:36:45.984Z"
     },
     {
+      "title": "이라크·사우디 해역서 유조선 연쇄 피격 - 뉴스1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-16T14:40:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iYWNkYjZyT1pTeTViZW5EZWpuUzNNb1FleHJCbEJidE9CcmtaemZSV1pvTy1xRUI1VWpSZDZwOFR6NkIxVzlZQjF0MEdCYzhYRzJUU3o5UVk5cnJCMnRHaTd3?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "이라크·사우디 해역서 유조선 연쇄 피격 뉴스1",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-17T12:33:09.803Z"
+    },
+    {
       "title": "[단독] 셰브론, 이라크 대형 유전 2곳 개발 눈앞｜Global Money Club - 중앙일보",
       "titleKo": "",
       "summaryKo": "",
@@ -11886,6 +11905,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-14T22:28:27.700Z"
+    },
+    {
+      "title": "이라크도 증산 요구…중동 전쟁 와중에 흔들리는 OPEC 결속 - 뉴스1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-14T07:24:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JMXdKX0xUeUQ4LUN4RFJoZ21nbEdOeWxpNWQwUFZqajItN1hvRHdrOUpxSG16YnlDWUFZRkZsSHBDUVVxLS1sejVuVDhZUUd6a2cwRXpwQXZYZ2xGS3VySlhn?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "이라크도 증산 요구…중동 전쟁 와중에 흔들리는 OPEC 결속 뉴스1",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-17T12:33:09.803Z"
     },
     {
       "title": "이라크, 4.89 mb/d 보고…2차 자료는 4.64, 할당량 증액 추진 역효과 낳을까? 아나스 알하지 분석 - Traders Union",
@@ -13241,24 +13279,24 @@
     }
   ],
   "incremental": {
-    "reused": 361,
+    "reused": 362,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 300,
+    "retained": 299,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-17T09:37:08.295Z",
+  "lastNewArticleAt": "2026-12-17T12:33:09.803Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
