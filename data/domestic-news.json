@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-17T18:37:32.185Z",
+  "generatedAt": "2026-12-17T19:38:10.429Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 667,
+  "count": 668,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 1
+      "beforeFilter": 4,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 1
+      "beforeFilter": 5,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
+      "beforeFilter": 48,
       "afterFilter": 4
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 24,
       "afterFilter": 1
     },
     {
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 1
     },
     {
@@ -163,8 +163,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 7
+      "beforeFilter": 19,
+      "afterFilter": 6
+    },
+    {
+      "query": "\"이라크\" \"주택\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -173,15 +182,6 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"이라크\" \"주택\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 63,
       "afterFilter": 7
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
+      "beforeFilter": 45,
       "afterFilter": 30
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 58
+      "beforeFilter": 60,
+      "afterFilter": 59
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 93,
-      "afterFilter": 79
+      "beforeFilter": 94,
+      "afterFilter": 80
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 62,
-      "afterFilter": 45
+      "afterFilter": 44
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
-      "afterFilter": 26
+      "beforeFilter": 30,
+      "afterFilter": 25
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 99
+      "afterFilter": 97
     },
     {
       "query": "\"한화 건설부문\"",
@@ -5477,6 +5477,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T18:42:51.557Z"
+    },
+    {
+      "title": "한화 건설부문, 천안아산 70층 생활숙박시설 오피스텔로 전환 - FETV",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "FETV",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hNUY0RzRFVHVhN3FOdWRnVWRySDRteTE1OGNxOHRyYUZocTIweGprZEt5TmItRTZmVG9nVkdpZEJCOWp4dHE0UmwyWk1TRjhOWTFEWlA4ZUtzbllpVy1iZWRFX3MwX21D?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 천안아산 70층 생활숙박시설 오피스텔로 전환 FETV",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-17T19:38:10.429Z"
     },
     {
       "title": "한화 건설부문, 오피스텔 ′한화포레나 천안아산역′ 용도변경 마무리 - 뉴스핌",
@@ -13358,24 +13378,24 @@
     }
   ],
   "incremental": {
-    "reused": 362,
+    "reused": 363,
     "aiProcessed": 0,
-    "added": 2,
-    "changed": 2,
+    "added": 1,
+    "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 301,
+    "retained": 304,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-17T18:37:32.185Z",
+  "lastNewArticleAt": "2026-12-17T19:38:10.429Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
