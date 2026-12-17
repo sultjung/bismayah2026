@@ -1,47 +1,21 @@
 {
-  "generatedAt": "2026-12-17T21:41:51.398Z",
+  "generatedAt": "2026-12-17T22:36:35.566Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
       "count": 670,
-      "generatedAt": "2026-12-17T21:41:51.398Z",
+      "generatedAt": "2026-12-17T22:36:35.566Z",
       "status": "ok",
       "incremental": {
-        "reused": 362,
+        "reused": 366,
         "aiProcessed": 0,
-        "added": 1,
-        "changed": 1,
+        "added": 0,
+        "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 306,
-        "pending": 0,
-        "deferred": 0
-      },
-      "pending": 0,
-      "lastNewArticleAt": "2026-12-17T21:41:51.398Z",
-      "apiError": "",
-      "sourceHealth": {
-        "rssFailed": 0,
-        "rssRateLimited": 0,
-        "rssRecovered": 1,
-        "sourceFailed": 0
-      }
-    },
-    "overseas": {
-      "file": "data/overseas-news.json",
-      "count": 811,
-      "generatedAt": "2026-12-17T21:41:51.398Z",
-      "status": "ok",
-      "incremental": {
-        "reused": 188,
-        "aiProcessed": 2,
-        "added": 1,
-        "changed": 1,
-        "excluded": 2,
-        "failed": 0,
-        "retained": 621,
+        "retained": 304,
         "pending": 0,
         "deferred": 0
       },
@@ -52,6 +26,32 @@
         "rssFailed": 0,
         "rssRateLimited": 0,
         "rssRecovered": 0,
+        "sourceFailed": 0
+      }
+    },
+    "overseas": {
+      "file": "data/overseas-news.json",
+      "count": 813,
+      "generatedAt": "2026-12-17T22:36:35.566Z",
+      "status": "ok",
+      "incremental": {
+        "reused": 186,
+        "aiProcessed": 4,
+        "added": 2,
+        "changed": 1,
+        "excluded": 3,
+        "failed": 0,
+        "retained": 624,
+        "pending": 0,
+        "deferred": 0
+      },
+      "pending": 0,
+      "lastNewArticleAt": "2026-12-17T22:36:35.566Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 1,
         "sourceFailed": 0
       }
     },

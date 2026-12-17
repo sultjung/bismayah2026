@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-17T21:41:51.398Z",
+  "generatedAt": "2026-12-17T22:36:35.566Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 811,
+  "count": 813,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 3
-    },
-    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 28,
       "afterFilter": 11
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 8
+      "beforeFilter": 15,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -413,7 +413,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 12,
       "afterFilter": 3
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -619,7 +619,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -628,15 +628,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 1
+      "beforeFilter": 2,
+      "afterFilter": 0
     },
     {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 316,
-      "afterFilter": 9,
+      "beforeFilter": 331,
+      "afterFilter": 12,
       "details": [
         {
           "id": "alrabiaa",
@@ -816,7 +816,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "nina",
@@ -1018,8 +1018,8 @@
           "list": [
             {
               "url": "https://www.iraqinews.com/iraq/",
-              "ok": true,
-              "count": 5
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 11,
+          "candidateCount": 10,
           "parsedCount": 10,
-          "matchedCount": 1
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 1
+          "parsedCount": 45,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -14620,16 +14620,16 @@
       "publishedDateSource": "rss"
     },
     {
-      "title": "العراق.. ضبط مخزن للطائرات المسيرة والمتفجرات في واسط",
-      "titleKo": "이라크, 드론 및 폭발물 저장소 적발",
-      "summaryKo": "이라크 국가안보기구가 정밀 정보에 따라 드론과 폭발물이 저장된 창고를 적발하였다.\n창고의 소속 기관에 대한 정보는 공개되지 않았다.",
+      "title": "العراق.. ضبط مخزن للطائرات المسيرة والمتفجرات في واسط | هذا اليوم",
+      "titleKo": "이라크, 와싯에서 드론 및 폭발물 저장소 적발",
+      "summaryKo": "이라크 국가안전기구가 정밀 정보에 따라 와싯에서 드론과 폭발물이 저장된 창고를 적발하였다.",
       "source": "Hath Alyaoum",
       "publishedAt": "2026-12-17T21:24:04.000Z",
-      "publishedDateSource": "rss",
+      "publishedDateSource": "publisher",
       "url": "https://hathalyoum.net/articles/4284504",
-      "query": "iraq-media-rss:hathalyoum",
+      "query": "iraq-media-site:hathalyoum",
       "category": "overseas",
-      "description": "جهاز الأمن الوطني أعلن ضبط المخزن بناء على معلومات استخبارية دقيقة، دون الكشف عن الجهة التي يتبع لها...",
+      "description": "جهاز الأمن الوطني أعلن ضبط المخزن بناء على معلومات استخبارية دقيقة دون الكشف عن الجهة التي يتبع لها... العراق.. ضبط مخزن للطائرات المسيرة والمتفجرات في واسط A جهاز الأمن الوطني أعلن ضبط المخزن بناء على معلومات استخبارية دقيقة، دون الكشف عن الجهة التي يتبع لها لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: وكالة الأناضول",
       "relevanceScore": 50,
       "priority": "normal",
       "matchedRules": [
@@ -14640,8 +14640,12 @@
       "language": "ar",
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
+      "cleanText": "العراق.. ضبط مخزن للطائرات المسيرة والمتفجرات في واسط A جهاز الأمن الوطني أعلن ضبط المخزن بناء على معلومات استخبارية دقيقة، دون الكشف عن الجهة التي يتبع لها لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: وكالة الأناضول",
+      "articleLead": "",
+      "fullText": "العراق.. ضبط مخزن للطائرات المسيرة والمتفجرات في واسط A جهاز الأمن الوطني أعلن ضبط المخزن بناء على معلومات استخبارية دقيقة، دون الكشف عن الجهة التي يتبع لها لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: وكالة الأناضول",
+      "originalTextLength": 220,
       "detailsKo": [],
-      "reportBullet": "12.17, 이라크 국가안보기구, 드론 및 폭발물 저장소 적발.",
+      "reportBullet": "12.17, 이라크 국가안전기구, 드론 및 폭발물 저장소 적발.",
       "reportSubBullets": [],
       "reportImplication": "",
       "politicalActors": [],
@@ -14655,8 +14659,8 @@
       "reportUsefulness": "watch",
       "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-12-17T21:41:51.398Z",
-      "aiInputFingerprint": "077b61ae5e105046fdf6d017e0a7d3e47582e8a8a004382ecb5448df45cd7592",
-      "aiProcessedAt": "2026-12-17T21:41:51.398Z"
+      "aiInputFingerprint": "44659441fd6edcdb9ce12755d5778b94940fde549b460a201b8a83d3f0bd1440",
+      "aiProcessedAt": "2026-12-17T22:36:35.566Z"
     },
     {
       "title": "قائد الشرطة الاتحادية يؤكد من جرف النصر ضرورة تأمين الطرق الحيوية لحماية المواطنين",
@@ -24098,6 +24102,108 @@
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
       "aiInputFingerprint": "9a7feb581fb26e2b3a7bc58e548099de6dc4d8a875ad3bb99d2d882b29e0985d",
       "aiProcessedAt": "2026-12-17T19:38:10.429Z"
+    },
+    {
+      "title": "Chinese, Thai firms discuss setting up tire, school furniture factories in Iraq - Iraqi News",
+      "titleKo": "이라크, 중국 및 태국 기업과 산업 투자 논의",
+      "summaryKo": "이라크 총리 알 자이디가 중국 및 태국 기업 대표들과 만나 타이어 및 학교 가구 공장 설립에 대한 투자를 논의하였다.\n회의에서는 교육 디지털화 및 이라크 산업 부문 개발을 위한 프로젝트도 다루어졌다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-17T22:29:39.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/chinese-thai-firms-discuss-setting-up-tire-school-furniture-factories-in-iraq/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "The Iraqi prime minister and representatives from Chinese and Thai firms have discussed setting up factories for tires and school furniture. Iraqi Prime Minister Ali al-Zaidi during his meeting with representatives from Chinese and Thai companies in Baghdad. Photo: PMO Baghdad (IraqiNews.com) – Iraqi Prime Minister Ali al-Zaidi and representatives from Chinese and Thai companies discussed on Wednesday investments in Iraq’s industrial sector, including potential factories for tires and school furniture. During their meeting in the Iraqi capital, Baghdad, the discussions addressed potential plants to produce tires and school furniture to boost local production capacity. According to a statement released by the Prime Minister’s Office (PMO), the two sides discussed projects aimed at digitizing education and developing Iraq’s industrial sector. The step aims to transfer expertise and modern technology and strengthen local production capacities, according to the statement. The initial reports have not included details about final agreements, timelines, or specific company names. Iraq’s industrial sector is now characterized by a strong drive for domestic localization in an effort to lessen its heavy reliance on international imports and oil earnings. Approximately 90 percent of government revenue comes from oil, but non-oil manufacturing is still very modest, producing just around $5.34 billion annually, while import bills surpass $76 billion.",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Iraqi Prime Minister Ali al-Zaidi during his meeting with representatives from Chinese and Thai companies in Baghdad. Photo: PMO Baghdad (IraqiNews.com) – Iraqi Prime Minister Ali al-Zaidi and representatives from Chinese and Thai companies discussed on Wednesday investments in Iraq’s industrial sector, including potential factories for tires and school furniture. During their meeting in the Iraqi capital, Baghdad, the discussions addressed potential plants to produce tires and school furniture to boost local production capacity. According to a statement released by the Prime Minister’s Office (PMO), the two sides discussed projects aimed at digitizing education and developing Iraq’s industrial sector. The step aims to transfer expertise and modern technology and strengthen local production capacities, according to the statement. The initial reports have not included details about final agreements, timelines, or specific company names. Iraq’s industrial sector is now characterized by a strong drive for domestic localization in an effort to lessen its heavy reliance on international imports and oil earnings. Approximately 90 percent of government revenue comes from oil, but non-oil manufacturing is still very modest, producing just around $5.34 billion annually, while import bills surpass $76 billion.",
+      "articleLead": "",
+      "fullText": "Iraqi Prime Minister Ali al-Zaidi during his meeting with representatives from Chinese and Thai companies in Baghdad. Photo: PMO Baghdad (IraqiNews.com) – Iraqi Prime Minister Ali al-Zaidi and representatives from Chinese and Thai companies discussed on Wednesday investments in Iraq’s industrial sector, including potential factories for tires and school furniture. During their meeting in the Iraqi capital, Baghdad, the discussions addressed potential plants to produce tires and school furniture to boost local production capacity. According to a statement released by the Prime Minister’s Office (PMO), the two sides discussed projects aimed at digitizing education and developing Iraq’s industrial sector. The step aims to transfer expertise and modern technology and strengthen local production capacities, according to the statement. The initial reports have not included details about final agreements, timelines, or specific company names. Iraq’s industrial sector is now characterized by a strong drive for domestic localization in an effort to lessen its heavy reliance on international imports and oil earnings. Approximately 90 percent of government revenue comes from oil, but non-oil manufacturing is still very modest, producing just around $5.34 billion annually, while import bills surpass $76 billion.",
+      "originalTextLength": 1321,
+      "detailsKo": [
+        "타이어 및 학교 가구 생산 공장 설립 논의",
+        "교육 디지털화 및 산업 부문 개발 프로젝트 검토",
+        "이라크 산업 부문, 국내 생산 능력 강화를 목표로 함"
+      ],
+      "reportBullet": "12.17, 이라크 총리, 중국 및 태국 기업과 산업 투자 논의.",
+      "reportSubBullets": [
+        "타이어 및 학교 가구 공장 설립을 위한 투자 가능성 검토.",
+        "교육 디지털화 및 산업 부문 개발을 위한 프로젝트 논의."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알 자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T22:36:35.566Z",
+      "aiInputFingerprint": "6a722e048437cbdc7a05db3e67c7007c55e84c3f9be9aa819fa020c1903b4083",
+      "aiProcessedAt": "2026-12-17T22:36:35.566Z"
+    },
+    {
+      "title": "خاص.. تفاصيل الاتفاق الجديد بشأن كتائب حزب الله العراقية في جرف الصخر تضمن الاتفاق إحالة ملف معالجة السلاح خارج إطار الدولة إلى لجنة رباعية تضم ممثلين عن الحكومة والإطار التنسيقي وهيئة الحشد الشعبي والفصائل، وفقا لمصادر مطلعة على الاتفاق تحدثت لـ\"الحرة\". | هذا اليوم",
+      "titleKo": "이라크, 주프르 알사흐르에서의 무장단체 처리에 대한 새로운 협정 발표",
+      "summaryKo": "이라크 주프르 알사흐르에서의 무장단체 처리에 대한 새로운 협정이 발표되었다.\n이 협정은 무장단체의 무기 문제를 정부, 조정 프레임워크, 인민 동원군 및 기타 무장단체의 대표로 구성된 4인 위원회에 이관하는 내용을 포함한다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-17T21:54:03.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://hathalyoum.net/articles/4284516",
+      "query": "iraq-media-site:hathalyoum",
+      "category": "overseas",
+      "description": "كشفت مصادر عراقية مطلعة لـ”الحرة” عن ترتيبات أمنية وسياسية جديدة لمعالجة الوضع في ناحية جرف الصخر تشمل انسحاب عناصر الألوية الثلاثة التابعة لكتائب حزب الله وت.. خاص.. تفاصيل الاتفاق الجديد بشأن كتائب حزب الله العراقية في جرف الصخر تضمن الاتفاق إحالة ملف معالجة السلاح خارج إطار الدولة إلى لجنة رباعية تضم ممثلين عن الحكومة والإطار التنسيقي وهيئة الحشد الشعبي والفصائل، وفقا لمصادر مطلعة على الاتفاق تحدثت لـ\"الحرة\". A كشفت مصادر عراقية مطلعة لـ”الحرة” عن ترتيبات أمنية وسياسية جديدة لمعالجة الوضع في ناحية جرف الصخر، تشمل انسحاب عناصر الألوية الثلاثة التابعة لكتائب حزب الله، وتعزيز الانتشار الأمني في الناحية، وتشكيل لجنة تتولى تنفيذ خطة حصر السلاح بيد الدولة بحلول نهاية يونيو 2027. وقال ثلاثة أعضاء في الإطار التنسيقي الشيعي الحاكم، مطلعون على الترتيبات لكن […] لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: الحرة",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "خاص.. تفاصيل الاتفاق الجديد بشأن كتائب حزب الله العراقية في جرف الصخر تضمن الاتفاق إحالة ملف معالجة السلاح خارج إطار الدولة إلى لجنة رباعية تضم ممثلين عن الحكومة والإطار التنسيقي وهيئة الحشد الشعبي والفصائل، وفقا لمصادر مطلعة على الاتفاق تحدثت لـ\"الحرة\". A كشفت مصادر عراقية مطلعة لـ”الحرة” عن ترتيبات أمنية وسياسية جديدة لمعالجة الوضع في ناحية جرف الصخر، تشمل انسحاب عناصر الألوية الثلاثة التابعة لكتائب حزب الله، وتعزيز الانتشار الأمني في الناحية، وتشكيل لجنة تتولى تنفيذ خطة حصر السلاح بيد الدولة بحلول نهاية يونيو 2027. وقال ثلاثة أعضاء في الإطار التنسيقي الشيعي الحاكم، مطلعون على الترتيبات لكن […] لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: الحرة",
+      "articleLead": "",
+      "fullText": "خاص.. تفاصيل الاتفاق الجديد بشأن كتائب حزب الله العراقية في جرف الصخر تضمن الاتفاق إحالة ملف معالجة السلاح خارج إطار الدولة إلى لجنة رباعية تضم ممثلين عن الحكومة والإطار التنسيقي وهيئة الحشد الشعبي والفصائل، وفقا لمصادر مطلعة على الاتفاق تحدثت لـ\"الحرة\". A كشفت مصادر عراقية مطلعة لـ”الحرة” عن ترتيبات أمنية وسياسية جديدة لمعالجة الوضع في ناحية جرف الصخر، تشمل انسحاب عناصر الألوية الثلاثة التابعة لكتائب حزب الله، وتعزيز الانتشار الأمني في الناحية، وتشكيل لجنة تتولى تنفيذ خطة حصر السلاح بيد الدولة بحلول نهاية يونيو 2027. وقال ثلاثة أعضاء في الإطار التنسيقي الشيعي الحاكم، مطلعون على الترتيبات لكن […] لقراءة الخبر كاملاً من المصدر الذهاب إلى المصدر: الحرة",
+      "originalTextLength": 658,
+      "detailsKo": [
+        "협정에 따라, 무장단체의 무기 문제를 처리하기 위한 4인 위원회가 구성된다.",
+        "주프르 알사흐르 지역에서의 보안 상황을 개선하기 위한 조치가 포함된다.",
+        "무장단체의 무기 집중을 2027년 6월까지 정부에 이관하는 계획이 수립된다."
+      ],
+      "reportBullet": "2026.12.17, 이라크 정부, 주프르 알사흐르 무장단체 처리 협정 발표.",
+      "reportSubBullets": [
+        "무장단체의 무기 문제를 처리하기 위한 4인 위원회 구성.",
+        "보안 상황 개선을 위한 조치 포함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T22:36:35.566Z",
+      "aiInputFingerprint": "21da51c08444cb60566dec966e9103f09a616c53ad94cbfa121a8747e4e95162",
+      "aiProcessedAt": "2026-12-17T22:36:35.566Z"
     },
     {
       "title": "شبكة تكشف عن أسباب تسليم حقل مجنون لشركة اكسون موبيل",
@@ -35075,24 +35181,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 188,
-    "aiProcessed": 2,
-    "added": 1,
+    "reused": 186,
+    "aiProcessed": 4,
+    "added": 2,
     "changed": 1,
-    "excluded": 2,
+    "excluded": 3,
     "failed": 0,
-    "retained": 621,
+    "retained": 624,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-17T21:41:51.398Z",
+  "lastNewArticleAt": "2026-12-17T22:36:35.566Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
