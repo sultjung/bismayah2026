@@ -205,6 +205,7 @@ function normalizeLegacyArticle(article, payload, segment) {
     title_original: titleOriginal,
     title_ko: normalizeBismayahText(titleKo),
     summary_ko: normalizeBismayahText(summaryKo),
+    source_content_level: article.sourceContentLevel || "",
     url: article.url || "#",
     language: article.language || (segment === "domestic" ? "ko" : "ar"),
     country: article.country || (segment === "domestic" ? "Korea" : "Iraq"),
@@ -263,6 +264,7 @@ function normalizeArticle(article) {
     title_original: article.title_original || article.title || article.titleKo || "제목 없음",
     title_ko: normalizeBismayahText(article.title_ko || article.titleKo || article.title_original || article.title || "제목 없음"),
     summary_ko: normalizeBismayahText(article.summary_ko || article.summaryKo || article.description || article.summary || "요약 정보가 없습니다."),
+    source_content_level: article.source_content_level || article.sourceContentLevel || "",
     url: article.url || "#",
     language: article.language || "unknown",
     country: article.country || "Unclassified",
@@ -498,6 +500,7 @@ function renderNewsList() {
         : ""}
       <div class="tag-row">
         <span class="tag importance">중요도 ${a.importance_score}</span>
+        ${a.source_content_level === "snippet" ? `<span class="tag" title="기사 전체 본문을 확보하지 못해 제목과 소개문에서 확인된 사실만 요약했습니다.">제목·소개문 기준</span>` : ""}
         <span class="tag">${escapeHtml(a.category)}</span>
         ${(a.keywords || []).slice(0, 3).map(k => `<span class="tag" dir="auto">${escapeHtml(normalizeBismayahText(k))}</span>`).join("")}
       </div>

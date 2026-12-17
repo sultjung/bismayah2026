@@ -653,37 +653,35 @@ function extractStructuredArticleBody(html = "") {
   return "";
 }
 
+// Read a balanced content container, including div/br-based article bodies.
+function contentContainer(html, pattern) {
+  const candidates = [];
+  for (const start of html.matchAll(/<(div|section|article|main)\b[^>]*>/gi)) {
+    if (!pattern.test(start[0])) continue;
+    const tag = start[1];
+    const tokens = new RegExp(`<\\/?${tag}\\b[^>]*>`, "gi");
+    tokens.lastIndex = start.index + start[0].length;
+    let depth = 1, end;
+    while ((end = tokens.exec(html))) {
+      depth += /^<\//.test(end[0]) ? -1 : 1;
+      if (!depth) { candidates.push(html.slice(start.index + start[0].length, end.index)); break; }
+    }
+  }
+  return candidates.sort((a,b) => stripTags(b).length - stripTags(a).length)[0] || "";
+}
+
 function extractReadableText(html = "") {
-  let src = String(html || "");
-  src = src
-    .replace(/<script[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<noscript[\s\S]*?<\/noscript>/gi, " ")
-    .replace(/<svg[\s\S]*?<\/svg>/gi, " ")
-    .replace(/<header[\s\S]*?<\/header>/gi, " ")
-    .replace(/<footer[\s\S]*?<\/footer>/gi, " ")
-    .replace(/<nav[\s\S]*?<\/nav>/gi, " ")
-    .replace(/<aside[\s\S]*?<\/aside>/gi, " ");
-
-  const articleMatch =
-    src.match(/<article[^>]*>([\s\S]*?)<\/article>/i) ||
-    src.match(/<main[^>]*>([\s\S]*?)<\/main>/i) ||
-    src.match(/<body[^>]*>([\s\S]*?)<\/body>/i);
-
-  const body = articleMatch ? articleMatch[1] : src;
-  const paragraphs = [...body.matchAll(/<(p|h1|h2|h3|li)[^>]*>([\s\S]*?)<\/\1>/gi)]
-    .map((m) => stripTags(m[2]))
-    .map((text) => text.replace(/\s+/g, " ").trim())
-    .filter((text) => text.length >= 20)
-    .filter((text) => !/cookie|subscribe|newsletter|advertisement|privacy|حقوق النشر|اشترك|إعلان/i.test(text))
-    .slice(0, 100);
-
-  const text = paragraphs.length >= 3 ? paragraphs.join("\n") : stripTags(body);
-  return decodeHtml(text)
-    .replace(/\r/g, "\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .replace(/[ \t]{2,}/g, " ")
-    .trim()
+  const structured = extractStructuredArticleBody(html);
+  if (structured) return structured.slice(0, MAX_ARTICLE_TEXT_CHARS);
+  const src = String(html).replace(/<(script|style|noscript|svg|header|footer|nav|aside)\b[^>]*>[\s\S]*?<\/\1>/gi, " ");
+  const body = contentContainer(src, /(?:class|id|itemprop)=["'][^"']*\b(?:post-content|entry-content|article-body|article-content|news-body|news-content|articleBody)\b/i)
+    || contentContainer(src, /^<article\b/i);
+  // Generic page paragraphs can be navigation or unrelated stories. Never use
+  // them as a substitute for an article body; RSS/meta remains the fallback.
+  if (!body) return "";
+  return stripTags(body.replace(/<br\s*\/?\s*>|<\/(?:p|div)>/gi, "\n")
+    .replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi, m => /t\.me|facebook|twitter|اشترك/.test(m) ? " " : m)
+    .replace(/<div\b[^>]*(?:share|related|social)[^>]*>[\s\S]*$/i, ""))
     .slice(0, MAX_ARTICLE_TEXT_CHARS);
 }
 
@@ -717,7 +715,8 @@ function parseArticleHtml(html = "", url = "", source = {}, fallbackDate = "") {
     description,
     cleanText,
     // Do not let related-story cards establish article relevance.
-    articleLead: extractStructuredArticleBody(html).slice(0, 800),
+    articleLead: cleanText.slice(0, 800),
+    sourceContentLevel: cleanText ? "body" : "snippet",
     fullText: cleanText,
     originalTextLength: cleanText.length,
     relevanceScore: 0,
@@ -1792,7 +1791,44 @@ function normalizeRelevanceValue(value = "", allowed = []) {
   return allowed.includes(v) ? v : allowed[allowed.length - 1];
 }
 
+// Match an RSS headline to a body already fetched from that same publisher.
+function attachPeerBody(item, peers) {
+  if (item.cleanText || item.fullText) return item;
+  const headline = a => String(a.title || "").replace(/\s+[-–|]\s+.*$/, "").normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase();
+  const key = headline(item);
+  const peer = peers.find(p => key.length >= 15 && headline(p) === key && (p.cleanText || p.fullText)
+    && (p.source === item.source || hostnameOf(p.url) === hostnameOf(item.url)));
+  return peer ? {...item, cleanText:peer.cleanText || peer.fullText, fullText:peer.cleanText || peer.fullText,
+    resolvedArticleUrl:peer.url, sourceContentLevel:"body", bodyFetchStatus:"matched-publisher-article"} : item;
+}
+
+// Hydrate only new articles: archives keep their existing summaries.
+async function hydrateNewArticle(item, fetchPage = fetchText) {
+  if (item.cleanText || item.fullText) return item;
+  try {
+    let target = item.url;
+    if (hostnameOf(target) === "news.google.com") {
+      const token = new URL(target).pathname.split("/").pop();
+      const decoded = Buffer.from(token, "base64url").toString("utf8");
+      // Older Google RSS links embed the publisher URL. Opaque tokens stay
+      // snippet-only rather than treating Google's landing page as news text.
+      const embedded = decoded.match(/https?:\/\/[^\s\x00-\x20\x7f-\uffff]+/);
+      if (!embedded) return {...item, sourceContentLevel:"snippet", bodyFetchStatus:"unresolved-google-link"};
+      target = embedded[0];
+    }
+    const html = await fetchPage(target);
+    const parsed = parseArticleHtml(html, target, {name:item.source}, item.publishedAt);
+    if (!parsed?.cleanText) return {...item, sourceContentLevel:"snippet", bodyFetchStatus:"body-not-found"};
+    return {...item, cleanText:parsed.cleanText, fullText:parsed.fullText,
+      articleLead:parsed.articleLead, originalTextLength:parsed.originalTextLength,
+      resolvedArticleUrl:target, sourceContentLevel:"body", bodyFetchStatus:"ok"};
+  } catch {
+    return {...item, sourceContentLevel:"snippet", bodyFetchStatus:"fetch-failed"};
+  }
+}
+
 async function enrichArticleKorean(item) {
+  if (item.category === "overseas") item = await hydrateNewArticle(item);
   if (!OPENAI_API_KEY) {
     return item;
   }
@@ -1800,7 +1836,7 @@ async function enrichArticleKorean(item) {
   const articleText = normalizeText(item.cleanText || item.fullText || item.description || "").slice(0, MAX_ARTICLE_TEXT_FOR_AI);
   const sourceText = [
     `원문 제목: ${item.title}`,
-    articleText ? `기사 원문/본문: ${articleText}` : "",
+    articleText ? `${item.cleanText || item.fullText ? "기사 원문/본문" : "RSS 제목/소개문 (전체 본문 미확보)"}: ${articleText}` : "",
     item.description && !articleText ? `기사 설명: ${String(item.description).slice(0, 3500)}` : "",
     item.source && item.category !== "overseas" ? `출처: ${item.source}` : "",
     item.publishedAt ? `게재일: ${item.publishedAt}` : "",
@@ -1822,8 +1858,9 @@ async function enrichArticleKorean(item) {
       "반드시 JSON 객체만 출력하세요. 마크다운 코드블록, 설명문, 주석은 금지합니다.",
       "필수 키:",
       "titleKo: 자연스러운 한국어 기사 제목 1개",
-      "summaryKo: 본문에서 확인되는 주요 사실을 3~6줄로 요약하되 근거가 적으면 더 짧게 작성. 제목만 있는 기사는 확인된 사실 1~2문장만 작성. 반복이나 자체 해석으로 줄 수를 채우지 마세요.",
-      "detailsKo: 핵심 세부내용 1~3개 배열",
+      "summaryKo: 본문에서 확인되는 주요 사실을 정보량에 따라 3~8개 문장으로 요약하되 짧은 단신은 더 짧게 작성. 길이보다 핵심 사실의 보존을 우선하고 결정사항이 많으면 10개 문장까지 허용. 제목만 있는 기사는 확인된 사실 1~2문장만 작성. 반복이나 자체 해석으로 줄 수를 채우지 마세요.",
+      "detailsKo: 원문에 있는 핵심 세부내용 최대 6개 배열",
+      "요약 작성 후 원문과 대조: 주체·기관, 결정/승인/계약/착공/완공의 정확한 단계, 대상·지역, 금액·물량·단위, 날짜·기한, 참여 업체, 조건·예외와 후속 절차 중 주요 사항을 빠뜨리지 마세요. 원문에 없는 항목은 채우지 마세요. 소개문만 있으면 전체 기사를 확인했다고 가정하지 마세요.",
       "reportBullet: 기존 보고서 문체의 본문 bullet 1개. 반드시 '· M.D, 주체, 핵심행위 명사형.' 형태",
       "reportSubBullets: 세부 설명 bullet 0~2개 배열. 각 항목은 '* ...'에 들어갈 문장",
       "reportImplication: 반드시 빈 문자열. 별도 의견이나 시사점을 작성하지 마세요.",
@@ -1877,7 +1914,7 @@ async function enrichArticleKorean(item) {
         summaryKo: importanceScore >= 71
           ? buildSummaryFromAiFields(parsed)
           : cleanAiSummary(parsed.summaryKo),
-        detailsKo: normalizeAiArray(parsed.detailsKo, 3),
+        detailsKo: normalizeAiArray(parsed.detailsKo, 6),
         reportBullet: cleanAiText(parsed.reportBullet),
         reportSubBullets: normalizeAiArray(parsed.reportSubBullets, 2),
         reportImplication: "",
@@ -1890,7 +1927,7 @@ async function enrichArticleKorean(item) {
         bismayahRelevance: normalizeRelevanceValue(parsed.bismayahRelevance, ["direct", "indirect", "none"]),
         constructionImpact: normalizeRelevanceValue(parsed.constructionImpact, ["high", "medium", "low", "none"]),
         reportUsefulness,
-        aiSummaryVersion: "source-facts-only-v3",
+        aiSummaryVersion: "source-facts-complete-v4",
         priority: importanceScore >= 85 ? "top" : importanceScore >= 70 ? "high" : importanceScore >= 50 ? "normal" : "watch"
       };
     }
@@ -2027,11 +2064,14 @@ async function collectGoogleNews(category, cfg, previous, cache) {
   }
   const requiresAi=["overseas","weeklyContext","politicalActors"].includes(category);
   const known=new Set(previous.articles.map(articleIdentity));
-  const existing=candidates.filter(a=>known.has(articleIdentity(a)));
+  const previousByKey = new Map(previous.articles.map(a=>[articleIdentity(a),a]));
+  const existing=candidates.filter(a=>known.has(articleIdentity(a))).map(a=>category === "overseas"
+    ? {...previousByKey.get(articleIdentity(a)), publishedAt:a.publishedAt, publishedDateSource:a.publishedDateSource}
+    : a);
   const fresh=candidates.filter(a=>!known.has(articleIdentity(a))).sort((a,b)=>Date.parse(b.publishedAt||0)-Date.parse(a.publishedAt||0)||Number(b.relevanceScore||0)-Number(a.relevanceScore||0));
   const rejected=cache[category]||{};
   const cachedExcluded=requiresAi?fresh.filter(a=>cachedRejection(a,rejected)):[];
-  const unprocessed=requiresAi?fresh.filter(a=>!cachedRejection(a,rejected)):fresh;
+  const unprocessed=requiresAi?fresh.filter(a=>!cachedRejection(a,rejected)).map(a=>category === "overseas" ? attachPeerBody(a,candidates) : a):fresh;
   const cap=cfg.maxTotal||MAX_TOTAL;
   const deferred=requiresAi?unprocessed.slice(cap).map(a=>({...a,firstSeenAt:a.firstSeenAt||RUN_TIME})):[];
   const result=await reconcileArticles({previous:previous.articles,candidates:[...existing,...cachedExcluded,...unprocessed.slice(0,cap)],rejected,pending:[...(previous.pendingArticles||[]),...deferred],enrich:enrichArticleKorean,requiresAi,now:RUN_TIME});
@@ -2136,7 +2176,7 @@ async function main() {
   console.log("Collection complete:", index);
 }
 
-export { collectGoogleNews, CATEGORIES, googleNewsRssUrl, parseRssItems, scoreDomesticArticle, scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt, buildSummaryFromAiFields };
+export { collectGoogleNews, CATEGORIES, googleNewsRssUrl, parseRssItems, scoreDomesticArticle, scoreOverseasArticle, overseasArticleMatches, extractStructuredArticleBody, extractPublishedAt, buildSummaryFromAiFields, extractReadableText, hydrateNewArticle, attachPeerBody };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main().catch((err) => {
   console.error(err);
