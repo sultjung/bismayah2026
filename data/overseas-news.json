@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-16T23:34:18.749Z",
+  "generatedAt": "2026-12-17T00:36:45.984Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 767,
+  "count": 769,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -110,15 +110,6 @@
       "afterFilter": 6
     },
     {
-      "query": "\"مدينة بسماية الجديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
-    },
-    {
       "query": "\"مجمع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -126,6 +117,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 8
+    },
+    {
+      "query": "\"مدينة بسماية الجديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 2,
+      "afterFilter": 2
     },
     {
       "query": "\"شقق بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 23,
       "afterFilter": 8
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 12
     },
     {
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -367,7 +367,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 28,
       "afterFilter": 17
     },
     {
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 13
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 11,
       "afterFilter": 4
     },
     {
@@ -457,7 +457,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 29,
       "afterFilter": 22
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -506,7 +506,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -515,11 +515,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 18,
       "afterFilter": 0
     },
     {
@@ -611,7 +611,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -5598,6 +5598,45 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "فيديو | البصرة.. موظفو شركة نفط البصرة يطالبون باستحقاقاتهم المالية وحسم ملف السكن",
+      "titleKo": "바스라, 바스라 석유회사 직원들 재정 요구 및 주택 문제 해결 촉구",
+      "summaryKo": "바스라 석유회사 직원들이 재정적 권리를 요구하며 주택 문제 해결을 촉구하고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-17T00:09:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4283832",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | البصرة.. موظفو شركة نفط البصرة يطالبون باستحقاقاتهم المالية وحسم ملف السكن",
+      "relevanceScore": 65,
+      "priority": "watch",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "detailsKo": [],
+      "reportBullet": "12.17, 바스라 석유회사 직원들, 재정 요구 및 주택 문제 해결 촉구.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T00:36:45.984Z",
+      "aiInputFingerprint": "f5203e343d419e516235ed08a257205c0e25f6f65fd0dbcc8e43aa79941b4c2e",
+      "aiProcessedAt": "2026-12-17T00:36:45.984Z"
     },
     {
       "title": "الإعمار: الأراضي المخدومة ستؤثر بسوق العقارات وتحدُّ من البناء العشوائي",
@@ -21058,39 +21097,6 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
     },
     {
-      "title": "بحث زيادة مشاركة الشركات المصرية بمشروعات إعادة الإعمار بالعراق - جريدة المال",
-      "titleKo": "이집트 기업의 이라크 재건 프로젝트 참여 확대 논의",
-      "summaryKo": "이집트 기업들이 이라크의 재건 프로젝트에 더 많이 참여하기 위한 논의가 진행되었다.",
-      "source": "جريدة المال",
-      "publishedAt": "2026-11-22T08:52:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQNDlpYTVBMUVzZWxwbTF3dVZ2Wk1CSUp0U1gtNDRpcEZuUXZMVkk1Q1N6MnhER0pfTFljNzFSV3cxYTJXdTVLZHdsckdiUlBIcnNMbzRFMWx4MXhFeG1zdkt3TkdMUWJfZ1ZEQ0hhbVdCQ3A5dHFhai1aTzc2Y21obDRlX3oxRWczNEF4VE9QZ2o4SGl2cDBtakQwMF9SeUtoVFJJYlZTMHNpbm94eF81UjJpTHNnS1RQc0NIdktzZTVlMWViYUF2cUUyaFZMT1h4R1FKcWJHbzE3MXZTNURUZHdqczUtWXBmbExTaGVwSFQ3WTlyOWdoWFR2WmxpYnlpWm5xeHBIYmltQk5hREFSdXFndVktdnFEcmRfQXRLV2FyR2doc3Q5dnBrYlJGZGpnYkg0U1l4WWEwN1NmVk9MOUhCTTExUFlWUW1kMThlZERtcU9UM1c5M3RUSTVVX2JERTlmNHdSMi1tSEpzRXpLZGY2NnN6T3FZVEQyOFl5bTFrM3J4dlRDNjBHSFUwOWpEWklLUDVB?oc=5",
-      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
-      "category": "overseas",
-      "description": "بحث زيادة مشاركة الشركات المصرية بمشروعات إعادة الإعمار بالعراق جريدة المال",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "11.22, 이집트 기업, 이라크 재건 프로젝트 참여 확대 논의.",
-      "reportSubBullets": [],
-      "reportImplication": "이집트 기업의 참여 확대는 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "publishedDateSource": "rss"
-    },
-    {
       "title": "وزير الاستثمار: نتطلع لتعزيز مشاركة الشركات المصرية في مشروعات إعادة الإعمار بالعراق - بوابة الوفد الإلكترونية",
       "titleKo": "이라크 재건 프로젝트에 대한 이집트 기업 참여 확대 기대",
       "summaryKo": "이라크 투자부 장관이 이집트 기업의 재건 프로젝트 참여를 강화할 계획을 밝혔다.\n이집트 기업의 참여 확대는 이라크 건설 시장에 긍정적인 영향을 미칠 가능성.",
@@ -21225,6 +21231,39 @@
       "bismayahRelevance": "none",
       "constructionImpact": "medium",
       "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "publishedDateSource": "rss"
+    },
+    {
+      "title": "بحث زيادة مشاركة الشركات المصرية بمشروعات إعادة الإعمار بالعراق - جريدة المال",
+      "titleKo": "이집트 기업의 이라크 재건 프로젝트 참여 확대 논의",
+      "summaryKo": "이집트 기업들이 이라크의 재건 프로젝트에 더 많이 참여하기 위한 논의가 진행되었다.",
+      "source": "جريدة المال",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQNDlpYTVBMUVzZWxwbTF3dVZ2Wk1CSUp0U1gtNDRpcEZuUXZMVkk1Q1N6MnhER0pfTFljNzFSV3cxYTJXdTVLZHdsckdiUlBIcnNMbzRFMWx4MXhFeG1zdkt3TkdMUWJfZ1ZEQ0hhbVdCQ3A5dHFhai1aTzc2Y21obDRlX3oxRWczNEF4VE9QZ2o4SGl2cDBtakQwMF9SeUtoVFJJYlZTMHNpbm94eF81UjJpTHNnS1RQc0NIdktzZTVlMWViYUF2cUUyaFZMT1h4R1FKcWJHbzE3MXZTNURUZHdqczUtWXBmbExTaGVwSFQ3WTlyOWdoWFR2WmxpYnlpWm5xeHBIYmltQk5hREFSdXFndVktdnFEcmRfQXRLV2FyR2doc3Q5dnBrYlJGZGpnYkg0U1l4WWEwN1NmVk9MOUhCTTExUFlWUW1kMThlZERtcU9UM1c5M3RUSTVVX2JERTlmNHdSMi1tSEpzRXpLZGY2NnN6T3FZVEQyOFl5bTFrM3J4dlRDNjBHSFUwOWpEWklLUDVB?oc=5",
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "بحث زيادة مشاركة الشركات المصرية بمشروعات إعادة الإعمار بالعراق جريدة المال",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.22, 이집트 기업, 이라크 재건 프로젝트 참여 확대 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트 기업의 참여 확대는 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "watch",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "publishedDateSource": "rss"
     },
@@ -23187,6 +23226,45 @@
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
       "aiInputFingerprint": "6faf31c96239ed1a22dbff29bd60bd26e0a05ef3dbc3481aab760fb4133084cd",
       "aiProcessedAt": "2026-12-16T22:40:10.605Z"
+    },
+    {
+      "title": "فيديو | بهدف حصر السلاح وعودة النازحين.. العراق يؤكد استمرار تنفيذ حل 3 ألوية من كتائب حزب الله",
+      "titleKo": "이라크, 무기 통제 및 피난민 귀환을 위한 헤즈볼라 3개 여단 해체 지속",
+      "summaryKo": "이라크 정부는 무기 통제와 피난민 귀환을 목표로 헤즈볼라의 3개 여단 해체 작업을 계속하고 있다고 발표하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-17T00:33:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4283838",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | بهدف حصر السلاح وعودة النازحين.. العراق يؤكد استمرار تنفيذ حل 3 ألوية من كتائب حزب الله",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "detailsKo": [],
+      "reportBullet": "12.17, 이라크 정부, 헤즈볼라 3개 여단 해체 지속.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T00:36:45.984Z",
+      "aiInputFingerprint": "cbc09f3bf6bef022cd937525fe8aec4958b1e2875f7515c7fd113de2d2f57e2a",
+      "aiProcessedAt": "2026-12-17T00:36:45.984Z"
     },
     {
       "title": "قطر تدعم عقد الجولة الثالثة للحوار بين بغداد وأربيل",
@@ -33178,18 +33256,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 188,
+    "reused": 179,
     "aiProcessed": 2,
-    "added": 1,
-    "changed": 1,
+    "added": 2,
+    "changed": 0,
     "excluded": 1,
     "failed": 0,
-    "retained": 577,
+    "retained": 588,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-16T23:34:18.749Z",
+  "lastNewArticleAt": "2026-12-17T00:36:45.984Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
