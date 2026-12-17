@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-17T01:24:55.193Z",
+  "generatedAt": "2026-12-17T02:36:21.670Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 771,
+  "count": 774,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -182,15 +182,6 @@
       "afterFilter": 9
     },
     {
-      "query": "\"بغداد\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 6
-    },
-    {
       "query": "\"السوداني\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -198,6 +189,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"بغداد\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 6,
+      "afterFilter": 6
     },
     {
       "query": "\"هانوا\" \"العراق\"",
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 8
+      "beforeFilter": 23,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 11
+      "beforeFilter": 18,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -299,6 +299,15 @@
       "afterFilter": 12
     },
     {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 28,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"حل أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
@@ -306,15 +315,6 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 2
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 28,
-      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 5
     },
     {
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 17
+      "beforeFilter": 30,
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 17
+      "beforeFilter": 29,
+      "afterFilter": 18
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 10,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -611,7 +611,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
-      "afterFilter": 11,
+      "beforeFilter": 313,
+      "afterFilter": 9,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 35,
-          "matchedCount": 3
+          "parsedCount": 30,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -8271,44 +8271,6 @@
       "aiProcessedAt": "2026-12-02T16:06:40.326Z"
     },
     {
-      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. - Facebook",
-      "titleKo": "이라크 총리, 바그다드에서 주택 프로젝트 기공식 개최",
-      "summaryKo": "이라크 총리 알리 파흘리 자이디가 바그다드에서 100만 주택 부지 프로젝트의 기공식을 진행하였다.\n주택 프로젝트 진행으로 건설 시장 활성화 가능성.\n주택 공급 확대를 위한 정부의 의지를 나타냄.",
-      "source": "Facebook",
-      "publishedAt": "2026-12-02T15:31:12.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxQSDY5WUM5dkFfbWlMb2RnSWNSaVdNYWFxT185aUFBUTl1R2RqQllzUG9WYlpjNEZRYlI3MS1nTkRhZ25DV2Z5Mm1rSEVyUXNFUWRqV1FCLU9vT0JDUTFSRlZJM2pCdVFZU3Q0UkRzTDl3azR3VXBPSGhucFZoVGt1WUYxVDBLblFYaUpYUlZMTFVpbGttTFQwOE5fU1NrN2pTLUxyeFVWRHJUYlNDYTJ5M0w5QmJ2WXdWdkJkNE8wVXN0OVVLZl9ILU1BaTBzN0QtX0pqYnZ2STd0MXFEUEQtMDBYZFJuaUlDQnpYMXBYT1NRSVFHRjhRWThlbW1hQUI3WTJHNlBTU2FsZTBDY0JQNWh2ODU4eEdyLU5sZFJpSnNvbXN2X2Zhd0N0SUpIZDV4dU14b3lObC1tcmFyQmtBNUpUUGJleExBZ1dIVzlKQXhyeHBzN3B1XzZ5MEdMNndUbGNQZkJvSGVCSlFtV0xTb3BUWDMweGhjNGZqcVRPOVEwSzBXRUpnVGtVSFJ0SDdFZ2hCbGsyU01oMVAtcXppZjlQYVlOUmZZMHZrUDlHZ0l6ZjlyWEZUeEd0dW1aUVdraHJiTGtTZjZkQlpUTUZMSFJIbW1xRUJtMW9uNkNMOUlZQmVFM3FOUGpBSy1jX0c0bjdWUFIwR1d6bzkzQ282c1lNb2lEQVl0MF81a0VXZW9ZQnlZVmxTU0pmV3BLVXdyS3F3Qlo5aHc5QWtzZnNybndoWEVuZ2tBQmIzUWxSSlBjQzdra05pVXlqQURmQk5QUVdZcHpQN09mMXNsalRMMzFQdk12Q05Sc3JkOHB2ZGQxQzVOanN3VXU4bmR0VDBTdFFxZWpEazhsRnlrU1pJUGhpZWg?oc=5",
-      "query": "\"العراق\" \"توزيع الأراضي\"",
-      "category": "overseas",
-      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. Facebook",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.2, 이라크 총리, 100만 주택 부지 프로젝트 기공식 개최.",
-      "reportSubBullets": [],
-      "reportImplication": "주택 공급 확대를 위한 정부의 의지를 나타냄.",
-      "politicalActors": [
-        "알리 파흘리 자이디"
-      ],
-      "weeklySignal": "",
-      "possibleImpact": "주택 프로젝트 진행으로 건설 시장 활성화 가능성.",
-      "reportCategory": "bismayah",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "direct",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-14T08:58:48.114Z",
-      "aiInputFingerprint": "e308430c654a1e1bf0f5b23929c07e1352f61d43e212ea53f3453660eaf53d95",
-      "aiProcessedAt": "2026-12-14T08:58:48.114Z"
-    },
-    {
       "title": "واسط تعطل الدوام في جميع الدوائر والمؤسسات بسبب سوء الطقس | هذا اليوم",
       "titleKo": "와스트, 악천후로 모든 기관 업무 중단 결정",
       "summaryKo": "이라크 와스트 주 정부가 악천후로 인해 모든 기관의 업무를 중단하기로 결정하였다.\n내일인 목요일에 적용되며, 단 서비스 및 안전 관련 기관은 제외된다.",
@@ -8964,6 +8926,44 @@
       "firstSeenAt": "2026-12-02T16:06:40.326Z",
       "aiInputFingerprint": "65f7e8c088317cd03fc06b98d98c0bdad5cf6cc735ec3eaf119a7859c94a528f",
       "aiProcessedAt": "2026-12-02T16:06:40.326Z"
+    },
+    {
+      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. - Facebook",
+      "titleKo": "이라크 총리, 바그다드에서 주택 프로젝트 기공식 개최",
+      "summaryKo": "이라크 총리 알리 파흘리 자이디가 바그다드에서 100만 주택 부지 프로젝트의 기공식을 진행하였다.\n주택 프로젝트 진행으로 건설 시장 활성화 가능성.\n주택 공급 확대를 위한 정부의 의지를 나타냄.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxQSDY5WUM5dkFfbWlMb2RnSWNSaVdNYWFxT185aUFBUTl1R2RqQllzUG9WYlpjNEZRYlI3MS1nTkRhZ25DV2Z5Mm1rSEVyUXNFUWRqV1FCLU9vT0JDUTFSRlZJM2pCdVFZU3Q0UkRzTDl3azR3VXBPSGhucFZoVGt1WUYxVDBLblFYaUpYUlZMTFVpbGttTFQwOE5fU1NrN2pTLUxyeFVWRHJUYlNDYTJ5M0w5QmJ2WXdWdkJkNE8wVXN0OVVLZl9ILU1BaTBzN0QtX0pqYnZ2STd0MXFEUEQtMDBYZFJuaUlDQnpYMXBYT1NRSVFHRjhRWThlbW1hQUI3WTJHNlBTU2FsZTBDY0JQNWh2ODU4eEdyLU5sZFJpSnNvbXN2X2Zhd0N0SUpIZDV4dU14b3lObC1tcmFyQmtBNUpUUGJleExBZ1dIVzlKQXhyeHBzN3B1XzZ5MEdMNndUbGNQZkJvSGVCSlFtV0xTb3BUWDMweGhjNGZqcVRPOVEwSzBXRUpnVGtVSFJ0SDdFZ2hCbGsyU01oMVAtcXppZjlQYVlOUmZZMHZrUDlHZ0l6ZjlyWEZUeEd0dW1aUVdraHJiTGtTZjZkQlpUTUZMSFJIbW1xRUJtMW9uNkNMOUlZQmVFM3FOUGpBSy1jX0c0bjdWUFIwR1d6bzkzQ282c1lNb2lEQVl0MF81a0VXZW9ZQnlZVmxTU0pmV3BLVXdyS3F3Qlo5aHc5QWtzZnNybndoWEVuZ2tBQmIzUWxSSlBjQzdra05pVXlqQURmQk5QUVdZcHpQN09mMXNsalRMMzFQdk12Q05Sc3JkOHB2ZGQxQzVOanN3VXU4bmR0VDBTdFFxZWpEazhsRnlrU1pJUGhpZWg?oc=5",
+      "query": "\"العراق\" \"توزيع الأراضي\"",
+      "category": "overseas",
+      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. Facebook",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.2, 이라크 총리, 100만 주택 부지 프로젝트 기공식 개최.",
+      "reportSubBullets": [],
+      "reportImplication": "주택 공급 확대를 위한 정부의 의지를 나타냄.",
+      "politicalActors": [
+        "알리 파흘리 자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "주택 프로젝트 진행으로 건설 시장 활성화 가능성.",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-14T08:58:48.114Z",
+      "aiInputFingerprint": "e308430c654a1e1bf0f5b23929c07e1352f61d43e212ea53f3453660eaf53d95",
+      "aiProcessedAt": "2026-12-14T08:58:48.114Z"
     },
     {
       "title": "العراق: مبادرة «وطن» لتوزيع مليون قطعة أرض سكنية مخدومة على المواطنين في جميع المحافظات - دار المعارف",
@@ -10605,6 +10605,43 @@
       "firstSeenAt": "2026-12-13T00:01:00.439Z",
       "aiInputFingerprint": "295dd13bf612edf3f5a06d53d0b4a8d90a163a92ed17264180e5d8e44746c415",
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
+    },
+    {
+      "title": "الإعمار العراقية لرووداو: فتح باب التقديم على قروض الإسكان الشهر المقبل باستثناء إقليم كوردستان - rudawarabia.net",
+      "titleKo": "이라크, 내달 주택 대출 신청 접수 시작",
+      "summaryKo": "이라크에서 내달 주택 대출 신청이 시작된다.\n단, 이 지역은 쿠르드스탄을 제외한다.",
+      "source": "rudawarabia.net",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxQYWRueGlCSHVHZksyYzFrTVFKVjh1Z0dfOHZNMEYwcXEweVg5MGN4OHR2MTVkUFZWTThkMXR6QXByT25kTDJmamRZYVMxUGpRWkx2WkN2cUhZMEdHakRwU25RVnZjZVB0ZlNkSHBTU3hnQ1RMc25ZVzZHY28telJpbkRpbUhNN01ZaUpIN09xSG1kN2lZY1Rsd0ZUMktXNWt5QnByWHpzZVJNdjI1angxWFMyTWlNTFFubHpidUwydEt2TEtOOFUwdXVjSFM2cjZFZDUyU3dNMmkwNFlxSkkzMk1JTzE3aWZlNEViY3JZN3hOWGdiLUI5ckI1M1E0MDVDdUFhTWpicGhkc3BRa21WTnNjN0Vqa3dNSkFPR2FpOERBY09EQ0dadExLNDlKOE9kM3ZDcVcwZHNCb0U1YW90blFCRU9acF9YOVd4czFQcHRXWjNjSU1tRmlJa3FfRWdZZTVOdlRPQUNGNDNHWmZvOWtMb3N0RGw1RVNuVTgwSnI0T0U5UWN3NC1OaWpRU0VfcFdJX0tJNEJ4NklfYzh0NW5xSUNHa2ZhY2V4RVowNG52WldoQlJ2d01LRE1uSFZkSUFmN1ZydTM5NGM2LTdzT3ZLV0E4RUxfNnpMYXY4Vk5zbUtOcnBCNmhPeXpsZ244ZmVjQXBEZzc5SDVaX1p0dU0wenBiUGlVS2VvNm1MREw1eGJVdVNVNmJIRWxBQ2FwV3ZORjdmWHN4b0p3M2lEczB3cVBWa0FSX1BVLXBfeTFINUs0TzN5VzM2UE1MSmlHR3gwX3JjU2VXVFVFSy13OTlMbEgtOFVueFJVdVMwNFFRQjJRTzRlSUZEbXhVUEpjdWNDSjdpYzVEM00td2RnWHNaaFBpV2w5SldOWnhoWmtzZlk4V0NsSEIxLVNjZUgxRDZlQnoteXU5V2JZeWNDTFF3?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "category": "overseas",
+      "description": "الإعمار العراقية لرووداو: فتح باب التقديم على قروض الإسكان الشهر المقبل باستثناء إقليم كوردستان rudawarabia.net",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026.12, 이라크, 주택 대출 신청 접수 시작.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T02:36:21.670Z",
+      "aiInputFingerprint": "4989ab5182cfc30864aba3051f9d617d5dd16657c4187d5f9a9456e278d6a698",
+      "aiProcessedAt": "2026-12-17T02:36:21.670Z"
     },
     {
       "title": "الاستثمار النيابية تكشف عن “مخالفات جسيمة” في مجمعات ذي قار السكنية وتتوعد بمحاسبة المقصرين - عراق اوبزيرفر",
@@ -21664,6 +21701,48 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "الحلقي الرابع لبغداد.. وزارة الاعمار لـ عراق أوبزيرفر: مشروع استراتيجي بطول 94 كيلومتراً لتغيير خارطة النقل والتجارة بين العاصمة والمحافظات - عراق اوبزيرفر",
+      "titleKo": "바그다드 제4순환도로, 94킬로미터 길이의 전략적 프로젝트",
+      "summaryKo": "이라크 건설부는 바그다드와 지방 간의 교통 및 상업 지도를 변화시키기 위한 94킬로미터 길이의 제4순환도로 프로젝트를 발표하였다.",
+      "source": "عراق اوبزيرفر",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRkpEZVhPNlJsN3hIakdqWUlfNEhWSmo4NGszSEs4U3lhZXJwbEw3VzA4VG9CSXR4MnZnb3ZhbzgtMDVCYUZXczkzVEp4Rkd4T05ZT21kYy0yWnVPeERBdFE0c2JEejM4M0dibW9Yb25DUjBlNU9YU1pYUy0zMjhLUWxseXVhdVF2WWprdEJCRmFnRnBSdEpoOHpFZnRkNVp5TExSeWVIb1BwMDYzOFJWVUVLWEV5ZDgzMmNPTmFDWWNRdi0zdnVVeUprSG00WmRIajBSZVlNWUVkUmtpd2NkUElneEwwenhtTnRhOXpyc25HaHRvNXJDU1JwcHBFRjZvalBpb2NsM0dicjNNb0N2X0luNXVPLS01eDZNeVcxREVWaFQ1cTJNQlRDVy1UQVRESmhXSDBPX2FCbVpyVm8ycjZFY0E3UQ?oc=5",
+      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
+      "category": "overseas",
+      "description": "الحلقي الرابع لبغداد.. وزارة الاعمار لـ عراق أوبزيرفر: مشروع استراتيجي بطول 94 كيلومتراً لتغيير خارطة النقل والتجارة بين العاصمة والمحافظات عراق اوبزيرفر",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "프로젝트는 바그다드와 주변 지역 간의 연결성을 향상시키기 위한 전략적 계획의 일환이다.",
+        "도로 건설은 교통 혼잡을 줄이고 물류 효율성을 높이는 데 기여할 것으로 기대된다."
+      ],
+      "reportBullet": "2026.11.16, 이라크 건설부, 바그다드 제4순환도로 프로젝트 발표.",
+      "reportSubBullets": [
+        "프로젝트는 94킬로미터 길이로 계획되어 있다.",
+        "교통 및 상업 지도를 변화시키는 전략적 목표를 가지고 있다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T02:36:21.670Z",
+      "aiInputFingerprint": "2cfafab5ade36fb1ba5e4f215890a63d8e194c33dad040947e87bf2c9eb5ade2",
+      "aiProcessedAt": "2026-12-17T02:36:21.670Z"
+    },
+    {
       "title": "سفير العراق في القاهرة يبحث مع شركتي أوراسكوم للإنشاءات وسياك فرص التعاون في مشاريع الإعمار والتنمية - وزارة الخارجية العراقية",
       "titleKo": "이라크 대사, 카이로에서 오라스콤 및 시악과 건설 프로젝트 협력 논의",
       "summaryKo": "이라크 대사가 카이로에서 오라스콤 건설 및 시악과의 협력 가능성을 논의함.\n이 회의는 이라크의 재건 및 개발 프로젝트에 초점을 맞춤.\n이라크 대사와 오라스콤, 시악 간의 협력 논의 진행.\n재건 및 개발 프로젝트에 대한 구체적인 협력 방안 모색.\n이라크의 재건 및 개발 프로젝트에 대한 협력 가능성 탐색.\n카이로에서의 회의로 이라크와 이집트 간의 관계 강화 가능성.\n이라크의 재건 사업에 대한 외국 기업의 관심 증가.",
@@ -29613,6 +29692,41 @@
       "aiProcessedAt": "2026-12-04T11:02:25.294Z"
     },
     {
+      "title": "العراق يطلق مشروعا لإنتاج الغاز بطاقة 150 مليون قدم مكعب - اقتصاد سكاي نيوز عربية",
+      "titleKo": "이라크, 1억 5천만 입방피트 가스 생산 프로젝트 착수",
+      "summaryKo": "이라크가 1억 5천만 입방피트의 가스를 생산하는 프로젝트를 시작하였다.",
+      "source": "اقتصاد سكاي نيوز عربية",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOanRIVXVVLXlHRlVsNFItaERKRkY5dW4xZUx1QzZiZkl0US10Y0xVSTNOYy1XdGlvRXU4aEF1QlRfengyUEdub3ZmcEJZUjhia2dxRURIVDVHMUFjWFhnZFp6cWRydHV5bjUtNU55ZTFNaWFGc2N1Y0pKcVpzSXM0Y2dRMjhYdDFYZ1laWGJNZUh6RmpmTjhlWUk0VmRVZUtnTEN5Mm9zUnhSTWpmY3hNQm5paUlIMGNpZDMxaWpqQW93STRZajFMdzQtc0Q5MlJaTVRVYk1qX25hREhfT2FXY0h6MlNWa3JfNlVRSXZPQWRfaGhUbHdicTJkbkE0NzhSTlFwVjhjLV9JZnk0R2t1ZTR0dUFZZnpuN0hHUEEwelZncHExdWpGZkc4aDl1ZTFfb3dwdEtoWjl2WGpGMllZazVEZDROeDJENlZBcExyRzNIbDNkdlhHLVJRR0hqQkNyS1lXdDBXMDYxc2hkbUR0TkFNMjBVSTM3NkI1YUZTWmVRcllnenY1c0dQaTJtZmhkZGVXQkNDY1NJbllicEZodU1PUl84ZE9vUGhDUVJobzhxVWpuYTJ5NmhwOVNrV1VJMk4wTTBxYw?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "العراق يطلق مشروعا لإنتاج الغاز بطاقة 150 مليون قدم مكعب اقتصاد سكاي نيوز عربية",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "2026-12-02, 이라크, 가스 생산 프로젝트 착수.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T02:36:21.670Z",
+      "aiInputFingerprint": "a362af0801de9e4cfd0d59fc53b54e7a2a4bfce146d69b9f50d1f2fc6f63a922",
+      "aiProcessedAt": "2026-12-17T02:36:21.670Z"
+    },
+    {
       "title": "أتروشـي: نرحب بمخرجات مبادرة الحوار الوطني ونثمّن الجهود التي أثمرت عن التوصل إلى تفاهمات | هذا اليوم",
       "titleKo": "이라크 국회의원, 국가 대화 이니셔티브 결과 환영",
       "summaryKo": "이라크 국회의원 부의장인 프하드 아트로시가 국가 대화 이니셔티브의 결과를 환영하며, 여러 문제에 대한 합의 도출을 위한 노력에 감사의 뜻을 전함.\n그는 헌법 준수와 연방 시스템 원칙의 중요성을 강조.\n국가 대화 이니셔티브는 여러 정치적 이슈에 대한 논의를 포함.\n아트로시는 대화와 협상의 중요성을 강조하며, 이를 통해 쿠르드 지역의 권리 보호와 이라크의 통합을 도모할 것이라고 언급.\n정부와 정치 지도자들의 지원을 통해 대화가 지속될 것이라는 기대를 표명.\n국가 대화 이니셔티브는 정치적 합의 도출을 위한 중요한 단계로 해석.\n헌법과 연방 시스템 원칙 준수가 필요.\n이번 주 이라크 내 정치적 대화의 진전이 관찰됨.\n정치적 합의가 이루어질 경우 건설 및 투자 사업에 긍정적 영향을 미칠 가능성.\n이라크 내 정치적 안정과 통합을 위한 대화의 지속이 중요.",
@@ -33328,18 +33442,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 181,
+    "reused": 186,
     "aiProcessed": 3,
-    "added": 2,
+    "added": 3,
     "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 588,
+    "retained": 585,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-17T01:24:55.193Z",
+  "lastNewArticleAt": "2026-12-17T02:36:21.670Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
