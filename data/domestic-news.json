@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-17T15:42:08.709Z",
+  "generatedAt": "2026-12-17T16:36:59.149Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 663,
+  "count": 665,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -50,6 +50,15 @@
       "afterFilter": 1
     },
     {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 0
+    },
+    {
       "query": "\"이라크\" \"투자\"",
       "lookbackDays": 1,
       "ok": true,
@@ -57,15 +66,6 @@
       "rateLimits": 0,
       "beforeFilter": 5,
       "afterFilter": 1
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 8,
-      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -92,7 +92,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 43,
-      "afterFilter": 3
+      "afterFilter": 4
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 2
+      "beforeFilter": 7,
+      "afterFilter": 3
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 1
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 82
+      "beforeFilter": 89,
+      "afterFilter": 84
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 82
+      "beforeFilter": 87,
+      "afterFilter": 83
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -230,22 +230,22 @@
       "afterFilter": 19
     },
     {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 46,
+      "afterFilter": 30
+    },
+    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 58
-    },
-    {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 46,
-      "afterFilter": 30
+      "beforeFilter": 60,
+      "afterFilter": 59
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 32,
-      "afterFilter": 27
+      "beforeFilter": 30,
+      "afterFilter": 25
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 98
+      "afterFilter": 99
     },
     {
       "query": "\"한화 건설부문\"",
@@ -307,7 +307,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 73,
+      "beforeFilter": 74,
       "afterFilter": 67
     },
     {
@@ -3317,6 +3317,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-17T09:37:08.295Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 수주 확대 나선다…전력·냉각 기술 강화 - m.thepowernews.co.kr",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "m.thepowernews.co.kr",
+      "publishedAt": "2026-12-17T06:54:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYNDdNTlNiYzFxQVYtTllWdmM0Zi1CaGZNVHNUZ1VERlVGMWFYS1RaUDQweDdMSHVSUmZldFpFSHAxay1CRm1vaG1lckVWdGZRUThUMzZrMlBUWEpKcUFMUEhuelpMSmFiZkNMY3lhalRnUUpHNGVNX3UyNVlyUQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 수주 확대 나선다…전력·냉각 기술 강화 m.thepowernews.co.kr",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-17T16:36:59.149Z"
     },
     {
       "title": "한화 건설부문, 데이터센터 수주 확대…리모델링·전력 기술 강화 - 코리아리포트",
@@ -9485,6 +9505,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "독자 발사체 개발 넘어 글로벌 비행 추적·관제 인프라까지 손에 넣는다…한화에어로스페이스, 노르웨이 KSAT과 우주수송 협력 - 더페어",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더페어",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XNDZvXzJfREszeFI3NF85YUU2YkFkMThmdUNscFUya25WMDR0OHU1Nmd0NzVFTFVMblo0MDdBaW8tQ1RtU2ZQeHY1ZTlLQllqekktZVI0al9hRHNzb0VFRWJMUGVSTEY2cVg1SlJiU1LSAXRBVV95cUxNbDQxMVdjTllVenFlVEFKcXM3YU1yQWljSVpVMlV6TW9JWGRCMnhtcV9RdlBvNG9hVFhtTC1kTndjN2V3SW9jUHpJV2NjY3lUS1hBZW5IMjdlbnBLblZCbnlwSi1pNkgtMWJZdWRmVG1rUU9weA?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "독자 발사체 개발 넘어 글로벌 비행 추적·관제 인프라까지 손에 넣는다…한화에어로스페이스, 노르웨이 KSAT과 우주수송 협력 더페어",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-17T16:36:59.149Z"
+    },
+    {
       "title": "한화에어로, 글로벌 우주발사 인프라 확보 추진 - Chosunbiz",
       "titleKo": "",
       "summaryKo": "",
@@ -10169,15 +10208,15 @@
       "publishedDateSource": "rss"
     },
     {
-      "title": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 : 네이버 블로그 - Naver Blog",
+      "title": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 : 네이버 블로그 - Blog Naver",
       "titleKo": "",
       "summaryKo": "",
-      "source": "Naver Blog",
+      "source": "Blog Naver",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GYW5wVk4zd1ZCVnhLdnUzWGhBQ1l3bEZJVkFkR0FUNGUwWHNxS2lOZ2xjcTBXaXQwdnZYLTRXOEw2RHJlb3pISjI1Qm1vQ013azJYRVFIMTJkMXR5emFybGJQM3g3NEgzX2s4SzZOWW1HNFZuZ2NBaHpRQzRJS2M?oc=5",
       "query": "\"한화\" \"인프라\"",
       "category": "domestic",
-      "description": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 : 네이버 블로그 Naver Blog",
+      "description": "[ETF 언박싱] GPU 다음 병목은 인프라…한화운용, AI병목인프라ETF 선보여 : 네이버 블로그 Blog Naver",
       "relevanceScore": 25,
       "priority": "normal",
       "matchedRules": [
@@ -13279,24 +13318,24 @@
     }
   ],
   "incremental": {
-    "reused": 360,
+    "reused": 361,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 2,
     "changed": 1,
     "excluded": 0,
     "failed": 0,
-    "retained": 302,
+    "retained": 301,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-17T12:33:09.803Z",
+  "lastNewArticleAt": "2026-12-17T16:36:59.149Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
