@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T11:42:07.882Z",
+  "generatedAt": "2026-12-18T12:38:39.467Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 854,
+  "count": 860,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -146,15 +146,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"كهرباء بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 8
-    },
-    {
       "query": "\"ماء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -162,6 +153,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"كهرباء بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 8
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
@@ -179,7 +179,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -254,6 +254,15 @@
       "afterFilter": 11
     },
     {
+      "query": "\"العراق\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 26,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"مجمع سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -261,15 +270,6 @@
       "rateLimits": 0,
       "beforeFilter": 27,
       "afterFilter": 7
-    },
-    {
-      "query": "\"العراق\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 27,
-      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -305,7 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -353,15 +353,6 @@
       "afterFilter": 19
     },
     {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 16
-    },
-    {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
       "lookbackDays": 60,
       "ok": true,
@@ -371,13 +362,13 @@
       "afterFilter": 17
     },
     {
-      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
+      "query": "\"العراق\" \"توزيع الاراضي\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -387,6 +378,15 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
+    },
+    {
+      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 17
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
@@ -449,7 +449,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 13,
-      "afterFilter": 4
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -457,8 +457,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 15
+      "beforeFilter": 30,
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 22
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 8
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -515,7 +515,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -524,11 +524,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 13,
       "afterFilter": 1
     },
     {
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 1
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 31,
+      "beforeFilter": 330,
+      "afterFilter": 33,
       "details": [
         {
           "id": "alrabiaa",
@@ -669,7 +669,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "alsumaria",
@@ -711,8 +711,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 2
+          "parsedCount": 43,
+          "matchedCount": 1
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 21
+          "matchedCount": 23
         },
         {
           "id": "alawla",
@@ -881,8 +881,8 @@
           "list": [
             {
               "url": "https://alawla.tv/",
-              "ok": true,
-              "count": 0
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "candidateCount": 45,
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 2
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 0
+          "parsedCount": 45,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -14726,6 +14726,222 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "الصدر للزيدي.. شكرا لقائد قوات الاصلاح",
+      "titleKo": "바르자니, 바그다드와 에르빌 간 문제 해결 필요성 강조",
+      "summaryKo": "쿠르드 자치정부의 바르자니 총리가 미국 특사 톰 바라크와의 회담에서 바그다드와 에르빌 간의 미해결 문제를 대화와 헌법에 기반하여 해결할 필요성을 강조하였다.\n이번 회담은 건설적인 대화로 평가되며, 양측의 협력 의지를 나타낸다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T12:26:33.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1331915",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "cleanText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "articleLead": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "sourceContentLevel": "body",
+      "fullText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "originalTextLength": 408,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "바르자니 총리와 톰 바라크 특사 간의 회담 진행",
+        "바그다드와 에르빌 간의 미해결 문제 해결 필요성 언급",
+        "대화와 헌법 기반의 해결 방안 제안",
+        "회담은 건설적인 대화로 평가됨",
+        "양측의 협력 의지 확인"
+      ],
+      "reportBullet": "12.18, 바르자니, 바그다드와 에르빌 간 문제 해결 필요성 강조.",
+      "reportSubBullets": [
+        "바르자니 총리와 톰 바라크 특사 간의 회담 진행.",
+        "대화와 헌법에 기반한 문제 해결 방안 제안."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "마스르 바르자니",
+        "톰 바라크"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T12:38:39.467Z",
+      "aiInputFingerprint": "cf213470bb68bada657839bbd207a45632bda37f45218d56a7ca163e905e8ad8",
+      "aiProcessedAt": "2026-12-18T12:38:39.467Z"
+    },
+    {
+      "title": "الزيدي يفتتح مجسر فلكة الدلة في ناحية الاسكندرية بمحافظة بابل",
+      "titleKo": "이라크 바빌주, 알레스카 지역의 다리 개통",
+      "summaryKo": "이라크 바빌주 알레스카 지역에서 새로운 다리가 개통되었다.\n이 다리는 지역 주민들의 이동 편의를 증대시키고 교통 혼잡을 완화할 것으로 기대된다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T12:19:27.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1331914",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "cleanText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "articleLead": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "sourceContentLevel": "body",
+      "fullText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "originalTextLength": 408,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "알레스카 지역에 새로운 다리 개통",
+        "지역 주민들의 이동 편의성 증대",
+        "교통 혼잡 완화 기대"
+      ],
+      "reportBullet": "2026.12.18, 바빌주, 알레스카 지역 다리 개통.",
+      "reportSubBullets": [
+        "새로운 다리 개통으로 지역 주민의 이동 편의성 증대.",
+        "교통 혼잡 완화에 기여할 것으로 기대."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T12:38:39.467Z",
+      "aiInputFingerprint": "c510b22ba5bf18ffe412651588498f4420229c9d72120c286d48a2145a4b83e0",
+      "aiProcessedAt": "2026-12-18T12:38:39.467Z"
+    },
+    {
+      "title": "مستشارية الامن القومي: فتح ابواب جرف النصر امام المواطنين رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق",
+      "titleKo": "이라크, 법의 지배를 강조하며 주거지 개방",
+      "summaryKo": "이라크 국가안보자문위원회는 '주거지 개방은 법의 지배를 강조하는 메시지'라고 밝혔다.\n주거지는 오늘부터 시민들에게 개방되며, 이는 법의 지배가 이라크 전역에서 적용된다는 것을 의미한다.\n또한, 무기 소유를 국가에 한정하고 법의 지배를 확립하는 것이 국가 기관 건설의 기초라고 강조했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T11:57:03.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1331913",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد / نينا / اكدت مستشارية الامن القومي :\" ان فتح ابواب جرف النصر امام المواطنين ، رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". وقالت المستشارية في بيان :\" ان ابواب جرف النصر اليوم مفتوحة امام المواطنين ، في رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". واضافت :\" ان حصر السلاح بيد الدولة وبسط سيادة القانون ، ركيزتان لبناء دولة المؤسسات، وصون حقوق المواطنين، وترسيخ الامن والاستقرار في عموم البلاد\"./انتهى9",
+      "cleanText": "بغداد / نينا / اكدت مستشارية الامن القومي :\" ان فتح ابواب جرف النصر امام المواطنين ، رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". وقالت المستشارية في بيان :\" ان ابواب جرف النصر اليوم مفتوحة امام المواطنين ، في رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". واضافت :\" ان حصر السلاح بيد الدولة وبسط سيادة القانون ، ركيزتان لبناء دولة المؤسسات، وصون حقوق المواطنين، وترسيخ الامن والاستقرار في عموم البلاد\"./انتهى9",
+      "articleLead": "بغداد / نينا / اكدت مستشارية الامن القومي :\" ان فتح ابواب جرف النصر امام المواطنين ، رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". وقالت المستشارية في بيان :\" ان ابواب جرف النصر اليوم مفتوحة امام المواطنين ، في رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". واضافت :\" ان حصر السلاح بيد الدولة وبسط سيادة القانون ، ركيزتان لبناء دولة المؤسسات، وصون حقوق المواطنين، وترسيخ الامن والاستقرار في عموم البلاد\"./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / اكدت مستشارية الامن القومي :\" ان فتح ابواب جرف النصر امام المواطنين ، رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". وقالت المستشارية في بيان :\" ان ابواب جرف النصر اليوم مفتوحة امام المواطنين ، في رسالة واضحة بان سلطة القانون لا تستثني اي بقعة من ارض العراق\". واضافت :\" ان حصر السلاح بيد الدولة وبسط سيادة القانون ، ركيزتان لبناء دولة المؤسسات، وصون حقوق المواطنين، وترسيخ الامن والاستقرار في عموم البلاد\"./انتهى9",
+      "originalTextLength": 444,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "주거지가 시민들에게 개방됨.",
+        "법의 지배가 이라크 전역에서 적용됨을 강조.",
+        "무기 소유를 국가에 한정하는 것이 중요.",
+        "국가 기관 건설의 기초로 법의 지배와 무기 소유 제한을 언급.",
+        "안정과 시민 권리 보호를 위한 노력.",
+        "국가의 주권을 강화하는 조치."
+      ],
+      "reportBullet": "12.18, 이라크 국가안보자문위원회, 주거지 개방 결정.",
+      "reportSubBullets": [
+        "주거지 개방은 법의 지배를 강조하는 메시지.",
+        "무기 소유를 국가에 한정하는 것이 중요."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T12:38:39.467Z",
+      "aiInputFingerprint": "83fe6f66bb5278f92aa6b66cd2b6fa5d2d264d8be6edd9fcfef395953072a11e",
+      "aiProcessedAt": "2026-12-18T12:38:39.467Z"
+    },
+    {
+      "title": "الزيدي يستقبل عدداً من شيوخ عشائر ووجهاء ناحية جرف النصر",
+      "titleKo": "바르자니, 미국 특사와의 회담에서 바그다드와 에르빌 간 문제 해결의 중요성 강조",
+      "summaryKo": "쿠르드 자치정부의 바르자니 총리가 미국 특사 톰 바라크와의 회담에서 바그다드와 에르빌 간의 미해결 문제를 대화와 헌법에 기반하여 해결할 필요성을 강조하였다.\n이번 회담은 바그다드에서 진행되었으며, 건설적인 논의가 이루어졌다고 전해진다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T11:41:00.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?key=1331909",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "cleanText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "articleLead": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "sourceContentLevel": "body",
+      "fullText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "originalTextLength": 408,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "바르자니 총리와 톰 바라크 특사 간의 회담 진행",
+        "바그다드와 에르빌 간의 미해결 문제 해결 필요성 강조",
+        "대화와 헌법 기반의 해결 방안 제시",
+        "회담은 바그다드에서 진행됨",
+        "건설적인 논의가 이루어짐"
+      ],
+      "reportBullet": "12.18, 바르자니, 미국 특사와의 회담 진행.",
+      "reportSubBullets": [
+        "바르자니 총리가 바그다드와 에르빌 간의 문제 해결의 중요성을 강조.",
+        "회담에서 대화와 헌법 기반의 해결 방안이 논의됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "바르자니"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T12:38:39.467Z",
+      "aiInputFingerprint": "4f233a9b41a97a107e297a7d4939f731aa4c370303bf0cfb23a885bdde345542",
+      "aiProcessedAt": "2026-12-18T12:38:39.467Z"
+    },
+    {
       "title": "الزيدي يستقبل عدداً من شيوخ عشائر ووجهاء ناحية جرف النصر",
       "titleKo": "바르자니, 미국 특사와의 대화에서 바그다드와 에르빌 간 문제 해결 합의",
       "summaryKo": "쿠르드 자치정부의 바르자니 총리가 미국 특사 톰 바라크와 바그다드와 에르빌 간의 문제 해결을 위한 대화의 중요성을 강조하였다.\n바르자니는 이번 대화가 건설적인 논의였다고 전했다.",
@@ -14779,6 +14995,60 @@
       "firstSeenAt": "2026-12-18T11:42:07.882Z",
       "aiInputFingerprint": "4f233a9b41a97a107e297a7d4939f731aa4c370303bf0cfb23a885bdde345542",
       "aiProcessedAt": "2026-12-18T11:42:07.882Z"
+    },
+    {
+      "title": "القائد العام يترأس اجتماعا امنيا في مديرية شرطة شمال بابل",
+      "titleKo": "바그다드와 에르빌 간의 문제 해결을 위한 대화 합의",
+      "summaryKo": "쿠르드 자치정부의 총리인 마스르르 바르자니가 미국 특사 톰 바라크와의 회담에서 바그다드와 에르빌 간의 문제를 대화와 헌법에 기반하여 해결하기로 합의하였다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T11:34:00.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?key=1331905",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "cleanText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "articleLead": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "sourceContentLevel": "body",
+      "fullText": "مسرور بارزاني: اتفقنا مع توم باراك على تسوية القضايا العالقة بين بغداد وأربيل بغداد/نينا/ أعلن رئيس حكومة إقليم كردستان مسرور بارزاني، اليوم السبت، الاتفاق مع المبعوث الأمريكي توم باراك على أهمية تسوية القضايا العالقة بين بغداد وأربيل من خلال الحوار وعلى أساس الدستور. وقال بارزاني في تدوينة \"أجرينا اليوم في بغداد محادثات بناءة مع المبعوث الأمريكي توم باراك، قبيل انعقاد ال السبت 12 , كانون الأول 2026 18:29",
+      "originalTextLength": 408,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "마스르르 바르자니, 미국 특사 톰 바라크와 회담 진행",
+        "바그다드와 에르빌 간의 문제 해결을 위한 대화의 중요성 강조",
+        "합의는 헌법에 기반하여 이루어짐"
+      ],
+      "reportBullet": "12.18, 쿠르드 자치정부, 바그다드와 에르빌 간 문제 해결 대화 합의.",
+      "reportSubBullets": [
+        "마스르르 바르자니가 회담을 통해 대화의 필요성을 강조.",
+        "헌법을 기반으로 한 문제 해결 방안 모색."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "마스르르 바르자니",
+        "톰 바라크"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T12:38:39.467Z",
+      "aiInputFingerprint": "e2a8838f66ee5ce8f7776b32e5e4260740d3b6dac95997db22049fbea1001513",
+      "aiProcessedAt": "2026-12-18T12:38:39.467Z"
     },
     {
       "title": "القائد العام يترأس اجتماعا امنيا في مديرية شرطة شمال بابل",
@@ -20989,49 +21259,6 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
-      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. - Facebook",
-      "titleKo": "이라크 총리, 바그다드 경제 도시 건설 논의",
-      "summaryKo": "이라크 총리가 바그다드에서 경제 도시 건설을 위한 타라트 무스타파 그룹 CEO를 만남.\n이번 회의는 이라크의 경제 발전을 위한 중요한 논의로 해석됨.\n타라트 무스타파 그룹과의 협력 가능성.\n바그다드 경제 도시 프로젝트의 필요성.\n이라크 경제 발전을 위한 전략적 접근.\n경제 도시 건설을 통해 이라크 경제 활성화 가능성.\n타라트 무스타파 그룹과의 협력으로 프로젝트 확대 필요.\n바그다드 경제 도시 프로젝트는 이라크 경제에 긍정적 영향을 미칠 것으로 예상됨.",
-      "source": "Facebook",
-      "publishedAt": "2026-12-03T14:24:11.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxPMDBkSmR2WTFFSlJrbXNYV0FOTFVvNkstMVVNNnFBNV9XSjZRVGRGQmVaN2lmVS1zZHNhWWNpYUVpZzhnR3c2Z0xNQU5USXRfcTZMRDRxUC01eTVwQm9vWnFLTG92M1FoYXRtMDZJcTI3WW1mTUFfQW1sUUh4QnkwZUNET0lGdXZuY2NiNFlZVERGcGJPX3pzbWxnQjhuS3R2ZHhXSTlOOVBremttNEl5a2ZzdGkwMlBwNHJlV0VkcUd5bzJQLS1NeFh0RHNTTUQtRjAxQlp2dTM2LVI5dnVxNVVMM00yOGpuSXpjNU02WHpFM25YLWxnNHVUbnhMeWlIMXdDX245bnpEb2c4VjJFZGV0UFduYXVXMEUzcVdmZ3ZKX2dVY3pldkRkWC1SdE04VkU5YndGaG5rd0Y0ZEtjWTdSU1hfeFdJUDZWLWx1Y0RKQ3lJbFBLNmk4SmFMUFlPRllZNjdYUjRkcXUycEhRME9jdGQ0TVBfa0hOd1JBdUdzN1dGR0JzRmphQU02NkZXRXVnQW1tamgwalo2Z2lxR2paTGlVaktkZHdiOTk2LVNicnpmeWk0cWZBSFlfN09iYjY5VE1QNHJjZlkyZ3A3ekg2MlROQkluZFN1ZTlOTkdxWUc2eHdmWEJrZGxOY1U3Y0dOQ1dTWThQZ1Vjd0l4TE9FdHhGcW1lVmpHZjd2V05QNzRCMzdKOWFRZEhLR0tZcXAzOUJOZF9NTkw0NGx0ZHltWV9teGJkdUJmaFduUi1NV3BmLVpGOUh0UXlnbnNsY1J3cFdXNGFCbmRGZHVaQjF0UE9CUWNlYnZnMmRWM2R0SXBfUWFPOW5xWDNpMXpRbS1NclpkeDdKU2stWVkyczdWb0hQN0lOWFE?oc=5",
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "category": "overseas",
-      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. Facebook",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "타라트 무스타파 그룹과의 협력 가능성.",
-        "바그다드 경제 도시 프로젝트의 필요성.",
-        "이라크 경제 발전을 위한 전략적 접근."
-      ],
-      "reportBullet": "12.3, 이라크 총리, 바그다드 경제 도시 건설 논의.",
-      "reportSubBullets": [
-        "경제 도시 건설을 통해 이라크 경제 활성화 가능성.",
-        "타라트 무스타파 그룹과의 협력으로 프로젝트 확대 필요."
-      ],
-      "reportImplication": "바그다드 경제 도시 프로젝트는 이라크 경제에 긍정적 영향을 미칠 것으로 예상됨.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-04T11:02:25.294Z",
-      "aiInputFingerprint": "b00f8d6e11d5ccaa96e2e4ff37cc5ce4171f333bb82d8e932205a4a5f52533c4",
-      "aiProcessedAt": "2026-12-04T11:02:25.294Z"
-    },
-    {
       "title": "الزيدي يبحث مع مجموعة \"طلعت مصطفى\" إنشاء مدينة اقتصادية في بغداد - الترا العراق",
       "titleKo": "이라크, 타라트 무스타파 그룹과 경제 도시 건설 논의",
       "summaryKo": "이라크의 알자이디가 타라트 무스타파 그룹과 바그다드에 경제 도시를 건설하는 방안을 논의하였다.\n경제 도시 건설은 이라크의 경제 발전에 기여할 가능성.",
@@ -21140,6 +21367,49 @@
       "firstSeenAt": "2026-12-03T20:33:11.355Z",
       "aiInputFingerprint": "a525b5b96ce8fe9ed5dc8ee0d171ae6c50fd19f9c751167d0376fbeb1226c22c",
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
+    },
+    {
+      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. - Facebook",
+      "titleKo": "이라크 총리, 바그다드 경제 도시 건설 논의",
+      "summaryKo": "이라크 총리가 바그다드에서 경제 도시 건설을 위한 타라트 무스타파 그룹 CEO를 만남.\n이번 회의는 이라크의 경제 발전을 위한 중요한 논의로 해석됨.\n타라트 무스타파 그룹과의 협력 가능성.\n바그다드 경제 도시 프로젝트의 필요성.\n이라크 경제 발전을 위한 전략적 접근.\n경제 도시 건설을 통해 이라크 경제 활성화 가능성.\n타라트 무스타파 그룹과의 협력으로 프로젝트 확대 필요.\n바그다드 경제 도시 프로젝트는 이라크 경제에 긍정적 영향을 미칠 것으로 예상됨.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxPMDBkSmR2WTFFSlJrbXNYV0FOTFVvNkstMVVNNnFBNV9XSjZRVGRGQmVaN2lmVS1zZHNhWWNpYUVpZzhnR3c2Z0xNQU5USXRfcTZMRDRxUC01eTVwQm9vWnFLTG92M1FoYXRtMDZJcTI3WW1mTUFfQW1sUUh4QnkwZUNET0lGdXZuY2NiNFlZVERGcGJPX3pzbWxnQjhuS3R2ZHhXSTlOOVBremttNEl5a2ZzdGkwMlBwNHJlV0VkcUd5bzJQLS1NeFh0RHNTTUQtRjAxQlp2dTM2LVI5dnVxNVVMM00yOGpuSXpjNU02WHpFM25YLWxnNHVUbnhMeWlIMXdDX245bnpEb2c4VjJFZGV0UFduYXVXMEUzcVdmZ3ZKX2dVY3pldkRkWC1SdE04VkU5YndGaG5rd0Y0ZEtjWTdSU1hfeFdJUDZWLWx1Y0RKQ3lJbFBLNmk4SmFMUFlPRllZNjdYUjRkcXUycEhRME9jdGQ0TVBfa0hOd1JBdUdzN1dGR0JzRmphQU02NkZXRXVnQW1tamgwalo2Z2lxR2paTGlVaktkZHdiOTk2LVNicnpmeWk0cWZBSFlfN09iYjY5VE1QNHJjZlkyZ3A3ekg2MlROQkluZFN1ZTlOTkdxWUc2eHdmWEJrZGxOY1U3Y0dOQ1dTWThQZ1Vjd0l4TE9FdHhGcW1lVmpHZjd2V05QNzRCMzdKOWFRZEhLR0tZcXAzOUJOZF9NTkw0NGx0ZHltWV9teGJkdUJmaFduUi1NV3BmLVpGOUh0UXlnbnNsY1J3cFdXNGFCbmRGZHVaQjF0UE9CUWNlYnZnMmRWM2R0SXBfUWFPOW5xWDNpMXpRbS1NclpkeDdKU2stWVkyczdWb0hQN0lOWFE?oc=5",
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "category": "overseas",
+      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / رئيس مجلس الوزراء يستقبل الرئيس التنفيذي لمجموعة طلعت مصطفى لبحث إنشاء المدينة الاقتصادية في بغداد. Facebook",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "타라트 무스타파 그룹과의 협력 가능성.",
+        "바그다드 경제 도시 프로젝트의 필요성.",
+        "이라크 경제 발전을 위한 전략적 접근."
+      ],
+      "reportBullet": "12.3, 이라크 총리, 바그다드 경제 도시 건설 논의.",
+      "reportSubBullets": [
+        "경제 도시 건설을 통해 이라크 경제 활성화 가능성.",
+        "타라트 무스타파 그룹과의 협력으로 프로젝트 확대 필요."
+      ],
+      "reportImplication": "바그다드 경제 도시 프로젝트는 이라크 경제에 긍정적 영향을 미칠 것으로 예상됨.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-04T11:02:25.294Z",
+      "aiInputFingerprint": "b00f8d6e11d5ccaa96e2e4ff37cc5ce4171f333bb82d8e932205a4a5f52533c4",
+      "aiProcessedAt": "2026-12-04T11:02:25.294Z"
     },
     {
       "title": "مصر والعراق وإعادة بناء حائط الصد الشرقي - المصري اليوم",
@@ -25606,6 +25876,60 @@
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
       "aiInputFingerprint": "9a7feb581fb26e2b3a7bc58e548099de6dc4d8a875ad3bb99d2d882b29e0985d",
       "aiProcessedAt": "2026-12-17T19:38:10.429Z"
+    },
+    {
+      "title": "الاتصالات توسّع أعمال ست شركات للإنترنت الضوئي وتسحب العمل من ثلاث | هذا اليوم",
+      "titleKo": "이라크, 6개 광섬유 인터넷 회사의 사업 확장 승인",
+      "summaryKo": "이라크 통신부 장관인 무스타파 자바르 산드가 2026년 12월 18일, 6개 광섬유 인터넷 회사의 사업 확장을 승인했다.\n이들 회사는 이라크의 6개 주에서 FTTH(광섬유 집접 서비스)를 제공할 예정이다.\n동시에 3개 회사의 사업이 중단되었으며, 1개 회사에는 최종 경고가 발부되었다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-18T12:00:09.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://hathalyoum.net/articles/4284779",
+      "query": "iraq-media-site:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم بغداد أعلن وزير الاتصالات مصطفى جبار سند اليوم الجمعة 18 كانون الأول 2026 موافقته على توسعة أعمال ست شركات عاملة في مجال النفاذ الضوئي FTTH ... بغداد اليوم - بغداد أعلن وزير الاتصالات مصطفى جبار سند، اليوم الجمعة (18 كانون الأول 2026)، موافقته على توسعة أعمال ست شركات عاملة في مجال النفاذ الضوئي (FTTH) داخل ست محافظات عراقية، بالتزامن مع سحب العمل من ثلاث شركات متلكئة وتوجيه إنذار نهائي لأخرى مخالفة. وقال سند في بيان له تلقته \"بغداد اليوم\"، إن تلك الشركات الست تعمل في مجال (FTTH) لخدمة أكبر عدد من المنازل، مبيناً أنه تمت الموافقة على توسعة أعمالها بعد استيفائها شروط الوزارة الخاصة بالتنفيذ. وأضاف الوزير أنه أصدر توجيهاً يقضي بسحب العمل من ثلاث شركات بسبب \"تلكؤها وفشلها\" في التنفيذ والتسويق، مع قرار باستبدالها. كما أشار إلى توجيه إنذار نهائي لإحدى الشركات بسبب بيعها 25% من حصتها لشركة غير عراقية دون موافقة الوزارة.",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد اليوم - بغداد أعلن وزير الاتصالات مصطفى جبار سند، اليوم الجمعة (18 كانون الأول 2026)، موافقته على توسعة أعمال ست شركات عاملة في مجال النفاذ الضوئي (FTTH) داخل ست محافظات عراقية، بالتزامن مع سحب العمل من ثلاث شركات متلكئة وتوجيه إنذار نهائي لأخرى مخالفة. وقال سند في بيان له تلقته \"بغداد اليوم\"، إن تلك الشركات الست تعمل في مجال (FTTH) لخدمة أكبر عدد من المنازل، مبيناً أنه تمت الموافقة على توسعة أعمالها بعد استيفائها شروط الوزارة الخاصة بالتنفيذ. وأضاف الوزير أنه أصدر توجيهاً يقضي بسحب العمل من ثلاث شركات بسبب \"تلكؤها وفشلها\" في التنفيذ والتسويق، مع قرار باستبدالها. كما أشار إلى توجيه إنذار نهائي لإحدى الشركات بسبب بيعها 25% من حصتها لشركة غير عراقية دون موافقة الوزارة.",
+      "articleLead": "بغداد اليوم - بغداد أعلن وزير الاتصالات مصطفى جبار سند، اليوم الجمعة (18 كانون الأول 2026)، موافقته على توسعة أعمال ست شركات عاملة في مجال النفاذ الضوئي (FTTH) داخل ست محافظات عراقية، بالتزامن مع سحب العمل من ثلاث شركات متلكئة وتوجيه إنذار نهائي لأخرى مخالفة. وقال سند في بيان له تلقته \"بغداد اليوم\"، إن تلك الشركات الست تعمل في مجال (FTTH) لخدمة أكبر عدد من المنازل، مبيناً أنه تمت الموافقة على توسعة أعمالها بعد استيفائها شروط الوزارة الخاصة بالتنفيذ. وأضاف الوزير أنه أصدر توجيهاً يقضي بسحب العمل من ثلاث شركات بسبب \"تلكؤها وفشلها\" في التنفيذ والتسويق، مع قرار باستبدالها. كما أشار إلى توجيه إنذار نهائي لإحدى الشركات بسبب بيعها 25% من حصتها لشركة غير عراقية دون موافقة الوزارة.",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد اليوم - بغداد أعلن وزير الاتصالات مصطفى جبار سند، اليوم الجمعة (18 كانون الأول 2026)، موافقته على توسعة أعمال ست شركات عاملة في مجال النفاذ الضوئي (FTTH) داخل ست محافظات عراقية، بالتزامن مع سحب العمل من ثلاث شركات متلكئة وتوجيه إنذار نهائي لأخرى مخالفة. وقال سند في بيان له تلقته \"بغداد اليوم\"، إن تلك الشركات الست تعمل في مجال (FTTH) لخدمة أكبر عدد من المنازل، مبيناً أنه تمت الموافقة على توسعة أعمالها بعد استيفائها شروط الوزارة الخاصة بالتنفيذ. وأضاف الوزير أنه أصدر توجيهاً يقضي بسحب العمل من ثلاث شركات بسبب \"تلكؤها وفشلها\" في التنفيذ والتسويق، مع قرار باستبدالها. كما أشار إلى توجيه إنذار نهائي لإحدى الشركات بسبب بيعها 25% من حصتها لشركة غير عراقية دون موافقة الوزارة.",
+      "originalTextLength": 681,
+      "detailsKo": [
+        "무스타파 자바르 산드 장관이 6개 광섬유 인터넷 회사의 사업 확장을 승인",
+        "해당 회사들은 FTTH 서비스를 통해 더 많은 가정에 인터넷 제공",
+        "3개 회사는 사업 중단 및 교체 결정",
+        "1개 회사는 비인가 외국 회사에 25% 지분 판매로 최종 경고",
+        "사업 확장은 통신부의 실행 조건을 충족한 후 승인됨",
+        "각 회사는 이라크의 6개 주에서 활동"
+      ],
+      "reportBullet": "12.18, 이라크 통신부, 6개 광섬유 인터넷 회사 사업 확장 승인.",
+      "reportSubBullets": [
+        "3개 회사 사업 중단 및 교체 결정.",
+        "1개 회사에 최종 경고 발부."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T12:38:39.467Z",
+      "aiInputFingerprint": "efd07db78699789a6a2b02e54d65eef11eee9b1b2c52d7c86632d1ffc19a7a96",
+      "aiProcessedAt": "2026-12-18T12:38:39.467Z"
     },
     {
       "title": "خطيب جمعة النجف : العقلانية أسهمت في انهاء أزمة جرف النصر",
@@ -37374,24 +37698,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 190,
-    "aiProcessed": 9,
-    "added": 9,
+    "reused": 198,
+    "aiProcessed": 7,
+    "added": 6,
     "changed": 0,
-    "excluded": 4,
+    "excluded": 5,
     "failed": 0,
-    "retained": 655,
+    "retained": 656,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T11:42:07.882Z",
+  "lastNewArticleAt": "2026-12-18T12:38:39.467Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
