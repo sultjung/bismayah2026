@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T18:33:56.572Z",
+  "generatedAt": "2026-12-18T19:33:45.351Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 878,
+  "count": 879,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,6 +74,15 @@
   ],
   "debug": [
     {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 20,
+      "afterFilter": 18
+    },
+    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -81,15 +90,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 20,
-      "afterFilter": 18
     },
     {
       "query": "\"بسمایه\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 7
     },
     {
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 13
+      "beforeFilter": 26,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -287,10 +287,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 17
     },
     {
-      "query": "\"العراق\" \"ازمة السكن\"",
+      "query": "\"العراق\" \"أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -299,11 +299,11 @@
       "afterFilter": 10
     },
     {
-      "query": "\"العراق\" \"أزمة السكن\"",
+      "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 26,
       "afterFilter": 10
     },
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 16,
       "afterFilter": 5
     },
     {
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -443,15 +443,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 4
-    },
-    {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -459,6 +450,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 18
+    },
+    {
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 14,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 22
     },
     {
       "query": "\"حيدر مكية\"",
@@ -578,21 +578,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 1
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 5,
+      "afterFilter": 1
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 11,
       "afterFilter": 1
     },
     {
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 4
         },
         {
           "id": "iraq-parliament",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -14909,6 +14909,61 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "الكهرباء: تنفيذ عقود الامتياز لن يرفع تعرفة الطاقة على المواطنين",
+      "titleKo": "이라크 전기부, 전기 요금 인상 없음을 확인",
+      "summaryKo": "이라크 전기부는 금요일, 계약 실행이 시민들의 전기 요금 인상으로 이어지지 않을 것이라고 발표했다.\n이 계약은 전력 배급 부문의 발전과 서비스 향상을 위한 정부의 전략적 계획의 일환이다.\n프로젝트는 배급 네트워크의 현대화와 자동화, 스마트 계량 시스템 도입, 전기 손실 감소, 운영 및 유지보수 효율성 향상을 목표로 한다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T18:53:44.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1331950",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا /أكدت وزارة الكهرباء، اليوم الجمعة، أن تنفيذ عقود الامتياز لن يترتب عليه أي زيادة في تعرفة الكهرباء للمواطنين. وقالت وزارة الكهرباء في بيان\" أن \"مشروع عقود الامتياز الاستثمارية يأتي ضمن توجهات الحكومة وخطط الوزارة الاستراتيجية لتطوير قطاع توزيع الطاقة الكهربائية والارتقاء بمستوى الخدمات المقدمة للمواطنين\". وأوضحت الوزارة، أن \"المشروع يهدف إلى تحديث شبكات التوزيع وأتمتتها، واعتماد أنظمة القياس الذكية، وخفض الضائعات الكهربائية، ورفع كفاءة التشغيل والصيانة، مع الحفاظ على ملكية الدولة للأصول\". واشارت الى أن \"المشروع يستهدف تطوير البنية التحتية لقطاع التوزيع، وتعزيز موثوقية التجهيز بالطاقة الكهربائية، وتحسين جودة الخدمات المقدمة للمواطنين، مع ضمان حقوقهم ومراعاة مصالحه\"./انتهى ص",
+      "cleanText": "بغداد/ نينا /أكدت وزارة الكهرباء، اليوم الجمعة، أن تنفيذ عقود الامتياز لن يترتب عليه أي زيادة في تعرفة الكهرباء للمواطنين. وقالت وزارة الكهرباء في بيان\" أن \"مشروع عقود الامتياز الاستثمارية يأتي ضمن توجهات الحكومة وخطط الوزارة الاستراتيجية لتطوير قطاع توزيع الطاقة الكهربائية والارتقاء بمستوى الخدمات المقدمة للمواطنين\". وأوضحت الوزارة، أن \"المشروع يهدف إلى تحديث شبكات التوزيع وأتمتتها، واعتماد أنظمة القياس الذكية، وخفض الضائعات الكهربائية، ورفع كفاءة التشغيل والصيانة، مع الحفاظ على ملكية الدولة للأصول\". واشارت الى أن \"المشروع يستهدف تطوير البنية التحتية لقطاع التوزيع، وتعزيز موثوقية التجهيز بالطاقة الكهربائية، وتحسين جودة الخدمات المقدمة للمواطنين، مع ضمان حقوقهم ومراعاة مصالحه\"./انتهى ص",
+      "articleLead": "بغداد/ نينا /أكدت وزارة الكهرباء، اليوم الجمعة، أن تنفيذ عقود الامتياز لن يترتب عليه أي زيادة في تعرفة الكهرباء للمواطنين. وقالت وزارة الكهرباء في بيان\" أن \"مشروع عقود الامتياز الاستثمارية يأتي ضمن توجهات الحكومة وخطط الوزارة الاستراتيجية لتطوير قطاع توزيع الطاقة الكهربائية والارتقاء بمستوى الخدمات المقدمة للمواطنين\". وأوضحت الوزارة، أن \"المشروع يهدف إلى تحديث شبكات التوزيع وأتمتتها، واعتماد أنظمة القياس الذكية، وخفض الضائعات الكهربائية، ورفع كفاءة التشغيل والصيانة، مع الحفاظ على ملكية الدولة للأصول\". واشارت الى أن \"المشروع يستهدف تطوير البنية التحتية لقطاع التوزيع، وتعزيز موثوقية التجهيز بالطاقة الكهربائية، وتحسين جودة الخدمات المقدمة للمواطنين، مع ضمان حقوقهم ومراعاة مصالحه\"./انتهى ص",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /أكدت وزارة الكهرباء، اليوم الجمعة، أن تنفيذ عقود الامتياز لن يترتب عليه أي زيادة في تعرفة الكهرباء للمواطنين. وقالت وزارة الكهرباء في بيان\" أن \"مشروع عقود الامتياز الاستثمارية يأتي ضمن توجهات الحكومة وخطط الوزارة الاستراتيجية لتطوير قطاع توزيع الطاقة الكهربائية والارتقاء بمستوى الخدمات المقدمة للمواطنين\". وأوضحت الوزارة، أن \"المشروع يهدف إلى تحديث شبكات التوزيع وأتمتتها، واعتماد أنظمة القياس الذكية، وخفض الضائعات الكهربائية، ورفع كفاءة التشغيل والصيانة، مع الحفاظ على ملكية الدولة للأصول\". واشارت الى أن \"المشروع يستهدف تطوير البنية التحتية لقطاع التوزيع، وتعزيز موثوقية التجهيز بالطاقة الكهربائية، وتحسين جودة الخدمات المقدمة للمواطنين، مع ضمان حقوقهم ومراعاة مصالحه\"./انتهى ص",
+      "originalTextLength": 694,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "전기부는 계약 실행이 전기 요금 인상과 무관하다고 발표.",
+        "프로젝트는 전력 배급 부문 발전을 위한 정부의 전략적 계획의 일환.",
+        "배급 네트워크 현대화 및 자동화 목표.",
+        "스마트 계량 시스템 도입 예정.",
+        "전기 손실 감소 및 운영 효율성 향상.",
+        "시민의 권리 보장 및 서비스 품질 개선."
+      ],
+      "reportBullet": "12.18, 이라크 전기부, 전기 요금 인상 없음 확인.",
+      "reportSubBullets": [
+        "계약 실행이 시민 전기 요금에 영향을 미치지 않음.",
+        "전력 배급 부문 개선을 위한 전략적 계획의 일환."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T19:33:45.351Z",
+      "aiInputFingerprint": "c4175cf85f06a9ba2cde241061be0195d3dd9895afa855ffb2c642af74493f1e",
+      "aiProcessedAt": "2026-12-18T19:33:45.351Z"
     },
     {
       "title": "وفد نيابي يبحث في روسيا توسيع التعاون الاقتصادي وتطوير مشاريع الكهرباء والطاقة",
@@ -38630,18 +38685,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 195,
-    "aiProcessed": 3,
-    "added": 2,
+    "reused": 197,
+    "aiProcessed": 2,
+    "added": 1,
     "changed": 0,
-    "excluded": 4,
+    "excluded": 5,
     "failed": 0,
     "retained": 681,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T18:33:56.572Z",
+  "lastNewArticleAt": "2026-12-18T19:33:45.351Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
