@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-18T05:34:01.176Z",
+  "generatedAt": "2026-12-18T06:31:46.017Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 677,
+  "count": 678,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,15 +23,6 @@
   ],
   "debug": [
     {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
@@ -39,6 +30,15 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 1
+    },
+    {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -56,7 +56,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 1
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
-      "afterFilter": 3
+      "beforeFilter": 43,
+      "afterFilter": 4
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 3
+      "beforeFilter": 9,
+      "afterFilter": 4
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 19,
       "afterFilter": 0
     },
     {
@@ -118,8 +118,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 1
+      "beforeFilter": 6,
+      "afterFilter": 0
     },
     {
       "query": "비스마야",
@@ -155,7 +155,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 18,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 90,
-      "afterFilter": 87
+      "beforeFilter": 93,
+      "afterFilter": 88
     },
     {
       "query": "\"한화 건설부문\"",
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 89,
-      "afterFilter": 86
+      "afterFilter": 87
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
+      "beforeFilter": 57,
       "afterFilter": 7
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
+      "beforeFilter": 47,
       "afterFilter": 30
     },
     {
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
-      "afterFilter": 45
+      "beforeFilter": 61,
+      "afterFilter": 44
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -316,8 +316,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 63,
-      "afterFilter": 16
+      "beforeFilter": 64,
+      "afterFilter": 17
     }
   ],
   "articles": [
@@ -3317,6 +3317,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 사업 확대···전력·냉각 기술 경쟁력 강화 - 주간현대",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "주간현대",
+      "publishedAt": "2026-12-18T05:54:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LMEdqT3FnWWRkbkR6ZUpla1MzRTNNRVdURTZ1TzREOGEwQnNNQW9FYTNKbV9QY3I4dXRXeW1GN0JZRlE?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 데이터센터 사업 확대···전력·냉각 기술 경쟁력 강화 주간현대",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T06:31:46.017Z"
     },
     {
       "title": "일감은 쌓이는데 매출은 뒷걸음…한화 건설부문, AI 데이터센터에 미래 건다 - 핀포인트뉴스",
@@ -13554,24 +13574,24 @@
     }
   ],
   "incremental": {
-    "reused": 361,
+    "reused": 359,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 315,
+    "retained": 318,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T05:34:01.176Z",
+  "lastNewArticleAt": "2026-12-18T06:31:46.017Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

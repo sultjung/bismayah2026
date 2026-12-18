@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T05:34:01.176Z",
+  "generatedAt": "2026-12-18T06:31:46.017Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 17
+      "beforeFilter": 19,
+      "afterFilter": 18
     },
     {
       "query": "\"بسمايه\"",
@@ -101,6 +101,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 6
+    },
+    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -108,15 +117,6 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
-    },
-    {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 5
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -128,15 +128,6 @@
       "afterFilter": 7
     },
     {
-      "query": "\"شقق بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 3
-    },
-    {
       "query": "\"خدمات بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,6 +135,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"شقق بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 4,
+      "afterFilter": 3
     },
     {
       "query": "\"كهرباء بسماية\"",
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,7 +178,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 9
     },
     {
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 12
+      "beforeFilter": 23,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 7
+      "beforeFilter": 27,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,17 +277,26 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 7
+      "beforeFilter": 15,
+      "afterFilter": 8
+    },
+    {
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -296,16 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
-    },
-    {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 13,
       "afterFilter": 5
     },
     {
@@ -376,7 +376,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
+      "beforeFilter": 29,
       "afterFilter": 18
     },
     {
@@ -413,7 +413,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 18,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 13
     },
     {
@@ -448,8 +448,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 3
+      "beforeFilter": 13,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -524,7 +524,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -533,11 +533,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -583,8 +583,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 1
+      "beforeFilter": 10,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
@@ -601,8 +601,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 1
+      "beforeFilter": 20,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -636,7 +636,7 @@
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 319,
-      "afterFilter": 31,
+      "afterFilter": 29,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 21
+          "matchedCount": 19
         },
         {
           "id": "alawla",
@@ -36416,13 +36416,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 198,
-    "aiProcessed": 0,
+    "reused": 199,
+    "aiProcessed": 1,
     "added": 0,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 638,
+    "retained": 637,
     "pending": 0,
     "deferred": 0
   },
@@ -36433,7 +36433,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
