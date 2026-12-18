@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-18T17:41:01.772Z",
+  "generatedAt": "2026-12-18T18:33:56.572Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -41,22 +41,22 @@
       "afterFilter": 1
     },
     {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 3,
+      "afterFilter": 2
+    },
+    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 2
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 3,
-      "afterFilter": 2
+      "beforeFilter": 7,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 37,
+      "beforeFilter": 36,
       "afterFilter": 4
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 17,
       "afterFilter": 1
     },
     {
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 4
     },
     {
@@ -191,7 +191,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 95,
-      "afterFilter": 90
+      "afterFilter": 89
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 87
+      "beforeFilter": 88,
+      "afterFilter": 86
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 49,
+      "beforeFilter": 50,
       "afterFilter": 4
     },
     {
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 63,
+      "beforeFilter": 64,
       "afterFilter": 17
     }
   ],
@@ -13810,13 +13810,13 @@
     }
   ],
   "incremental": {
-    "reused": 358,
+    "reused": 357,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 332,
+    "retained": 333,
     "pending": 0,
     "deferred": 0
   },
@@ -13827,7 +13827,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }

@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T17:41:01.772Z",
+  "generatedAt": "2026-12-18T18:33:56.572Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 876,
+  "count": 878,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,15 +74,6 @@
   ],
   "debug": [
     {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 19
-    },
-    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -90,6 +81,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 20,
+      "afterFilter": 18
     },
     {
       "query": "\"بسمایه\"",
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 8
+      "afterFilter": 7
     },
     {
       "query": "\"شقق بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 11
+      "beforeFilter": 24,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -290,21 +290,21 @@
       "afterFilter": 15
     },
     {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 10
-    },
-    {
       "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 26,
+      "afterFilter": 10
+    },
+    {
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 26,
       "afterFilter": 10
     },
     {
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 22
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 320,
-      "afterFilter": 30,
+      "beforeFilter": 319,
+      "afterFilter": 28,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 18
+          "matchedCount": 17
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 9
+              "count": 8
             }
           ],
-          "candidateCount": 9,
-          "parsedCount": 9,
+          "candidateCount": 8,
+          "parsedCount": 8,
           "matchedCount": 3
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 2
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -5723,6 +5723,49 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "شراكات استثمارية جديدة لدفع المشاريع السكنية في العراق - شفقنا العراق",
+      "titleKo": "이라크 주택사업을 위한 새로운 투자 파트너십",
+      "summaryKo": "이라크에서 주택사업을 촉진하기 위한 새로운 투자 파트너십이 발표되었다.\n이 파트너십은 여러 기업과의 협력을 통해 진행될 예정이다.\n구체적인 프로젝트 내용이나 참여 기업에 대한 정보는 아직 공개되지 않았다.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-12-18T18:00:25.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RWVpOWjB2ekNBdEo0LWlQU3l6cHQzZDhteWlvRUNidXNibDk0dzBKNDZxcW9qS2p2QzZZVWpGQnJCMW0zdThjazBTZ0k?oc=5",
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "شراكات استثمارية جديدة لدفع المشاريع السكنية في العراق شفقنا العراق",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크에서 주택사업을 위한 새로운 투자 파트너십 발표",
+        "여러 기업과의 협력을 통해 프로젝트 진행 예정",
+        "구체적인 프로젝트 내용은 아직 공개되지 않음"
+      ],
+      "reportBullet": "12.18, 이라크, 주택사업을 위한 새로운 투자 파트너십 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T18:33:56.572Z",
+      "aiInputFingerprint": "9dcdf79b4e1aa201d75f4c272a03ef7ba6fbabffd532c1e9bf438df5e4e86834",
+      "aiProcessedAt": "2026-12-18T18:33:56.572Z"
     },
     {
       "title": "الإعمار: نتجه لتوسيع الشراكات مع الشركات المحلية والأجنبية لتسريع تنفيذ المشاريع السكنية والتنموية",
@@ -14866,6 +14909,56 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "وفد نيابي يبحث في روسيا توسيع التعاون الاقتصادي وتطوير مشاريع الكهرباء والطاقة",
+      "titleKo": "이라크 전력 및 에너지 위원회, 러시아와 경제 협력 확대 논의",
+      "summaryKo": "이라크 전력 및 에너지 위원회 대표단이 러시아 연방 의회 의원들과 경제 협력 확대 방안을 논의하였다.\n이들은 러시아 기업의 이라크 전력 생산 프로젝트 참여와 네트워크 개선에 대해 협력할 수 있는 방안을 모색하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-18T18:30:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4285050",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "موسكو – واع - لبنى فياض بحث وفد لجنة الكهرباء والطاقة النيابية، اليوم الجمعة، مع أعضاء في مجلس الاتحاد الروسي، سبل توسيع الشراكة الاقتصادية وتعزيز التعاون في قطاع الطاقة، ومشاركة الشركات الروسية في مشاريع توليد الكهرباء وتأهيل شبكاتها في العراق. وذكر بيان لمجلس الاتحاد الروسي، تلقته وكالة ...",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 전력 및 에너지 위원회 대표단이 러시아 연방 의회와 회담.",
+        "경제 협력 확대 방안 논의.",
+        "러시아 기업의 이라크 전력 생산 프로젝트 참여 가능성 검토.",
+        "전력 네트워크 개선을 위한 협력 방안 모색."
+      ],
+      "reportBullet": "12.18, 이라크 전력 및 에너지 위원회, 러시아와 경제 협력 확대 논의.",
+      "reportSubBullets": [
+        "이라크 전력 및 에너지 위원회 대표단이 러시아 연방 의회 의원들과 회담.",
+        "전력 생산 및 네트워크 개선을 위한 러시아 기업의 참여 방안 검토."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T18:33:56.572Z",
+      "aiInputFingerprint": "8985b17bf7ebad53b1d6fbedd6fea3b59649927a9fedb2c14f2728a192a445f2",
+      "aiProcessedAt": "2026-12-18T18:33:56.572Z"
     },
     {
       "title": "الزيدي يفتتح مجسر فلكة الدلة في بابل | هذا اليوم",
@@ -38537,24 +38630,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 198,
+    "reused": 195,
     "aiProcessed": 3,
     "added": 2,
     "changed": 0,
     "excluded": 4,
     "failed": 0,
-    "retained": 676,
+    "retained": 681,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T17:41:01.772Z",
+  "lastNewArticleAt": "2026-12-18T18:33:56.572Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
