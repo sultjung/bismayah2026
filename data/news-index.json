@@ -1,21 +1,47 @@
 {
-  "generatedAt": "2026-12-18T19:33:45.351Z",
+  "generatedAt": "2026-12-18T20:35:07.693Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
-      "count": 691,
-      "generatedAt": "2026-12-18T19:33:45.351Z",
+      "count": 692,
+      "generatedAt": "2026-12-18T20:35:07.693Z",
       "status": "ok",
       "incremental": {
-        "reused": 357,
+        "reused": 362,
         "aiProcessed": 0,
         "added": 1,
         "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 333,
+        "retained": 329,
+        "pending": 0,
+        "deferred": 0
+      },
+      "pending": 0,
+      "lastNewArticleAt": "2026-12-18T20:35:07.693Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 1,
+        "sourceFailed": 0
+      }
+    },
+    "overseas": {
+      "file": "data/overseas-news.json",
+      "count": 879,
+      "generatedAt": "2026-12-18T20:35:07.693Z",
+      "status": "ok",
+      "incremental": {
+        "reused": 201,
+        "aiProcessed": 0,
+        "added": 0,
+        "changed": 0,
+        "excluded": 5,
+        "failed": 0,
+        "retained": 678,
         "pending": 0,
         "deferred": 0
       },
@@ -29,81 +55,55 @@
         "sourceFailed": 0
       }
     },
-    "overseas": {
-      "file": "data/overseas-news.json",
-      "count": 879,
-      "generatedAt": "2026-12-18T19:33:45.351Z",
-      "status": "ok",
-      "incremental": {
-        "reused": 197,
-        "aiProcessed": 2,
-        "added": 1,
-        "changed": 0,
-        "excluded": 5,
-        "failed": 0,
-        "retained": 681,
-        "pending": 0,
-        "deferred": 0
-      },
-      "pending": 0,
-      "lastNewArticleAt": "2026-12-18T19:33:45.351Z",
-      "apiError": "",
-      "sourceHealth": {
-        "rssFailed": 0,
-        "rssRateLimited": 0,
-        "rssRecovered": 2,
-        "sourceFailed": 0
-      }
-    },
     "weeklyContext": {
       "file": "data/weekly-context-news.json",
-      "count": 1348,
-      "generatedAt": "2026-12-18T08:12:23.941Z",
+      "count": 1370,
+      "generatedAt": "2026-12-18T20:35:07.693Z",
       "status": "ok",
       "incremental": {
-        "reused": 402,
-        "aiProcessed": 13,
-        "added": 12,
-        "changed": 1,
+        "reused": 388,
+        "aiProcessed": 24,
+        "added": 22,
+        "changed": 2,
         "excluded": 0,
         "failed": 0,
-        "retained": 933,
+        "retained": 958,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-12-18T08:12:23.941Z",
+      "lastNewArticleAt": "2026-12-18T20:35:07.693Z",
       "apiError": "",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 1,
+        "rssRecovered": 0,
         "sourceFailed": 0
       }
     },
     "politicalActors": {
       "file": "data/iraq-political-actors.json",
-      "count": 1941,
-      "generatedAt": "2026-12-18T08:12:23.941Z",
+      "count": 1973,
+      "generatedAt": "2026-12-18T20:35:07.693Z",
       "status": "partial",
       "incremental": {
-        "reused": 593,
-        "aiProcessed": 22,
-        "added": 19,
-        "changed": 1,
+        "reused": 577,
+        "aiProcessed": 38,
+        "added": 32,
+        "changed": 3,
         "excluded": 0,
-        "failed": 2,
-        "retained": 1328,
-        "pending": 2,
+        "failed": 3,
+        "retained": 1361,
+        "pending": 3,
         "deferred": 0
       },
-      "pending": 2,
-      "lastNewArticleAt": "2026-12-18T08:12:23.941Z",
+      "pending": 3,
+      "lastNewArticleAt": "2026-12-18T20:35:07.693Z",
       "apiError": "",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 1,
+        "rssRecovered": 0,
         "sourceFailed": 0
       }
     },

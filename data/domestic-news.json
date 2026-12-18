@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-18T19:33:45.351Z",
+  "generatedAt": "2026-12-18T20:35:07.693Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 691,
+  "count": 692,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 2
+      "beforeFilter": 2,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -55,8 +55,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 1
+      "beforeFilter": 6,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -95,15 +95,6 @@
       "afterFilter": 4
     },
     {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 3
-    },
-    {
       "query": "\"한화\" \"인프라\"",
       "lookbackDays": 1,
       "ok": true,
@@ -111,6 +102,15 @@
       "rateLimits": 0,
       "beforeFilter": 17,
       "afterFilter": 1
+    },
+    {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 3
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 8
     },
     {
@@ -154,8 +154,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 4
+      "beforeFilter": 18,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 7
+      "beforeFilter": 16,
+      "afterFilter": 6
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 95,
-      "afterFilter": 89
+      "beforeFilter": 96,
+      "afterFilter": 90
     },
     {
       "query": "\"한화 건설부문\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
+      "beforeFilter": 60,
       "afterFilter": 7
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
+      "beforeFilter": 46,
       "afterFilter": 27
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 63,
-      "afterFilter": 44
+      "afterFilter": 45
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
+      "beforeFilter": 65,
       "afterFilter": 17
     }
   ],
@@ -3777,6 +3777,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-16T10:40:25.915Z"
+    },
+    {
+      "title": "하이퍼스케일부터 엣지까지… 한화 건설부문, 데이터센터 사업 확대 - 서울Pn",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "서울Pn",
+      "publishedAt": "2026-12-16T06:34:44.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRlRBaFdNM0Vfb1RFRmQwQnlsLW9td2N5S3JWTTZNd2hRX0ZQUTZNVC1hTDFocEZBNlJhS0R2VXZPZm9iNHNDdjhDOEdaU1Q5ZW5ZajQ4YTdIQlRjV2tHWGZQekgxUExLRUE?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "하이퍼스케일부터 엣지까지… 한화 건설부문, 데이터센터 사업 확대 서울Pn",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T20:35:07.693Z"
     },
     {
       "title": "하이퍼스케일부터 엣지까지… 한화 건설부문, 데이터센터 사업 확대 - 서울신문",
@@ -13829,24 +13849,24 @@
     }
   ],
   "incremental": {
-    "reused": 357,
+    "reused": 362,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 333,
+    "retained": 329,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T19:33:45.351Z",
+  "lastNewArticleAt": "2026-12-18T20:35:07.693Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
