@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-18T15:39:20.284Z",
+  "generatedAt": "2026-12-18T16:35:09.425Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 687,
+  "count": 690,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,17 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 36,
+      "beforeFilter": 37,
       "afterFilter": 4
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 3
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +100,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 14,
       "afterFilter": 1
+    },
+    {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 11,
+      "afterFilter": 3
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 7
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -155,7 +155,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 16,
-      "afterFilter": 3
+      "afterFilter": 4
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 95,
-      "afterFilter": 89
+      "beforeFilter": 96,
+      "afterFilter": 90
     },
     {
       "query": "\"한화 건설부문\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
+      "beforeFilter": 61,
       "afterFilter": 7
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 48,
+      "beforeFilter": 49,
       "afterFilter": 4
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 91,
-      "afterFilter": 76
+      "beforeFilter": 89,
+      "afterFilter": 74
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 64,
-      "afterFilter": 46
+      "afterFilter": 45
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 71,
-      "afterFilter": 64
+      "beforeFilter": 72,
+      "afterFilter": 65
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 66,
+      "beforeFilter": 64,
       "afterFilter": 17
     }
   ],
@@ -2319,6 +2319,26 @@
       "excludedRules": [],
       "firstSeenAt": "2026-11-26T02:50:37.503Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "대우건설, 중동 최초 침매터널 완공…이라크 항만청서 준공확인서 접수 - 일요경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "일요경제",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oUTlOZnNMVnFYN1kyMnE3NXJCYUc3cE5UN21FMk5ORllsUnZic2VDRm9XWVhkV1g2UVExSWVRMzdTc2pJV3RsNWtFeUdlaVVSTVF5RVhfQ093d2xJOUFqSDdUTENEdkVGTmNCNFB3?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "대우건설, 중동 최초 침매터널 완공…이라크 항만청서 준공확인서 접수 일요경제",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+건설",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T16:35:09.425Z"
     },
     {
       "title": "대우건설, 이라크 바닷속 1.26km 연결…중동 첫 침매터널 완공 - 이코노미톡뉴스",
@@ -9825,6 +9845,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "한화에어로, KSAT과 우주발사체 운용 인프라 구축 협력 - 서울경제TV",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "서울경제TV",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SdXpoQWJuVDBiMUJUSkxvMWYxcEV5blQ4aFpUNm1DclBJVXJSN1liZ19JbzNPc2pFMU9sRWhRVmNwam9PNzVDbVBaMERYRUtRejluQ1I2YkxjUDQtYS1QdU1wNW1VeVZFMDh3?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화에어로, KSAT과 우주발사체 운용 인프라 구축 협력 서울경제TV",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T16:35:09.425Z"
+    },
+    {
       "title": "한화, 레이저 무기 수출부터 우주발사 인프라까지…글로벌 영토 확장 - 한경매거진",
       "titleKo": "",
       "summaryKo": "",
@@ -11766,6 +11805,25 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화투자증권, 블록체인 데이터 인프라 기업 체인링크와 전략적 파트너십 체결 - 오늘경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "오늘경제",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwd2FfOFh1U3pkVy05b1N3Nmp4dWFfNTlQa1NsUWRaUWJEOFlMSjdWbkZNbXlJdWtkV0trX3o0MmFxZWROeUdKS1ZwODVWbU5ZbHpKWDhzQ05xb0Radk9XaF9zVUROTlR5X1VmLWM1aHFhUW8?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화투자증권, 블록체인 데이터 인프라 기업 체인링크와 전략적 파트너십 체결 오늘경제",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T16:35:09.425Z"
     },
     {
       "title": "한화투자증권, 美 블록체인 인프라 기업 체인링크와 전략적 파트너십 체결 - 뉴스핌",
@@ -13754,22 +13812,22 @@
   "incremental": {
     "reused": 359,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 327,
+    "retained": 328,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T15:39:20.284Z",
+  "lastNewArticleAt": "2026-12-18T16:35:09.425Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
