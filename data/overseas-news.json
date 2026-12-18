@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T04:43:00.262Z",
+  "generatedAt": "2026-12-18T05:34:01.176Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 18
+      "beforeFilter": 18,
+      "afterFilter": 17
     },
     {
       "query": "\"بسمايه\"",
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 6
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -117,6 +108,15 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
+    },
+    {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 5
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -178,7 +178,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 9
     },
     {
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 11
     },
     {
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 8
+      "beforeFilter": 26,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 6
+      "beforeFilter": 14,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,16 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
-    },
-    {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 10
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,6 +295,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 11
+    },
+    {
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 27,
       "afterFilter": 11
     },
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -374,17 +374,17 @@
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
     },
@@ -413,7 +413,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 18,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,8 +448,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
-      "afterFilter": 4
+      "beforeFilter": 11,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -461,6 +461,15 @@
       "afterFilter": 19
     },
     {
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 21
+    },
+    {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -468,15 +477,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 20
-    },
-    {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -524,7 +524,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -533,11 +533,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 13,
       "afterFilter": 1
     },
     {
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 6,
       "afterFilter": 1
     },
     {
@@ -601,8 +601,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 0
+      "beforeFilter": 21,
+      "afterFilter": 1
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 332,
+      "beforeFilter": 319,
       "afterFilter": 31,
       "details": [
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 43,
+          "parsedCount": 30,
           "matchedCount": 0
         },
         {
@@ -6880,7 +6880,7 @@
       "titleKo": "이라크, 바스라에서 새로운 경제 단계 구상",
       "summaryKo": "이라크 의회가 바스라 주에서 새로운 경제 단계를 구상하고 있으며, 산업 도시 및 주택, 생산 투자 프로젝트를 지속적으로 모니터링하고 있다.\n바스라 지역의 경제 발전이 건설 및 투자 사업에 긍정적 영향을 미칠 가능성.",
       "source": "مجلس النواب العراقي",
-      "publishedAt": "2026-12-09T19:15:13.000Z",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQOVJKcHhZeGNhQUU0WGp1Q01PVzhMZDllRUU4Rk9yMHFXSnd1ZHVsa2JxNDhUbXI5OUNBeHo5a1dxSHlXLV9WWXZPUnNDYmFxQTZZSGJFbENpM0JjazV6bHo3b2J0LWRJLUxHaHRhNEJ1bERyRDA1cmNrd2FtRWJkcXdWNTRQR0tyY0lwbWV5ZktlQzRjYWZHaUU0RGZ0bnh2NlN3UTFHOWhvSkpldWo1cURPdGk3OVpVSUJaY0txWExPV3l3SmNDZ1FQcWwxTWk2c0FyQjlMblROR2h0VGdZM0N3dmJsY2RNdmhpY1BYNWhuRXYydzFXVFROYkVwdUpseHdGa3dySzk3d19vVHhzTkhEUzF2b1VnNUVkSlpPdFdkWVhiZTE0dnZnWnhMb3lBR1k3b3JFQi0teTd3dVlLVnJBc2J5aWlIUnRr?oc=5",
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
@@ -36416,13 +36416,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 200,
-    "aiProcessed": 1,
-    "added": 1,
+    "reused": 198,
+    "aiProcessed": 0,
+    "added": 0,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 635,
+    "retained": 638,
     "pending": 0,
     "deferred": 0
   },
@@ -36433,7 +36433,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 4,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
