@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T08:33:21.535Z",
+  "generatedAt": "2026-12-18T09:36:02.762Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 842,
+  "count": 843,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 18
+      "beforeFilter": 18,
+      "afterFilter": 17
     },
     {
       "query": "\"بسمايه\"",
@@ -146,6 +146,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"كهرباء بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 6,
+      "afterFilter": 6
+    },
+    {
       "query": "\"ماء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -153,15 +162,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"كهرباء بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 6,
-      "afterFilter": 6
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
@@ -179,7 +179,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 12
+      "beforeFilter": 16,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -263,22 +263,22 @@
       "afterFilter": 10
     },
     {
-      "query": "\"العراق\" \"مجمع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 7
-    },
-    {
       "query": "\"العراق\" \"مجمعات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 14,
       "afterFilter": 6
+    },
+    {
+      "query": "\"العراق\" \"مجمع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 28,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 19
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
@@ -387,15 +396,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 3
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
-      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 22,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -449,7 +449,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 13,
-      "afterFilter": 4
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 12,
       "afterFilter": 1
     },
     {
@@ -601,8 +601,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 1
+      "beforeFilter": 18,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 27,
+      "beforeFilter": 317,
+      "afterFilter": 24,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 15
+          "matchedCount": 13
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 7
+              "count": 6
             }
           ],
-          "candidateCount": 7,
-          "parsedCount": 7,
+          "candidateCount": 6,
+          "parsedCount": 6,
           "matchedCount": 2
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -14726,6 +14726,59 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "فتح جميع الطرق بين كربلاء المقدسة وجرف النصر",
+      "titleKo": "모든 도로가 카르발라와 주르프 알나스르를 연결하다",
+      "summaryKo": "이라크 보안군이 카르발라와 주르프 알나스르를 연결하는 모든 도로를 개방하였다.\n특히 농업 지역에서의 도로가 열렸다.\n공학팀은 주요 도로와 보조 도로를 점검하고 전투 잔해를 제거하는 작업을 수행하였다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T09:36:30.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1331881",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد / نينا / اعادت القوات الأمنية اليوم الجمعة، فتح جميع الطرق بين كربلاء المقدسة وجرف النصر، لاسيما في المناطق الزراعية. وبحسب الوكالة الرسمية فأن \" الجهد الهندسي أجرى جولات ميدانية لجميع الطرق الرئيسة والنيسمية لفحصها وإزالة المخلفات الحربية منها\". وأضافت أن \"جميع الطرق بين كربلاء المقدسة وجرف النصر فتحت، لاسيما في المناطق الزراعية\"، لافتة إلى أن \"جميع قوات الألوية الملغاة انسحبت من جرف النصر بشكل كامل\"./انتهى9",
+      "cleanText": "بغداد / نينا / اعادت القوات الأمنية اليوم الجمعة، فتح جميع الطرق بين كربلاء المقدسة وجرف النصر، لاسيما في المناطق الزراعية. وبحسب الوكالة الرسمية فأن \" الجهد الهندسي أجرى جولات ميدانية لجميع الطرق الرئيسة والنيسمية لفحصها وإزالة المخلفات الحربية منها\". وأضافت أن \"جميع الطرق بين كربلاء المقدسة وجرف النصر فتحت، لاسيما في المناطق الزراعية\"، لافتة إلى أن \"جميع قوات الألوية الملغاة انسحبت من جرف النصر بشكل كامل\"./انتهى9",
+      "articleLead": "بغداد / نينا / اعادت القوات الأمنية اليوم الجمعة، فتح جميع الطرق بين كربلاء المقدسة وجرف النصر، لاسيما في المناطق الزراعية. وبحسب الوكالة الرسمية فأن \" الجهد الهندسي أجرى جولات ميدانية لجميع الطرق الرئيسة والنيسمية لفحصها وإزالة المخلفات الحربية منها\". وأضافت أن \"جميع الطرق بين كربلاء المقدسة وجرف النصر فتحت، لاسيما في المناطق الزراعية\"، لافتة إلى أن \"جميع قوات الألوية الملغاة انسحبت من جرف النصر بشكل كامل\"./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / اعادت القوات الأمنية اليوم الجمعة، فتح جميع الطرق بين كربلاء المقدسة وجرف النصر، لاسيما في المناطق الزراعية. وبحسب الوكالة الرسمية فأن \" الجهد الهندسي أجرى جولات ميدانية لجميع الطرق الرئيسة والنيسمية لفحصها وإزالة المخلفات الحربية منها\". وأضافت أن \"جميع الطرق بين كربلاء المقدسة وجرف النصر فتحت، لاسيما في المناطق الزراعية\"، لافتة إلى أن \"جميع قوات الألوية الملغاة انسحبت من جرف النصر بشكل كامل\"./انتهى9",
+      "originalTextLength": 418,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "보안군이 카르발라와 주르프 알나스르 간의 모든 도로를 개방함.",
+        "농업 지역의 도로가 특히 개방됨.",
+        "공학팀이 주요 도로와 보조 도로를 점검함.",
+        "전투 잔해 제거 작업이 수행됨.",
+        "모든 폐쇄된 부대가 주르프 알나스르에서 완전히 철수함."
+      ],
+      "reportBullet": "12.18, 이라크 보안군, 카르발라와 주르프 알나스르 간 도로 개방.",
+      "reportSubBullets": [
+        "농업 지역 도로가 포함됨.",
+        "전투 잔해 제거 작업이 진행됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T09:36:02.762Z",
+      "aiInputFingerprint": "196eee8209f5d4fe868964925565c4f1879f92029f783ddb941558b4fd82fb9c",
+      "aiProcessedAt": "2026-12-18T09:36:02.762Z"
+    },
+    {
       "title": "دخول الجهد الهندسي الى جرف النصر لفتح الطرق وإزالة المخلفات الحربية",
       "titleKo": "전투 지역에서 도로 개설 및 전투 잔해 제거 작업 시작",
       "summaryKo": "이라크 바그다드에서 전투 지역인 주르프 알나스르에서 도로 개설 및 전투 잔해 제거를 위한 공사가 시작되었다.\n공식 보도에 따르면, 철수한 전투원들이 등록 센터에 대거 몰리고 있으며, 등록이 원활하게 진행되고 있다.\n최근 3일 동안 300명 이상의 전투원이 등록 센터에 접수되었다.",
@@ -17249,49 +17302,6 @@
       "aiProcessedAt": "2026-12-13T08:34:40.302Z"
     },
     {
-      "title": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크 건설부 장관, 디와니야의 인프라 프로젝트 점검",
-      "summaryKo": "이라크 건설부 장관이 디와니야에서 진행 중인 인프라 프로젝트와 서비스 개선 상황을 점검하였다.\n이 회의는 지역 발전을 위한 중요한 조치로 해석된다.\n디와니야의 인프라 프로젝트 진행 상황 점검\n서비스 개선을 위한 조치 논의.\n지역 발전을 위한 중요성 강조.\n인프라 프로젝트의 진행 상황을 면밀히 검토.\n지역 서비스 개선을 위한 필요 조치 논의.\n디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-12T23:11:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaDhrOWJkaXNfYmtPbERnaHFQRlJtMTVFWFd0dXJyUFF5SGplWDZFRW1oSW9kV2s4N3l3S1pBYldNUXBlTG9UOGhRazg?oc=5",
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "category": "overseas",
-      "description": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "디와니야의 인프라 프로젝트 진행 상황 점검",
-        "서비스 개선을 위한 조치 논의",
-        "지역 발전을 위한 중요성 강조"
-      ],
-      "reportBullet": "12.13, 이라크 건설부, 디와니야 인프라 프로젝트 점검.",
-      "reportSubBullets": [
-        "인프라 프로젝트의 진행 상황을 면밀히 검토.",
-        "지역 서비스 개선을 위한 필요 조치 논의."
-      ],
-      "reportImplication": "디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
-      "firstSeenAt": "2026-12-13T18:29:12.950Z",
-      "aiInputFingerprint": "2cb1de9912859b86a1b19fb1ca9632d9201efcd6c91708e31a32f4ec1bc88bda",
-      "aiProcessedAt": "2026-12-13T18:29:12.950Z"
-    },
-    {
       "title": "فيديو | وزارة الهجرة العراقية للجزيرة: تخصيص 150 مليار دينار لإعمار مناطق النزوح | هذا اليوم",
       "titleKo": "이라크 이주부, 이주 지역 재건을 위한 150억 디나르 배정",
       "summaryKo": "이라크 이주부가 이주 지역의 재건을 위해 150억 디나르를 배정했다고 발표함.\n이 조치는 이주민들의 생활 여건 개선을 목표로 함.\n이주 지역 재건을 위한 재정 지원.\n이주민 생활 여건 개선 목표.\n이주민 지원을 위한 재정 조치로 해석.\n재건 사업 확대 가능성.\n이주 지역 재건 사업은 향후 건설 프로젝트에 긍정적 영향을 미칠 것으로 예상.",
@@ -18085,6 +18095,49 @@
       "firstSeenAt": "2026-12-11T10:13:37.178Z",
       "aiInputFingerprint": "e33f3f2e59de296fa11b14e13c49c0696b4313ebaf7635ed684b50b8a8d76fd4",
       "aiProcessedAt": "2026-12-11T10:13:37.178Z"
+    },
+    {
+      "title": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 건설부 장관, 디와니야의 인프라 프로젝트 점검",
+      "summaryKo": "이라크 건설부 장관이 디와니야에서 진행 중인 인프라 프로젝트와 서비스 개선 상황을 점검하였다.\n이 회의는 지역 발전을 위한 중요한 조치로 해석된다.\n디와니야의 인프라 프로젝트 진행 상황 점검\n서비스 개선을 위한 조치 논의.\n지역 발전을 위한 중요성 강조.\n인프라 프로젝트의 진행 상황을 면밀히 검토.\n지역 서비스 개선을 위한 필요 조치 논의.\n디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-10T19:11:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaDhrOWJkaXNfYmtPbERnaHFQRlJtMTVFWFd0dXJyUFF5SGplWDZFRW1oSW9kV2s4N3l3S1pBYldNUXBlTG9UOGhRazg?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "디와니야의 인프라 프로젝트 진행 상황 점검",
+        "서비스 개선을 위한 조치 논의",
+        "지역 발전을 위한 중요성 강조"
+      ],
+      "reportBullet": "12.13, 이라크 건설부, 디와니야 인프라 프로젝트 점검.",
+      "reportSubBullets": [
+        "인프라 프로젝트의 진행 상황을 면밀히 검토.",
+        "지역 서비스 개선을 위한 필요 조치 논의."
+      ],
+      "reportImplication": "디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-13T18:29:12.950Z",
+      "aiInputFingerprint": "2cb1de9912859b86a1b19fb1ca9632d9201efcd6c91708e31a32f4ec1bc88bda",
+      "aiProcessedAt": "2026-12-13T18:29:12.950Z"
     },
     {
       "title": "ائتلاف الإعمار والتنمية في الذكرى التاسعة لإعلان النصر : العراق يستحق دولة قوية - المسلة الحدث كما حدث",
@@ -36725,24 +36778,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 197,
-    "aiProcessed": 2,
+    "reused": 193,
+    "aiProcessed": 1,
     "added": 1,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 4,
     "failed": 0,
-    "retained": 644,
+    "retained": 649,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T08:33:21.535Z",
+  "lastNewArticleAt": "2026-12-18T09:36:02.762Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

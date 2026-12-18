@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-18T08:33:21.535Z",
+  "generatedAt": "2026-12-18T09:36:02.762Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 682,
+  "count": 684,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -32,21 +32,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 1
-    },
-    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 2,
+      "afterFilter": 1
+    },
+    {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 1
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 40,
-      "afterFilter": 5
+      "beforeFilter": 38,
+      "afterFilter": 4
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 4
+      "beforeFilter": 12,
+      "afterFilter": 3
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 12,
       "afterFilter": 0
     },
     {
@@ -154,8 +154,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 2
+      "beforeFilter": 18,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -191,7 +191,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 92,
-      "afterFilter": 87
+      "afterFilter": 88
     },
     {
       "query": "\"한화 건설부문\"",
@@ -208,8 +208,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
+      "beforeFilter": 59,
       "afterFilter": 7
+    },
+    {
+      "query": "\"한화\" \"플랜트\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 45,
+      "afterFilter": 4
     },
     {
       "query": "비스마야",
@@ -221,21 +230,12 @@
       "afterFilter": 15
     },
     {
-      "query": "\"한화\" \"플랜트\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 45,
-      "afterFilter": 4
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
+      "beforeFilter": 45,
       "afterFilter": 27
     },
     {
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 73,
-      "afterFilter": 66
+      "beforeFilter": 71,
+      "afterFilter": 64
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -317,7 +317,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 63,
-      "afterFilter": 18
+      "afterFilter": 17
     }
   ],
   "articles": [
@@ -5659,6 +5659,26 @@
       "firstSeenAt": "2026-12-15T05:41:40.780Z"
     },
     {
+      "title": "[한화그룹] ㈜한화 건설부문, '건설환경관리 우수사례 경진대회'서 기후에너지환경부 장관상 수상 - 워터저널",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "워터저널",
+      "publishedAt": "2026-12-03T23:45:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKSjlMZjdpUm1BdTBHSW1tazJ0V0FzMF9rM2dEZUZvRjZ1eEVndlNFbVFCeWJucUtOclM4SjVfdDVLNk90OHJud0drRDlRNDJSU3lIMTY5TFM0SV96Y3NxWW0wZGxFOTVlbU9XNm5JMFRLQdIBdkFVX3lxTE9FblZaNy1QT1FDSUZBQVh6ZV9wckFaRFl5cmJIT0tibHU2cEVaQ1kwX0VDN1pSU3dZcHBhQVF0OURwb2I1dDNNNnJUVjZBeDJ5NVE1Z2RWMkNZWHBhdUlNaWVhWFQ3U1piQVZpOFJZdFVRdG5Vb0E?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[한화그룹] ㈜한화 건설부문, '건설환경관리 우수사례 경진대회'서 기후에너지환경부 장관상 수상 워터저널",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T09:36:02.762Z"
+    },
+    {
       "title": "한화 건설부문, 갤러리아 센터시티서 '한화포레나 천안아산역' 팝업 갤러리 운영 - 한국경제",
       "titleKo": "",
       "summaryKo": "",
@@ -9133,6 +9153,26 @@
       "excludedRules": [],
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "대전역세권 개발, ‘난항’ …한화건설 컨소시엄 사업포기 선언 - 시사저널",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "시사저널",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xTXB3blA3c1BOaG91UnY0RU92ZnJkTWJ6QUdWcFplOWFXc1dvbmZkbG84cE1DZzZUcFlVbS1EbVdlaV9xNGZDUXA4NFZwTC03Q1Fjby1IRW5MQTFkck5YeWRlaWw0SGxuUm1tZEwzWdIBc0FVX3lxTE9tajZoY1kwWnlFVHd4Z1R4RUs5X0t5OEk5VWVUaEhZcHQ3bEtTNzNSay04RHpETXNITmU5aDVvb2xwZ201MG1sR1Q4NkswQ0hxWHFSYVNqdF8wNHlEU0ljT1Byb1NCWV9aZEtnZjVpMmNJbjg?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "대전역세권 개발, ‘난항’ …한화건설 컨소시엄 사업포기 선언 시사저널",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-18T09:36:02.762Z"
     },
     {
       "title": "[산업 Pick] 대우건설·고려아연·한화엔진, 해외 플랜트 수주·공급망 확보·준법경영 - 라이센스뉴스",
@@ -13653,18 +13693,18 @@
     }
   ],
   "incremental": {
-    "reused": 358,
+    "reused": 356,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 323,
+    "retained": 326,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T08:33:21.535Z",
+  "lastNewArticleAt": "2026-12-18T09:36:02.762Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
