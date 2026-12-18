@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-18T08:12:23.941Z",
+  "generatedAt": "2026-12-18T08:33:21.535Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 841,
+  "count": 842,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -146,15 +146,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"كهرباء بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 6
-    },
-    {
       "query": "\"ماء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -164,13 +155,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"كهرباء بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 6,
+      "afterFilter": 6
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 7
+      "beforeFilter": 8,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -245,22 +245,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 24,
+      "afterFilter": 12
+    },
+    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 11
-    },
-    {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 24,
-      "afterFilter": 12
+      "beforeFilter": 26,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 8
+      "beforeFilter": 27,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 6
     },
     {
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,16 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
+      "afterFilter": 17
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
@@ -396,6 +387,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 3
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 22,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -524,7 +524,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -533,11 +533,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,8 +601,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 0
+      "beforeFilter": 20,
+      "afterFilter": 1
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -614,6 +614,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"هيئة الاستثمار\" \"استجواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -623,20 +632,11 @@
       "afterFilter": 1
     },
     {
-      "query": "\"هيئة الاستثمار\" \"استجواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 318,
-      "afterFilter": 28,
+      "afterFilter": 27,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 16
+          "matchedCount": 15
         },
         {
           "id": "alawla",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 2
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -14726,6 +14726,60 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "دخول الجهد الهندسي الى جرف النصر لفتح الطرق وإزالة المخلفات الحربية",
+      "titleKo": "전투 지역에서 도로 개설 및 전투 잔해 제거 작업 시작",
+      "summaryKo": "이라크 바그다드에서 전투 지역인 주르프 알나스르에서 도로 개설 및 전투 잔해 제거를 위한 공사가 시작되었다.\n공식 보도에 따르면, 철수한 전투원들이 등록 센터에 대거 몰리고 있으며, 등록이 원활하게 진행되고 있다.\n최근 3일 동안 300명 이상의 전투원이 등록 센터에 접수되었다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-18T08:35:16.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1331876",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "امنية بغداد / نينا / دخل صباح اليوم الجمعة ، الجهد الهندسي الى جرف النصر لفتح الطرق وإزالة المخلفات الحربية. وبحسب الوكالة الرسمية فإن هناك إقبالا كبيرا من مقاتلي الألوية المنسحبة لتسجيل بياناتهم بمركز التسجيل في المثنى. واضافت :\"هناك التزام كامل من قبل المقاتلين في تسجيل بياناتهم\"، لافتة إلى وجود \"إقبال كبير من مقاتلي الألوية المنسحبة لتسجيل بياناتهم في مركز التدريب في المثنى\". واشارت الى أنه \"تم استقبال أكثر من 300 مقاتل في مركز التسجيل في المثنى، الذي افتتح منذ 3 ايام وما يزال متواصلا باستقبال المقاتلين في قضاء الرميثة\"./انتهى9",
+      "cleanText": "بغداد / نينا / دخل صباح اليوم الجمعة ، الجهد الهندسي الى جرف النصر لفتح الطرق وإزالة المخلفات الحربية. وبحسب الوكالة الرسمية فإن هناك إقبالا كبيرا من مقاتلي الألوية المنسحبة لتسجيل بياناتهم بمركز التسجيل في المثنى. واضافت :\"هناك التزام كامل من قبل المقاتلين في تسجيل بياناتهم\"، لافتة إلى وجود \"إقبال كبير من مقاتلي الألوية المنسحبة لتسجيل بياناتهم في مركز التدريب في المثنى\". واشارت الى أنه \"تم استقبال أكثر من 300 مقاتل في مركز التسجيل في المثنى، الذي افتتح منذ 3 ايام وما يزال متواصلا باستقبال المقاتلين في قضاء الرميثة\"./انتهى9",
+      "articleLead": "بغداد / نينا / دخل صباح اليوم الجمعة ، الجهد الهندسي الى جرف النصر لفتح الطرق وإزالة المخلفات الحربية. وبحسب الوكالة الرسمية فإن هناك إقبالا كبيرا من مقاتلي الألوية المنسحبة لتسجيل بياناتهم بمركز التسجيل في المثنى. واضافت :\"هناك التزام كامل من قبل المقاتلين في تسجيل بياناتهم\"، لافتة إلى وجود \"إقبال كبير من مقاتلي الألوية المنسحبة لتسجيل بياناتهم في مركز التدريب في المثنى\". واشارت الى أنه \"تم استقبال أكثر من 300 مقاتل في مركز التسجيل في المثنى، الذي افتتح منذ 3 ايام وما يزال متواصلا باستقبال المقاتلين في قضاء الرميثة\"./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / دخل صباح اليوم الجمعة ، الجهد الهندسي الى جرف النصر لفتح الطرق وإزالة المخلفات الحربية. وبحسب الوكالة الرسمية فإن هناك إقبالا كبيرا من مقاتلي الألوية المنسحبة لتسجيل بياناتهم بمركز التسجيل في المثنى. واضافت :\"هناك التزام كامل من قبل المقاتلين في تسجيل بياناتهم\"، لافتة إلى وجود \"إقبال كبير من مقاتلي الألوية المنسحبة لتسجيل بياناتهم في مركز التدريب في المثنى\". واشارت الى أنه \"تم استقبال أكثر من 300 مقاتل في مركز التسجيل في المثنى، الذي افتتح منذ 3 ايام وما يزال متواصلا باستقبال المقاتلين في قضاء الرميثة\"./انتهى9",
+      "originalTextLength": 530,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "주르프 알나스르에서 도로 개설 및 전투 잔해 제거 작업 시작",
+        "전투원들이 등록 센터에 대거 몰림",
+        "등록 센터는 최근 3일 동안 300명 이상의 전투원 접수",
+        "등록 센터는 알미타 지역에 위치",
+        "전투원들의 등록이 원활하게 진행됨",
+        "작업은 금요일 아침에 시작됨"
+      ],
+      "reportBullet": "12.18, 이라크, 도로 개설 및 전투 잔해 제거 작업 시작.",
+      "reportSubBullets": [
+        "주르프 알나스르 지역에서 진행 중.",
+        "등록 센터에 300명 이상의 전투원 접수."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-18T08:33:21.535Z",
+      "aiInputFingerprint": "27d8031b93e9332fbe5c499d9f411cad5f768495fc7cc024f008e72475bc5512",
+      "aiProcessedAt": "2026-12-18T08:33:21.535Z"
+    },
+    {
       "title": "رئيس اركان الجيش يصل الى جرف النصر",
       "titleKo": "이라크 군 총사령관, 주프르 알나스르 방문",
       "summaryKo": "이라크 군 총사령관이 주프르 알나스를 방문하였다.\n이 방문은 이라크 정부와 쿠르드 자치정부 간의 대화와 협력의 일환으로 진행되었다.",
@@ -18334,49 +18388,6 @@
       "aiProcessedAt": "2026-12-10T06:49:14.108Z"
     },
     {
-      "title": "بلدية الغدير: مشاريع خدمية لتطوير البنى التحتية ومعالجة الاختناقات » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "알가디르 시, 인프라 개발 및 혼잡 해소를 위한 서비스 프로젝트 발표",
-      "summaryKo": "알가디르 시가 인프라 개발과 교통 혼잡 해소를 위한 여러 서비스 프로젝트를 발표하였다.\n이 프로젝트는 지역 주민들의 생활 개선을 목표로 하고 있다.\n알가디르 시의 인프라 개발 프로젝트 진행.\n교통 혼잡 해소를 위한 서비스 프로젝트 포함\n지역 주민 생활 개선 목표.\n지역 주민의 생활 수준 향상 필요.\n교통 혼잡 문제 해결 가능성.\n지역 인프라 개발이 주민 생활에 긍정적 영향을 미칠 것으로 예상.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-09T21:55:02.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KNTZtUGtQT2VqNjlPWDhOVkJfekVJcGNlYS1Bcmx4MlhiWnJjbUZPT0JJa1dxRmRPSXplcFByck1CVjZlX1hRVXlkcnE?oc=5",
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "category": "overseas",
-      "description": "بلدية الغدير: مشاريع خدمية لتطوير البنى التحتية ومعالجة الاختناقات » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "알가디르 시의 인프라 개발 프로젝트 진행",
-        "교통 혼잡 해소를 위한 서비스 프로젝트 포함",
-        "지역 주민 생활 개선 목표"
-      ],
-      "reportBullet": "12.11, 알가디르 시, 인프라 개발 및 혼잡 해소 프로젝트 발표.",
-      "reportSubBullets": [
-        "지역 주민의 생활 수준 향상 필요.",
-        "교통 혼잡 문제 해결 가능성."
-      ],
-      "reportImplication": "지역 인프라 개발이 주민 생활에 긍정적 영향을 미칠 것으로 예상.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
-      "firstSeenAt": "2026-12-12T07:40:31.393Z",
-      "aiInputFingerprint": "773a1aa003625c326207b233172eb4e8c3ba70da06b66384a11a6dbc5a9d5e52",
-      "aiProcessedAt": "2026-12-12T07:40:31.393Z"
-    },
-    {
       "title": "وزير المالية: نتعامل مع الأزمة الاقتصادية كفرصة لتسريع الإصلاحات المؤجلة",
       "titleKo": "이라크 재무부, 경제 위기를 개혁 가속화 기회로 활용",
       "summaryKo": "이라크 재무부 장관이 경제 위기를 개혁을 가속화할 기회로 보고 있다고 밝혔다.\n정부는 시민에게 추가 부담을 주지 않으면서 재정 안정성을 강화하고, 경제 개혁을 추진할 계획이다.\n재무부 장관이 프랑스 대사와 회담을 통해 양국 간 경제 협력 방안을 논의.\n프랑스 기업의 이라크 내 주요 산업 지원 가능성 언급.\n정부가 경제 위기를 기회로 삼아 개혁을 추진할 의지 표명.\n정부가 시민에게 추가 부담을 주지 않으려는 노력을 강조.\n프랑스와의 협력을 통해 주요 산업 지원 방안 모색.\n이번 주 이라크 정부의 경제 개혁 추진 의지가 강조됨.\n경제 개혁이 건설 및 투자 사업에 긍정적인 영향을 미칠 것으로 예상.\n이라크 정부의 개혁 의지가 향후 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
@@ -19276,6 +19287,49 @@
       "firstSeenAt": "2026-12-11T00:03:08.596Z",
       "aiInputFingerprint": "a102df8b3094aa888d76751eeb8e851b13d4c72d0699b2c326bc7a9e42e223ba",
       "aiProcessedAt": "2026-12-11T00:03:08.596Z"
+    },
+    {
+      "title": "بلدية الغدير: مشاريع خدمية لتطوير البنى التحتية ومعالجة الاختناقات » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "알가디르 시, 인프라 개발 및 혼잡 해소를 위한 서비스 프로젝트 발표",
+      "summaryKo": "알가디르 시가 인프라 개발과 교통 혼잡 해소를 위한 여러 서비스 프로젝트를 발표하였다.\n이 프로젝트는 지역 주민들의 생활 개선을 목표로 하고 있다.\n알가디르 시의 인프라 개발 프로젝트 진행.\n교통 혼잡 해소를 위한 서비스 프로젝트 포함\n지역 주민 생활 개선 목표.\n지역 주민의 생활 수준 향상 필요.\n교통 혼잡 문제 해결 가능성.\n지역 인프라 개발이 주민 생활에 긍정적 영향을 미칠 것으로 예상.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-06T21:55:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KNTZtUGtQT2VqNjlPWDhOVkJfekVJcGNlYS1Bcmx4MlhiWnJjbUZPT0JJa1dxRmRPSXplcFByck1CVjZlX1hRVXlkcnE?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "بلدية الغدير: مشاريع خدمية لتطوير البنى التحتية ومعالجة الاختناقات » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "알가디르 시의 인프라 개발 프로젝트 진행",
+        "교통 혼잡 해소를 위한 서비스 프로젝트 포함",
+        "지역 주민 생활 개선 목표"
+      ],
+      "reportBullet": "12.11, 알가디르 시, 인프라 개발 및 혼잡 해소 프로젝트 발표.",
+      "reportSubBullets": [
+        "지역 주민의 생활 수준 향상 필요.",
+        "교통 혼잡 문제 해결 가능성."
+      ],
+      "reportImplication": "지역 인프라 개발이 주민 생활에 긍정적 영향을 미칠 것으로 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-12T07:40:31.393Z",
+      "aiInputFingerprint": "773a1aa003625c326207b233172eb4e8c3ba70da06b66384a11a6dbc5a9d5e52",
+      "aiProcessedAt": "2026-12-12T07:40:31.393Z"
     },
     {
       "title": "شينخوا: بصمة صينية جديدة في مسيرة إعمار قطاع الطاقة العراقي - جريدة المال",
@@ -36672,23 +36726,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 197,
-    "aiProcessed": 3,
-    "added": 3,
+    "aiProcessed": 2,
+    "added": 1,
     "changed": 0,
     "excluded": 5,
     "failed": 0,
-    "retained": 641,
+    "retained": 644,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-18T08:12:23.941Z",
+  "lastNewArticleAt": "2026-12-18T08:33:21.535Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
