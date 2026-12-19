@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-19T14:34:18.265Z",
+  "generatedAt": "2026-12-19T15:41:39.712Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 0
     },
     {
@@ -131,15 +131,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 2
-    },
-    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 7,
       "ok": true,
@@ -147,6 +138,15 @@
       "rateLimits": 0,
       "beforeFilter": 18,
       "afterFilter": 5
+    },
+    {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 5,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
+      "beforeFilter": 52,
       "afterFilter": 5
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 72
+      "beforeFilter": 87,
+      "afterFilter": 73
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 11
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -307,7 +307,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 73,
+      "beforeFilter": 74,
       "afterFilter": 67
     },
     {
@@ -13966,13 +13966,13 @@
     }
   ],
   "incremental": {
-    "reused": 352,
+    "reused": 354,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 346,
+    "retained": 344,
     "pending": 0,
     "deferred": 0
   },
@@ -13983,7 +13983,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
