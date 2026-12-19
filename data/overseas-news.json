@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-19T11:35:33.283Z",
+  "generatedAt": "2026-12-19T12:41:20.832Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 896,
+  "count": 903,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 22
+      "beforeFilter": 23,
+      "afterFilter": 20
     },
     {
       "query": "\"بسمايه\"",
@@ -146,6 +146,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"كهرباء بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 9
+    },
+    {
       "query": "\"ماء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -153,15 +162,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"كهرباء بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 10
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 29,
       "afterFilter": 12
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 6
+      "beforeFilter": 15,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 8
     },
     {
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 5
     },
     {
@@ -394,8 +394,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 3
+      "beforeFilter": 8,
+      "afterFilter": 4
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 12,
       "afterFilter": 4
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 320,
-      "afterFilter": 21,
+      "beforeFilter": 334,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 4
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 12,
-          "parsedCount": 12,
-          "matchedCount": 0
+          "candidateCount": 11,
+          "parsedCount": 11,
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -5180,6 +5180,64 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "Iraq to expand private-sector partnerships accelerating housing projects - Iraqi News",
+      "titleKo": "이라크, 주택 프로젝트 가속화를 위한 민간 부문 파트너십 확대",
+      "summaryKo": "이라크 건설부는 민간 부문과의 파트너십을 확대하고 지역 및 외국 기업을 유치하여 주택 및 개발 프로젝트를 실행할 계획을 밝혔다.\n이로 인해 프로젝트 완료가 가속화되고 국가의 재정 부담이 완화될 것으로 기대된다.\n건설부 대변인 나빌 알사파르(Nabil Al-Saffar)는 민간 부문 협력을 강화하기 위해 투자 기회를 제시하고, 전문 지식과 비전을 교환하며, 효과적인 파트너십을 구축할 것이라고 전했다.\n이달 바그다드에서 열린 이라크 국제 부동산 및 투자 전시회는 투자자 및 부동산 개발자와의 협력을 심화하는 기회를 제공했다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-19T12:41:35.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-expands-private-sector-partnerships-accelerate-housing-development-projects-december-2026/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Iraq’s Ministry of Construction, Housing, and Public Municipalities announced on Dec 18, 2026, plans to expand public-private partnerships with local and foreign firms to speed up housing projects and ease state financing burdens. Unfinished apartment buildings at a housing complex in Iraq’s capital Baghdad. Photo: Ahmad Al-Rubaye/AFP Baghdad (IraqiNews.com) – Iraq’s Ministry of Construction, Housing, and Public Municipalities affirmed on Friday, December 18, 2026, its drive to expand partnerships with the private sector and attract local and foreign companies to execute housing and development projects, noting that investment partnership models will accelerate project completion while easing financing burdens on the state. Speaking to the Iraqi News Agency (INA), ministry spokesperson Nabil Al-Saffar said the ministry is working to strengthen private-sector collaboration by presenting available investment opportunities, exchanging expertise and visions, and building effective partnerships with domestic and international firms to convert those opportunities into development projects supporting Iraq’s reconstruction. He added that broadening private-sector participation opens new horizons for investors while leveraging their technical and technological capabilities to meet housing and urban development needs across the provinces. Al-Saffar explained that the ministry’s participation in the Iraq International Real Estate and Investment Exhibition and the 5th Building Supplies Exhibition—held in Baghdad this month with the attendance of Deputy Prime Minister for Services Affairs Laith Al-Khazali, Minister of Construction, Housing, and Public Municipalities Rebaz Hamlan, Minister of Trade Mustafa Al-Ani, and National Investment Commission Chairman Adel Al-Yassiri—reflects its efforts to deepen engagement with investors, real estate developers, and specialized firms. The exhibition provided a platform to showcase investment prospects and discuss cooperation on integrated residential projects aimed at alleviating part of the housing crisis, meeting growing demand for residential units, and advancing the construction sector. By promoting public-private partnership (PPP) models, the ministry seeks to harness the financial and technical capacity of investment companies to speed up delivery and reduce state fiscal pressures, while ensuring strict adherence to technical specifications, quality standards, and sustainability requirements. Al-Saffar also underscored the importance of deploying modern technologies and advanced building materials, stressing that effective partnerships with specialized firms will facilitate knowledge transfer, localize construction industries, expand investment fields, and elevate the overall quality of urban development across Iraq. Tags: Baghdad iraq Iraq housing partnerships private sector December 2026 Iraq International Real Estate Investment Exhibition Baghdad Iraq PPP housing projects 2026 Ministry of Construction Housing Municipalities Nabil Al-Saffar",
+      "relevanceScore": 75,
+      "priority": "top",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택사업",
+        "NIC/투자위원회+주택/투자",
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Unfinished apartment buildings at a housing complex in Iraq’s capital Baghdad. Photo: Ahmad Al-Rubaye/AFP Baghdad (IraqiNews.com) – Iraq’s Ministry of Construction, Housing, and Public Municipalities affirmed on Friday, December 18, 2026, its drive to expand partnerships with the private sector and attract local and foreign companies to execute housing and development projects, noting that investment partnership models will accelerate project completion while easing financing burdens on the state. Speaking to the Iraqi News Agency (INA), ministry spokesperson Nabil Al-Saffar said the ministry is working to strengthen private-sector collaboration by presenting available investment opportunities, exchanging expertise and visions, and building effective partnerships with domestic and international firms to convert those opportunities into development projects supporting Iraq’s reconstruction. He added that broadening private-sector participation opens new horizons for investors while leveraging their technical and technological capabilities to meet housing and urban development needs across the provinces. Al-Saffar explained that the ministry’s participation in the Iraq International Real Estate and Investment Exhibition and the 5th Building Supplies Exhibition—held in Baghdad this month with the attendance of Deputy Prime Minister for Services Affairs Laith Al-Khazali, Minister of Construction, Housing, and Public Municipalities Rebaz Hamlan, Minister of Trade Mustafa Al-Ani, and National Investment Commission Chairman Adel Al-Yassiri—reflects its efforts to deepen engagement with investors, real estate developers, and specialized firms. The exhibition provided a platform to showcase investment prospects and discuss cooperation on integrated residential projects aimed at alleviating part of the housing crisis, meeting growing demand for residential units, and advancing the construction sector. By promoting public-private partnership (PPP) models, the ministry seeks to harness the financial and technical capacity of investment companies to speed up delivery and reduce state fiscal pressures, while ensuring strict adherence to technical specifications, quality standards, and sustainability requirements. Al-Saffar also underscored the importance of deploying modern technologies and advanced building materials, stressing that effective partnerships with specialized firms will facilitate knowledge transfer, localize construction industries, expand investment fields, and elevate the overall quality of urban development across Iraq. Tags: Baghdad iraq Iraq housing partnerships private sector December 2026 Iraq International Real Estate Investment Exhibition Baghdad Iraq PPP housing projects 2026 Ministry of Construction Housing Municipalities Nabil Al-Saffar Rebaz Hamlan housing development",
+      "articleLead": "Unfinished apartment buildings at a housing complex in Iraq’s capital Baghdad. Photo: Ahmad Al-Rubaye/AFP Baghdad (IraqiNews.com) – Iraq’s Ministry of Construction, Housing, and Public Municipalities affirmed on Friday, December 18, 2026, its drive to expand partnerships with the private sector and attract local and foreign companies to execute housing and development projects, noting that investment partnership models will accelerate project completion while easing financing burdens on the state. Speaking to the Iraqi News Agency (INA), ministry spokesperson Nabil Al-Saffar said the ministry is working to strengthen private-sector collaboration by presenting available investment opportunities, exchanging expertise and visions, and building effective partnerships with domestic and internat",
+      "sourceContentLevel": "body",
+      "fullText": "Unfinished apartment buildings at a housing complex in Iraq’s capital Baghdad. Photo: Ahmad Al-Rubaye/AFP Baghdad (IraqiNews.com) – Iraq’s Ministry of Construction, Housing, and Public Municipalities affirmed on Friday, December 18, 2026, its drive to expand partnerships with the private sector and attract local and foreign companies to execute housing and development projects, noting that investment partnership models will accelerate project completion while easing financing burdens on the state. Speaking to the Iraqi News Agency (INA), ministry spokesperson Nabil Al-Saffar said the ministry is working to strengthen private-sector collaboration by presenting available investment opportunities, exchanging expertise and visions, and building effective partnerships with domestic and international firms to convert those opportunities into development projects supporting Iraq’s reconstruction. He added that broadening private-sector participation opens new horizons for investors while leveraging their technical and technological capabilities to meet housing and urban development needs across the provinces. Al-Saffar explained that the ministry’s participation in the Iraq International Real Estate and Investment Exhibition and the 5th Building Supplies Exhibition—held in Baghdad this month with the attendance of Deputy Prime Minister for Services Affairs Laith Al-Khazali, Minister of Construction, Housing, and Public Municipalities Rebaz Hamlan, Minister of Trade Mustafa Al-Ani, and National Investment Commission Chairman Adel Al-Yassiri—reflects its efforts to deepen engagement with investors, real estate developers, and specialized firms. The exhibition provided a platform to showcase investment prospects and discuss cooperation on integrated residential projects aimed at alleviating part of the housing crisis, meeting growing demand for residential units, and advancing the construction sector. By promoting public-private partnership (PPP) models, the ministry seeks to harness the financial and technical capacity of investment companies to speed up delivery and reduce state fiscal pressures, while ensuring strict adherence to technical specifications, quality standards, and sustainability requirements. Al-Saffar also underscored the importance of deploying modern technologies and advanced building materials, stressing that effective partnerships with specialized firms will facilitate knowledge transfer, localize construction industries, expand investment fields, and elevate the overall quality of urban development across Iraq. Tags: Baghdad iraq Iraq housing partnerships private sector December 2026 Iraq International Real Estate Investment Exhibition Baghdad Iraq PPP housing projects 2026 Ministry of Construction Housing Municipalities Nabil Al-Saffar Rebaz Hamlan housing development",
+      "originalTextLength": 2832,
+      "detailsKo": [
+        "이라크 건설부는 민간 부문과의 파트너십 확대를 추진 중.",
+        "투자 파트너십 모델을 통해 프로젝트 완료 가속화 및 재정 부담 완화 기대.",
+        "나빌 알사파르 대변인은 투자 기회 제시 및 전문 지식 교환 강조.",
+        "이라크 국제 부동산 및 투자 전시회에서 투자자와의 협력 심화.",
+        "민간 부문 참여 확대가 투자자에게 새로운 기회를 제공.",
+        "현대 기술 및 고급 건축 자재의 배치 중요성 강조."
+      ],
+      "reportBullet": "2026-12-18, 이라크 건설부, 민간 부문 파트너십 확대 추진.",
+      "reportSubBullets": [
+        "투자 기회를 제시하고 전문 지식 교환을 통해 협력 강화.",
+        "이라크 국제 부동산 및 투자 전시회에서 투자자와의 협력 심화."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 85,
+      "importance_score": 85,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "47ed18e190b1e7c033b2ec5f94273af33a2c3b7681afe5c7ac2328a194f7bea0",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
+    },
+    {
       "title": "اتفاق مصري في بغداد لتوريد السيراميك والبورسلين إلى مشروع سكني - بوابة مولانا",
       "titleKo": "바그다드, 주택 프로젝트에 세라믹 및 포세린 공급 계약 체결",
       "summaryKo": "이집트와 바그다드 간의 계약이 체결되어 주택 프로젝트에 세라믹과 포세린이 공급될 예정이다.\n이집트와의 협력으로 이라크 주택 프로젝트의 자재 공급 안정성 향상 가능성.",
@@ -7355,6 +7413,52 @@
       "firstSeenAt": "2026-12-08T14:17:54.130Z",
       "aiInputFingerprint": "885e87c2551e7888bfd8860a5e9af6bd46b8bc68c1c7192485c3e6c4856eba09",
       "aiProcessedAt": "2026-12-08T14:17:54.130Z"
+    },
+    {
+      "title": "فيديو | د. مهند العماري: الاستثمار السكني في العراق فاشل وبعض الشركات هربت اموال المواطنين لخارج البلاد - هذا اليوم",
+      "titleKo": "이라크 주택 투자 실패, 일부 기업 자금 유출",
+      "summaryKo": "이라크의 주택 투자 상황이 실패로 평가되며, 일부 기업이 시민들의 자금을 해외로 유출한 것으로 나타났다.\n전문가인 드.\n메한드 알아마리의 발언에 따르면, 이라크의 주택 투자 시장은 심각한 문제를 안고 있다.",
+      "source": "هذا اليوم",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NTFUwRHRVX0pud195TVlPQjU4MXRwTHFvaUJ4RUkzMlJ3MEJ3OUg4Vzl5RW9ibzZWRFFiLUVnSVBUV2JlWUFjS0xFN1YwSTE00gFKQVVfeXFMTUpmRDF4dDJxZjBOSFcxYl8yTUl2Q1FmVEUzeU5sbllvSG1wR0F6RTVHRWozQkdCSUF4TDl6ei1NS1dmNThDUDhCZFE?oc=5",
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "فيديو | د. مهند العماري: الاستثمار السكني في العراق فاشل وبعض الشركات هربت اموال المواطنين لخارج البلاد هذا اليوم",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 주택 투자 실패 평가",
+        "일부 기업, 시민 자금을 해외로 유출",
+        "전문가 드. 메한드 알아마리의 발언",
+        "주택 투자 시장의 심각한 문제 지적"
+      ],
+      "reportBullet": "12.8, 드. 메한드 알아마리, 이라크 주택 투자 실패 지적.",
+      "reportSubBullets": [
+        "이라크의 주택 투자 시장에 대한 비판.",
+        "일부 기업의 자금 유출 문제 언급."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "a470ffe8ed679cd6886fe1d79752791bb7aed471bb5a0ca4e01bc4655f5a44a1",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
     },
     {
       "title": "العراق يعلن آلية التسجيل والتقديم والفئات المستفيدة من مبادرة الأراضي السكنية - شبكة تواصل الإخبارية",
@@ -13611,6 +13715,61 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
+      "title": "Iraqi Drilling Company reaches 558 meters at Bai Hassan Well 202 under ZPEC-BP project - Iraqi News",
+      "titleKo": "이라크 드릴링 회사, 바이 하산 유전에서 558미터 굴착 완료",
+      "summaryKo": "이라크 석유부는 2026년 12월 19일, 이라크 드릴링 회사(IDC)가 커르쿠크 주의 바이 하산 유전에서 유정 202에 대한 굴착 작업을 계속하고 있다고 발표했다.\n이 유정은 중국의 중만 석유 및 천연가스 그룹(ZPEC)을 위한 프로젝트의 일환으로, BP가 운영하는 유전에서 굴착될 네 개의 유정 중 첫 번째이다.\nIDC의 두 번째 작업 권한에 의해 1,000마력의 IDC-222 드릴링 장비를 사용하여 현재 558미터 깊이에 도달했다.\n이 작업은 승인된 기술 프로그램 및 품질과 직업 안전 기준에 따라 진행되고 있다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-19T12:33:35.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraqi-drilling-company-reaches-558-meters-bai-hassan-well-202-zpec-bp-december-2026/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Iraq’s Ministry of Oil announced on Dec 19, 2026, that the Iraqi Drilling Company has reached a depth of 558 meters at well 202 in Kirkuk’s BP-operated Bai Hassan oilfield, the first of four wells for China’s ZPEC. A wide-angle, elevated overview captures an entire land-based oil exploration drilling site near Erbil in the Kurdistan region of Iraq. The symmetrical composition centers on the towering drilling mast, surrounded by a comprehensive base camp including modular living quarters, support vehicles, storage tanks, and heavy machinery across the arid landscape. Baghdad (IraqiNews.com) – Iraq’s Ministry of Oil announced on Saturday, December 19, 2026, that technical and engineering teams from the Iraqi Drilling Company (IDC) are continuing drilling operations on oil well 202 at the Bai Hassan oilfield in Kirkuk province. The well represents the first of four oil wells scheduled to be drilled under a project executed for China’s Zhongman Petroleum and Natural Gas Group (ZPEC) within the BP-operated field. According to a ministry statement, operations are being carried out by the IDC’s Second Operations Authority using the 1,000-horsepower IDC-222 drilling rig. Drilling has reached a current depth of 558 meters, with work proceeding in accordance with the approved technical program as well as quality and occupational safety standards. The ministry noted that the project reflects the IDC’s commitment to delivering its oilfield contracts and strengthening cooperation with international energy firms, supporting broader efforts to develop Kirkuk’s oilfields and boost Iraq’s national crude production. Tags: Bai Hassan oilfield drilling December 2026 BP Energy Gas IDC-222 drilling rig 1000 hp Iraq Ministry of Oil Kirkuk production Iraqi Drilling Company well 202 ZPEC BP Kirkuk oilfield",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "A wide-angle, elevated overview captures an entire land-based oil exploration drilling site near Erbil in the Kurdistan region of Iraq. The symmetrical composition centers on the towering drilling mast, surrounded by a comprehensive base camp including modular living quarters, support vehicles, storage tanks, and heavy machinery across the arid landscape. Baghdad (IraqiNews.com) – Iraq’s Ministry of Oil announced on Saturday, December 19, 2026, that technical and engineering teams from the Iraqi Drilling Company (IDC) are continuing drilling operations on oil well 202 at the Bai Hassan oilfield in Kirkuk province. The well represents the first of four oil wells scheduled to be drilled under a project executed for China’s Zhongman Petroleum and Natural Gas Group (ZPEC) within the BP-operated field. According to a ministry statement, operations are being carried out by the IDC’s Second Operations Authority using the 1,000-horsepower IDC-222 drilling rig. Drilling has reached a current depth of 558 meters, with work proceeding in accordance with the approved technical program as well as quality and occupational safety standards. The ministry noted that the project reflects the IDC’s commitment to delivering its oilfield contracts and strengthening cooperation with international energy firms, supporting broader efforts to develop Kirkuk’s oilfields and boost Iraq’s national crude production. Tags: Bai Hassan oilfield drilling December 2026 BP Energy Gas IDC-222 drilling rig 1000 hp Iraq Ministry of Oil Kirkuk production Iraqi Drilling Company well 202 ZPEC BP Kirkuk oilfield",
+      "articleLead": "A wide-angle, elevated overview captures an entire land-based oil exploration drilling site near Erbil in the Kurdistan region of Iraq. The symmetrical composition centers on the towering drilling mast, surrounded by a comprehensive base camp including modular living quarters, support vehicles, storage tanks, and heavy machinery across the arid landscape. Baghdad (IraqiNews.com) – Iraq’s Ministry of Oil announced on Saturday, December 19, 2026, that technical and engineering teams from the Iraqi Drilling Company (IDC) are continuing drilling operations on oil well 202 at the Bai Hassan oilfield in Kirkuk province. The well represents the first of four oil wells scheduled to be drilled under a project executed for China’s Zhongman Petroleum and Natural Gas Group (ZPEC) within the BP-operate",
+      "sourceContentLevel": "body",
+      "fullText": "A wide-angle, elevated overview captures an entire land-based oil exploration drilling site near Erbil in the Kurdistan region of Iraq. The symmetrical composition centers on the towering drilling mast, surrounded by a comprehensive base camp including modular living quarters, support vehicles, storage tanks, and heavy machinery across the arid landscape. Baghdad (IraqiNews.com) – Iraq’s Ministry of Oil announced on Saturday, December 19, 2026, that technical and engineering teams from the Iraqi Drilling Company (IDC) are continuing drilling operations on oil well 202 at the Bai Hassan oilfield in Kirkuk province. The well represents the first of four oil wells scheduled to be drilled under a project executed for China’s Zhongman Petroleum and Natural Gas Group (ZPEC) within the BP-operated field. According to a ministry statement, operations are being carried out by the IDC’s Second Operations Authority using the 1,000-horsepower IDC-222 drilling rig. Drilling has reached a current depth of 558 meters, with work proceeding in accordance with the approved technical program as well as quality and occupational safety standards. The ministry noted that the project reflects the IDC’s commitment to delivering its oilfield contracts and strengthening cooperation with international energy firms, supporting broader efforts to develop Kirkuk’s oilfields and boost Iraq’s national crude production. Tags: Bai Hassan oilfield drilling December 2026 BP Energy Gas IDC-222 drilling rig 1000 hp Iraq Ministry of Oil Kirkuk production Iraqi Drilling Company well 202 ZPEC BP Kirkuk oilfield",
+      "originalTextLength": 1597,
+      "detailsKo": [
+        "이라크 드릴링 회사(IDC), 바이 하산 유전에서 유정 202 굴착 중.",
+        "중국의 중만 석유 및 천연가스 그룹(ZPEC) 프로젝트의 일환.",
+        "BP가 운영하는 유전에서 진행되는 작업.",
+        "현재 굴착 깊이 558미터 도달.",
+        "1,000마력 IDC-222 드릴링 장비 사용.",
+        "작업은 승인된 기술 프로그램에 따라 진행."
+      ],
+      "reportBullet": "2026-12-19, 이라크 드릴링 회사, 바이 하산 유전 유정 202에서 558미터 굴착 완료.",
+      "reportSubBullets": [
+        "IDC의 두 번째 작업 권한에 의해 진행.",
+        "품질 및 직업 안전 기준 준수."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "4a67374b954fba5239cd71f913bf49d1a601f708ca7d4696bece8a1a6006c347",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
+    },
+    {
       "title": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\"",
       "titleKo": "이라크 니나와주, 투자 허가 두 건 발급",
       "summaryKo": "이라크 국가투자위원회가 니나와주에서 '와탄' 이니셔티브에 따라 두 건의 투자 허가를 발급하였다.",
@@ -14956,6 +15115,159 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "الجهد الخدمي يعلن المباشرة بمشاريع البنى التحتية في جرف النصر » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 주프 알나스르에서 인프라 프로젝트 착수 발표",
+      "summaryKo": "이라크 정부가 주프 알나스르 지역에서 인프라 프로젝트를 시작한다고 발표함.\n이 프로젝트는 지역 사회의 발전을 목표로 하며, 다양한 인프라 시설이 포함될 예정임.\n구체적인 예산이나 일정은 언급되지 않음.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-19T12:39:12.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdmpudGZrTXBONVRvOUhGbDZBa18tNUluQzlJQXVtd3lCUXhDUV9EZlFxcmlYUkNlYTJxN1VsVE5yYW5CNGFjNzN1WVo?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "الجهد الخدمي يعلن المباشرة بمشاريع البنى التحتية في جرف النصر » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부, 주프 알나스르에서 인프라 프로젝트 착수 발표",
+        "프로젝트는 지역 사회 발전을 목표로 함",
+        "다양한 인프라 시설 포함 예정",
+        "구체적인 예산 및 일정 미제공"
+      ],
+      "reportBullet": "2026-12-19, 이라크 정부, 주프 알나스르 인프라 프로젝트 착수 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "18b23f09242318c504bd16c3d4f0feb7485d2424dcc2c895b568e1f2096865f8",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
+    },
+    {
+      "title": "الجهد الخدمي يعلن المباشرة بمشاريع البنى التحتية في جرف النصر",
+      "titleKo": "이라크, 주거지 복귀를 위한 인프라 프로젝트 착수",
+      "summaryKo": "이라크 정부의 서비스 및 엔지니어링 팀이 주거지 복귀를 위한 인프라 프로젝트를 시작했다.\n이들은 행정 절차를 간소화하여 빠른 프로젝트 실행을 목표로 하고 있다.\n프로젝트에는 물 공급, 하수도, 건강 및 교육 부문이 포함된다.\n이 팀은 지역 주민의 요구에 즉각적으로 대응하고 있으며, 공공 건설 회사들이 직접 실행하는 방식으로 진행된다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-19T12:39:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4285429",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد - واع - نصار الحاج أكد فريق الجهد الخدمي والهندسي، اليوم السبت، وضع خطة متكاملة لتنفيذ مشاريع خدمية تهيئ عودة النازحين إلى جرف النصر، فيما اشار إلى تجاوز الروتين والبيروقراطية لتسريع تنفيذ المشاريع الخدمية في مناطق عودة النازحين. وقال رئيس فريق الجهد الخدمي والهندسي في مكتب رئيس مجلس الوزرا...",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد - واع - نصار الحاج أكد فريق الجهد الخدمي والهندسي، اليوم السبت، وضع خطة متكاملة لتنفيذ مشاريع خدمية تهيئ عودة النازحين إلى جرف النصر، فيما اشار إلى تجاوز الروتين والبيروقراطية لتسريع تنفيذ المشاريع الخدمية في مناطق عودة النازحين. وقال رئيس فريق الجهد الخدمي والهندسي في مكتب رئيس مجلس الوزراء، حسين فرج الحسناوي، لوكالة الأنباء العراقية (واع): إن \"فريق الجهد الخدمي والهندسي يسعى جاهداً إلى التنفيذ الفوري لتوجيهات ورؤية رئيس مجلس الوزراء، والمضي قدماً بالمباشرة بكافة أعمال البنى التحتية في جرف النصر، ومنها مشاريع الماء والماء البلدي والمجاري الأساسية، فضلاً عن أعمال القطاع الصحي والتربوي والقطاعات الخدمية الأخرى\". وأضاف أن \"أعمال الفريق في جرف النصر ومناطق أخرى، من بينها مناطق في صلاح الدين ، تتمحور حول تمكين عودة النازحين، تنفيذاً لتوجيهات رئيس مجلس الوزراء التي أولت عناية خاصة لهذه المناطق، من خلال دخول الفريق وتقديم الخدمات لأهاليها بأسرع وقت ممكن، والاستجابة الفورية لمناشدات المواطنين\". وأوضح أن \"الفريق يعد كشوفات فنية بالتنسيق مع ممثليه في المحافظات، تتم المصادقة عليها بصورة سريعة وفورية، ثم تنفيذها بأسلوب التنفيذ المباشر من قبل الشركات العامة الأربع التابعة لوزارة الإعمار والإسكان، عبر لجان تنفيذ مباشر تابعة لتلك الشركات، وفق أسلوب التنفيذ المباشر رقم (2) لسنة 2019\". وتابع أن \"فريق الجهد الخدمي والهندسي يتجاوز الروتين والبيروقراطية، ويقدم الخدمات وفق المواصفات المطلوبة وبأفضل وأسرع صورة\"، مبيناً أن \"هناك خطة متكاملة تستند إلى توجيهات رئيس مجلس الوزراء ورؤيته بشأن تلك المناطق، وتتضمن أولويات تترجم إلى أهداف ومشاريع تنفذ على أرض الواقع\". وأشار إلى أن \"هذه المشاريع تشمل البنى التحتية والمقومات الأساسية اللازمة لعودة النازحين واستمرار تقديم الخدمات، ولا سيما قطاعات الماء والبلديات والمجاري والصحة والتعليم والقطاعات الأخرى\"، مؤكدا أن \"الفريق يسعى جاهداً إلى تقديم أفضل الخدمات لجميع أبناء العراق\".",
+      "fullText": "بغداد - واع - نصار الحاج أكد فريق الجهد الخدمي والهندسي، اليوم السبت، وضع خطة متكاملة لتنفيذ مشاريع خدمية تهيئ عودة النازحين إلى جرف النصر، فيما اشار إلى تجاوز الروتين والبيروقراطية لتسريع تنفيذ المشاريع الخدمية في مناطق عودة النازحين. وقال رئيس فريق الجهد الخدمي والهندسي في مكتب رئيس مجلس الوزراء، حسين فرج الحسناوي، لوكالة الأنباء العراقية (واع): إن \"فريق الجهد الخدمي والهندسي يسعى جاهداً إلى التنفيذ الفوري لتوجيهات ورؤية رئيس مجلس الوزراء، والمضي قدماً بالمباشرة بكافة أعمال البنى التحتية في جرف النصر، ومنها مشاريع الماء والماء البلدي والمجاري الأساسية، فضلاً عن أعمال القطاع الصحي والتربوي والقطاعات الخدمية الأخرى\". وأضاف أن \"أعمال الفريق في جرف النصر ومناطق أخرى، من بينها مناطق في صلاح الدين ، تتمحور حول تمكين عودة النازحين، تنفيذاً لتوجيهات رئيس مجلس الوزراء التي أولت عناية خاصة لهذه المناطق، من خلال دخول الفريق وتقديم الخدمات لأهاليها بأسرع وقت ممكن، والاستجابة الفورية لمناشدات المواطنين\". وأوضح أن \"الفريق يعد كشوفات فنية بالتنسيق مع ممثليه في المحافظات، تتم المصادقة عليها بصورة سريعة وفورية، ثم تنفيذها بأسلوب التنفيذ المباشر من قبل الشركات العامة الأربع التابعة لوزارة الإعمار والإسكان، عبر لجان تنفيذ مباشر تابعة لتلك الشركات، وفق أسلوب التنفيذ المباشر رقم (2) لسنة 2019\". وتابع أن \"فريق الجهد الخدمي والهندسي يتجاوز الروتين والبيروقراطية، ويقدم الخدمات وفق المواصفات المطلوبة وبأفضل وأسرع صورة\"، مبيناً أن \"هناك خطة متكاملة تستند إلى توجيهات رئيس مجلس الوزراء ورؤيته بشأن تلك المناطق، وتتضمن أولويات تترجم إلى أهداف ومشاريع تنفذ على أرض الواقع\". وأشار إلى أن \"هذه المشاريع تشمل البنى التحتية والمقومات الأساسية اللازمة لعودة النازحين واستمرار تقديم الخدمات، ولا سيما قطاعات الماء والبلديات والمجاري والصحة والتعليم والقطاعات الأخرى\"، مؤكدا أن \"الفريق يسعى جاهداً إلى تقديم أفضل الخدمات لجميع أبناء العراق\".",
+      "articleLead": "بغداد - واع - نصار الحاج أكد فريق الجهد الخدمي والهندسي، اليوم السبت، وضع خطة متكاملة لتنفيذ مشاريع خدمية تهيئ عودة النازحين إلى جرف النصر، فيما اشار إلى تجاوز الروتين والبيروقراطية لتسريع تنفيذ المشاريع الخدمية في مناطق عودة النازحين. وقال رئيس فريق الجهد الخدمي والهندسي في مكتب رئيس مجلس الوزراء، حسين فرج الحسناوي، لوكالة الأنباء العراقية (واع): إن \"فريق الجهد الخدمي والهندسي يسعى جاهداً إلى التنفيذ الفوري لتوجيهات ورؤية رئيس مجلس الوزراء، والمضي قدماً بالمباشرة بكافة أعمال البنى التحتية في جرف النصر، ومنها مشاريع الماء والماء البلدي والمجاري الأساسية، فضلاً عن أعمال القطاع الصحي والتربوي والقطاعات الخدمية الأخرى\". وأضاف أن \"أعمال الفريق في جرف النصر ومناطق أخرى، من بينها مناطق في صلاح الدين ، تتمحور حول تمكين عودة النازحين، تنفيذاً لتوجيهات رئيس مجلس الوزراء التي أولت عناية خاصة لهذه ال",
+      "originalTextLength": 1729,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4285429",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "서비스 및 엔지니어링 팀이 주거지 복귀를 위한 인프라 프로젝트 착수.",
+        "프로젝트에는 물 공급, 하수도, 건강 및 교육 부문 포함.",
+        "행정 절차 간소화로 빠른 프로젝트 실행 목표.",
+        "지역 주민의 요구에 즉각적으로 대응.",
+        "공공 건설 회사들이 직접 실행하는 방식으로 진행.",
+        "총체적인 계획 수립 및 우선순위 설정."
+      ],
+      "reportBullet": "12.19, 이라크 정부, 인프라 프로젝트 착수.",
+      "reportSubBullets": [
+        "주거지 복귀를 위한 인프라 프로젝트에 물 공급 및 하수도 포함.",
+        "공공 건설 회사들이 직접 실행하는 방식으로 진행."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "c7882cbef7062cad8843e0692045f996cebc73685d8f36951afa12e5bfd8da63",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
+    },
+    {
+      "title": "محمد سمعان اغا :كركوك بحاجة لمنظومة كاميرات",
+      "titleKo": "이라크 커르쿠크, 감시 카메라 설치 필요성 강조",
+      "summaryKo": "이라크 커르쿠크의 국가장관 모하메드 사마안 아가가 커르쿠크에서 보안 기구와 관련 기관으로 구성된 공동 작업팀을 결성했다고 발표.\n그는 기자회견에서 커르쿠크의 주요 도로에 감시 카메라 설치의 필요성을 강조하며, 이는 범죄자 식별 및 법정에 제출하는 데 중요하다고 언급.\n아가는 이 조치를 커르쿠크 주지사로 재직할 당시에도 여러 차례 요구했다고 덧붙임.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-19T11:40:30.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332050",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية كركوك / نينا /أعلن وزير الدولة محمد سمعان اغا ، تشكيل فريق عمل مشترك من الأجهزة الأمنية والجهات المعنية في كركوك، لمتابعة ملابسات وفاة نجل الرئيس السابق للجبهة التركمانية العراقية حسن توران. وأكد خلال مؤتمر صحفي اثناء مراسم تشييع جثمان نجل حسن توران، حاجة كركوك الماسة إلى نصب كاميرات المراقبة، ولا سيما على الطرق الحيوية، ومنها طرق السليمانية وليلان وشارع المطار، مشيراً إلى أنه طالب بهذا الإجراء مراراً خلال توليه منصب محافظ كركوك. وأضاف أنه سيجدد مطالبته أمام رئيس الوزراء بضرورة نصب الكاميرات، لما لها من أهمية في كشف مرتكبي الجرائم وتحديد هوياتهم وتقديمهم إلى العدالة/انتهى",
+      "cleanText": "كركوك / نينا /أعلن وزير الدولة محمد سمعان اغا ، تشكيل فريق عمل مشترك من الأجهزة الأمنية والجهات المعنية في كركوك، لمتابعة ملابسات وفاة نجل الرئيس السابق للجبهة التركمانية العراقية حسن توران. وأكد خلال مؤتمر صحفي اثناء مراسم تشييع جثمان نجل حسن توران، حاجة كركوك الماسة إلى نصب كاميرات المراقبة، ولا سيما على الطرق الحيوية، ومنها طرق السليمانية وليلان وشارع المطار، مشيراً إلى أنه طالب بهذا الإجراء مراراً خلال توليه منصب محافظ كركوك. وأضاف أنه سيجدد مطالبته أمام رئيس الوزراء بضرورة نصب الكاميرات، لما لها من أهمية في كشف مرتكبي الجرائم وتحديد هوياتهم وتقديمهم إلى العدالة/انتهى",
+      "articleLead": "كركوك / نينا /أعلن وزير الدولة محمد سمعان اغا ، تشكيل فريق عمل مشترك من الأجهزة الأمنية والجهات المعنية في كركوك، لمتابعة ملابسات وفاة نجل الرئيس السابق للجبهة التركمانية العراقية حسن توران. وأكد خلال مؤتمر صحفي اثناء مراسم تشييع جثمان نجل حسن توران، حاجة كركوك الماسة إلى نصب كاميرات المراقبة، ولا سيما على الطرق الحيوية، ومنها طرق السليمانية وليلان وشارع المطار، مشيراً إلى أنه طالب بهذا الإجراء مراراً خلال توليه منصب محافظ كركوك. وأضاف أنه سيجدد مطالبته أمام رئيس الوزراء بضرورة نصب الكاميرات، لما لها من أهمية في كشف مرتكبي الجرائم وتحديد هوياتهم وتقديمهم إلى العدالة/انتهى",
+      "sourceContentLevel": "body",
+      "fullText": "كركوك / نينا /أعلن وزير الدولة محمد سمعان اغا ، تشكيل فريق عمل مشترك من الأجهزة الأمنية والجهات المعنية في كركوك، لمتابعة ملابسات وفاة نجل الرئيس السابق للجبهة التركمانية العراقية حسن توران. وأكد خلال مؤتمر صحفي اثناء مراسم تشييع جثمان نجل حسن توران، حاجة كركوك الماسة إلى نصب كاميرات المراقبة، ولا سيما على الطرق الحيوية، ومنها طرق السليمانية وليلان وشارع المطار، مشيراً إلى أنه طالب بهذا الإجراء مراراً خلال توليه منصب محافظ كركوك. وأضاف أنه سيجدد مطالبته أمام رئيس الوزراء بضرورة نصب الكاميرات، لما لها من أهمية في كشف مرتكبي الجرائم وتحديد هوياتهم وتقديمهم إلى العدالة/انتهى",
+      "originalTextLength": 578,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "모하메드 사마안 아가, 커르쿠크에서 공동 작업팀 결성 발표",
+        "감시 카메라 설치 필요성 강조, 특히 주요 도로에",
+        "커르쿠크 주지사 재직 시절에도 이 조치를 요구함",
+        "범죄자 식별 및 법정 제출을 위한 중요성 언급",
+        "기자회견 중 아가, 감시 카메라 설치 요청 재확인"
+      ],
+      "reportBullet": "2026-12-19, 커르쿠크, 감시 카메라 설치 필요성 강조.",
+      "reportSubBullets": [
+        "모하메드 사마안 아가, 공동 작업팀 결성 발표.",
+        "주요 도로에 감시 카메라 설치 필요성 언급."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "1bc39ad1ec29af04b0d25172e9c21d7866b7f215c381569fd51ed9f230ab89d5",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
     },
     {
       "title": "الكهرباء: المباشرة بتأهيل الشبكة الكهربائية في جرف النصر وتشغيل ثلاثة مغذيات",
@@ -27247,6 +27559,61 @@
       "firstSeenAt": "2026-12-19T07:52:12.639Z",
       "aiInputFingerprint": "28e44696f47443f88d04690f191a0edf48c7c0f7a016c5307ec24bc76a7446ba",
       "aiProcessedAt": "2026-12-19T07:52:12.639Z"
+    },
+    {
+      "title": "الديمقراطي والاتحاد الوطني يجتمعان في بغداد لبحث الموازنة والقضايا العالقة",
+      "titleKo": "이라크 바그다드에서 민주당과 국가연합당 회의 개최",
+      "summaryKo": "민주당과 국가연합당이 바그다드에서 회의를 개최한다.\n이번 회의에서는 예산과 바그다드와 아르빌 간의 미해결 문제를 논의할 예정이다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-19T07:29:09.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/politics/584194/%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%AC%D8%AA%D9%85%D8%B9%D8%A7%D9%86-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%84%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%B9",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – سياسي أفاد مصدر سياسي، اليوم السبت، بأن الحزب الديمقراطي الكردستاني والاتحاد الوطني الكردستاني سيعقدان اجتماعاً في العاصمة الاتحادية بغداد. السومرية نيوز – سياسي أفاد مصدر سياسي، اليوم السبت، بأن الحزب الديمقراطي الكردستاني والاتحاد الوطني الكردستاني سيعقدان اجتماعاً في العاصمة الاتحادية بغداد . وقال المصدر لـ السومرية نيوز ، إن \"الاجتماع سيبحث ملف الموازنة والقضايا العالقة بين بغداد وأربيل\".",
+      "cleanText": "السومرية نيوز – سياسي أفاد مصدر سياسي، اليوم السبت، بأن الحزب الديمقراطي الكردستاني والاتحاد الوطني الكردستاني سيعقدان اجتماعاً في العاصمة الاتحادية بغداد . وقال المصدر لـ السومرية نيوز ، إن \"الاجتماع سيبحث ملف الموازنة والقضايا العالقة بين بغداد وأربيل\".",
+      "articleLead": "السومرية نيوز – سياسي أفاد مصدر سياسي، اليوم السبت، بأن الحزب الديمقراطي الكردستاني والاتحاد الوطني الكردستاني سيعقدان اجتماعاً في العاصمة الاتحادية بغداد . وقال المصدر لـ السومرية نيوز ، إن \"الاجتماع سيبحث ملف الموازنة والقضايا العالقة بين بغداد وأربيل\".",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – سياسي أفاد مصدر سياسي، اليوم السبت، بأن الحزب الديمقراطي الكردستاني والاتحاد الوطني الكردستاني سيعقدان اجتماعاً في العاصمة الاتحادية بغداد . وقال المصدر لـ السومرية نيوز ، إن \"الاجتماع سيبحث ملف الموازنة والقضايا العالقة بين بغداد وأربيل\".",
+      "originalTextLength": 255,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "민주당과 국가연합당 회의 개최",
+        "회의 장소: 바그다드",
+        "회의 주제: 예산 및 미해결 문제",
+        "회의 날짜: 2026년 12월 19일",
+        "정치적 배경: 바그다드와 아르빌 간의 관계"
+      ],
+      "reportBullet": "12.19, 민주당과 국가연합당, 바그다드에서 회의 개최.",
+      "reportSubBullets": [
+        "예산과 미해결 문제 논의."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "민주당",
+        "국가연합당"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T12:41:20.832Z",
+      "aiInputFingerprint": "70118dfc08ba1e4e3314d4a215baa42ee31c24dc24e36264044671cbd2d1bbbf",
+      "aiProcessedAt": "2026-12-19T12:41:20.832Z"
     },
     {
       "title": "النفط يحقق أكبر مكاسب أسبوعية في شهرين رغم هجمات الشرق الأوسط",
@@ -39547,23 +39914,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 186,
-    "aiProcessed": 5,
-    "added": 2,
+    "aiProcessed": 7,
+    "added": 7,
     "changed": 0,
-    "excluded": 7,
+    "excluded": 5,
     "failed": 0,
-    "retained": 708,
+    "retained": 710,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-19T11:35:33.283Z",
+  "lastNewArticleAt": "2026-12-19T12:41:20.832Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
