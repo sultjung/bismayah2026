@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-19T02:42:50.867Z",
+  "generatedAt": "2026-12-19T03:35:48.063Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -32,15 +32,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 1
-    },
-    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 1,
       "ok": true,
@@ -50,12 +41,21 @@
       "afterFilter": 2
     },
     {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
+      "afterFilter": 1
+    },
+    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
+      "beforeFilter": 2,
       "afterFilter": 1
     },
     {
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 22,
       "afterFilter": 4
     },
     {
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 1
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 1
     },
     {
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 6
+      "beforeFilter": 19,
+      "afterFilter": 5
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -154,8 +154,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 4
+      "beforeFilter": 17,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 15,
       "afterFilter": 6
     },
     {
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
+      "beforeFilter": 63,
       "afterFilter": 7
     },
     {
@@ -226,8 +226,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 15
+      "beforeFilter": 14,
+      "afterFilter": 14
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -235,8 +235,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
-      "afterFilter": 27
+      "beforeFilter": 44,
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 92,
-      "afterFilter": 78
+      "beforeFilter": 89,
+      "afterFilter": 74
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -316,8 +316,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
-      "afterFilter": 19
+      "beforeFilter": 65,
+      "afterFilter": 17
     }
   ],
   "articles": [
@@ -13890,13 +13890,13 @@
     }
   ],
   "incremental": {
-    "reused": 360,
+    "reused": 354,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 333,
+    "retained": 340,
     "pending": 0,
     "deferred": 0
   },
@@ -13907,7 +13907,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
