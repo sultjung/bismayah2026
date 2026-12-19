@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-19T22:41:41.704Z",
+  "generatedAt": "2026-12-19T23:00:04.787Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 5
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -119,13 +110,13 @@
       "afterFilter": 2
     },
     {
-      "query": "\"مجمع بسماية\"",
+      "query": "\"مشروع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 2,
+      "rateLimits": 2,
       "beforeFilter": 10,
-      "afterFilter": 8
+      "afterFilter": 5
     },
     {
       "query": "\"شقق بسماية\"",
@@ -135,6 +126,15 @@
       "rateLimits": 0,
       "beforeFilter": 4,
       "afterFilter": 3
+    },
+    {
+      "query": "\"مجمع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 2,
+      "rateLimits": 2,
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 8,
+      "afterFilter": 8
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 7
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 8
+      "beforeFilter": 23,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -314,7 +314,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 1
+      "afterFilter": 2
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -331,7 +331,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 5
     },
     {
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 5
     },
     {
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 12
+      "beforeFilter": 22,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -583,8 +583,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 0
+      "beforeFilter": 11,
+      "afterFilter": 1
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
@@ -592,8 +592,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 0
+      "beforeFilter": 5,
+      "afterFilter": 1
     },
     {
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 1
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 324,
-      "afterFilter": 27,
+      "beforeFilter": 325,
+      "afterFilter": 26,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 3
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -41518,13 +41518,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 197,
-    "aiProcessed": 1,
+    "reused": 193,
+    "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 736,
+    "retained": 740,
     "pending": 0,
     "deferred": 0
   },
@@ -41535,7 +41535,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
