@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-19T04:34:39.240Z",
+  "generatedAt": "2026-12-19T05:34:55.838Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 695,
+  "count": 696,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -37,8 +37,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 1
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -55,8 +55,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 1
+      "beforeFilter": 1,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -77,22 +77,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 4
+      "beforeFilter": 17,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 3
+      "beforeFilter": 5,
+      "afterFilter": 2
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 1
     },
     {
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 59,
       "afterFilter": 7
     },
     {
@@ -217,8 +217,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 50,
-      "afterFilter": 3
+      "beforeFilter": 45,
+      "afterFilter": 4
     },
     {
       "query": "비스마야",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 92,
-      "afterFilter": 78
+      "beforeFilter": 89,
+      "afterFilter": 74
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 63,
-      "afterFilter": 44
+      "afterFilter": 43
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 11
+      "beforeFilter": 12,
+      "afterFilter": 12
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -316,8 +316,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 65,
-      "afterFilter": 17
+      "beforeFilter": 63,
+      "afterFilter": 16
     }
   ],
   "articles": [
@@ -9944,6 +9944,25 @@
       "firstSeenAt": "2026-12-17T16:36:59.149Z"
     },
     {
+      "title": "한화에어로, 노르웨이 KSAT과 맞손…글로벌 우주발사 인프라 확보 - 아시아경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "아시아경제",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU1Q4aUVUX1pPLXlsc3BkR0dxOHp0U1JRWnI0T0dneVlvUHdnb2ZMenZJZ2prTWlSUjhEZ0FsUXFKYVlyb0xUQUVReERoUWRJYzFTNU5JcTkyQVBrSVJaYm9KUFJQMTVYWi1RMUlCOXVuTXd5a3BOSC1rQUxnVFAtVzln?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화에어로, 노르웨이 KSAT과 맞손…글로벌 우주발사 인프라 확보 아시아경제",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-19T05:34:55.838Z"
+    },
+    {
       "title": "한화비전, 아워홈에 445억 지분투자…\"AI CCTV 인프라 시너지\" - 파이낸셜뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -13909,24 +13928,24 @@
     }
   ],
   "incremental": {
-    "reused": 356,
+    "reused": 351,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 338,
+    "retained": 344,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-19T04:34:39.240Z",
+  "lastNewArticleAt": "2026-12-19T05:34:55.838Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
