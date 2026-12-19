@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-19T10:33:09.877Z",
+  "generatedAt": "2026-12-19T11:35:33.283Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 697,
+  "count": 698,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -73,8 +73,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 1,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -140,22 +140,22 @@
       "afterFilter": 2
     },
     {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 5
-    },
-    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 4
+    },
+    {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 18,
+      "afterFilter": 5
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -172,8 +172,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 1,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -190,7 +190,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 99,
+      "beforeFilter": 98,
       "afterFilter": 90
     },
     {
@@ -226,8 +226,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 13
+      "beforeFilter": 14,
+      "afterFilter": 14
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -236,7 +236,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 41,
-      "afterFilter": 23
+      "afterFilter": 24
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 74
+      "beforeFilter": 86,
+      "afterFilter": 72
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 19
+      "beforeFilter": 24,
+      "afterFilter": 20
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 66,
+      "beforeFilter": 67,
       "afterFilter": 20
     }
   ],
@@ -12309,6 +12309,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "이라크 친이란 민병대, 무장해제 최후통첩 거부…긴장 고조 - 연합뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-19T09:00:23.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOaXN6WXNuSGo3UTNENXFuMEV3Z05hdzNKR3BYTHJYczltTW5Mc1J0eU5JNlAxbXZ2NVExZ1VPRjNZTC1aZmtRSHBNSjlRVmRPR3JqQURxOTdZRmvSAWBBVV95cUxNZnJ6M3ZtOGVkMkV0QlQwaURwbEdTemlIdlQzUzQ2bWFQdjdqM1hpVkJKNm9naVlkak9UTGdqWDU4ZFpJcjc0Mk5jVGV4cjNHb2FreHV4bzRBal92b2ZjUW8?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "이라크 친이란 민병대, 무장해제 최후통첩 거부…긴장 고조 연합뉴스",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-19T11:35:33.283Z"
+    },
+    {
       "title": "국방부장관, 이라크 총리 예방, 국방부장관 및 내무부장관과 각각 회담 - 서울Pn",
       "titleKo": "",
       "summaryKo": "",
@@ -13947,24 +13966,24 @@
     }
   ],
   "incremental": {
-    "reused": 352,
+    "reused": 351,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 345,
+    "retained": 346,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-19T06:36:35.977Z",
+  "lastNewArticleAt": "2026-12-19T11:35:33.283Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
