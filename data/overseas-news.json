@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-19T08:43:03.407Z",
+  "generatedAt": "2026-12-19T09:39:08.472Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 890,
+  "count": 891,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -80,7 +80,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"بسمايه\"",
@@ -272,22 +272,22 @@
       "afterFilter": 7
     },
     {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 6
-    },
-    {
       "query": "\"العراق\" \"وحدات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
+    },
+    {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 14,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 8
     },
     {
@@ -385,7 +385,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 13,
       "afterFilter": 4
     },
     {
@@ -457,8 +457,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 18
+      "beforeFilter": 30,
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 22
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,8 +601,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 1
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -612,15 +621,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -636,7 +636,7 @@
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 321,
-      "afterFilter": 23,
+      "afterFilter": 20,
       "details": [
         {
           "id": "alrabiaa",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 9
+              "count": 10
             }
           ],
-          "candidateCount": 9,
-          "parsedCount": 9,
+          "candidateCount": 10,
+          "parsedCount": 10,
           "matchedCount": 5
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 12,
-          "parsedCount": 12,
+          "parsedCount": 11,
           "matchedCount": 0
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 3
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -19865,49 +19865,6 @@
       "aiProcessedAt": "2026-12-11T10:13:37.178Z"
     },
     {
-      "title": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크 건설부 장관, 디와니야의 인프라 프로젝트 점검",
-      "summaryKo": "이라크 건설부 장관이 디와니야에서 진행 중인 인프라 프로젝트와 서비스 개선 상황을 점검하였다.\n이 회의는 지역 발전을 위한 중요한 조치로 해석된다.\n디와니야의 인프라 프로젝트 진행 상황 점검\n서비스 개선을 위한 조치 논의.\n지역 발전을 위한 중요성 강조.\n인프라 프로젝트의 진행 상황을 면밀히 검토.\n지역 서비스 개선을 위한 필요 조치 논의.\n디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-10T19:11:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaDhrOWJkaXNfYmtPbERnaHFQRlJtMTVFWFd0dXJyUFF5SGplWDZFRW1oSW9kV2s4N3l3S1pBYldNUXBlTG9UOGhRazg?oc=5",
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "category": "overseas",
-      "description": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "디와니야의 인프라 프로젝트 진행 상황 점검",
-        "서비스 개선을 위한 조치 논의",
-        "지역 발전을 위한 중요성 강조"
-      ],
-      "reportBullet": "12.13, 이라크 건설부, 디와니야 인프라 프로젝트 점검.",
-      "reportSubBullets": [
-        "인프라 프로젝트의 진행 상황을 면밀히 검토.",
-        "지역 서비스 개선을 위한 필요 조치 논의."
-      ],
-      "reportImplication": "디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
-      "firstSeenAt": "2026-12-13T18:29:12.950Z",
-      "aiInputFingerprint": "2cb1de9912859b86a1b19fb1ca9632d9201efcd6c91708e31a32f4ec1bc88bda",
-      "aiProcessedAt": "2026-12-13T18:29:12.950Z"
-    },
-    {
       "title": "ائتلاف الإعمار والتنمية في الذكرى التاسعة لإعلان النصر : العراق يستحق دولة قوية - المسلة الحدث كما حدث",
       "titleKo": "이라크, 강력한 국가를 요구하다",
       "summaryKo": "이라크의 재건과 발전을 위한 연합이 9주년 기념일을 맞아 강력한 국가의 필요성을 강조하였다.\n이라크의 정치적 안정과 경제적 발전을 위한 강력한 국가의 필요성이 부각됨.",
@@ -20207,6 +20164,49 @@
       "firstSeenAt": "2026-12-10T06:49:14.108Z",
       "aiInputFingerprint": "ca974d4d9974a10c793167130d60f8bf03b1b5c9c2186ae7ab7601e686c84926",
       "aiProcessedAt": "2026-12-10T06:49:14.108Z"
+    },
+    {
+      "title": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 건설부 장관, 디와니야의 인프라 프로젝트 점검",
+      "summaryKo": "이라크 건설부 장관이 디와니야에서 진행 중인 인프라 프로젝트와 서비스 개선 상황을 점검하였다.\n이 회의는 지역 발전을 위한 중요한 조치로 해석된다.\n디와니야의 인프라 프로젝트 진행 상황 점검\n서비스 개선을 위한 조치 논의.\n지역 발전을 위한 중요성 강조.\n인프라 프로젝트의 진행 상황을 면밀히 검토.\n지역 서비스 개선을 위한 필요 조치 논의.\n디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-09T19:11:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaDhrOWJkaXNfYmtPbERnaHFQRlJtMTVFWFd0dXJyUFF5SGplWDZFRW1oSW9kV2s4N3l3S1pBYldNUXBlTG9UOGhRazg?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "وزير الإعمار يتابع مشاريع البنى التحتية وتحسين الواقع الخدمي في الديوانية » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "디와니야의 인프라 프로젝트 진행 상황 점검",
+        "서비스 개선을 위한 조치 논의",
+        "지역 발전을 위한 중요성 강조"
+      ],
+      "reportBullet": "12.13, 이라크 건설부, 디와니야 인프라 프로젝트 점검.",
+      "reportSubBullets": [
+        "인프라 프로젝트의 진행 상황을 면밀히 검토.",
+        "지역 서비스 개선을 위한 필요 조치 논의."
+      ],
+      "reportImplication": "디와니야 지역의 발전과 서비스 개선을 위한 지속적인 관심 필요.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-13T18:29:12.950Z",
+      "aiInputFingerprint": "2cb1de9912859b86a1b19fb1ca9632d9201efcd6c91708e31a32f4ec1bc88bda",
+      "aiProcessedAt": "2026-12-13T18:29:12.950Z"
     },
     {
       "title": "وزير المالية: نتعامل مع الأزمة الاقتصادية كفرصة لتسريع الإصلاحات المؤجلة",
@@ -26832,6 +26832,59 @@
       "firstSeenAt": "2026-11-30T03:54:54.971Z",
       "aiInputFingerprint": "9a7feb581fb26e2b3a7bc58e548099de6dc4d8a875ad3bb99d2d882b29e0985d",
       "aiProcessedAt": "2026-12-17T19:38:10.429Z"
+    },
+    {
+      "title": "العراق وروسيا يبحثان التحضيرات الجارية لعقد اجتماعات الدورة الحادية عشرة للجنة المشتركة",
+      "titleKo": "이라크와 러시아, 제11차 공동위원회 회의 준비 논의",
+      "summaryKo": "이라크 외교부의 이중관계 담당 차관인 니자르 카이르알라와 러시아 대사 티무르 비차킨이 제11차 이라크-러시아 공동위원회 회의 준비를 논의하였다.\n회의는 모스크바에서 개최될 예정이다.\n양측은 상호 협력 강화를 위한 양해각서 및 협정 체결을 위한 조정 방안을 논의하였다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-19T09:43:15.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332032",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد / نينا / بحث وكيل وزارة الخارجية للعلاقات الثنائية، السفير نزار الخيرالله، في مكتبه بمقر الوزارة، مع سفير روسيا الاتحادية لدى العراق، تيمور بيتشاتكين التحضيرات الجارية لعقد اجتماعات الدورة الحادية عشرة للجنة العراقية–الروسية المشتركة، المقرر انعقادها في العاصمة موسكو، وناقشا آليات التنسيق لاستكمال مذكرات التفاهم والاتفاقيات الثنائية، تمهيداً لتوقيعها على هامش اعمال اللجنة. واكد الجانبان خلال اللقاء ، بحسب بيان للخارجية ، اهمية مواصلة التنسيق والتشاور بشأن الملفات المطروحة، بما يسهم في تهيئة الظروف المناسبة لانجاح اعمال اللجنة والخروج بنتائج عملية تدعم مسارات التعاون المشترك\". كما اكدا ، ان العلاقات الثنائية بين العراق وروسيا الاتحادية ، تشهد تطوراً مستمراً في مختلف المجالات، بما يعزز آفاق التعاون ويفتح مجالات اوسع لتطوير الشراكة بين البلدين الصديقين./انتهى9",
+      "cleanText": "بغداد / نينا / بحث وكيل وزارة الخارجية للعلاقات الثنائية، السفير نزار الخيرالله، في مكتبه بمقر الوزارة، مع سفير روسيا الاتحادية لدى العراق، تيمور بيتشاتكين التحضيرات الجارية لعقد اجتماعات الدورة الحادية عشرة للجنة العراقية–الروسية المشتركة، المقرر انعقادها في العاصمة موسكو، وناقشا آليات التنسيق لاستكمال مذكرات التفاهم والاتفاقيات الثنائية، تمهيداً لتوقيعها على هامش اعمال اللجنة. واكد الجانبان خلال اللقاء ، بحسب بيان للخارجية ، اهمية مواصلة التنسيق والتشاور بشأن الملفات المطروحة، بما يسهم في تهيئة الظروف المناسبة لانجاح اعمال اللجنة والخروج بنتائج عملية تدعم مسارات التعاون المشترك\". كما اكدا ، ان العلاقات الثنائية بين العراق وروسيا الاتحادية ، تشهد تطوراً مستمراً في مختلف المجالات، بما يعزز آفاق التعاون ويفتح مجالات اوسع لتطوير الشراكة بين البلدين الصديقين./انتهى9",
+      "articleLead": "بغداد / نينا / بحث وكيل وزارة الخارجية للعلاقات الثنائية، السفير نزار الخيرالله، في مكتبه بمقر الوزارة، مع سفير روسيا الاتحادية لدى العراق، تيمور بيتشاتكين التحضيرات الجارية لعقد اجتماعات الدورة الحادية عشرة للجنة العراقية–الروسية المشتركة، المقرر انعقادها في العاصمة موسكو، وناقشا آليات التنسيق لاستكمال مذكرات التفاهم والاتفاقيات الثنائية، تمهيداً لتوقيعها على هامش اعمال اللجنة. واكد الجانبان خلال اللقاء ، بحسب بيان للخارجية ، اهمية مواصلة التنسيق والتشاور بشأن الملفات المطروحة، بما يسهم في تهيئة الظروف المناسبة لانجاح اعمال اللجنة والخروج بنتائج عملية تدعم مسارات التعاون المشترك\". كما اكدا ، ان العلاقات الثنائية بين العراق وروسيا الاتحادية ، تشهد تطوراً مستمراً في مختلف المجالات، بما يعزز آفاق التعاون ويفتح مجالات اوسع لتطوير الشراكة بين البلدين الصديقين./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / بحث وكيل وزارة الخارجية للعلاقات الثنائية، السفير نزار الخيرالله، في مكتبه بمقر الوزارة، مع سفير روسيا الاتحادية لدى العراق، تيمور بيتشاتكين التحضيرات الجارية لعقد اجتماعات الدورة الحادية عشرة للجنة العراقية–الروسية المشتركة، المقرر انعقادها في العاصمة موسكو، وناقشا آليات التنسيق لاستكمال مذكرات التفاهم والاتفاقيات الثنائية، تمهيداً لتوقيعها على هامش اعمال اللجنة. واكد الجانبان خلال اللقاء ، بحسب بيان للخارجية ، اهمية مواصلة التنسيق والتشاور بشأن الملفات المطروحة، بما يسهم في تهيئة الظروف المناسبة لانجاح اعمال اللجنة والخروج بنتائج عملية تدعم مسارات التعاون المشترك\". كما اكدا ، ان العلاقات الثنائية بين العراق وروسيا الاتحادية ، تشهد تطوراً مستمراً في مختلف المجالات، بما يعزز آفاق التعاون ويفتح مجالات اوسع لتطوير الشراكة بين البلدين الصديقين./انتهى9",
+      "originalTextLength": 773,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "회의는 모스크바에서 개최될 예정이다.",
+        "양측은 양해각서 및 협정 체결을 위한 조정 방안을 논의하였다.",
+        "이라크와 러시아 간의 관계는 다양한 분야에서 지속적으로 발전하고 있다.",
+        "양국 간의 협력 확대를 위한 조건을 마련하는 데 중점을 두었다.",
+        "회의의 성공적인 진행을 위한 적절한 조건을 조성하는 것이 중요하다."
+      ],
+      "reportBullet": "12.19, 이라크 외교부, 이라크-러시아 공동위원회 회의 준비 논의.",
+      "reportSubBullets": [
+        "회의는 모스크바에서 개최될 예정이다.",
+        "양측은 양해각서 및 협정 체결을 위한 조정 방안을 논의하였다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T09:39:08.472Z",
+      "aiInputFingerprint": "ca467f9cd4c9e0a51061c72828a69d6ae8cf9d5a41c8fb81787f06e708499be5",
+      "aiProcessedAt": "2026-12-19T09:39:08.472Z"
     },
     {
       "title": "خام البصرة المتوسط ضمن بدائل الصين لتعويض النفط الإيراني في 2027",
@@ -39239,18 +39292,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 190,
-    "aiProcessed": 5,
-    "added": 4,
+    "reused": 192,
+    "aiProcessed": 1,
+    "added": 1,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 4,
     "failed": 0,
-    "retained": 696,
+    "retained": 698,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-19T08:43:03.407Z",
+  "lastNewArticleAt": "2026-12-19T09:39:08.472Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
