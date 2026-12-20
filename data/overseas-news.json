@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-20T14:41:24.192Z",
+  "generatedAt": "2026-12-20T15:38:45.271Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 977,
+  "count": 978,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -137,15 +137,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -153,6 +144,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
+    },
+    {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,8 +259,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 14
+      "beforeFilter": 30,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -269,7 +269,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 9
+      "beforeFilter": 16,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 7
+      "beforeFilter": 15,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -416,15 +416,6 @@
       "afterFilter": 5
     },
     {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 12
-    },
-    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -432,6 +423,15 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 22,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 340,
-      "afterFilter": 34,
+      "beforeFilter": 326,
+      "afterFilter": 28,
       "details": [
         {
           "id": "alrabiaa",
@@ -711,8 +711,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 44,
-          "matchedCount": 4
+          "parsedCount": 45,
+          "matchedCount": 3
         },
         {
           "id": "iraq-parliament",
@@ -811,7 +811,7 @@
             {
               "url": "https://miliq.news/",
               "ok": true,
-              "count": 45
+              "count": 44
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 16
+          "matchedCount": 12
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 11
+              "count": 10
             }
           ],
-          "candidateCount": 11,
-          "parsedCount": 11,
+          "candidateCount": 10,
+          "parsedCount": 10,
           "matchedCount": 3
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 31,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -29241,6 +29241,56 @@
       "aiProcessedAt": "2026-12-20T05:37:51.646Z"
     },
     {
+      "title": "مصدر بشركة نفط #البصرة للجزيرة: توقف مؤقت لضخ النفط الخام بسبب استهداف ناقلة نفط بالمياه الإقليمة العراقية",
+      "titleKo": "이라크 해역에서 유조선 공격으로 원유 공급 일시 중단",
+      "summaryKo": "이라크 바스라의 석유 회사 소식통에 따르면, 이라크 해역에서 유조선이 공격받아 원유 공급이 일시 중단되었다.\n이 사건은 지역의 석유 생산 및 수출에 영향을 미칠 수 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-20T15:33:58.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286057",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "مصدر بشركة نفط #البصرة للجزيرة: توقف مؤقت لضخ النفط الخام بسبب استهداف ناقلة نفط بالمياه الإقليمة العراقية...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 바스라의 석유 회사 소식통 확인",
+        "유조선 공격으로 원유 공급 일시 중단",
+        "사건 발생 지역: 이라크 해역",
+        "공급 중단의 원인: 유조선 공격",
+        "사건 발생일: 2026년 12월 20일"
+      ],
+      "reportBullet": "12.20, 바스라 석유 회사, 원유 공급 일시 중단.",
+      "reportSubBullets": [
+        "이라크 해역에서 유조선 공격 발생.",
+        "원유 생산 및 수출에 미치는 영향 우려."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T15:38:45.271Z",
+      "aiInputFingerprint": "ce0b69ac79f2dfcf5cc9e451bc34b5a15e681812fa283daf366d5faa3e5d51d5",
+      "aiProcessedAt": "2026-12-20T15:38:45.271Z"
+    },
+    {
       "title": "الزيدي ورئيس مجلس النواب يؤكدان أهمية التنسيق والتكامل بين السلطتين التنفيذية والتشريعية",
       "titleKo": "이라크 정부, 행정 및 입법 기관 간 협력 강조",
       "summaryKo": "이라크 총리 알리 파흘 알자이디와 하원 의장 하이빗 하마드 알할부시가 행정 및 입법 기관 간의 협력과 통합의 중요성을 강조하였다.\n두 사람은 최근 회의에서 국가의 경제 및 서비스 현실과 관련된 여러 문제를 논의하였다.\n이들은 정부의 업무를 지원하는 중요한 법안의 통과 필요성을 강조하며, 정부의 실행 프로그램과 전략적 계획의 실행에 있어 장애물과 도전 과제를 해결할 수 있는 방안을 모색하였다.",
@@ -43781,24 +43831,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 204,
-    "aiProcessed": 4,
-    "added": 2,
+    "reused": 192,
+    "aiProcessed": 2,
+    "added": 1,
     "changed": 0,
-    "excluded": 9,
+    "excluded": 8,
     "failed": 0,
-    "retained": 771,
+    "retained": 785,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-20T14:41:24.192Z",
+  "lastNewArticleAt": "2026-12-20T15:38:45.271Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
