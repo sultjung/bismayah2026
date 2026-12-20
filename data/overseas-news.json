@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-20T05:37:51.646Z",
+  "generatedAt": "2026-12-20T06:36:25.716Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 939,
+  "count": 940,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 9
     },
     {
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 15,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 11
+      "beforeFilter": 23,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -596,6 +596,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 20,
+      "afterFilter": 1
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -603,15 +612,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 2
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 21,
-      "afterFilter": 1
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 326,
-      "afterFilter": 30,
+      "beforeFilter": 323,
+      "afterFilter": 29,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -711,7 +711,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 44,
           "matchedCount": 2
         },
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 13
+          "matchedCount": 12
         },
         {
           "id": "alawla",
@@ -986,12 +986,12 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 13
+              "count": 12
             }
           ],
-          "candidateCount": 13,
-          "parsedCount": 13,
-          "matchedCount": 7
+          "candidateCount": 12,
+          "parsedCount": 12,
+          "matchedCount": 6
         },
         {
           "id": "iraqinews",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 2
+          "parsedCount": 30,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -5885,6 +5885,52 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "فتح التقديم على قرض صندوق الإسكان العراقي لمدة 7 أيام",
+      "titleKo": "이라크 주택 기금 대출 신청 7일간 개방",
+      "summaryKo": "이라크 주택 기금의 대출 신청이 7일 동안 개방된다.\n이 대출은 주택 건설을 지원하기 위한 것으로, 신청자는 관련 요건을 충족해야 한다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-20T06:13:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4285789",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فتح التقديم على قرض صندوق الإسكان العراقي لمدة 7 أيام...",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "대출 신청 기간: 7일",
+        "대출 목적: 주택 건설 지원",
+        "신청 요건: 관련 요건 충족 필요"
+      ],
+      "reportBullet": "2026-12-20, 이라크 정부, 주택 기금 대출 신청 개방.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T06:36:25.716Z",
+      "aiInputFingerprint": "7369fa99764ebce5db45c2b12868731909158d664424c07b60d799cc2fd0c0b8",
+      "aiProcessedAt": "2026-12-20T06:36:25.716Z"
     },
     {
       "title": "التحول الرقمي يسبق إطلاق توزيع الأراضي السكنية في بغداد - شفقنا العراق",
@@ -39174,41 +39220,6 @@
     {
       "title": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق - بوابة بلوم",
       "titleKo": "이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획",
-      "summaryKo": "이집트가 이라크의 새로운 도시, 산업 및 교통 프로젝트에 참여할 계획을 발표함.\n이로 인해 양국 간의 협력이 강화될 것으로 기대됨.\n이집트의 참여로 이라크 건설 및 인프라 사업에 긍정적 영향을 미칠 가능성.",
-      "source": "بوابة بلوم",
-      "publishedAt": "2026-11-30T15:30:31.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNLWQzQTBqekRBbVVGMFNidnNHazBHcGpfNHY3dWRQRVdYMUxGeTd4TUNRSDNfMElsRlo3WkFCMG9JTzltNHRCVjVZT0lkQVUtUjRLUFFGX3l3eWxoVlZXMC1wNGJOMF84ckRTZWdUR3JvRTNoSEhYUFFTcWZvblVkbjRvRmw2WnhVYXNOcFhhWGFzdGlsQ2lDT3R0dEk1SnVfQ0czZnRyWUl6OHJHNlgwaVV3eF9ZVFVucnZpRWREOVdBTDBpb0FRQjRra3lNUU8wSEVYVXBLNTdSeldiRGhUNzRya3B1R19sR2pWNEVzT2Z2ZFVHazZoY01GM0w3R3JTNWxwenJVUjg2VzJnSFNfU09TSE1yRUFLN3lGcUJWZnlJYXFsMVVVUFlDYkY2dC1uQ0JKXzlsQlBmM1JPa0NuUGtWbDVxOE4zR0F1c201WHBCVzdZZjMyN1gwQ0NpX2dIYTVtZkhQNFBEbWpLRVE?oc=5",
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "category": "overseas",
-      "description": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق بوابة بلوم",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "11.30, 이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획 발표.",
-      "reportSubBullets": [],
-      "reportImplication": "이집트의 참여로 이라크 건설 및 인프라 사업에 긍정적 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-01T03:36:21.798Z",
-      "aiInputFingerprint": "5685fc333f802cf1810ec98f1c0ffef6d91fc200a2f45a8068a5766623b0fea9",
-      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
-    },
-    {
-      "title": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق - بوابة بلوم",
-      "titleKo": "이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획",
       "summaryKo": "이집트가 이라크의 새로운 도시, 산업 및 교통 프로젝트에 참여할 계획을 발표함.\n이로 인해 양국 간의 협력이 강화될 것으로 기대됨.\n이집트의 참여는 이라크 건설 시장에 긍정적인 영향을 미칠 가능성.",
       "source": "بوابة بلوم",
       "publishedAt": "2026-11-30T15:30:31.000Z",
@@ -39274,6 +39285,41 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-01T03:36:21.798Z",
       "aiInputFingerprint": "2c78e556a8b55f6d787bb68677ba77dda94fcd989ee4c74935f0d0dd9900b243",
+      "aiProcessedAt": "2026-12-01T03:36:21.798Z"
+    },
+    {
+      "title": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق - بوابة بلوم",
+      "titleKo": "이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획",
+      "summaryKo": "이집트가 이라크의 새로운 도시, 산업 및 교통 프로젝트에 참여할 계획을 발표함.\n이로 인해 양국 간의 협력이 강화될 것으로 기대됨.\n이집트의 참여로 이라크 건설 및 인프라 사업에 긍정적 영향을 미칠 가능성.",
+      "source": "بوابة بلوم",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNLWQzQTBqekRBbVVGMFNidnNHazBHcGpfNHY3dWRQRVdYMUxGeTd4TUNRSDNfMElsRlo3WkFCMG9JTzltNHRCVjVZT0lkQVUtUjRLUFFGX3l3eWxoVlZXMC1wNGJOMF84ckRTZWdUR3JvRTNoSEhYUFFTcWZvblVkbjRvRmw2WnhVYXNOcFhhWGFzdGlsQ2lDT3R0dEk1SnVfQ0czZnRyWUl6OHJHNlgwaVV3eF9ZVFVucnZpRWREOVdBTDBpb0FRQjRra3lNUU8wSEVYVXBLNTdSeldiRGhUNzRya3B1R19sR2pWNEVzT2Z2ZFVHazZoY01GM0w3R3JTNWxwenJVUjg2VzJnSFNfU09TSE1yRUFLN3lGcUJWZnlJYXFsMVVVUFlDYkY2dC1uQ0JKXzlsQlBmM1JPa0NuUGtWbDVxOE4zR0F1c201WHBCVzdZZjMyN1gwQ0NpX2dIYTVtZkhQNFBEbWpLRVE?oc=5",
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "category": "overseas",
+      "description": "مصر تخطط للمشاركة في مشروعات المدن الجديدة والصناعة والنقل بالعراق بوابة بلوم",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "11.30, 이집트, 이라크의 새로운 도시 및 산업 프로젝트 참여 계획 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트의 참여로 이라크 건설 및 인프라 사업에 긍정적 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T03:36:21.798Z",
+      "aiInputFingerprint": "5685fc333f802cf1810ec98f1c0ffef6d91fc200a2f45a8068a5766623b0fea9",
       "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
@@ -41822,24 +41868,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 192,
-    "aiProcessed": 5,
-    "added": 5,
+    "reused": 198,
+    "aiProcessed": 3,
+    "added": 1,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 7,
     "failed": 0,
-    "retained": 742,
+    "retained": 741,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-20T05:37:51.646Z",
+  "lastNewArticleAt": "2026-12-20T06:36:25.716Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
