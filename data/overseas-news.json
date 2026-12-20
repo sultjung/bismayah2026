@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-20T15:38:45.271Z",
+  "generatedAt": "2026-12-20T16:35:43.552Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 978,
+  "count": 982,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -83,7 +83,7 @@
       "afterFilter": 23
     },
     {
-      "query": "\"بسمايه\"",
+      "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -92,11 +92,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"بسمایه\"",
+      "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -137,6 +137,15 @@
       "afterFilter": 3
     },
     {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,15 +153,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
-    },
-    {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 7
+      "beforeFilter": 23,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,17 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 10
-    },
-    {
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 14
+      "beforeFilter": 15,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,8 +286,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 10
+    },
+    {
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 10
     },
     {
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 6
+      "beforeFilter": 16,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -416,6 +416,15 @@
       "afterFilter": 5
     },
     {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 22,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -423,15 +432,6 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 22,
-      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 12,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 326,
-      "afterFilter": 28,
+      "beforeFilter": 325,
+      "afterFilter": 27,
       "details": [
         {
           "id": "alrabiaa",
@@ -778,7 +778,7 @@
             {
               "url": "https://today-agency.net/",
               "ok": true,
-              "count": 43
+              "count": 44
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 12
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 10
+              "count": 9
             }
           ],
-          "candidateCount": 10,
-          "parsedCount": 10,
+          "candidateCount": 9,
+          "parsedCount": 9,
           "matchedCount": 3
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -15760,6 +15760,51 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "العراق: حراك حكومي لاستحصال 33 مليون دولار لإعمار مسقط رأس صدام - القدس العربي",
+      "titleKo": "이라크, 사담 후세인의 고향 복구를 위한 3,300만 달러 확보 노력",
+      "summaryKo": "이라크 정부가 사담 후세인의 고향 복구를 위해 3,300만 달러를 확보하기 위한 노력을 하고 있다.\n이 프로젝트는 지역 경제 회복과 관광 활성화를 목표로 하고 있다.",
+      "source": "القدس العربي",
+      "publishedAt": "2026-12-20T16:37:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNRkRDVkNubzFpMVhnZGxrSWxmTWwxSnV5VVNNNHpNejJFT0Z6YWpIOWhxcjNOTWpZUWx4NHpjRnowQ0U4bWJmdXlWVnZxTGZvSnVVVlp0UnRyaWF5ZUwtcXZYbV8tcDJzdm95U0NZNkJJYTRIUElhYnlSc1hqSXhrNlRnQUZidWFsMnRzYy1hS1RrZGZVRGVTZ01qcWJ2YWdmc202cWNFTzF6TTJCRVN4QlBkYU90YUhVeHJjNDRSRGFQaWVtOWZDSnk4NzkwVGIxa2lkVU9TNDQyejhWZUlCM05aS011Y0dNa19KR2JJUTlUZ1ZRSkhNd19HdGpjMGY4aXZKZXozdlVRZzF6dW5BM3R5REo2LUZfY2RVU3RQMjZPV3g1QldwSno2c0FvWDJTTXlYNllvWUFEQk83d2lfT3lB?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "العراق: حراك حكومي لاستحصال 33 مليون دولار لإعمار مسقط رأس صدام القدس العربي",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부가 사담 후세인의 고향 복구를 위한 자금 확보에 나섰다.",
+        "총 3,300만 달러의 예산이 필요하다.",
+        "프로젝트는 지역 경제 회복을 위한 중요한 단계로 평가된다.",
+        "관광 활성화도 이 프로젝트의 주요 목표 중 하나이다."
+      ],
+      "reportBullet": "12.20, 이라크 정부, 사담 후세인 고향 복구 자금 확보 노력.",
+      "reportSubBullets": [
+        "3,300만 달러의 예산 필요.",
+        "지역 경제 회복과 관광 활성화 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T16:35:43.552Z",
+      "aiInputFingerprint": "384afc48bd0f62cb8f6d36195f33795e0eb265390d51843d6e2cf87612d1feae",
+      "aiProcessedAt": "2026-12-20T16:35:43.552Z"
+    },
+    {
       "title": "إنجاز 87% من مشروع طريق كسك _ الموصل رغم معوقات التنفيذ",
       "titleKo": "모술-카스크 도로 프로젝트 87% 완료",
       "summaryKo": "모술 지역의 재건 기금 관리자인 나스완 마흐주브는 카스크-모술 도로 프로젝트의 완료율이 87%에 달했다고 발표했다.\n그러나 기상 조건과 아스팔트 생산 공장의 지연으로 인해 프로젝트 진행이 지연되고 있다.\n관련 기관은 작업 단계를 모니터링하며 문제를 해결하고 속도를 높이기 위해 노력하고 있다.",
@@ -29239,6 +29284,159 @@
       "firstSeenAt": "2026-12-20T05:37:51.646Z",
       "aiInputFingerprint": "fe1abc74fe402b0a6db5bbc704045e2c069a518fa09016e528aaddbf75d3e75b",
       "aiProcessedAt": "2026-12-20T05:37:51.646Z"
+    },
+    {
+      "title": "وزارة التجارة: دائرة العلاقات الاقتصادية تبحث توظيف طريق التنمية لتعزيزِ التكامل التجاري والاقتصادي الإقليمي",
+      "titleKo": "이라크 상무부, 지역 경제 통합을 위한 개발 도로 프로젝트 회의 참여",
+      "summaryKo": "이라크 상무부의 외부 경제 관계 부서가 개발 도로 프로젝트를 지역 통합 플랫폼으로 전환하기 위한 회의에 참여하였다.\n회의는 이라크 계획부에서 개최되었으며, 계획부의 기술 담당 차관이 주재하였다.\n프로젝트 실행을 위한 로드맵 요구사항과 이전 권고사항 검토, 시간 단계 및 관련 기관 간 역할 분담이 논의되었다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-20T16:15:06.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332281",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / شاركت وزارة التجارة، مُمثلةً بدائرةِ العلاقات الاقتصادية الخارجية، في اجتماعِ اللجنة المعنية بتحويلِ مشروع طريق التنمية، إلى منصةٍ للتكاملِ الإقليمي، الذي عُقد بوزارةِ التخطيط، برئاسةِ الوكيل الفني لوزارةِ التخطيط، وبحُضورِ مُدير عام دائرة العلاقات الاقتصادية الخارجية، مُمثلاً عن الوزارةِ. وناقش الاجتماع مُتطلبات تنفيذ خارطة الطريق الخاصة بالمشروع، ومُراجعةِ التوصيات السابقة، وتحديدِ المراحل الزمنية، وتوزيعِ الأدوار بين الجهات المعنية، فضلاً عن استعراضِ رؤى الوزارات، بشأنِ آليات تحويل المشروع، إلى منصةٍ للتكاملِ التجاري والاقتصادي، بين العراق ودول المنطقة./انتهى ت",
+      "cleanText": "بغداد/ نينا / شاركت وزارة التجارة، مُمثلةً بدائرةِ العلاقات الاقتصادية الخارجية، في اجتماعِ اللجنة المعنية بتحويلِ مشروع طريق التنمية، إلى منصةٍ للتكاملِ الإقليمي، الذي عُقد بوزارةِ التخطيط، برئاسةِ الوكيل الفني لوزارةِ التخطيط، وبحُضورِ مُدير عام دائرة العلاقات الاقتصادية الخارجية، مُمثلاً عن الوزارةِ. وناقش الاجتماع مُتطلبات تنفيذ خارطة الطريق الخاصة بالمشروع، ومُراجعةِ التوصيات السابقة، وتحديدِ المراحل الزمنية، وتوزيعِ الأدوار بين الجهات المعنية، فضلاً عن استعراضِ رؤى الوزارات، بشأنِ آليات تحويل المشروع، إلى منصةٍ للتكاملِ التجاري والاقتصادي، بين العراق ودول المنطقة./انتهى ت",
+      "articleLead": "بغداد/ نينا / شاركت وزارة التجارة، مُمثلةً بدائرةِ العلاقات الاقتصادية الخارجية، في اجتماعِ اللجنة المعنية بتحويلِ مشروع طريق التنمية، إلى منصةٍ للتكاملِ الإقليمي، الذي عُقد بوزارةِ التخطيط، برئاسةِ الوكيل الفني لوزارةِ التخطيط، وبحُضورِ مُدير عام دائرة العلاقات الاقتصادية الخارجية، مُمثلاً عن الوزارةِ. وناقش الاجتماع مُتطلبات تنفيذ خارطة الطريق الخاصة بالمشروع، ومُراجعةِ التوصيات السابقة، وتحديدِ المراحل الزمنية، وتوزيعِ الأدوار بين الجهات المعنية، فضلاً عن استعراضِ رؤى الوزارات، بشأنِ آليات تحويل المشروع، إلى منصةٍ للتكاملِ التجاري والاقتصادي، بين العراق ودول المنطقة./انتهى ت",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / شاركت وزارة التجارة، مُمثلةً بدائرةِ العلاقات الاقتصادية الخارجية، في اجتماعِ اللجنة المعنية بتحويلِ مشروع طريق التنمية، إلى منصةٍ للتكاملِ الإقليمي، الذي عُقد بوزارةِ التخطيط، برئاسةِ الوكيل الفني لوزارةِ التخطيط، وبحُضورِ مُدير عام دائرة العلاقات الاقتصادية الخارجية، مُمثلاً عن الوزارةِ. وناقش الاجتماع مُتطلبات تنفيذ خارطة الطريق الخاصة بالمشروع، ومُراجعةِ التوصيات السابقة، وتحديدِ المراحل الزمنية، وتوزيعِ الأدوار بين الجهات المعنية، فضلاً عن استعراضِ رؤى الوزارات، بشأنِ آليات تحويل المشروع، إلى منصةٍ للتكاملِ التجاري والاقتصادي، بين العراق ودول المنطقة./انتهى ت",
+      "originalTextLength": 584,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "이라크 상무부 외부 경제 관계 부서가 회의에 참여",
+        "회의는 이라크 계획부에서 개최",
+        "기술 담당 차관이 회의 주재",
+        "프로젝트 실행을 위한 로드맵 요구사항 논의",
+        "이전 권고사항 검토 및 시간 단계 설정",
+        "관련 기관 간 역할 분담 논의"
+      ],
+      "reportBullet": "2026-12-20, 이라크 상무부, 개발 도로 프로젝트 회의 참여.",
+      "reportSubBullets": [
+        "지역 경제 통합을 위한 플랫폼 전환 논의.",
+        "관련 기관 간 역할 분담 및 시간 단계 설정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T16:35:43.552Z",
+      "aiInputFingerprint": "0bb06dd5df0e02df83be4c7215b358ce9b1b936c82bf506282c80faa70e7ece3",
+      "aiProcessedAt": "2026-12-20T16:35:43.552Z"
+    },
+    {
+      "title": "مصدر ينفي لشفق نيوز توقف ضخ وتصدير النفط من موانئ البصرة",
+      "titleKo": "이라크 바스라 항구, 원유 수출 지속",
+      "summaryKo": "이라크 바스라 항구에서 원유의 공급 및 수출이 정상적으로 진행되고 있다는 소식이다.\n바스라 석유 회사의 소식통에 따르면, 최근의 선박 공격에도 불구하고 원유의 하역 및 수출 작업은 중단되지 않았다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-20T16:12:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286079",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفقنيوز- البصرة نفىمصدر مطلع في شركة نفط البصرة، مساء اليوم الأحد، الأنباء المتداولة عن توقف ضخ الخاموعمليات التصدير في ميناء البصرة النفطي والمنصات العائمة، على خلفية استهدافناقلات نفط في المياه الإقليمية العراقية. وقالالمصدر لوكالة شفق نيوز، إن عمليات التحميل والتصدير مستمرة بصورة طبيعية في مينا...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "바스라 항구에서 원유 공급 및 수출이 정상적으로 진행됨.",
+        "최근 선박 공격에도 불구하고 하역 작업 지속.",
+        "바스라 석유 회사의 소식통이 확인.",
+        "정보 출처는 확인된 바 없음.",
+        "해양 지역에서의 안전 문제에도 불구하고 작업 지속.",
+        "원유 수출에 대한 우려 해소."
+      ],
+      "reportBullet": "12.20, 바스라 석유 회사, 원유 수출 지속 확인.",
+      "reportSubBullets": [
+        "바스라 항구에서 원유 하역 및 수출 작업이 중단되지 않음.",
+        "최근의 공격에도 불구하고 정상 운영 유지."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T16:35:43.552Z",
+      "aiInputFingerprint": "4358e584b66ff14ee718847e93d48b050438d472300b1053432bb0e9ba9b25e7",
+      "aiProcessedAt": "2026-12-20T16:35:43.552Z"
+    },
+    {
+      "title": "أمير قبيلة الخزرج ينتقد ضغوطا سياسية منعت محافظ صلاح الدين من حضور صلح لعودة نازحي السيد غريب",
+      "titleKo": "이라크, 정치적 압력으로 살라딘 주지사 참석 방해",
+      "summaryKo": "이라크의 한 부족 수장이 정치적 압력이 살라딘 주지사가 난민 귀환을 위한 화해 행사에 참석하는 것을 방해했다고 비판함.\n해당 화해 행사는 시드 그리브 지역에서 진행되었으며, 부족 수장은 이러한 압력이 지역 사회의 안정에 부정적인 영향을 미친다고 주장함.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-20T15:57:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286072",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم – صلاح الدين انتقد أمير قبيلة الخزرج، قيس جاسم القيس الخزرجي، اليوم الأحد (20 كانون الأول 2026)، ضغوطا سياسية قال إنها مورست على محافظ صلاح الدين، بهدف ثنيه عن حضور الصلح العشائري الخاص بعودة النازحين إلى منطقة السيد غريب. وقال الخزرجي في بيان تلقته \"بغداد اليوم\"، إن الصلح عُقد في دي...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "부족 수장, 정치적 압력으로 주지사 참석 방해 비판",
+        "화해 행사는 시드 그리브 지역에서 진행됨",
+        "부족 수장, 지역 사회 안정에 부정적 영향 주장"
+      ],
+      "reportBullet": "2026-12-20, 부족 수장, 정치적 압력 비판.",
+      "reportSubBullets": [
+        "주지사가 화해 행사에 참석하지 못한 이유는 정치적 압력.",
+        "화해 행사는 난민 귀환을 위한 중요한 자리."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T16:35:43.552Z",
+      "aiInputFingerprint": "7724d89c3921e6bc64ba4711491c57e380dcf7d117153fcb7c8d4b84fd8a09f0",
+      "aiProcessedAt": "2026-12-20T16:35:43.552Z"
     },
     {
       "title": "مصدر بشركة نفط #البصرة للجزيرة: توقف مؤقت لضخ النفط الخام بسبب استهداف ناقلة نفط بالمياه الإقليمة العراقية",
@@ -43832,17 +44030,17 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 192,
-    "aiProcessed": 2,
-    "added": 1,
+    "aiProcessed": 6,
+    "added": 4,
     "changed": 0,
     "excluded": 8,
     "failed": 0,
-    "retained": 785,
+    "retained": 786,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-20T15:38:45.271Z",
+  "lastNewArticleAt": "2026-12-20T16:35:43.552Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
