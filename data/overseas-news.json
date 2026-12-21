@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T22:37:36.095Z",
+  "generatedAt": "2026-12-21T23:33:51.166Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1062,
+  "count": 1063,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,15 +74,6 @@
   ],
   "debug": [
     {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 25
-    },
-    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -90,6 +81,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 28,
+      "afterFilter": 25
     },
     {
       "query": "\"بسمایه\"",
@@ -239,8 +239,8 @@
       "query": "\"Bismayah\" \"Hanwha\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -248,8 +248,8 @@
       "query": "\"العراق\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 14
     },
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
+      "beforeFilter": 30,
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -443,6 +443,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 11,
+      "afterFilter": 4
+    },
+    {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -450,15 +459,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 20
-    },
-    {
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 11,
-      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -605,6 +605,15 @@
       "afterFilter": 1
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 2
+    },
+    {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -614,20 +623,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 2
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 3,
       "afterFilter": 1
     },
@@ -636,7 +636,7 @@
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 314,
-      "afterFilter": 31,
+      "afterFilter": 24,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 10
+          "matchedCount": 2
         },
         {
           "id": "iraq-parliament",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 0
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -47181,6 +47181,49 @@
       "aiProcessedAt": "2026-12-07T23:18:46.289Z"
     },
     {
+      "title": "الطريق الحلقي الرابع.. خطة جديدة للإسراع بالتنفيذ - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم - شفقنا العراق",
+      "titleKo": "이라크, 제4순환도로 프로젝트 추진 계획 발표",
+      "summaryKo": "이라크 정부는 제4순환도로 프로젝트의 신속한 실행을 위한 새로운 계획을 발표하였다.\n이 프로젝트는 바그다드의 교통 혼잡을 완화하고 지역 경제를 활성화하는 데 기여할 것으로 기대된다.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xQ1FHVFJOZDlZcUZFT2QzU3V0TGhENWpVNU9wX0l1cThyVWVLQTU4MHMyZXdSS1N4dmlIUkJ1WTVhZ3B4cUIwcklFY2c?oc=5",
+      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
+      "category": "overseas",
+      "description": "الطريق الحلقي الرابع.. خطة جديدة للإسراع بالتنفيذ - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم شفقنا العراق",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "제4순환도로 프로젝트의 실행을 위한 새로운 계획 발표",
+        "바그다드의 교통 혼잡 완화 목표",
+        "지역 경제 활성화 기대",
+        "프로젝트 관련 예산 및 일정은 미제공",
+        "참여 업체 및 계약 조건은 미제공"
+      ],
+      "reportBullet": "2026-11-14, 이라크 정부, 제4순환도로 프로젝트 추진 계획 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T23:33:51.166Z",
+      "aiInputFingerprint": "12ded1fe538792df5a94f05af427621ce7b08c15f71448f5ed572afe1e02ddd5",
+      "aiProcessedAt": "2026-12-21T23:33:51.166Z"
+    },
+    {
       "title": "وزارة التجارة العراقية. . الوكيل الإداري لوزارة التجارة يشارك في المنتدى الاقتصادي العراقي – النمساوي بمشاركة سلوفينيا وسلوفاكيا في فيينا اعلام التجارة شارك الوكيل الإداري لوزارة التجارة السيد ستار الجابري في أعمال المنتدى الاقتصادي العراقي – النمساوي، بمشاركة سلوفينيا وسلوفاكيا، الذي عُقد في العاصمة النمساوية فيينا. وتضمنت مشاركة الوكيل الإداري إلقاء كلمة استعرض خلالها آفاق تعزيز العلاقات الاقتصادية والتجارية بين العراق والدول المشاركة، مؤكداً أهمية إعادة تفعيل اللجنة الاقتصادية العراقية النمساوية المشتركة، وتوسيع مجالات التعاون الاستثماري، وفتح آفاق جديدة أمام الشركات النمساوية للدخول إلى السوق العراقية. كما سلطت الكلمة الضوء على الأهمية الاستراتيجية لمشروع طريق التنمية في تعزيز الربط التجاري بين الخليج وأوروبا، فضلاً عن الدعوة إلى تنشيط التبادل التجاري وتنويع السلع المتبادلة، وحث الجانب النمساوي على دعم انضمام العراق إلى منظمة التجارة العالمية. وأكد الجابري أهمية تأسيس مجلس الأعمال العراقي النمساوي، وتنظيم الوفود واللقاءات التجارية، وتشجيع الشركات النمساوية على المشاركة في الدو - Facebook",
       "titleKo": "이라크-오스트리아 경제 포럼 개최",
       "summaryKo": "이라크 상무부의 스타르 자브리 차관이 비엔나에서 열린 이라크-오스트리아 경제 포럼에 참석하였다.\n포럼에서는 이라크와 참여국 간의 경제 및 무역 관계 강화를 위한 방안이 논의되었다.\n이라크-오스트리아 경제위원회 재활성화 필요성 강조.\n투자 협력 확대 및 오스트리아 기업의 이라크 시장 진출 촉구.\n상업 교류 활성화 및 상품 다양화 필요성 언급.\n경제 및 무역 관계 강화를 위한 방안 논의.\n이라크-오스트리아 경제위원회 재활성화 필요.\n오스트리아 기업의 이라크 시장 진출 촉구.\n이라크와 유럽 간의 경제적 연계 강화 가능성.",
@@ -48189,18 +48232,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 201,
-    "aiProcessed": 0,
-    "added": 0,
+    "reused": 196,
+    "aiProcessed": 2,
+    "added": 1,
     "changed": 0,
-    "excluded": 10,
+    "excluded": 11,
     "failed": 0,
-    "retained": 861,
+    "retained": 866,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T21:40:25.886Z",
+  "lastNewArticleAt": "2026-12-21T23:33:51.166Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
