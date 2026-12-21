@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T21:40:25.886Z",
+  "generatedAt": "2026-12-21T22:37:36.095Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 8
+      "beforeFilter": 15,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -443,15 +443,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 4
-    },
-    {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -459,6 +450,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 20
+    },
+    {
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 11,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -605,15 +605,6 @@
       "afterFilter": 1
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 2
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -623,11 +614,20 @@
       "afterFilter": 0
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 2
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 3,
       "afterFilter": 1
     },
@@ -48189,9 +48189,9 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 200,
-    "aiProcessed": 1,
-    "added": 1,
+    "reused": 201,
+    "aiProcessed": 0,
+    "added": 0,
     "changed": 0,
     "excluded": 10,
     "failed": 0,
@@ -48206,7 +48206,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
