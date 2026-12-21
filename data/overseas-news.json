@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T06:38:39.705Z",
+  "generatedAt": "2026-12-21T07:40:04.975Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1005,
+  "count": 1007,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -77,8 +77,8 @@
       "query": "\"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 27,
       "afterFilter": 24
     },
@@ -86,8 +86,8 @@
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -119,6 +119,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"مجمع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 8
+    },
+    {
       "query": "\"شقق بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -126,15 +135,6 @@
       "rateLimits": 0,
       "beforeFilter": 4,
       "afterFilter": 3
-    },
-    {
-      "query": "\"مجمع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 8
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -287,19 +287,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 10
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -326,6 +317,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 2,
+      "rateLimits": 2,
+      "beforeFilter": 19,
+      "afterFilter": 10
+    },
+    {
       "query": "\"العراق\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -340,11 +340,20 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 16,
       "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 19
+    },
+    {
+      "query": "\"العراق\" \"توزيع الاراضي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -359,16 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
-    },
-    {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -421,11 +421,20 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -441,15 +450,6 @@
       "rateLimits": 0,
       "beforeFilter": 13,
       "afterFilter": 4
-    },
-    {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
-      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -533,21 +533,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"Iraq\" \"construction contract\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"رئيس هيئة الاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Iraq\" \"construction contract\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 337,
-      "afterFilter": 21,
+      "beforeFilter": 319,
+      "afterFilter": 20,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 0
+              "count": 1
             }
           ],
           "candidateCount": 45,
@@ -711,8 +711,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 43,
+          "matchedCount": 4
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 7
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 5
+              "count": 3
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 13,
-          "parsedCount": 13,
-          "matchedCount": 1
+          "candidateCount": 11,
+          "parsedCount": 10,
+          "matchedCount": 0
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 44,
-          "matchedCount": 1
+          "parsedCount": 31,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -7349,43 +7349,6 @@
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
-      "title": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لأحد المشروعات السكنية الكبرى بالعراق - https://www.youlyou.com/",
-      "titleKo": "이라크 대형 주택사업에 대한 이집트 화학제품 수출 협상 진전",
-      "summaryKo": "이집트 화학제품 수출 기관이 이라크의 대형 주택사업에 필요한 파이프 수출 협상이 진전을 보였다고 발표함.\n이라크 주택사업에 대한 외국의 관심 증가로 해석.",
-      "source": "https://www.youlyou.com/",
-      "publishedAt": "2026-12-12T16:49:46.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4YzZyRmJpT3ZYbnhaM0RKYTl1M1dhY3VDalBQZmhDY2RWZ0xwM1M5UnVmSGFzNzAxbERIYnFSb0NxbWZG?oc=5",
-      "query": "\"العراق\" \"استثمار\" \"سكني\"",
-      "category": "overseas",
-      "description": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لأحد المشروعات السكنية الكبرى بالعراق https://www.youlyou.com/",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급",
-        "이라크+주택정책/주택난",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.12, 이집트 화학제품 수출 기관, 이라크 대형 주택사업 파이프 수출 협상 진전.",
-      "reportSubBullets": [],
-      "reportImplication": "이라크 주택사업에 대한 외국의 관심 증가로 해석.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "bismayah",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "direct",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-13T00:01:00.439Z",
-      "aiInputFingerprint": "e432fd7469d6c090be1fe1552fd7bc29d09992f10fb9f789549f72fc2774bb6d",
-      "aiProcessedAt": "2026-12-13T00:01:00.439Z"
-    },
-    {
       "title": "«نصار للمواسير» تقترب من توريد منتجاتها لمشروع «مدينة الورد» السكني بالعراق - أموال الغد",
       "titleKo": "이라크 '도시의 꽃' 주택사업에 제품 공급 임박",
       "summaryKo": "이라크의 '도시의 꽃' 주택사업에 '나사르 파이프'가 제품 공급을 가까스로 준비 중이다.\n주택사업의 진행 상황에 따라 건설 자재 수급에 긍정적 영향 예상.",
@@ -7595,6 +7558,43 @@
       "firstSeenAt": "2026-12-12T10:31:16.427Z",
       "aiInputFingerprint": "6419d0b57c09e6c1647c3aa4f00a5cfa2ec86f217d6f3c59a0d151cb54d8a8cf",
       "aiProcessedAt": "2026-12-12T10:31:16.427Z"
+    },
+    {
+      "title": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لأحد المشروعات السكنية الكبرى بالعراق - https://www.youlyou.com/",
+      "titleKo": "이라크 대형 주택사업에 대한 이집트 화학제품 수출 협상 진전",
+      "summaryKo": "이집트 화학제품 수출 기관이 이라크의 대형 주택사업에 필요한 파이프 수출 협상이 진전을 보였다고 발표함.\n이라크 주택사업에 대한 외국의 관심 증가로 해석.",
+      "source": "https://www.youlyou.com/",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4YzZyRmJpT3ZYbnhaM0RKYTl1M1dhY3VDalBQZmhDY2RWZ0xwM1M5UnVmSGFzNzAxbERIYnFSb0NxbWZG?oc=5",
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لأحد المشروعات السكنية الكبرى بالعراق https://www.youlyou.com/",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.12, 이집트 화학제품 수출 기관, 이라크 대형 주택사업 파이프 수출 협상 진전.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 주택사업에 대한 외국의 관심 증가로 해석.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-13T00:01:00.439Z",
+      "aiInputFingerprint": "e432fd7469d6c090be1fe1552fd7bc29d09992f10fb9f789549f72fc2774bb6d",
+      "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
       "title": "الخدمات النيابية تدعو لإعادة النظر في منح إجازات الاستثمار السكني في بغداد - Al Daee News",
@@ -10952,6 +10952,46 @@
       "firstSeenAt": "2026-12-14T22:28:27.700Z",
       "aiInputFingerprint": "cc48c76400fcd3642e68a64d4d322449c971773e2e97948ff56c3c6a209130c7",
       "aiProcessedAt": "2026-12-14T22:28:27.700Z"
+    },
+    {
+      "title": "ميسان: إنجاز 90 بالمئة من إجراءات تهيئة 15 ألف قطعة أرض ضمن مبادرة المليون قطعة سكنية - وكالة الانباء العراقية (واع)",
+      "titleKo": "미산: 15,000개 주택용지 준비 절차 90% 완료",
+      "summaryKo": "이라크 미산주에서 15,000개의 주택용지 준비 절차가 90% 완료되었다.\n이는 '백만 개 주택' 프로젝트의 일환으로 진행되고 있다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sTVUzTXhaU0h4UkxuVjJ0a2VCVFpXOXU2cWJwUVI5V0oxYlFvVTU3ZHpqc1JlZ2VsOFhKVVhMY1BHckx5bVFIV2VuZllvQTA2ZG9r?oc=5",
+      "query": "\"العراق\" \"توزيع الأراضي\"",
+      "category": "overseas",
+      "description": "ميسان: إنجاز 90 بالمئة من إجراءات تهيئة 15 ألف قطعة أرض ضمن مبادرة المليون قطعة سكنية وكالة الانباء العراقية (واع)",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "미산주에서 15,000개 주택용지의 준비 절차가 90% 완료됨.",
+        "'백만 개 주택' 프로젝트의 일환으로 진행됨."
+      ],
+      "reportBullet": "11.27, 미산주, 15,000개 주택용지 준비 절차 90% 완료.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T07:40:04.975Z",
+      "aiInputFingerprint": "50aa11fb1a3aa06638f3cbc8eb2ea39cda443197bc08c3c4946ea9b7267354b9",
+      "aiProcessedAt": "2026-12-21T07:40:04.975Z"
     },
     {
       "title": "وقفة احتجاجية لأهالي حي سكني بالموصل بسبب تردي الخدمات (صور) - هذا اليوم",
@@ -15903,6 +15943,60 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "مختص اقتصادي لـ/نينا/ : ضرورة تبني سياسة وطنية للمياه لاستثمار الامطار الوفيرة",
+      "titleKo": "이라크, 풍부한 강수량을 활용한 국가 물 정책 필요성 강조",
+      "summaryKo": "이라크 경제 전문가인 다르감 모하메드 알리는 풍부한 강수량을 활용하기 위한 국가 물 정책의 필요성을 강조하였다.\n그는 현재 정부가 보다 체계적인 관개 프로젝트와 정책을 채택하고 있다고 밝혔다.\n또한, 물 자원의 관리와 전력 생산을 위한 새로운 댐 건설의 필요성도 언급하였다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-21T07:33:57.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332374",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "اقتصادية بغداد/ نينا / شدد المختص في الشأن الاقتصادي ضرغام محمد علي،على ضرورة تبني سياسة وطنية للمياه لاستثمار الامطار الوفيرة ، مبينا ان، وفرة الامطار ،الموسمين الحالي والماضي ،تشجع الحكومة على تبني مشاريع وسياسات اروائية محكمة. وقال محمد علي في تصريح للوكالة الوطنية العراقية للانباء/ نينا /:ان\" العمل يجري حاليا على تبني سياسات اروائية اكثر رصانة وتشجيع الزراعة المقننة للري، وهو ما يتيح ادامة اكثر للتربة واستفادة اكثر من الموارد المائية \". وشدد على ضرورة زيادة القدرات الخزنية وانشاء سدود جديدة لادارة الموارد المائية من جهة وتوليد الطاقة الكهربائية من جهة اخرى، مبينا :\" ان تبني سياسة وطنية للمياه بات ضروريا ، بعد ان عاش العراق مواسم جفاف وكثرت تحديات المياه الصالحة للشرب حول العالم\". وتابع:\" ان الاتفاقات العراقية التركية مهمة بهذا الشان وبحاجة الى تفعيل والاستفادة من هذه الثروة التي تعتبر الاثمن\"./انتهى8",
+      "cleanText": "بغداد/ نينا / شدد المختص في الشأن الاقتصادي ضرغام محمد علي،على ضرورة تبني سياسة وطنية للمياه لاستثمار الامطار الوفيرة ، مبينا ان، وفرة الامطار ،الموسمين الحالي والماضي ،تشجع الحكومة على تبني مشاريع وسياسات اروائية محكمة. وقال محمد علي في تصريح للوكالة الوطنية العراقية للانباء/ نينا /:ان\" العمل يجري حاليا على تبني سياسات اروائية اكثر رصانة وتشجيع الزراعة المقننة للري، وهو ما يتيح ادامة اكثر للتربة واستفادة اكثر من الموارد المائية \". وشدد على ضرورة زيادة القدرات الخزنية وانشاء سدود جديدة لادارة الموارد المائية من جهة وتوليد الطاقة الكهربائية من جهة اخرى، مبينا :\" ان تبني سياسة وطنية للمياه بات ضروريا ، بعد ان عاش العراق مواسم جفاف وكثرت تحديات المياه الصالحة للشرب حول العالم\". وتابع:\" ان الاتفاقات العراقية التركية مهمة بهذا الشان وبحاجة الى تفعيل والاستفادة من هذه الثروة التي تعتبر الاثمن\"./انتهى8",
+      "articleLead": "بغداد/ نينا / شدد المختص في الشأن الاقتصادي ضرغام محمد علي،على ضرورة تبني سياسة وطنية للمياه لاستثمار الامطار الوفيرة ، مبينا ان، وفرة الامطار ،الموسمين الحالي والماضي ،تشجع الحكومة على تبني مشاريع وسياسات اروائية محكمة. وقال محمد علي في تصريح للوكالة الوطنية العراقية للانباء/ نينا /:ان\" العمل يجري حاليا على تبني سياسات اروائية اكثر رصانة وتشجيع الزراعة المقننة للري، وهو ما يتيح ادامة اكثر للتربة واستفادة اكثر من الموارد المائية \". وشدد على ضرورة زيادة القدرات الخزنية وانشاء سدود جديدة لادارة الموارد المائية من جهة وتوليد الطاقة الكهربائية من جهة اخرى، مبينا :\" ان تبني سياسة وطنية للمياه بات ضروريا ، بعد ان عاش العراق مواسم جفاف وكثرت تحديات المياه الصالحة للشرب حول العالم\". وتابع:\" ان الاتفاقات العراقية التركية مهمة بهذا الشان وبحاجة الى تفعيل والاستفادة من هذه الثروة التي تعتبر الاثمن\"./",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / شدد المختص في الشأن الاقتصادي ضرغام محمد علي،على ضرورة تبني سياسة وطنية للمياه لاستثمار الامطار الوفيرة ، مبينا ان، وفرة الامطار ،الموسمين الحالي والماضي ،تشجع الحكومة على تبني مشاريع وسياسات اروائية محكمة. وقال محمد علي في تصريح للوكالة الوطنية العراقية للانباء/ نينا /:ان\" العمل يجري حاليا على تبني سياسات اروائية اكثر رصانة وتشجيع الزراعة المقننة للري، وهو ما يتيح ادامة اكثر للتربة واستفادة اكثر من الموارد المائية \". وشدد على ضرورة زيادة القدرات الخزنية وانشاء سدود جديدة لادارة الموارد المائية من جهة وتوليد الطاقة الكهربائية من جهة اخرى، مبينا :\" ان تبني سياسة وطنية للمياه بات ضروريا ، بعد ان عاش العراق مواسم جفاف وكثرت تحديات المياه الصالحة للشرب حول العالم\". وتابع:\" ان الاتفاقات العراقية التركية مهمة بهذا الشان وبحاجة الى تفعيل والاستفادة من هذه الثروة التي تعتبر الاثمن\"./انتهى8",
+      "originalTextLength": 806,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "다르감 모하메드 알리는 풍부한 강수량을 활용한 국가 물 정책 필요성을 강조",
+        "정부가 보다 체계적인 관개 프로젝트와 정책을 채택 중",
+        "물 자원 관리와 전력 생산을 위한 새로운 댐 건설 필요성 언급",
+        "이라크는 과거 가뭄을 경험했으며, 물 자원 관리의 도전이 많음",
+        "이라크-터키 간의 협정이 중요하며, 이를 활성화할 필요성 강조"
+      ],
+      "reportBullet": "12.21, 이라크 경제 전문가, 국가 물 정책 필요성 강조.",
+      "reportSubBullets": [
+        "풍부한 강수량을 활용하기 위한 정책 필요성 언급.",
+        "새로운 댐 건설과 물 자원 관리의 중요성 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 40,
+      "importance_score": 40,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T07:40:04.975Z",
+      "aiInputFingerprint": "e71c1cac1661e5edc3450230f0d48f1df0c1814d5bfe58ccfec23dcb56a108a8",
+      "aiProcessedAt": "2026-12-21T07:40:04.975Z"
     },
     {
       "title": "اتفاق بين بغداد وأربيل على تأمين الحدود",
@@ -45224,23 +45318,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 198,
-    "aiProcessed": 2,
+    "aiProcessed": 5,
     "added": 2,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 6,
     "failed": 0,
-    "retained": 805,
+    "retained": 807,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T06:38:39.705Z",
+  "lastNewArticleAt": "2026-12-21T07:40:04.975Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 4,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
