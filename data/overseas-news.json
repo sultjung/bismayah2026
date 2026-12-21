@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T18:33:58.403Z",
+  "generatedAt": "2026-12-21T19:35:38.527Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1056,
+  "count": 1058,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 24
+      "beforeFilter": 28,
+      "afterFilter": 25
     },
     {
       "query": "\"بسمايه\"",
@@ -164,15 +164,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
-    },
-    {
       "query": "\"العراق\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -182,13 +173,22 @@
       "afterFilter": 10
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 6
+    },
+    {
       "query": "\"بغداد\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 12
+      "beforeFilter": 20,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -335,22 +335,22 @@
       "afterFilter": 6
     },
     {
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 18,
+      "afterFilter": 7
+    },
+    {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
-    },
-    {
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 19,
-      "afterFilter": 7
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -367,7 +367,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 28,
       "afterFilter": 14
     },
     {
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -395,6 +395,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
+      "afterFilter": 2
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -403,17 +412,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 6
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 5,
-      "afterFilter": 3
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 22
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 1
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 27,
+      "beforeFilter": 329,
+      "afterFilter": 29,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 10
         },
         {
           "id": "iraq-parliament",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 5
+              "count": 4
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -6032,6 +6032,56 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "فيديو | التجاوزات السكنية قرب المنشآت الحيوية في البصرة تهدد سلامة المواطنين",
+      "titleKo": "바스라, 주요 시설 근처 주거 침해가 시민 안전 위협",
+      "summaryKo": "바스라에서 주요 시설 근처에 불법 주거지가 형성되고 있어 시민들의 안전을 위협하고 있다.\n이 문제는 지역 사회의 안전과 관련된 심각한 우려를 불러일으키고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T19:25:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286867",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | التجاوزات السكنية قرب المنشآت الحيوية في البصرة تهدد سلامة المواطنين",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "شاهد: فيديو | التجاوزات السكنية قرب المنشآت الحيوية في البصرة تهدد سلامة المواطنين",
+      "fullText": "شاهد: فيديو | التجاوزات السكنية قرب المنشآت الحيوية في البصرة تهدد سلامة المواطنين",
+      "articleLead": "شاهد: فيديو | التجاوزات السكنية قرب المنشآت الحيوية في البصرة تهدد سلامة المواطنين",
+      "originalTextLength": 82,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4286867",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "바스라 지역에서 주요 시설 근처에 불법 주거지가 존재함.",
+        "이러한 주거 침해가 시민들의 안전에 위협이 되고 있음.",
+        "지역 사회의 안전 문제로 인식되고 있음."
+      ],
+      "reportBullet": "2026-12-21, 바스라, 주요 시설 근처 불법 주거지 문제 발생.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T19:35:38.527Z",
+      "aiInputFingerprint": "40c022df229d14f03a2da686e57f6858408fd21a901aef68d518096a8c109879",
+      "aiProcessedAt": "2026-12-21T19:35:38.527Z"
     },
     {
       "title": "لجنة الخدمات تكشف عن تحرك لمتابعة تفاصيل مبادرة المليون قطعة سكنية",
@@ -23686,48 +23736,6 @@
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
-      "title": "محافظ نينوى: تخصيص مبالغ ضمن صندوق الإعمار لتهيئة 19 مشروعاً خدمياً في سنجار - وكالة الانباء العراقية (واع)",
-      "titleKo": "닌와 주지사, 신자르에서 19개 서비스 프로젝트를 위한 재원 배정",
-      "summaryKo": "닌와 주지사가 신자르 지역에서 19개의 서비스 프로젝트를 위한 재원을 건설 기금에서 배정했다고 발표함.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-12T09:19:07.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hNHFKMGh1LUVvRWZLWUZDa0lwaWhKUmdPRS1EcnExY0IwRTFmZVBOMW5PeUxNc0t3eFBDQmZRMTBNemY3OVplS0hkWm9mWUk?oc=5",
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "category": "overseas",
-      "description": "محافظ نينوى: تخصيص مبالغ ضمن صندوق الإعمار لتهيئة 19 مشروعاً خدمياً في سنجار وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "normal",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "신자르 지역의 서비스 프로젝트를 위한 재원 배정.",
-        "총 19개 프로젝트가 포함됨."
-      ],
-      "reportBullet": "12.12, 닌와 주지사, 신자르 서비스 프로젝트 재원 배정.",
-      "reportSubBullets": [
-        "신자르 지역의 건설 기금에서 재원 배정.",
-        "19개 서비스 프로젝트가 추진될 예정."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 60,
-      "importance_score": 60,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-16T14:35:58.308Z",
-      "aiInputFingerprint": "5d292c676fe627b80162e1808e4d468642e68565286d1972a91bbbdb960a0a07",
-      "aiProcessedAt": "2026-12-16T14:35:58.308Z"
-    },
-    {
       "title": "الكهرباء : تشغيل خط الربط العراقي - التركي بقدرة 600 ميغاواط في نينوى",
       "titleKo": "이라크-터키 전력 연결선 600메가와트 가동",
       "summaryKo": "이라크 전력부는 니니와에서 600메가와트 용량의 이라크-터키 전력 연결선을 가동한다고 발표하였다.\n이 프로젝트는 지역 전력 공급을 개선하는 데 기여할 것으로 기대된다.\n이라크-터키 전력 연결선 가동 시작.\n니니와 지역의 전력 공급 개선 기대.\n니니와 지역의 전력 공급 안정화 가능성.\n지역 경제 활성화 필요.\n이 프로젝트는 이라크의 전력 인프라 개선에 기여할 것으로 예상됨.\n하시드 샤비 법안의 내각 의결 후 국회 회부.",
@@ -26256,6 +26264,48 @@
       "firstSeenAt": "2026-12-04T13:42:24.635Z",
       "aiInputFingerprint": "f7d9898872b6a4c6c3ef4fde0f556a9098750ab23554df3e9405320dd916737e",
       "aiProcessedAt": "2026-12-04T13:42:24.635Z"
+    },
+    {
+      "title": "محافظ نينوى: تخصيص مبالغ ضمن صندوق الإعمار لتهيئة 19 مشروعاً خدمياً في سنجار - وكالة الانباء العراقية (واع)",
+      "titleKo": "닌와 주지사, 신자르에서 19개 서비스 프로젝트를 위한 재원 배정",
+      "summaryKo": "닌와 주지사가 신자르 지역에서 19개의 서비스 프로젝트를 위한 재원을 건설 기금에서 배정했다고 발표함.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-04T12:50:43.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hNHFKMGh1LUVvRWZLWUZDa0lwaWhKUmdPRS1EcnExY0IwRTFmZVBOMW5PeUxNc0t3eFBDQmZRMTBNemY3OVplS0hkWm9mWUk?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "محافظ نينوى: تخصيص مبالغ ضمن صندوق الإعمار لتهيئة 19 مشروعاً خدمياً في سنجار وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "신자르 지역의 서비스 프로젝트를 위한 재원 배정.",
+        "총 19개 프로젝트가 포함됨."
+      ],
+      "reportBullet": "12.12, 닌와 주지사, 신자르 서비스 프로젝트 재원 배정.",
+      "reportSubBullets": [
+        "신자르 지역의 건설 기금에서 재원 배정.",
+        "19개 서비스 프로젝트가 추진될 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T14:35:58.308Z",
+      "aiInputFingerprint": "5d292c676fe627b80162e1808e4d468642e68565286d1972a91bbbdb960a0a07",
+      "aiProcessedAt": "2026-12-16T14:35:58.308Z"
     },
     {
       "title": "ممثل اليونيسف في العراق للمربد: ندعم مشاريع إعادة تأهيل البنى التحتية وتطوير شبكات المياه في البصرة - الواجهة - المربد",
@@ -31421,6 +31471,55 @@
       "firstSeenAt": "2026-12-20T05:37:51.646Z",
       "aiInputFingerprint": "fe1abc74fe402b0a6db5bbc704045e2c069a518fa09016e528aaddbf75d3e75b",
       "aiProcessedAt": "2026-12-20T05:37:51.646Z"
+    },
+    {
+      "title": "مسؤول أمريكي يقر بتنفيذ ضربة استهدفت إيرانيين بالعراق",
+      "titleKo": "미국, 이라크에서 이란인 대상 공습 실시",
+      "summaryKo": "미국의 한 고위 관계자가 이라크에서 이란인을 겨냥한 공습이 실시되었다고 밝혔다.\n이 공습은 2026년 12월 21일에 발생하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T19:27:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286876",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "كشف مراسل موقع \"أكسيوس\" باراك رافيد، نقلا عن مسؤول أمريكي، أن القوات الأمريكية نفذت ضربة في العراق اليوم الاثنين....",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "كشف مراسل موقع \"أكسيوس\" باراك رافيد، نقلا عن مسؤول أمريكي، أن القوات الأمريكية نفذت ضربة في العراق اليوم الاثنين.",
+      "fullText": "كشف مراسل موقع \"أكسيوس\" باراك رافيد، نقلا عن مسؤول أمريكي، أن القوات الأمريكية نفذت ضربة في العراق اليوم الاثنين.",
+      "articleLead": "كشف مراسل موقع \"أكسيوس\" باراك رافيد، نقلا عن مسؤول أمريكي، أن القوات الأمريكية نفذت ضربة في العراق اليوم الاثنين.",
+      "originalTextLength": 113,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4286876",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "미국 고위 관계자의 발언에 따르면, 공습이 이란인을 목표로 하여 실시되었다.",
+        "공습은 2026년 12월 21일에 발생하였다."
+      ],
+      "reportBullet": "12.21, 미국, 이란인 대상 공습 실시.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T19:35:38.527Z",
+      "aiInputFingerprint": "df3384af2d12c2bd19b1a251fdf2b87b1085b7fb940603ef758a8147e4d41d56",
+      "aiProcessedAt": "2026-12-21T19:35:38.527Z"
     },
     {
       "title": "Iraq eyes Qatari and Omani gas imports through first LNG terminal - Iraqi News",
@@ -47883,24 +47982,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 198,
-    "aiProcessed": 3,
-    "added": 3,
+    "reused": 202,
+    "aiProcessed": 4,
+    "added": 2,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 7,
     "failed": 0,
-    "retained": 855,
+    "retained": 854,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T18:33:58.403Z",
+  "lastNewArticleAt": "2026-12-21T19:35:38.527Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

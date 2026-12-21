@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T18:33:58.403Z",
+  "generatedAt": "2026-12-21T19:35:38.527Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 725,
+  "count": 727,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -37,7 +37,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
+      "beforeFilter": 2,
       "afterFilter": 0
     },
     {
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 2
+      "beforeFilter": 4,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 4
+      "beforeFilter": 10,
+      "afterFilter": 6
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 34,
       "afterFilter": 2
     },
     {
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 1
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 0
     },
     {
@@ -131,22 +131,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 1
-    },
-    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 14,
-      "afterFilter": 5
+      "afterFilter": 6
+    },
+    {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 6,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -158,15 +158,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"이라크\" \"투자\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 10
-    },
-    {
       "query": "\"이라크\" \"주택\"",
       "lookbackDays": 7,
       "ok": true,
@@ -174,6 +165,15 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 1
+    },
+    {
+      "query": "\"이라크\" \"투자\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 22,
+      "afterFilter": 12
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 88,
-      "afterFilter": 81
+      "beforeFilter": 86,
+      "afterFilter": 79
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 80,
-      "afterFilter": 77
+      "beforeFilter": 81,
+      "afterFilter": 78
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
+      "beforeFilter": 57,
       "afterFilter": 3
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 57,
-      "afterFilter": 56
+      "beforeFilter": 56,
+      "afterFilter": 55
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 84,
-      "afterFilter": 71
+      "beforeFilter": 85,
+      "afterFilter": 72
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 61,
-      "afterFilter": 46
+      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 99
+      "afterFilter": 100
     },
     {
       "query": "\"한화 건설부문\"",
@@ -12623,6 +12623,44 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "미군, 이라크서 공습 단행…이란 측 인사 피해 - SBS Biz",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "SBS Biz",
+      "publishedAt": "2026-12-21T19:20:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DWjRwVWRNRy0yd3plUnJIM2NveHVpeXZBVm1kelpDZnNiNDRBUXM5bFRLSFUxM1BBYmRxOGF2Wm1LNHowZlhrYlJIcGpKTzdjTFdz0gFYQVVfeXFMTkdkRFgxMkhUR2l6MkprVHBsLVRWemNLR1RNUWtKWnl3UVdDZUN5VzcxbHdyeFp0RGI0UEFDa0pDdU5zT1d6N1JZenZFeWhXOTR6TTg1bVgwRw?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "미군, 이라크서 공습 단행…이란 측 인사 피해 SBS Biz",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T19:35:38.527Z"
+    },
+    {
+      "title": "\"美, 이라크서 이란 측 겨냥 공격\"…악시오스, 친이란 지휘관 사망 보도 - 뉴스1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-21T18:58:33.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hNmtqLUxIQjRjdDhyTUhIZVlRblNWZk5ZU0puY2Z2dDRCMTl3bjVZNkN0dlN3Wnk3TkRzYm9xRUNiRjJCRFRzRDRKWUJUaWtQbGt4RHdXTlE?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "\"美, 이라크서 이란 측 겨냥 공격\"…악시오스, 친이란 지휘관 사망 보도 뉴스1",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T19:35:38.527Z"
+    },
+    {
       "title": "\"美, 이라크 내 이란 세력 겨냥 공격\"…중동 긴장 고조 - 블루밍비트",
       "titleKo": "",
       "summaryKo": "",
@@ -14489,24 +14527,24 @@
     }
   ],
   "incremental": {
-    "reused": 353,
+    "reused": 354,
     "aiProcessed": 0,
     "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 370,
+    "retained": 371,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T18:33:58.403Z",
+  "lastNewArticleAt": "2026-12-21T19:35:38.527Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
