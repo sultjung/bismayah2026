@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T03:33:29.283Z",
+  "generatedAt": "2026-12-21T04:38:53.429Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1001,
+  "count": 1002,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -227,6 +227,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"Hanwha\" \"Bismayah\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"Bismayah\" \"Hanwha\"",
       "lookbackDays": 60,
       "ok": true,
@@ -236,24 +245,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Hanwha\" \"Bismayah\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 15
-    },
-    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -261,6 +252,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 13
+    },
+    {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -323,7 +323,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 7
     },
     {
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 5
     },
     {
@@ -421,8 +421,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 12
+    },
+    {
+      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -434,21 +443,12 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 13,
       "afterFilter": 4
     },
     {
@@ -458,16 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
-    },
-    {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +467,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
+    },
+    {
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 323,
+      "beforeFilter": 340,
       "afterFilter": 22,
       "details": [
         {
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 14,
-          "parsedCount": 14,
-          "matchedCount": 5
+          "candidateCount": 16,
+          "parsedCount": 16,
+          "matchedCount": 4
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 0
+          "parsedCount": 45,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -15903,6 +15903,59 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "اتفاق بين بغداد وأربيل على تأمين الحدود",
+      "titleKo": "바그다드와 에르빌, 국경 보안 협정 체결",
+      "summaryKo": "바그다드와 에르빌이 국제 국경 보안을 위한 협정에 도달하였다.\n이 협정은 공동 작전실 설립을 포함한다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T04:30:08.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286381",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "توصلت بغداد وأربيل أمس إلى اتفاق على تأمين الحدود الدولية يتضمن إنشاء غرفة عمليات مشتركة....",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "توصلت بغداد وأربيل أمس إلى اتفاق على تأمين الحدود الدولية يتضمن إنشاء غرفة عمليات مشتركة.",
+      "fullText": "توصلت بغداد وأربيل أمس إلى اتفاق على تأمين الحدود الدولية يتضمن إنشاء غرفة عمليات مشتركة.",
+      "articleLead": "توصلت بغداد وأربيل أمس إلى اتفاق على تأمين الحدود الدولية يتضمن إنشاء غرفة عمليات مشتركة.",
+      "originalTextLength": 89,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4286381",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "바그다드와 에르빌 간의 협정 체결",
+        "국제 국경 보안 강화 목적",
+        "공동 작전실 설립 포함"
+      ],
+      "reportBullet": "2026-12-21, 바그다드와 에르빌, 국경 보안 협정 체결.",
+      "reportSubBullets": [
+        "공동 작전실 설립을 통해 국경 보안 강화.",
+        "양측의 협력 증진 기대."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T04:38:53.429Z",
+      "aiInputFingerprint": "0b0edddc8f6aced32dabee542ace1476274460017b7748b905b447a8e0a468e9",
+      "aiProcessedAt": "2026-12-21T04:38:53.429Z"
     },
     {
       "title": "وزير الكهرباء: تخفيض التعرفة الكهربائية للقطاعات الاقتصادية خطوة لدعم الإنتاج الوطني",
@@ -45005,18 +45058,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 197,
-    "aiProcessed": 0,
-    "added": 0,
+    "reused": 195,
+    "aiProcessed": 1,
+    "added": 1,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 5,
     "failed": 0,
-    "retained": 804,
+    "retained": 806,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-20T22:36:44.459Z",
+  "lastNewArticleAt": "2026-12-21T04:38:53.429Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {

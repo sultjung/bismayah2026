@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T03:33:29.283Z",
+  "generatedAt": "2026-12-21T04:38:53.429Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 713,
+  "count": 715,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -64,20 +64,11 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 2
+      "beforeFilter": 6,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"주택\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"이라크\" \"신도시\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
@@ -91,8 +82,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 1
+      "beforeFilter": 25,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
+      "afterFilter": 0
     },
     {
       "query": "\"한화 건설부문\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 16,
       "afterFilter": 0
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 5,
       "afterFilter": 0
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 16,
       "afterFilter": 5
     },
     {
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 7
+      "beforeFilter": 17,
+      "afterFilter": 9
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 91,
-      "afterFilter": 84
+      "beforeFilter": 93,
+      "afterFilter": 86
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 82
+      "beforeFilter": 85,
+      "afterFilter": 84
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -209,7 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 62,
-      "afterFilter": 4
+      "afterFilter": 5
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
+      "beforeFilter": 48,
       "afterFilter": 5
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 56,
-      "afterFilter": 55
+      "beforeFilter": 57,
+      "afterFilter": 56
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 84,
-      "afterFilter": 70
+      "beforeFilter": 86,
+      "afterFilter": 72
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 59,
-      "afterFilter": 44
+      "afterFilter": 45
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -290,16 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 100
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 100,
-      "afterFilter": 100
+      "afterFilter": 99
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -311,13 +302,22 @@
       "afterFilter": 66
     },
     {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 100,
+      "afterFilter": 100
+    },
+    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 65,
-      "afterFilter": 18
+      "beforeFilter": 68,
+      "afterFilter": 17
     }
   ],
   "articles": [
@@ -9418,6 +9418,25 @@
       "firstSeenAt": "2026-12-14T08:17:48.137Z"
     },
     {
+      "title": "한화에어로스페이스가 폴란드에서 '천무'의 유도미사일 생산공장 건설에 본격 착수했다. 한화에어로스페이스 제공 - 전자신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T22:27:20.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihwlBVV95cUxPSWtnYXpqTE5Mekd5NV9lQUdHZWNNUEpCcVl2OVF0THY2WE5UZGQ1TFJwSm5GV3cwb1NqVUgwa1hKbjI3WTZwQTBSQXdGeThsRHRTUldQYXJBSktpRE1XekZqNjZ1cm9fZU5HQVJfV1RHYjFQZWRpZ0g1MlpQTUswVFplbk90aE1qeEltVkN3ZHJaWWhhSXhyck5WUHNibVFCRkh0Y0lJVGlnZzM2enV0TTRETHlabm1nRTd5eF9XT1phYi1FMnVJbHRFNFZtTlN6SnJiZXBEbUU0SVY3eDluLW1PU09weW9RY3Z3SXhQMW84R3VLME83dGhUUGRrQVlCZnltaEhKak1LbGFRS0REUUxEb1ZkTS1ZNGZHNmtreHNGVWFlWjIyLTBsYXV2RFhEZ1ZPaE4zeVZIc0hPTGpXV3U1ejZscGRQMW5IUFBENW1JYWtwb3NhUnNsbTVSMnBQeS1KVG1PRUJfaG5vUXJTaG9ETUZxUFdtMTNoWmdTQmYzS3RjUmJmVTdERUdzeENOYUh6Z0VEeTdXXzhxeFVlLU44dHJCUE10LTVHTlhZb2FiMDZjMDE5Ti1hcEN2Y2VKOG8wYTFMV2VpS01GdVlXd3VyX2xROEMxWkNLTllNcHZtTlVvWWdmaUlXaXBCZVlnYlM0dDBaMUlsQVhmRmNOSV9IWl9HT3pONnNaNmQxRnA2Wnl5WU1pWllnYWJhWHItWkptWnN3bXVTTlZCcnNsTlNDYTdHaWpBRExIcUZMTkhRUFBDUGxoU0t5eHdPRm9kWkw0MGJ2emtDWW1RR0JwUjNNYjdDbkFVZURsTHVERGhUbFpKSS1CeGoyeTZoeDJSdHhIWW96bjhOaGhNbmhRWnNIMEtpaWN2b1hIRDQ0NWMxbk9kMUc1aDZYZFRzZkdyZGQxMlRiQ1ladlBKYmpxU0R4UDVWdFh4QzZOZXZNeWRpTmp4TVZCWjJtM3daWWx5YU96a2FBUHdLc0h2Vk9DMmRoRFE5cVlucVZsLTMtQmhLa1lBOXNJeEFZM2M1eDFZNDJoMWFTbXo3WXRhUGhHVmpuSjJUM1ZkbWkzNExSeWtNTHJxbTBQNDVZOXpNZnNnUHpmSkNoRHZ2MFlsVF9yOHBBVXR6YWxCY0JRSWczNU80eTk4RnlwWmNHVTFheEtrZFJEMjUwcjhGeW52ODl5bExJLVNQQnFxMXZNTjh6NmFITW9Tci1FX3AwaGRzajlla3NHTHk3WWFCcWVuUGVWYUxTcGJpbGhiZWd3YTdoRHZNOG1aNDZiU2Y3SmNKMThpa215UFppQlIxd2ZEeTNLd2ltcjlqQjhqekRhVXlUdlBJYll5elpveTlybmdZclpKNlE0T1Z4Z3V1d2VQNlQzUWhBcnFJUW1SSGZIRmYtYk5md1JMZ0RHVGFmMHJsQ2R0N0FvRWlXcEM4RTlxMkhrS1pQRW5nMnZ0SmllcVlJd2JWcVdGYno0aEJMVGc3VDIzYmZmYjRXb2d3dkpZZWo1UlBxRTFfeU1NenRvOE1HQVdmb2FPQVdB?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화에어로스페이스가 폴란드에서 '천무'의 유도미사일 생산공장 건설에 본격 착수했다. 한화에어로스페이스 제공 전자신문",
+      "relevanceScore": 35,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T04:38:53.429Z"
+    },
+    {
       "title": "24일 한화에어로스페이스 창원 AIDC센터 건설 현장을 방문한 하정우(가운데) 국가AI전략위원회 부위원장을 비롯한 관계자들이 기념촬영하고 있다. 한화에어로스페이스 제공 - 전자신문",
       "titleKo": "",
       "summaryKo": "",
@@ -12486,6 +12505,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "이라크 해역서 드론 공격으로 유조선 2척 피해…해운 안전 우려 고조 - Investing.com 한국어",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Investing.com 한국어",
+      "publishedAt": "2026-12-21T01:58:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xd2xFNWxfQjRnNGoxQkdFOEtFdndHVHhzRHhlM0l4Q2t2NklhbEJ2cGg2MUMyWWt1WENJTlhqMGxRNWNORzR6YS1QaG1BblBrWEFfNXhlZGVISWxmWF9CNk9lY1QwZUg3SEE?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이라크 해역서 드론 공격으로 유조선 2척 피해…해운 안전 우려 고조 Investing.com 한국어",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T04:38:53.429Z"
+    },
+    {
       "title": "이라크 해역서 유조선 드론 피격…인근 선박까지 2척 피해 - 뉴스핌",
       "titleKo": "",
       "summaryKo": "",
@@ -14257,24 +14295,24 @@
     }
   ],
   "incremental": {
-    "reused": 347,
+    "reused": 350,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 366,
+    "retained": 363,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-20T23:32:04.866Z",
+  "lastNewArticleAt": "2026-12-21T04:38:53.429Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
