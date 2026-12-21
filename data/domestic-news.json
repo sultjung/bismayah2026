@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T19:35:38.527Z",
+  "generatedAt": "2026-12-21T20:41:00.121Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 727,
+  "count": 728,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -28,7 +28,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -37,17 +37,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
+      "beforeFilter": 1,
       "afterFilter": 0
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -59,12 +50,21 @@
       "afterFilter": 1
     },
     {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 3,
+      "afterFilter": 3
+    },
+    {
       "query": "\"이라크\" \"투자\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 6
     },
     {
@@ -82,7 +82,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 34,
+      "beforeFilter": 32,
       "afterFilter": 2
     },
     {
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 6,
       "afterFilter": 1
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 17,
       "afterFilter": 0
     },
     {
@@ -131,22 +131,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 6
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 1
+    },
+    {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 13,
+      "afterFilter": 5
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -158,6 +158,15 @@
       "afterFilter": 3
     },
     {
+      "query": "\"이라크\" \"투자\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 21,
+      "afterFilter": 12
+    },
+    {
       "query": "\"이라크\" \"주택\"",
       "lookbackDays": 7,
       "ok": true,
@@ -165,15 +174,6 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 1
-    },
-    {
-      "query": "\"이라크\" \"투자\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 22,
-      "afterFilter": 12
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 79
+      "beforeFilter": 88,
+      "afterFilter": 81
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 81,
-      "afterFilter": 78
+      "beforeFilter": 80,
+      "afterFilter": 77
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 57,
+      "beforeFilter": 58,
       "afterFilter": 3
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 56,
-      "afterFilter": 55
+      "beforeFilter": 55,
+      "afterFilter": 54
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 85,
-      "afterFilter": 72
+      "beforeFilter": 89,
+      "afterFilter": 75
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
-      "afterFilter": 47
+      "beforeFilter": 56,
+      "afterFilter": 46
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,7 +271,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 21
     },
     {
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 100
+      "afterFilter": 99
     },
     {
       "query": "\"한화 건설부문\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 78,
-      "afterFilter": 68
+      "beforeFilter": 79,
+      "afterFilter": 69
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -1809,6 +1809,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-14T08:17:48.137Z"
+    },
+    {
+      "title": "대우건설, 중동 첫 침매터널 완공…이라크서 준공확인서 …-증권플러스 - 증권플러스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "증권플러스",
+      "publishedAt": "2026-12-09T13:12:49.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tQ092c0l5Y2lZdGh1VnhVRXNiYngyQTQ1eHNYNmRITDg3ek1NUm5hYjdkTjd6RHVXYWs4cEpWMzVuRHc0Wm9sNWhLRWhjMVJ1NHNKWnpJcw?oc=5",
+      "query": "\"이라크\" \"건설\"",
+      "category": "domestic",
+      "description": "대우건설, 중동 첫 침매터널 완공…이라크서 준공확인서 …-증권플러스 증권플러스",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+건설",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T20:41:00.121Z"
     },
     {
       "title": "대우건설, 이라크 알포 신항만 발판…공군·해군기지 수주 노려 - 굿모닝경제",
@@ -14527,9 +14547,9 @@
     }
   ],
   "incremental": {
-    "reused": 354,
+    "reused": 356,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -14538,7 +14558,7 @@
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T19:35:38.527Z",
+  "lastNewArticleAt": "2026-12-21T20:41:00.121Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
