@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-20T23:32:04.866Z",
+  "generatedAt": "2026-12-21T00:42:52.586Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 10
     },
     {
@@ -323,7 +323,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -389,21 +389,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 2
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 6,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -515,20 +515,20 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 2,
+      "rateLimits": 2,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 323,
-      "afterFilter": 23,
+      "beforeFilter": 324,
+      "afterFilter": 22,
       "details": [
         {
           "id": "alrabiaa",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 9
+              "count": 10
             }
           ],
-          "candidateCount": 9,
-          "parsedCount": 9,
+          "candidateCount": 10,
+          "parsedCount": 10,
           "matchedCount": 3
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -45005,13 +45005,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 198,
+    "reused": 199,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 803,
+    "retained": 802,
     "pending": 0,
     "deferred": 0
   },
@@ -45022,7 +45022,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
