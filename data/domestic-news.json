@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T13:34:59.584Z",
+  "generatedAt": "2026-12-21T14:36:41.185Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 32,
+      "beforeFilter": 34,
       "afterFilter": 2
     },
     {
@@ -109,16 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"한화\" \"플랜트\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 21,
       "afterFilter": 0
     },
     {
@@ -128,6 +119,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"한화\" \"플랜트\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 90,
-      "afterFilter": 82
+      "beforeFilter": 89,
+      "afterFilter": 81
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 80
+      "beforeFilter": 81,
+      "afterFilter": 78
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
+      "beforeFilter": 58,
       "afterFilter": 3
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
+      "beforeFilter": 54,
       "afterFilter": 5
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 60,
       "afterFilter": 45
     },
     {
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 98
+      "afterFilter": 99
     },
     {
       "query": "\"한화 건설부문\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
+      "beforeFilter": 62,
       "afterFilter": 18
     }
   ],
@@ -14412,13 +14412,13 @@
     }
   ],
   "incremental": {
-    "reused": 354,
+    "reused": 348,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 366,
+    "retained": 373,
     "pending": 0,
     "deferred": 0
   },
@@ -14429,7 +14429,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

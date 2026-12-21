@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T13:34:59.584Z",
+  "generatedAt": "2026-12-21T14:36:41.185Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1035,
+  "count": 1038,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -110,6 +110,15 @@
       "afterFilter": 5
     },
     {
+      "query": "\"مدينة بسماية الجديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
+      "afterFilter": 2
+    },
+    {
       "query": "\"مجمع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -117,15 +126,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 8
-    },
-    {
-      "query": "\"مدينة بسماية الجديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 2,
-      "afterFilter": 2
     },
     {
       "query": "\"شقق بسماية\"",
@@ -191,6 +191,15 @@
       "afterFilter": 8
     },
     {
+      "query": "\"السوداني\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
@@ -198,15 +207,6 @@
       "rateLimits": 0,
       "beforeFilter": 4,
       "afterFilter": 3
-    },
-    {
-      "query": "\"السوداني\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,8 +259,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 24,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -281,22 +281,22 @@
       "afterFilter": 9
     },
     {
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
-    },
-    {
       "query": "\"العراق\" \"أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 11
+    },
+    {
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,20 +304,11 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 2
-    },
-    {
-      "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -335,12 +326,21 @@
       "afterFilter": 6
     },
     {
+      "query": "\"العراق\" \"حل ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 2
+    },
+    {
       "query": "\"العراق\" \"مدن جديدة\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 7
     },
     {
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -413,7 +413,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 12
+      "beforeFilter": 24,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 11,
       "afterFilter": 4
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 22
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 1
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 330,
-      "afterFilter": 22,
+      "beforeFilter": 327,
+      "afterFilter": 21,
       "details": [
         {
           "id": "alrabiaa",
@@ -816,7 +816,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 0
+          "matchedCount": 2
         },
         {
           "id": "nina",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 12
+          "matchedCount": 9
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 4
+              "count": 3
             }
           ],
-          "candidateCount": 4,
-          "parsedCount": 4,
+          "candidateCount": 3,
+          "parsedCount": 3,
           "matchedCount": 1
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 0
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 44,
           "matchedCount": 1
         },
         {
@@ -4367,7 +4367,7 @@
       "titleKo": "이라크, 산업 워크숍으로 전환 및 글로벌 자동차 조립 기업 유치 계획",
       "summaryKo": "이라크 투자위원회 의장이 이라크를 산업 워크숍으로 전환하고 글로벌 자동차 조립 기업을 유치할 계획을 발표하였다.",
       "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-14T12:12:00.000Z",
+      "publishedAt": "2026-12-12T12:12:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xblRHTGJfY2VBSExYQjFOMXhkQ056T3ZwNkZEQ2pBbURQODdicmpXMjRMaFhDWThDS04xUG9EMXRsQ2xpUlNFS0lGY3o3TFlZ?oc=5",
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
@@ -5985,6 +5985,60 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "لجنة الخدمات تكشف عن تحرك لمتابعة تفاصيل مبادرة المليون قطعة سكنية",
+      "titleKo": "이라크, 백만 주택 프로젝트 세부사항 점검 착수",
+      "summaryKo": "이라크 서비스 위원회가 백만 주택 프로젝트의 세부사항을 점검하기 위한 조치를 발표하였다.\n이 프로젝트는 주택 부족 문제를 해결하기 위한 정부의 주요 이니셔티브로, 향후 진행 상황에 대한 모니터링이 필요하다.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-12-21T13:44:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/local/62376--.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "",
+      "articleLead": "",
+      "sourceContentLevel": "snippet",
+      "fullText": "",
+      "originalTextLength": 0,
+      "bodyFetchStatus": "body-not-found",
+      "detailsKo": [
+        "이라크 서비스 위원회가 백만 주택 프로젝트의 세부사항 점검을 시작함.",
+        "프로젝트는 주택 부족 문제 해결을 목표로 함.",
+        "정부의 주요 이니셔티브로 간주됨.",
+        "향후 진행 상황에 대한 모니터링 필요.",
+        "위원회가 세부사항을 점검하기 위한 조치를 발표함."
+      ],
+      "reportBullet": "12.21, 이라크 서비스 위원회, 백만 주택 프로젝트 세부사항 점검 착수.",
+      "reportSubBullets": [
+        "주택 부족 문제 해결을 위한 정부의 주요 이니셔티브.",
+        "향후 진행 상황에 대한 지속적인 모니터링 필요."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T14:36:41.185Z",
+      "aiInputFingerprint": "fd23052960667ed2b485c1159f0ce81275688adb285d04fcef8a24a227b7da4f",
+      "aiProcessedAt": "2026-12-21T14:36:41.185Z"
     },
     {
       "title": "لجنة نيابية: إرادة جادة لإنهاء أزمة السكن في العراق - شبكة الساعة",
@@ -16416,6 +16470,58 @@
       "firstSeenAt": "2026-12-21T13:34:59.584Z",
       "aiInputFingerprint": "76bfa2512c9fa91abf5115b92ae738326140755a0728c036260013b2e9ae14a5",
       "aiProcessedAt": "2026-12-21T13:34:59.584Z"
+    },
+    {
+      "title": "محافظ بغداد: مقتربات جسر الرستمية ضمن مسؤولية وزارة الإعمار والطرق والجسور",
+      "titleKo": "바그다드 주지사, 알-라스툼야 교량 접근로 건설은 건설부 책임",
+      "summaryKo": "바그다드 주지사가 알-라스툼야 교량 접근로 건설이 건설부의 책임임을 확인하였다.\n이 프로젝트는 바그다드 지역 내 교통 개선을 목표로 하고 있다.",
+      "source": "Mil Iraq",
+      "publishedAt": "2026-12-21T13:23:20.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://miliq.news/local/62378--.html",
+      "query": "iraq-media-site:miliq",
+      "category": "overseas",
+      "description": "miliq.news",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "",
+      "articleLead": "",
+      "sourceContentLevel": "snippet",
+      "fullText": "",
+      "originalTextLength": 0,
+      "bodyFetchStatus": "body-not-found",
+      "detailsKo": [
+        "바그다드 주지사가 알-라스툼야 교량 접근로 건설의 책임 주체를 건설부로 명시함.",
+        "프로젝트는 바그다드 지역의 교통 혼잡 문제 해결을 위한 일환으로 추진됨.",
+        "교량 접근로 건설은 지역 주민들의 이동 편의성을 높이는 데 기여할 것으로 기대됨."
+      ],
+      "reportBullet": "2026-12-21, 바그다드 주지사, 알-라스툼야 교량 접근로 건설 책임 확인.",
+      "reportSubBullets": [
+        "이 프로젝트는 바그다드 지역 내 교통 개선을 목표로 함.",
+        "건설부가 주요 책임 주체로 지정됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T14:36:41.185Z",
+      "aiInputFingerprint": "31c86d581eece670ca68f0d34699ba7fa3664b95e365d0940d027f1ec3d69064",
+      "aiProcessedAt": "2026-12-21T14:36:41.185Z"
     },
     {
       "title": "وزارة الصناعة والمعادن تتابع متطلبات تنفيذ مشروع مصنع الحديد ااسفنجي في محافظة البصرة",
@@ -30912,6 +31018,57 @@
       "firstSeenAt": "2026-12-20T05:37:51.646Z",
       "aiInputFingerprint": "fe1abc74fe402b0a6db5bbc704045e2c069a518fa09016e528aaddbf75d3e75b",
       "aiProcessedAt": "2026-12-20T05:37:51.646Z"
+    },
+    {
+      "title": "النهج الوطني: السبت المقبل موعد حسم الموازنة والتفاهمات مع إقليم كردستان بلغت مراحل متقدمة",
+      "titleKo": "이라크, 다음 주 예산안 결정 예정",
+      "summaryKo": "이라크의 '국가적 접근'의 리더인 압둘 후세인 무소위가 다음 주 토요일에 연방 예산안 법안이 결정될 것이라고 발표했다.\n그는 또한 쿠르드 자치구와의 협상에서 여러 장애물이 극복되었다고 언급했다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T14:13:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286644",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع – وسام الملا أكد القيادي في الإطار التنسيقي رئيس تحالف النهج الوطني عبد الحسين الموسوي، اليوم الإثنين، أن السبت المقبل سيكون الموعد الحاسم لمشروع قانون الموازنة العامة الاتحادية، فيما أشار إلى تجاوز العديد من المعوقات بشأن الاتفاق مع إقليم كردستان. وقال الموسوي لوكالة الأنباء العر...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "압둘 후세인 무소위, 연방 예산안 법안 결정일 발표",
+        "쿠르드 자치구와의 협상 진전",
+        "여러 장애물 극복",
+        "예산안 법안, 다음 주 토요일 결정 예정"
+      ],
+      "reportBullet": "12.21, 이라크, 연방 예산안 법안 결정 예정.",
+      "reportSubBullets": [
+        "압둘 후세인 무소위, 예산안 법안 결정일 발표.",
+        "쿠르드 자치구와의 협상에서 진전 확인."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "압둘 후세인 무소위"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T14:36:41.185Z",
+      "aiInputFingerprint": "63e7321d723451d5bafa7fe7afaf48726fafb72d7046bb9306e88423f1882f37",
+      "aiProcessedAt": "2026-12-21T14:36:41.185Z"
     },
     {
       "title": "الزيدي يبحث إجراءات تشغيل ميناء الفاو الكبير وطريق التنمية | هذا اليوم",
@@ -46798,17 +46955,17 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 190,
-    "aiProcessed": 5,
-    "added": 5,
+    "aiProcessed": 3,
+    "added": 3,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 4,
     "failed": 0,
-    "retained": 840,
+    "retained": 845,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T13:34:59.584Z",
+  "lastNewArticleAt": "2026-12-21T14:36:41.185Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
