@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T09:42:38.583Z",
+  "generatedAt": "2026-12-21T10:38:08.081Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 718,
+  "count": 720,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 1
+      "beforeFilter": 4,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 2
+      "beforeFilter": 6,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
-      "afterFilter": 2
+      "beforeFilter": 33,
+      "afterFilter": 3
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 1
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 19,
       "afterFilter": 0
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 0
     },
     {
@@ -131,22 +131,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 5,
+      "afterFilter": 1
+    },
+    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 15,
-      "afterFilter": 4
-    },
-    {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 5,
-      "afterFilter": 1
+      "afterFilter": 5
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 6
+      "beforeFilter": 15,
+      "afterFilter": 8
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 81
+      "beforeFilter": 86,
+      "afterFilter": 79
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,7 +199,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 81,
+      "beforeFilter": 82,
       "afterFilter": 80
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 48,
+      "beforeFilter": 51,
       "afterFilter": 5
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 61,
-      "afterFilter": 45
+      "afterFilter": 46
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 66,
+      "beforeFilter": 65,
       "afterFilter": 18
     }
   ],
@@ -7051,25 +7051,6 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
-      "title": "한화 건설부문, '수처리사업' 확대…자회사 운영까지 연결 - Daum",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "Daum",
-      "publishedAt": "2026-11-20T02:25:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jcy1tSkd0VzNsUlpTckxOZUxZSTBJN0p2OGtpdmQzSlh4M21OYVBsVUJHdWY1STNzVlFrVktJbWtiazkwRGc?oc=5",
-      "query": "\"한화 건설부문\"",
-      "category": "domestic",
-      "description": "한화 건설부문, '수처리사업' 확대…자회사 운영까지 연결 Daum",
-      "relevanceScore": 75,
-      "priority": "high",
-      "matchedRules": [
-        "제목:한화+건설",
-        "제목:한화+건설부문"
-      ],
-      "excludedRules": [],
-      "firstSeenAt": "2026-11-27T08:21:07.506Z"
-    },
-    {
       "title": "한화 건설부문, 하수처리 시공평가서 2년 연속 1위 - 서울경제",
       "titleKo": "",
       "summaryKo": "",
@@ -7598,6 +7579,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
+    },
+    {
+      "title": "한화 건설부문, '수처리사업' 확대…자회사 운영까지 연결 - Daum",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Daum",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jcy1tSkd0VzNsUlpTckxOZUxZSTBJN0p2OGtpdmQzSlh4M21OYVBsVUJHdWY1STNzVlFrVktJbWtiazkwRGc?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, '수처리사업' 확대…자회사 운영까지 연결 Daum",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-11-27T08:21:07.506Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "한화 건설부문, 하안주공5단지 재건축 수주…올해 수주액 2.5조 돌파 - 노컷뉴스",
@@ -12564,6 +12565,44 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "이라크 영해 선박 연쇄 피격 등에 따른 안전 유의 공지(12.21) 상세보기|해외여행안전정보 | 주이라크 대한민국 대사관 - Mofa.go.kr",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Mofa.go.kr",
+      "publishedAt": "2026-12-21T10:16:09.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWDFlVko1blZtTEoxRHhGdmcwUElfckNuaXR5Z0lUWHJPdi1PSzl2VVhCemF2eHQzeHhxMkFnNEJENzRkZkNDdHJ4QmkwNEo1elJyTE9qZkQ2SXRaUmRPVURRWTE4UjFRU1EzYw?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "이라크 영해 선박 연쇄 피격 등에 따른 안전 유의 공지(12.21) 상세보기|해외여행안전정보 | 주이라크 대한민국 대사관 Mofa.go.kr",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T10:38:08.081Z"
+    },
+    {
+      "title": "이라크 연안 유조선 피격에 중동 원유 공급 우려 고조 - Traders Union",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Traders Union",
+      "publishedAt": "2026-12-21T08:44:41.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnRJaWNySnJkLXNFODN4RGdQbHRUR21wNVNCMGV3ODVZRnF1MVJsVDVxMVV5QU1ndm00VW15dkJLOHhWOHZ0clhIWHlGb1VEdXVlZUlJbEdMbUJuZ3VJWXFCZkxOOXBJV3JlUi0zU19RMUFDQVgzV1BXUFNqX0xRZFhmR2FoemV2SHFpdTZHTGgxYTA?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이라크 연안 유조선 피격에 중동 원유 공급 우려 고조 Traders Union",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T10:38:08.081Z"
+    },
+    {
       "title": "이라크 해역서 드론 공격으로 유조선 2척 피해…해운 안전 우려 고조 - Investing.com 한국어",
       "titleKo": "",
       "summaryKo": "",
@@ -14356,22 +14395,22 @@
   "incremental": {
     "reused": 348,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 369,
+    "retained": 370,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T09:42:38.583Z",
+  "lastNewArticleAt": "2026-12-21T10:38:08.081Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
