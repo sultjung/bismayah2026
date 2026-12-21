@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T14:36:41.185Z",
+  "generatedAt": "2026-12-21T15:42:24.171Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -23,21 +23,21 @@
   ],
   "debug": [
     {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 3,
+      "afterFilter": 0
+    },
+    {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 34,
+      "beforeFilter": 33,
       "afterFilter": 2
     },
     {
@@ -109,7 +109,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 18,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"한화\" \"플랜트\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 6,
       "afterFilter": 0
     },
     {
@@ -119,15 +128,6 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"한화\" \"플랜트\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
+      "beforeFilter": 52,
       "afterFilter": 5
     },
     {
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
-      "afterFilter": 45
+      "beforeFilter": 59,
+      "afterFilter": 44
     },
     {
       "query": "\"이라크\" \"주택\"",
