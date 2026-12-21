@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T08:38:08.905Z",
+  "generatedAt": "2026-12-21T08:51:16.619Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1011,
+  "count": 1012,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -209,25 +209,16 @@
       "afterFilter": 3
     },
     {
-      "query": "\"Hanwha\" \"Iraq\"",
+      "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"شركة هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
       "beforeFilter": 7,
       "afterFilter": 3
     },
     {
-      "query": "\"Hanwha\" \"Bismayah\"",
+      "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -241,6 +232,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"Hanwha\" \"Bismayah\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -323,7 +323,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -376,7 +376,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 30,
       "afterFilter": 14
     },
     {
@@ -412,17 +412,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 5
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -432,6 +423,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 23,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -515,7 +515,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -524,11 +524,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -542,22 +542,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"رئيس هيئة الاستثمار\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 0
+    },
+    {
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
-    },
-    {
-      "query": "\"رئيس هيئة الاستثمار\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 0
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 321,
-      "afterFilter": 22,
+      "beforeFilter": 319,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -711,7 +711,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 44,
           "matchedCount": 3
         },
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -945,8 +945,8 @@
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": true,
-              "count": 0
+              "ok": false,
+              "error": "HTTP 525 <none>"
             }
           ],
           "list": [
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 0
         },
         {
@@ -15943,6 +15943,56 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "أربيل.. إنجاز 60% من مشروع شبكة الصرف الصحي الخرسانية للوقاية من الفيضانات",
+      "titleKo": "아르빌, 홍수 예방을 위한 콘크리트 하수도 네트워크 프로젝트 60% 완료",
+      "summaryKo": "아르빌 주에서 콘크리트 하수도 네트워크 프로젝트의 완료율이 60%에 도달했다고 발표.\n이 프로젝트는 도시의 인프라를 강화하고 홍수 위험을 예방하는 데 기여할 것으로 기대됨.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T08:43:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4286459",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أربيل - واع - إيفان ناصر حسن أعلنت محافظة أربيل، اليوم الاثنين، عن وصول نسبة الإنجاز في مشروع إنشاء شبكة الصرف الصحي الخرسانية إلى 60 بالمئة، مؤكدة أن المشروع سيسهم في تعزيز البنية التحتية والوقاية من مخاطر الفيضانات في المدينة. وذكر بيان صادر عن المحافظة، تلقته وكالة الأنباء العراقية (واع)، أن \"...",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "아르빌 주에서 하수도 네트워크 프로젝트 진행 중.",
+        "프로젝트 완료율 60% 도달.",
+        "홍수 예방을 위한 인프라 강화 목적.",
+        "아르빌 시의 안전성 향상 기대."
+      ],
+      "reportBullet": "2026-12-21, 아르빌 주, 하수도 네트워크 프로젝트 60% 완료.",
+      "reportSubBullets": [
+        "프로젝트는 홍수 예방을 위한 인프라 강화에 기여.",
+        "아르빌 시의 안전성을 높이는 데 중요한 역할."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T08:51:16.619Z",
+      "aiInputFingerprint": "feb03a41db58670497912c37a9a9a8039b48770c36f5ce23acb47d7c39739c87",
+      "aiProcessedAt": "2026-12-21T08:51:16.619Z"
     },
     {
       "title": "نائب يسلّم الزيدي ملف مفقودي الصقلاوية ويتهم كتائب حزب الله باختطافهم",
@@ -45525,24 +45575,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 186,
-    "aiProcessed": 5,
-    "added": 4,
+    "reused": 189,
+    "aiProcessed": 2,
+    "added": 1,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 7,
     "failed": 0,
-    "retained": 821,
+    "retained": 822,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T08:38:08.905Z",
+  "lastNewArticleAt": "2026-12-21T08:51:16.619Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
