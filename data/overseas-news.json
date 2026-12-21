@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T00:42:52.586Z",
+  "generatedAt": "2026-12-21T01:39:42.291Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 16
+      "beforeFilter": 29,
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -323,7 +323,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -353,20 +353,20 @@
       "afterFilter": 17
     },
     {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 17
-    },
-    {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 16
+    },
+    {
+      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 16
     },
@@ -389,21 +389,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 3
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 6,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -515,20 +515,20 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,10 +557,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
-      "query": "\"حيدر مكية\"",
+      "query": "\"حيدر مكيه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -569,11 +569,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكيه\"",
+      "query": "\"حيدر مكية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 324,
+      "beforeFilter": 335,
       "afterFilter": 22,
       "details": [
         {
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 10
+              "count": 9
             }
           ],
-          "candidateCount": 10,
-          "parsedCount": 10,
+          "candidateCount": 9,
+          "parsedCount": 9,
           "matchedCount": 3
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
+          "parsedCount": 42,
           "matchedCount": 0
         },
         {
@@ -45005,13 +45005,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 199,
+    "reused": 198,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 802,
+    "retained": 803,
     "pending": 0,
     "deferred": 0
   },
@@ -45022,7 +45022,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
