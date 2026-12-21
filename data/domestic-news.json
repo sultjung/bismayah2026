@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-21T15:42:24.171Z",
+  "generatedAt": "2026-12-21T16:40:45.539Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 721,
+  "count": 722,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,21 +23,21 @@
   ],
   "debug": [
     {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 3,
-      "afterFilter": 0
-    },
-    {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 3,
       "afterFilter": 2
     },
     {
@@ -91,17 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 33,
+      "beforeFilter": 34,
       "afterFilter": 2
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 1
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +100,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 17,
       "afterFilter": 0
+    },
+    {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 1
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -136,7 +136,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 6,
       "afterFilter": 1
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 13,
       "afterFilter": 4
     },
     {
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 11,
       "afterFilter": 2
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 15,
       "afterFilter": 8
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 81
+      "beforeFilter": 90,
+      "afterFilter": 82
     },
     {
       "query": "\"한화 건설부문\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
+      "beforeFilter": 53,
       "afterFilter": 5
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
-      "afterFilter": 57
+      "beforeFilter": 57,
+      "afterFilter": 56
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 73
+      "beforeFilter": 84,
+      "afterFilter": 71
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 44
+      "beforeFilter": 60,
+      "afterFilter": 45
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -293,22 +293,22 @@
       "afterFilter": 99
     },
     {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 100,
-      "afterFilter": 100
-    },
-    {
       "query": "\"한화\" \"인프라\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 77,
-      "afterFilter": 67
+      "beforeFilter": 79,
+      "afterFilter": 69
+    },
+    {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 100,
+      "afterFilter": 100
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -10067,25 +10067,6 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
-      "title": "한화에어로, 노르웨이 KSAT과 '맞손' … 글로벌 우주수송 인프라 확보 - 뉴데일리 경제",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "뉴데일리 경제",
-      "publishedAt": "2026-12-09T08:07:55.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CQ0ZZRUI3cU9ibUpuc0VweE9kVk1MRkRnOGhJazhwRTlIdjJ3RWg4RG05OVJiVFhLWm9aRGhTUzV6RzRNcW1MeGJlSklXVVlfODhsRWFOYVBZM3UzX01rZWJDMERlTVlYYjJVUUxkbGF2b2puME1RMFVWRdIBgAFBVV95cUxPbjFEOVNXUldsQjB4VU9QTGNxUF9ZMWVBNk5LTTUydWNlN0lvZmNBVFdwN055cDVTVHp6OXRMSGRwaG5qTWx0dEdrZG02Y09yU0JHTUpJNkJ1VmdPbzlRQmtWOVo2Q2FudkFNWUtTS2NQZlFaaTVNNkNqOVo4S0RJeg?oc=5",
-      "query": "\"한화\" \"인프라\"",
-      "category": "domestic",
-      "description": "한화에어로, 노르웨이 KSAT과 '맞손' … 글로벌 우주수송 인프라 확보 뉴데일리 경제",
-      "relevanceScore": 25,
-      "priority": "normal",
-      "matchedRules": [
-        "제목:한화+인프라"
-      ],
-      "excludedRules": [],
-      "firstSeenAt": "2026-12-14T05:14:50.953Z"
-    },
-    {
       "title": "한화에어로, KSAT과 우주발사체 운용 인프라 구축 협력 - 서울경제TV",
       "titleKo": "",
       "summaryKo": "",
@@ -10141,6 +10122,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-17T16:36:59.149Z"
+    },
+    {
+      "title": "한화에어로, 노르웨이 KSAT과 '맞손' … 글로벌 우주수송 인프라 확보 - 뉴데일리 경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴데일리 경제",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CQ0ZZRUI3cU9ibUpuc0VweE9kVk1MRkRnOGhJazhwRTlIdjJ3RWg4RG05OVJiVFhLWm9aRGhTUzV6RzRNcW1MeGJlSklXVVlfODhsRWFOYVBZM3UzX01rZWJDMERlTVlYYjJVUUxkbGF2b2puME1RMFVWRdIBgAFBVV95cUxPbjFEOVNXUldsQjB4VU9QTGNxUF9ZMWVBNk5LTTUydWNlN0lvZmNBVFdwN055cDVTVHp6OXRMSGRwaG5qTWx0dEdrZG02Y09yU0JHTUpJNkJ1VmdPbzlRQmtWOVo2Q2FudkFNWUtTS2NQZlFaaTVNNkNqOVo4S0RJeg?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화에어로, 노르웨이 KSAT과 '맞손' … 글로벌 우주수송 인프라 확보 뉴데일리 경제",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
       "title": "한화에어로, 노르웨이 KSAT과 맞손…글로벌 우주발사 인프라 확보 - 아시아경제",
@@ -11617,6 +11617,25 @@
         "제목:한화+인프라"
       ],
       "excludedRules": []
+    },
+    {
+      "title": "한화파워, 글로벌 LNG 인프라 전문기업 Energos와 FSRU 개조 턴키 계약 체결 - 주간현대",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "주간현대",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBleXd0ZGhkMjZJb3JuODA1dHNzUllJUzZFNmVsNTR0MXFTdk5ZVHVaMnVBdERDWlMwTVVMSlR5STlYZXljX0Q1Tw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화파워, 글로벌 LNG 인프라 전문기업 Energos와 FSRU 개조 턴키 계약 체결 주간현대",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-21T16:40:45.539Z"
     },
     {
       "title": "한화파워, 글로벌 LNG 인프라 전문기업 Energos와 FSRU 개조 턴키 계약 체결 - 주간현대",
@@ -14412,24 +14431,24 @@
     }
   ],
   "incremental": {
-    "reused": 348,
+    "reused": 350,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 373,
+    "retained": 371,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T13:34:59.584Z",
+  "lastNewArticleAt": "2026-12-21T16:40:45.539Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
