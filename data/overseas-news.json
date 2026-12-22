@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-21T23:33:51.166Z",
+  "generatedAt": "2026-12-22T00:36:26.231Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1063,
+  "count": 1066,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,6 +74,15 @@
   ],
   "debug": [
     {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 24
+    },
+    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -81,15 +90,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 28,
-      "afterFilter": 25
     },
     {
       "query": "\"بسمایه\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -239,8 +239,8 @@
       "query": "\"Bismayah\" \"Hanwha\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -248,10 +248,10 @@
       "query": "\"العراق\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 12
+      "beforeFilter": 20,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 12
+      "beforeFilter": 20,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 13
+      "beforeFilter": 23,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 12,
       "afterFilter": 4
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
-      "afterFilter": 24,
+      "beforeFilter": 328,
+      "afterFilter": 26,
       "details": [
         {
           "id": "alrabiaa",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 1
+          "parsedCount": 44,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -16593,6 +16593,61 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "ماذا نعرف عن منطقة مهران الحرة بين إيران والعراق؟",
+      "titleKo": "이라크와 이란, 메란 자유무역지대 설계 추진",
+      "summaryKo": "이라크와 이란은 메란-자르바티아 국경에서 공동 자유무역지대를 설계하고 있다.\n이는 경제 협력을 강화하기 위한 노력으로, 안전 문제와 미국의 국경 무역 제한 압박 속에서 진행되고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T23:39:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287041",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "يسعى العراق وإيران إلى إنشاء منطقة حرة مشتركة عند معبر مهران-زرباطية لتعزيز التعاون الاقتصادي، وسط تحديات أمنية وضغوط أمريكية لتقييد التجارة الحدودية....",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "يسعى العراق وإيران إلى إنشاء منطقة حرة مشتركة عند معبر مهران-زرباطية لتعزيز التعاون الاقتصادي، وسط تحديات أمنية وضغوط أمريكية لتقييد التجارة الحدودية.",
+      "fullText": "يسعى العراق وإيران إلى إنشاء منطقة حرة مشتركة عند معبر مهران-زرباطية لتعزيز التعاون الاقتصادي، وسط تحديات أمنية وضغوط أمريكية لتقييد التجارة الحدودية.",
+      "articleLead": "يسعى العراق وإيران إلى إنشاء منطقة حرة مشتركة عند معبر مهران-زرباطية لتعزيز التعاون الاقتصادي، وسط تحديات أمنية وضغوط أمريكية لتقييد التجارة الحدودية.",
+      "originalTextLength": 150,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4287041",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "이라크와 이란의 공동 자유무역지대 설계 추진",
+        "메란-자르바티아 국경 지역에서 진행",
+        "경제 협력 강화를 목표로 함",
+        "안전 문제와 미국의 압박이 도전 과제로 작용",
+        "양국 간의 무역 관계 개선 기대"
+      ],
+      "reportBullet": "12.21, 이라크와 이란, 메란 자유무역지대 설계 추진.",
+      "reportSubBullets": [
+        "메란-자르바티아 국경에서 공동 자유무역지대 설계.",
+        "경제 협력 강화를 위한 노력."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T00:36:26.231Z",
+      "aiInputFingerprint": "4a3dd1e3b34637da4d7828440a3a2dd6f6ceb395fe5d83fbfc36bfe88721f80b",
+      "aiProcessedAt": "2026-12-22T00:36:26.231Z"
+    },
+    {
       "title": "فيديو | محافظ الأنبار بالعراق: أعمال تأهيل البنى التحتية بدأت تمهيدا لعودة السكان",
       "titleKo": "이라크 앤바르 주지사, 주민 복귀를 위한 인프라 재건 작업 시작",
       "summaryKo": "이라크 앤바르 주지사가 주민들의 복귀를 위해 인프라 재건 작업이 시작되었다고 발표하였다.\n이 작업은 지역 주민들의 안전한 귀환을 지원하기 위한 것으로 보인다.",
@@ -24868,6 +24923,52 @@
       "aiProcessedAt": "2026-12-09T06:09:57.743Z"
     },
     {
+      "title": "لجنة نيابية ترسم خارطة طريق لإنقاذ كهرباء العراق من أزمة الوقود والاعتماد على الخارج - شبكة الساعة",
+      "titleKo": "이라크 전력 위기 해결을 위한 의원위원회 로드맵 수립",
+      "summaryKo": "이라크 의원위원회가 전력 위기를 해결하기 위한 로드맵을 수립하였다.\n이 로드맵은 연료 문제와 외부 의존도를 줄이는 데 중점을 두고 있다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-08T09:52:24.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxQRjhRempoV2VZWU9KODdCMjZzMVNmRGRUSE03blI3eXBJazVFNlVJWGFWZWhpUHpDWGtUbVRDTnMwN0JQY0JTemFWdVgyNXVtNlAxdVNjNGR4X2xXaTM5N0pobndOZnBVMmhETndDMmVNNE92RFQ1U0Zjek5DZGpFZm5kNkVLbkxhdjVnbFJKbFZRNVNqYzRnN1QzdGNLakpNRE1wTFc3TFlJNFJXREw5Q3loLVZlYjNZc0dPdGhiTVgzeGUtNS1FVVVWVzBkS3ZUbFNRcFNUTWpwWi11eExYemJkUHFKYVM3Tm9QRGFHd2J4QVJvemt4V2h2TWZMc2lBSnVKRzI5YzVSMDV3M1M5REVfaDVzVDI1S0pYX2l1aWFYRmdpT0gzWnpESWUtN2xWUV9jUHdHOVgxUWppTUJaTDZYMENMRFQzZXdraFZzMlFzRmtWRl9keWxobmhLY1FxNGN6cEtqNWRZOEZ0RUhMUm0wQ3VHNXdGZmdoaC0zMWtNZEVKVndtZWk5dm9UWTd6SHhWYlE5YkdIS3BFaFhGaHFEMVUwaDhWZkdic2l4UjJwYlExZHNLcmcwR01MTmNEeTBXSm5oT05JM1oybkZZcVNWamhvaUgyc1dad0FZVFhMREpFRUhBc0JqRm4yWDlYT3hqTGxsaV91anktbGZ5NnFnbTN3UFNZWjNDMVdjUkQ1d193SEJGQ1BXM3BXbVB3bkRiZ1ZzMjBERVZYZ01XMkk3Y2Y1SVVGQXM2QTVld2JhYlZhUWtkdnVhRWpyMXBrb2RGalhieXdaN2hxYTRhXzhNUlR0bkduMWNiYXhfU21Ba3M5dE9FM0RMb01JcGxHYVNaQXNhMW1WSmd3a052TTR4ejg?oc=5",
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "لجنة نيابية ترسم خارطة طريق لإنقاذ كهرباء العراق من أزمة الوقود والاعتماد على الخارج شبكة الساعة",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "전력 위기 해결을 위한 의원위원회 로드맵 수립",
+        "연료 문제 해결 및 외부 의존도 감소 목표",
+        "위원회 구성원들이 다양한 해결책 논의",
+        "전력 공급 안정성을 위한 장기 계획 필요성 강조",
+        "국내 에너지 자원 활용 방안 모색"
+      ],
+      "reportBullet": "12.8, 의원위원회, 전력 위기 해결 로드맵 수립.",
+      "reportSubBullets": [
+        "연료 문제와 외부 의존도 감소를 목표로 함.",
+        "전력 공급 안정성을 위한 장기 계획 필요성 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T00:36:26.231Z",
+      "aiInputFingerprint": "38b684eb7cab0cf9721d58a1b6c0a346ae01f1abef49e9f9d3f94ba92871daef",
+      "aiProcessedAt": "2026-12-22T00:36:26.231Z"
+    },
+    {
       "title": "قائد عمليات صلاح الدين يشرف ميدانياً على عودة أهالي العوجة",
       "titleKo": "살라흐딘 작전 사령관, 아우자 지역 주민 귀환 현장 점검",
       "summaryKo": "살라흐딘 작전 사령관이 아우자 지역의 서비스 및 엔지니어링 작업 진행 상황을 점검하였다.\n그는 인프라 복원 및 기본 서비스 제공을 위한 노력을 강조하며, 작업의 신속한 완료와 기술적 기준 준수를 요구하였다.\n작전 사령관이 아우자 지역의 현장 점검을 실시.\n인프라 복원 및 기본 서비스 제공을 위한 작업 진행 상황 확인\n작업의 신속한 완료와 기술적 기준 준수 필요성 강조.\n인프라 복원 작업의 진행 상황을 점검함.\n주민 귀환을 위한 기본 서비스 제공의 중요성을 강조함.\n주민 귀환을 위한 인프라 복원 작업의 중요성이 부각됨.",
@@ -31515,6 +31616,61 @@
       "firstSeenAt": "2026-12-20T05:37:51.646Z",
       "aiInputFingerprint": "fe1abc74fe402b0a6db5bbc704045e2c069a518fa09016e528aaddbf75d3e75b",
       "aiProcessedAt": "2026-12-20T05:37:51.646Z"
+    },
+    {
+      "title": "العراق يدين استهداف مركبة مدنية بمسيّرة في ذي قار ويوجه بتحقيق فوري",
+      "titleKo": "이라크, 디카르에서 민간 차량 공격에 대한 즉각적인 조사 지시",
+      "summaryKo": "이라크 정부는 디카르에서 발생한 민간 차량 공격을 국가 주권 침해로 간주하고 즉각적인 조사를 지시하였다.\n이 공격으로 인한 사상자 발생이 보고되었다.\n또한, 미국의 공습이 이라크 남부에서 실행되었다는 언론 보도가 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-21T23:54:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287043",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "الحكومة اعتبرت الهجوم الذي أسفر عن سقوط قتلى وجرحى انتهاكا لسيادة البلاد، وسط تقارير إعلامية عن تنفيذ واشنطن غارة جنوبي العراق.....",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "الحكومة اعتبرت الهجوم الذي أسفر عن سقوط قتلى وجرحى انتهاكا لسيادة البلاد، وسط تقارير إعلامية عن تنفيذ واشنطن غارة جنوبي العراق..",
+      "fullText": "الحكومة اعتبرت الهجوم الذي أسفر عن سقوط قتلى وجرحى انتهاكا لسيادة البلاد، وسط تقارير إعلامية عن تنفيذ واشنطن غارة جنوبي العراق..",
+      "articleLead": "الحكومة اعتبرت الهجوم الذي أسفر عن سقوط قتلى وجرحى انتهاكا لسيادة البلاد، وسط تقارير إعلامية عن تنفيذ واشنطن غارة جنوبي العراق..",
+      "originalTextLength": 128,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4287043",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "디카르에서 민간 차량 공격 발생",
+        "정부, 공격을 국가 주권 침해로 간주",
+        "즉각적인 조사 지시",
+        "사상자 발생 보고",
+        "미국의 공습 관련 언론 보도"
+      ],
+      "reportBullet": "12.21, 이라크 정부, 민간 차량 공격에 대한 조사 지시.",
+      "reportSubBullets": [
+        "디카르에서 민간 차량 공격 발생.",
+        "공격으로 인한 사상자 발생."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T00:36:26.231Z",
+      "aiInputFingerprint": "444fe1963ef9d7be5501374c2644c56b8a1c1c57ce7a8705343bad70a477f95d",
+      "aiProcessedAt": "2026-12-22T00:36:26.231Z"
     },
     {
       "title": "وزير النفط يؤكد أهمية تكثيف الجهود ومواصلة العمل على مدار الساعة",
@@ -48232,24 +48388,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 196,
-    "aiProcessed": 2,
-    "added": 1,
+    "reused": 199,
+    "aiProcessed": 3,
+    "added": 3,
     "changed": 0,
-    "excluded": 11,
+    "excluded": 10,
     "failed": 0,
-    "retained": 866,
+    "retained": 864,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-21T23:33:51.166Z",
+  "lastNewArticleAt": "2026-12-22T00:36:26.231Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
