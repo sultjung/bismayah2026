@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T09:36:59.507Z",
+  "generatedAt": "2026-12-22T10:37:42.592Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1077,
+  "count": 1080,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -110,15 +110,6 @@
       "afterFilter": 5
     },
     {
-      "query": "\"مدينة بسماية الجديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
-    },
-    {
       "query": "\"مجمع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -126,6 +117,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 8
+    },
+    {
+      "query": "\"مدينة بسماية الجديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 2,
+      "afterFilter": 2
     },
     {
       "query": "\"شقق بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 8
+      "beforeFilter": 15,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,8 +295,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 11
+      "beforeFilter": 24,
+      "afterFilter": 12
+    },
+    {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 24,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -305,16 +314,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 2
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 23,
-      "afterFilter": 12
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -323,7 +323,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 13
+      "beforeFilter": 29,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -403,7 +403,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 12
+      "beforeFilter": 24,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -494,10 +494,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -506,11 +506,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"housing project\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -626,8 +626,8 @@
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 2,
+      "rateLimits": 2,
       "beforeFilter": 3,
       "afterFilter": 1
     },
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 273,
-      "afterFilter": 14,
+      "beforeFilter": 290,
+      "afterFilter": 17,
       "details": [
         {
           "id": "alrabiaa",
@@ -677,8 +677,8 @@
           "rss": [
             {
               "url": "https://www.alsumaria.tv/rss.xml",
-              "ok": true,
-              "count": 0
+              "ok": false,
+              "error": "HTTP 404 Not Found"
             },
             {
               "url": "https://www.alsumaria.tv/feed/",
@@ -689,20 +689,20 @@
           "sitemap": [
             {
               "url": "https://www.alsumaria.tv/sitemap.xml",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 45
             }
           ],
           "list": [
             {
               "url": "https://www.alsumaria.tv/",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 45
             },
             {
               "url": "https://www.alsumaria.tv/news",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 45
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
@@ -710,8 +710,8 @@
               "error": "The operation was aborted due to timeout"
             }
           ],
-          "candidateCount": 0,
-          "parsedCount": 0,
+          "candidateCount": 45,
+          "parsedCount": 4,
           "matchedCount": 0
         },
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 6
+          "matchedCount": 5
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 4
+              "count": 3
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 13,
-          "parsedCount": 13,
-          "matchedCount": 1
+          "candidateCount": 12,
+          "parsedCount": 11,
+          "matchedCount": 3
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 4
         },
         {
           "id": "dijlah",
@@ -16593,6 +16593,104 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "Iraq upgrades its internet infrastructure for faster connectivity - Iraqi News",
+      "titleKo": "이라크, 인터넷 인프라 개선을 위한 인터넷 교환 지점 서비스 시작",
+      "summaryKo": "이라크 통신부가 인터넷 교환 지점(IXP) 서비스를 시작했다고 발표.\n이 서비스는 통신사와 인터넷 서비스 제공업체가 국내 네트워크를 통해 데이터를 직접 교환할 수 있도록 하여, 국제 네트워크를 통한 인터넷 트래픽 전송 필요성을 줄임.\n이로 인해 연결 속도 향상, 네트워크 지연 감소 및 인터넷 서비스 효율성 증가를 목표로 함.\n이란은 통신 인프라 개선과 디지털 경제 성장에 지속적으로 힘쓰고 있음.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-22T09:45:15.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/tech/iraq-upgrades-its-internet-infrastructure-for-faster-connectivity/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Communications announced on Monday the launch of its Internet Exchange Point (IXP) service as part of efforts to improve the country’s digital infrastructure. Internet [&hellip;] Baghdad (IraqiNews.com) – Iraq’s Ministry of Communications announced on Monday the launch of its Internet Exchange Point (IXP) service as part of efforts to improve the country’s digital infrastructure. Internet exchange points enable telecommunications and internet service providers to exchange data directly over domestic networks, minimizing the need to transit local internet traffic via international networks. The effort aims to enhance connection, decrease network latency, and increase the efficiency of internet services across Iraq. The development occurs as Iraq continues to improve its telecommunications infrastructure and grow its digital economy. Tags: iraq",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Communications announced on Monday the launch of its Internet Exchange Point (IXP) service as part of efforts to improve the country’s digital infrastructure. Internet exchange points enable telecommunications and internet service providers to exchange data directly over domestic networks, minimizing the need to transit local internet traffic via international networks. The effort aims to enhance connection, decrease network latency, and increase the efficiency of internet services across Iraq. The development occurs as Iraq continues to improve its telecommunications infrastructure and grow its digital economy. Tags: iraq",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Communications announced on Monday the launch of its Internet Exchange Point (IXP) service as part of efforts to improve the country’s digital infrastructure. Internet exchange points enable telecommunications and internet service providers to exchange data directly over domestic networks, minimizing the need to transit local internet traffic via international networks. The effort aims to enhance connection, decrease network latency, and increase the efficiency of internet services across Iraq. The development occurs as Iraq continues to improve its telecommunications infrastructure and grow its digital economy. Tags: iraq",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Communications announced on Monday the launch of its Internet Exchange Point (IXP) service as part of efforts to improve the country’s digital infrastructure. Internet exchange points enable telecommunications and internet service providers to exchange data directly over domestic networks, minimizing the need to transit local internet traffic via international networks. The effort aims to enhance connection, decrease network latency, and increase the efficiency of internet services across Iraq. The development occurs as Iraq continues to improve its telecommunications infrastructure and grow its digital economy. Tags: iraq",
+      "originalTextLength": 675,
+      "detailsKo": [
+        "이라크 통신부, 인터넷 교환 지점 서비스 시작.",
+        "IXP 서비스는 통신사와 인터넷 서비스 제공업체 간 데이터 직접 교환 가능.",
+        "국내 네트워크를 통한 데이터 전송으로 국제 네트워크 의존도 감소.",
+        "연결 속도 향상 및 네트워크 지연 감소 목표.",
+        "이라크, 통신 인프라 개선 및 디지털 경제 성장 지속.",
+        "서비스 시작일: 2026년 12월 22일."
+      ],
+      "reportBullet": "12.22, 이라크 통신부, 인터넷 교환 지점 서비스 시작.",
+      "reportSubBullets": [
+        "인터넷 서비스 효율성 증가를 위한 조치.",
+        "디지털 인프라 개선의 일환으로 추진."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T10:37:42.592Z",
+      "aiInputFingerprint": "16f56c58682b2d1bbf51ab15bb32a0d0d98f2c9e8219d4e94f41be3ecdd34952",
+      "aiProcessedAt": "2026-12-22T10:37:42.592Z"
+    },
+    {
+      "title": "العراق يكشف عن خطة لتمويل بناء أراضي \"مبادرة وطن\" - الحدث",
+      "titleKo": "이라크, '국가 이니셔티브' 토지 건설 자금 조달 계획 발표",
+      "summaryKo": "이라크 정부가 '국가 이니셔티브'의 일환으로 토지 건설을 위한 자금 조달 계획을 발표하였다.\n이 계획은 주택 부족 문제를 해결하기 위한 것으로, 정부는 다양한 재정 지원 방안을 모색하고 있다.",
+      "source": "الحدث",
+      "publishedAt": "2026-12-22T07:22:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNOUJmVDRZQmxpRTBVakFRM1RGQTM1VXpXUFNsaFpHOVRQRWJ3enNPTHlYMWo2OEYxb2VTeHlheTZLbFNXbGRBVnJWR1ZiRWQtcDZtdmxlVlFwZF9uZDlKSVpuRmpzaHJvaGZ1NFl5UkM2UnZoUmI0VG04cHJleWtvdXlIMkZSeFRMQ2haNmVoOGRuRElsdHBfbWVVS01mMWpaelVmRFNkNHFKWHN4VEZSZWJHNVhyQVhNTHZvN0VleFVWY1I4X3doMC1zaV9wdUY3U1VIdHhaZThVZ0hXb09Tai1TbTM4UjVTZFNHS1ZwS2dUREZtQ2xPdC1oTnk0RFhLQnZhbWZjQ1JqWUJIbW5rRmdqeFNTeHd5REh5cWZrMkJWYjktazVBSzlrdmY0VkVZRUZ4Z3JJWjBXTnN2QW4xT0FDQmFjRWpFdVZWTlZmN1JhQUJKbi1rRjdJNUlFeDA1S1AwcTQzNGhtRndzZ29IY01URFhhRkk0YXVrbnhNTGFFemNVLVZCSDVlbS1UaVpCUlBSVGZB0gGvA0FVX3lxTFBsRkpYWWRNcVlDUG1zWDFoeGpKSTV6VVZ3eGN4NTlCbkFLUmdlVzZVSXhkcmctcndUcFE0ZThJS3VhLWVNZVlkRlhCLUUzY0tWMkh3eE1zZFlrZ3BtQjg5NF9ianlja1FXaTlTcldNbTZXN21mX2g3TlJqbm1MbWVDdXFtSEh3Y08tNWhOSjM5c3MzUExQdXNTSUJjdUtkN2tZRHNsc1RsaUg4YVRBM3ZZYXI5QXVXbHdWQ3NqbGNaamhVZ2drdEhGSjZWdnphVWxwUGNWeUwwYzFJVHRDUi1PS0VhaF9ZUmlqWGwwa0ZNRE9ucXRKNUpWdGZVSWMxWXRGTUJNQWh5UGhHemtTTTFRWm1YaUxGR3lVaGw0VkkydGlQSGxBUnJNeEdHWlBZMkVjdklQWXBiWXhNcUVPSFppNkNaV3VWLXJZRF9ObTBraXcxcmRHVi1pZkF1bXpqeWpVTmRwRE5DUUlBdERBUllzRkxhczFXdmV3Nm1IR0tGSW1mZWRESmp6UTN1a3pQZXV3UmxKN054dEJndHNVX1FTalBNYkJDZko4VTkta2hn?oc=5",
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "العراق يكشف عن خطة لتمويل بناء أراضي \"مبادرة وطن\" الحدث",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부, '국가 이니셔티브'의 일환으로 토지 건설 자금 조달 계획 발표",
+        "주택 부족 문제 해결을 위한 조치로 자금 지원 방안 모색",
+        "정부의 재정 지원 방안은 여러 가지 형태로 제공될 예정"
+      ],
+      "reportBullet": "12.22, 이라크 정부, '국가 이니셔티브' 토지 건설 자금 조달 계획 발표.",
+      "reportSubBullets": [
+        "주택 부족 문제 해결을 위한 정부의 노력.",
+        "다양한 재정 지원 방안이 포함될 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T10:37:42.592Z",
+      "aiInputFingerprint": "a65c237c90fdcd17dfcedf688f87d07ff79df848c0ffbe3edc09a1731c15f56b",
+      "aiProcessedAt": "2026-12-22T10:37:42.592Z"
+    },
+    {
       "title": "العراق يكشف عن خطة لتمويل بناء أراضي \"مبادرة وطن\" - العربية",
       "titleKo": "이라크, '국가 이니셔티브' 토지 건설 자금 조달 계획 발표",
       "summaryKo": "이라크 정부가 '국가 이니셔티브'에 따른 토지 건설 자금 조달 계획을 발표하였다.\n이 계획은 주택 건설을 촉진하기 위한 것으로, 구체적인 자금 출처와 사용 방안이 포함될 예정이다.",
@@ -31756,6 +31854,64 @@
       "firstSeenAt": "2026-12-22T06:35:16.564Z",
       "aiInputFingerprint": "fcdb07031521d13d681dd8c674b252861d4c6148301effbf5bf4fb1491c1a3d8",
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
+    },
+    {
+      "title": "الحكيم يطالب بإيصال أموال البصرة ويؤكد أولوية حصر السلاح وتنظيم العلاقة مع أربيل",
+      "titleKo": "아마르 하키姆, 바스라 재정 지원 보장 촉구",
+      "summaryKo": "아마르 하키姆은 바스라의 재정 지원을 점진적으로 보장해야 한다고 강조하며, 이를 통해 바스라가 프로젝트를 실행할 수 있도록 해야 한다고 밝혔다.\n그는 또한, 이라크의 통합을 유지하기 위해서는 쿠르드 자치구와의 관계를 정리하고 무기를 국가에 집중시키는 것이 우선이라고 언급했다.\n하키姆은 바스라에서 열린 기자회견에서 이러한 입장을 밝혔다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-22T10:22:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287239",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم - البصرة دعا رئيس تيار الحكمة الوطني عمار الحكيم إلى ضمان وصول مستحقات محافظة البصرة، ولو بصورة تدريجية، لتمكينها من تنفيذ مشاريعها، مؤكداً أن تنظيم العلاقة مع إقليم كردستان وحصر السلاح بيد الدولة يمثلان أولوية للحفاظ على وحدة البلاد. وقال الحكيم، خلال مؤتمر صحفي عقده في البصرة، اليو...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد اليوم - البصرة دعا رئيس تيار الحكمة الوطني عمار الحكيم إلى ضمان وصول مستحقات محافظة البصرة، ولو بصورة تدريجية، لتمكينها من تنفيذ مشاريعها، مؤكداً أن تنظيم العلاقة مع إقليم كردستان وحصر السلاح بيد الدولة يمثلان أولوية للحفاظ على وحدة البلاد. وقال الحكيم، خلال مؤتمر صحفي عقده في البصرة، اليوم الثلاثاء، إن التوجه العام يتمثل بإجراء الانتخابات في موعدها المحدد، حتى في ظل الأزمة المالية، حفاظاً على المسار الديمقراطي. وشدد على ضرورة إيصال مستحقات البصرة المالية، ولو بشكل تدريجي، بما يتيح للمحافظة المضي في مشاريعها وتلبية احتياجاتها. وفي الشأن الأمني، أدان الحكيم الاستهداف الذي شهدته محافظة ذي قار ، أمس الاثنين، مشيراً إلى أن الحادث وقع في ظل وجود اتفاقية سارية، فيما جدد التأكيد على أن تنظيم العلاقة بين بغداد وأربيل وحصر السلاح من الملفات الأساسية التي يعمل تيار الحكمة على دعمها حفاظاً على الوحدة الوطنية. وتأتي تصريحاته في ظل تصاعد المواقف السياسية بشأن استهداف عجلة مدنية في ذي قار، بالتزامن مع استمرار النقاشات حول حصر السلاح وتنظيم العلاقة بين الحكومة الاتحادية وإقليم كردستان.",
+      "fullText": "بغداد اليوم - البصرة دعا رئيس تيار الحكمة الوطني عمار الحكيم إلى ضمان وصول مستحقات محافظة البصرة، ولو بصورة تدريجية، لتمكينها من تنفيذ مشاريعها، مؤكداً أن تنظيم العلاقة مع إقليم كردستان وحصر السلاح بيد الدولة يمثلان أولوية للحفاظ على وحدة البلاد. وقال الحكيم، خلال مؤتمر صحفي عقده في البصرة، اليوم الثلاثاء، إن التوجه العام يتمثل بإجراء الانتخابات في موعدها المحدد، حتى في ظل الأزمة المالية، حفاظاً على المسار الديمقراطي. وشدد على ضرورة إيصال مستحقات البصرة المالية، ولو بشكل تدريجي، بما يتيح للمحافظة المضي في مشاريعها وتلبية احتياجاتها. وفي الشأن الأمني، أدان الحكيم الاستهداف الذي شهدته محافظة ذي قار ، أمس الاثنين، مشيراً إلى أن الحادث وقع في ظل وجود اتفاقية سارية، فيما جدد التأكيد على أن تنظيم العلاقة بين بغداد وأربيل وحصر السلاح من الملفات الأساسية التي يعمل تيار الحكمة على دعمها حفاظاً على الوحدة الوطنية. وتأتي تصريحاته في ظل تصاعد المواقف السياسية بشأن استهداف عجلة مدنية في ذي قار، بالتزامن مع استمرار النقاشات حول حصر السلاح وتنظيم العلاقة بين الحكومة الاتحادية وإقليم كردستان.",
+      "articleLead": "بغداد اليوم - البصرة دعا رئيس تيار الحكمة الوطني عمار الحكيم إلى ضمان وصول مستحقات محافظة البصرة، ولو بصورة تدريجية، لتمكينها من تنفيذ مشاريعها، مؤكداً أن تنظيم العلاقة مع إقليم كردستان وحصر السلاح بيد الدولة يمثلان أولوية للحفاظ على وحدة البلاد. وقال الحكيم، خلال مؤتمر صحفي عقده في البصرة، اليوم الثلاثاء، إن التوجه العام يتمثل بإجراء الانتخابات في موعدها المحدد، حتى في ظل الأزمة المالية، حفاظاً على المسار الديمقراطي. وشدد على ضرورة إيصال مستحقات البصرة المالية، ولو بشكل تدريجي، بما يتيح للمحافظة المضي في مشاريعها وتلبية احتياجاتها. وفي الشأن الأمني، أدان الحكيم الاستهداف الذي شهدته محافظة ذي قار ، أمس الاثنين، مشيراً إلى أن الحادث وقع في ظل وجود اتفاقية سارية، فيما جدد التأكيد على أن تنظيم العلاقة بين بغداد وأربيل وحصر السلاح من الملفات الأساسية التي يعمل تيار الحكمة على دعمها حفاظاً على ",
+      "originalTextLength": 991,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4287239",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "하키姆, 바스라의 재정 지원을 점진적으로 보장해야 한다고 주장.",
+        "바스라의 프로젝트 실행을 위한 재정 지원 필요성 강조.",
+        "쿠르드 자치구와의 관계 정리가 국가 통합을 위한 우선 사항.",
+        "하키姆, 바그다드와 에르빌 간의 관계 정리 필요성 언급.",
+        "바스라에서 기자회견 개최.",
+        "하키姆, 민주적 절차 유지를 위해 예정된 선거 실시 필요성 강조."
+      ],
+      "reportBullet": "12.22, 하키姆, 바스라 재정 지원 보장 촉구.",
+      "reportSubBullets": [
+        "바스라의 프로젝트 실행을 위한 재정 지원 필요성 강조.",
+        "쿠르드 자치구와의 관계 정리가 국가 통합을 위한 우선 사항."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "아마르 하키姆"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T10:37:42.592Z",
+      "aiInputFingerprint": "e0426332a49c733782bc6fffa6add8783cc62842dfa562c91efcb0e1feef4926",
+      "aiProcessedAt": "2026-12-22T10:37:42.592Z"
     },
     {
       "title": "خاص.. قانون هيكلية وتقاعد الحشد يتصدر أولويات البرلمان بعد عطلته التشريعية",
@@ -48944,18 +49100,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 190,
-    "aiProcessed": 2,
-    "added": 0,
+    "reused": 189,
+    "aiProcessed": 6,
+    "added": 3,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 9,
     "failed": 0,
-    "retained": 887,
+    "retained": 888,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T08:51:44.879Z",
+  "lastNewArticleAt": "2026-12-22T10:37:42.592Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
