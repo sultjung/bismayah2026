@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-22T13:35:57.999Z",
+  "generatedAt": "2026-12-22T14:36:58.882Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 746,
+  "count": 748,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,15 +23,6 @@
   ],
   "debug": [
     {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
@@ -41,12 +32,21 @@
       "afterFilter": 0
     },
     {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 2
     },
     {
@@ -65,7 +65,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 17,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 37,
       "afterFilter": 5
     },
     {
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 5
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 38,
       "afterFilter": 2
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 23,
       "afterFilter": 2
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 20,
       "afterFilter": 6
     },
     {
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 32,
-      "afterFilter": 13
+      "beforeFilter": 33,
+      "afterFilter": 14
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -172,7 +172,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 2,
       "afterFilter": 1
     },
     {
@@ -185,22 +185,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 82,
-      "afterFilter": 60
-    },
-    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 98,
-      "afterFilter": 79
+      "afterFilter": 78
+    },
+    {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 82,
+      "afterFilter": 59
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
+      "beforeFilter": 54,
       "afterFilter": 3
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 72
+      "beforeFilter": 85,
+      "afterFilter": 71
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 40
+      "beforeFilter": 60,
+      "afterFilter": 41
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,7 +271,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 20
     },
     {
@@ -293,6 +293,15 @@
       "afterFilter": 100
     },
     {
+      "query": "\"한화 건설부문\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 100,
+      "afterFilter": 100
+    },
+    {
       "query": "\"한화\" \"인프라\"",
       "lookbackDays": 60,
       "ok": true,
@@ -300,15 +309,6 @@
       "rateLimits": 0,
       "beforeFilter": 79,
       "afterFilter": 67
-    },
-    {
-      "query": "\"한화 건설부문\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 100,
-      "afterFilter": 100
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -3501,6 +3501,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-22T09:36:59.507Z"
+    },
+    {
+      "title": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ - 에너지경제신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "에너지경제신문",
+      "publishedAt": "2026-12-22T08:33:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iMlZJSm03bXpsb0hJRkI5aUM4MWxfUjRudVY1MTZkOVBtT08wTUlFUUVkWEpCLVMyU3ZyRkpGZnVrU2VQaVR6dUczTmsxSVFhZmRPOWpqSnRYVFJYdGllWkR3UQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ 에너지경제신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-22T14:36:58.882Z"
     },
     {
       "title": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ - 에너지경제신문",
@@ -12880,6 +12900,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "이란, 이라크 차량 폭발 공격 배후로 美 지목…보복 예고 - 뉴스1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-22T10:10:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VX1BUZzRqTmthUmg4RXAzQ2xsRjhPbGtTZDFsblVQRkZWOWtraVR1aVlVWG53WnBHYUF2VlJ6UVE1aDVoVDEwVXk3QVV6YU9DeTFaOUU0MjVOakRuMUhlWmNR?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이란, 이라크 차량 폭발 공격 배후로 美 지목…보복 예고 뉴스1",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-22T14:36:58.882Z"
+    },
+    {
       "title": "美 오일 메이저 이라크 유전 협상… 한투증권 \"장기 고유가 전제한 결정\" 분석 - 한국면세뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -14898,24 +14937,24 @@
     }
   ],
   "incremental": {
-    "reused": 354,
+    "reused": 351,
     "aiProcessed": 0,
     "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 390,
+    "retained": 395,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T13:35:57.999Z",
+  "lastNewArticleAt": "2026-12-22T14:36:58.882Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }

@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T13:35:57.999Z",
+  "generatedAt": "2026-12-22T14:36:58.882Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1096,
+  "count": 1099,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -263,6 +263,15 @@
       "afterFilter": 14
     },
     {
+      "query": "\"العراق\" \"مجمع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 24,
+      "afterFilter": 6
+    },
+    {
       "query": "\"العراق\" \"مجمعات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -270,15 +279,6 @@
       "rateLimits": 0,
       "beforeFilter": 15,
       "afterFilter": 9
-    },
-    {
-      "query": "\"العراق\" \"مجمع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 24,
-      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 12
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 7
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 13
+      "beforeFilter": 29,
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 3
     },
     {
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -506,20 +506,20 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 1
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 331,
-      "afterFilter": 28,
+      "beforeFilter": 318,
+      "afterFilter": 21,
       "details": [
         {
           "id": "alrabiaa",
@@ -711,7 +711,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 44,
           "matchedCount": 2
         },
         {
@@ -778,7 +778,7 @@
             {
               "url": "https://today-agency.net/",
               "ok": true,
-              "count": 44
+              "count": 43
             }
           ],
           "candidateCount": 45,
@@ -816,7 +816,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "nina",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 15
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 6
+              "count": 7
             }
           ],
-          "candidateCount": 6,
-          "parsedCount": 6,
+          "candidateCount": 7,
+          "parsedCount": 7,
           "matchedCount": 1
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 3
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 31,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -6089,6 +6089,51 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "العراق يخطط لتمويل بناء مليون وحدة سكنية بالقروض ضمن «مبادرة وطن» - الجريدة العقارية",
+      "titleKo": "이라크, '국가 이니셔티브'에 따라 백만 주택 건설 자금 조달 계획",
+      "summaryKo": "이라크 정부가 '국가 이니셔티브'의 일환으로 백만 개의 주택을 건설하기 위한 자금 조달을 계획하고 있다.\n이 프로젝트는 대출을 통해 진행될 예정이다.",
+      "source": "الجريدة العقارية",
+      "publishedAt": "2026-12-22T13:59:26.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUEtma3pPb0gxbDZPdFdZa1dVVmZteHdNV3NhVnNiV0U3MEVhazF5andrMENuR2pSWWpCa1N5aUdGZU1MQmxkSGlmRzBEQmdBdEZ0Vk9MUVFkZHRHdnU1eV81SXBQa2JxN2d5ams0UTRmcnlsWFRiNTdDeHh0Q1dlU2ZzNUFNQlBzblozNTItaVB3bDlNYXFLTHZqSXBPQUNjeWZzSU1GZHVHOTEzNWkzazFwM0xSNC0xb2k3bmxhNlhielhWZVdaRXJVellYdmgwSUhzOWlqakVPR1ZXamFIRzFLWThWSFhpdzR3RWYxM3JYcWhUenhXdlJyNWFpUFJH?oc=5",
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "category": "overseas",
+      "description": "العراق يخطط لتمويل بناء مليون وحدة سكنية بالقروض ضمن «مبادرة وطن» الجريدة العقارية",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부, 백만 주택 건설을 위한 자금 조달 계획 발표",
+        "프로젝트는 '국가 이니셔티브'의 일환으로 진행됨",
+        "대출을 통해 자금 조달 예정"
+      ],
+      "reportBullet": "2026-12-22, 이라크 정부, 백만 주택 건설 자금 조달 계획.",
+      "reportSubBullets": [
+        "'국가 이니셔티브'의 일환으로 진행됨.",
+        "대출 방식으로 자금 조달 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T14:36:58.882Z",
+      "aiInputFingerprint": "0e0f4884d27705da4b70bcc8a3a6c806ea9955c500d065fb63e849284d194fb2",
+      "aiProcessedAt": "2026-12-22T14:36:58.882Z"
     },
     {
       "title": "العمل تعلن ترشيح 12 مستفيدة من فئة الأرامل للحصول على وحدات سكنية في كركوك - شبكة الساعة",
@@ -16751,6 +16796,61 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "وزير النفط: حريصون على تطوير البنى التحتية للقطاع النفطي تنفيذاً لتوجهات الحكومة",
+      "titleKo": "이라크 석유부, 가스 저장소 확장 프로젝트 착공",
+      "summaryKo": "이라크 석유부 장관은 정부의 지침에 따라 석유 부문의 인프라 개발에 대한 의지를 밝혔다.\n최근 니니와 주의 하마 알릴에서 액화 가스 저장 용량 증가 프로젝트가 개소되었다.\n이 프로젝트는 총 12,000m³의 저장 용량을 목표로 하며, 새로운 3개의 구형 저장소가 추가된다.\n이로 인해 국가의 가스 생산 및 수익 증대에 기여할 것으로 기대된다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-22T13:55:57.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332653",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "اقتصادية بغداد/ نينا / اكد وزير النفط باسم محمد خضير العبادي، حرص الوزارة على تطوير البنى التحتية للقطاع النفطي تنفيذاً لتوجهات الحكومة. وقال الوزير ، خلال رعايته- عبر دائرة تلفزيونية مغلقة- حفل افتتاح مشروع زيادة السعات الخزنية للغاز السائل \" LPG\" في حمام العليل بمحافظة نينوى :\" ان افتتاح هذا المستودع يمثل إنجازاً جديداً للحكومة العراقية ولوزارة النفط ونحن جادون في تنفيذ خطة الحكومة للارتقاء بطاقات الوزارة الانتاجية، عبر تنفيذ المشاريع ضمن جولات التراخيص، أو عبر مشاريع جديدة، حيث وقعت الوزارة مذكرات التفاهم مع الشركات الأمريكية (شيفرون ، إكسون موبيل ) والقادم أفضل\". وبارك العبادي ، بحسب بيان للوزارة ، للشعب العراقي ، لا سيما لأهالي محافظة نينوى ا، كما بارك للحكومة، تنفيذ هذه المشاريع المهمة والداعمة للاقتصاد الوطني\"، مشيراً إلى \"تضحيات الشهداء من أبناء الشعب ودورهم في استمرار العمل والإنجازات وطرد العصابات الإرهابية، شاكراً الحكومة المحلية في المحافظة وأعضاء مجلس النواب الممثلين للمحافظة؛ لدورهم في دعم عمليات التطوير للمشاريع\". واوضح البيان :\" ان هذا المشروع يعد ثاني أكبر مشروع للسعات الخزنية، وتبلغ الطاقة الخزنية الحالية للمستودع (12) ألف متر مكعب من الغاز السائل\"، مؤكداً أن \"هذا المشروع يمثل إضافة لمنظومة الخزين الوطني، وهو خطوة مهمة نحو بناء منظومة متكاملة من إنتاج الغاز السائل، ونقله، وتسويقه، وخزنه، بما يسهم في زيادة الإيرادات المالية\". واضاف :\" ان المشروع تضمن إنشاء 3 خزانات كروية جديدة بسعة كلية 9000 م٣ أضيفت للمستودع الذي كان يحتوي على خزان قديم واحد بسعة 3000 م3 لتصبح السعة الخزنية الكلية 12000 م3\". وحضر الاحتفالية وكيل الوزارة لشؤون الغاز عزت صابر إسماعيل ومحافظ نينوى عبد القادر الدخيل ومدير عام شركة تعبئة وخدمات الغاز هيثم إبراهيم وعدد من المسؤولين في الوزارة والمحافظة وشرطة الطاقة./انتهى8",
+      "cleanText": "بغداد/ نينا / اكد وزير النفط باسم محمد خضير العبادي، حرص الوزارة على تطوير البنى التحتية للقطاع النفطي تنفيذاً لتوجهات الحكومة. وقال الوزير ، خلال رعايته- عبر دائرة تلفزيونية مغلقة- حفل افتتاح مشروع زيادة السعات الخزنية للغاز السائل \" LPG\" في حمام العليل بمحافظة نينوى :\" ان افتتاح هذا المستودع يمثل إنجازاً جديداً للحكومة العراقية ولوزارة النفط ونحن جادون في تنفيذ خطة الحكومة للارتقاء بطاقات الوزارة الانتاجية، عبر تنفيذ المشاريع ضمن جولات التراخيص، أو عبر مشاريع جديدة، حيث وقعت الوزارة مذكرات التفاهم مع الشركات الأمريكية (شيفرون ، إكسون موبيل ) والقادم أفضل\". وبارك العبادي ، بحسب بيان للوزارة ، للشعب العراقي ، لا سيما لأهالي محافظة نينوى ا، كما بارك للحكومة، تنفيذ هذه المشاريع المهمة والداعمة للاقتصاد الوطني\"، مشيراً إلى \"تضحيات الشهداء من أبناء الشعب ودورهم في استمرار العمل والإنجازات وطرد العصابات الإرهابية، شاكراً الحكومة المحلية في المحافظة وأعضاء مجلس النواب الممثلين للمحافظة؛ لدورهم في دعم عمليات التطوير للمشاريع\". واوضح البيان :\" ان هذا المشروع يعد ثاني أكبر مشروع للسعات الخزنية، وتبلغ الطاقة الخزنية الحالية للمستودع (12) ألف متر مكعب من الغاز السائل\"، مؤكداً أن \"هذا المشروع يمثل إضافة لمنظومة الخزين الوطني، وهو خطوة مهمة نحو بناء منظومة متكاملة من إنتاج الغاز السائل، ونقله، وتسويقه، وخزنه، بما يسهم في زيادة الإيرادات المالية\". واضاف :\" ان المشروع تضمن إنشاء 3 خزانات كروية جديدة بسعة كلية 9000 م٣ أضيفت للمستودع الذي كان يحتوي على خزان قديم واحد بسعة 3000 م3 لتصبح السعة الخزنية الكلية 12000 م3\". وحضر الاحتفالية وكيل الوزارة لشؤون الغاز عزت صابر إسماعيل ومحافظ نينوى عبد القادر الدخيل ومدير عام شركة تعبئة وخدمات الغاز هيثم إبراهيم وعدد من المسؤولين في الوزارة والمحافظة وشرطة الطاقة./انتهى8",
+      "articleLead": "بغداد/ نينا / اكد وزير النفط باسم محمد خضير العبادي، حرص الوزارة على تطوير البنى التحتية للقطاع النفطي تنفيذاً لتوجهات الحكومة. وقال الوزير ، خلال رعايته- عبر دائرة تلفزيونية مغلقة- حفل افتتاح مشروع زيادة السعات الخزنية للغاز السائل \" LPG\" في حمام العليل بمحافظة نينوى :\" ان افتتاح هذا المستودع يمثل إنجازاً جديداً للحكومة العراقية ولوزارة النفط ونحن جادون في تنفيذ خطة الحكومة للارتقاء بطاقات الوزارة الانتاجية، عبر تنفيذ المشاريع ضمن جولات التراخيص، أو عبر مشاريع جديدة، حيث وقعت الوزارة مذكرات التفاهم مع الشركات الأمريكية (شيفرون ، إكسون موبيل ) والقادم أفضل\". وبارك العبادي ، بحسب بيان للوزارة ، للشعب العراقي ، لا سيما لأهالي محافظة نينوى ا، كما بارك للحكومة، تنفيذ هذه المشاريع المهمة والداعمة للاقتصاد الوطني\"، مشيراً إلى \"تضحيات الشهداء من أبناء الشعب ودورهم في استمرار العمل والإنجازات وطرد",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اكد وزير النفط باسم محمد خضير العبادي، حرص الوزارة على تطوير البنى التحتية للقطاع النفطي تنفيذاً لتوجهات الحكومة. وقال الوزير ، خلال رعايته- عبر دائرة تلفزيونية مغلقة- حفل افتتاح مشروع زيادة السعات الخزنية للغاز السائل \" LPG\" في حمام العليل بمحافظة نينوى :\" ان افتتاح هذا المستودع يمثل إنجازاً جديداً للحكومة العراقية ولوزارة النفط ونحن جادون في تنفيذ خطة الحكومة للارتقاء بطاقات الوزارة الانتاجية، عبر تنفيذ المشاريع ضمن جولات التراخيص، أو عبر مشاريع جديدة، حيث وقعت الوزارة مذكرات التفاهم مع الشركات الأمريكية (شيفرون ، إكسون موبيل ) والقادم أفضل\". وبارك العبادي ، بحسب بيان للوزارة ، للشعب العراقي ، لا سيما لأهالي محافظة نينوى ا، كما بارك للحكومة، تنفيذ هذه المشاريع المهمة والداعمة للاقتصاد الوطني\"، مشيراً إلى \"تضحيات الشهداء من أبناء الشعب ودورهم في استمرار العمل والإنجازات وطرد العصابات الإرهابية، شاكراً الحكومة المحلية في المحافظة وأعضاء مجلس النواب الممثلين للمحافظة؛ لدورهم في دعم عمليات التطوير للمشاريع\". واوضح البيان :\" ان هذا المشروع يعد ثاني أكبر مشروع للسعات الخزنية، وتبلغ الطاقة الخزنية الحالية للمستودع (12) ألف متر مكعب من الغاز السائل\"، مؤكداً أن \"هذا المشروع يمثل إضافة لمنظومة الخزين الوطني، وهو خطوة مهمة نحو بناء منظومة متكاملة من إنتاج الغاز السائل، ونقله، وتسويقه، وخزنه، بما يسهم في زيادة الإيرادات المالية\". واضاف :\" ان المشروع تضمن إنشاء 3 خزانات كروية جديدة بسعة كلية 9000 م٣ أضيفت للمستودع الذي كان يحتوي على خزان قديم واحد بسعة 3000 م3 لتصبح السعة الخزنية الكلية 12000 م3\". وحضر الاحتفالية وكيل الوزارة لشؤون الغاز عزت صابر إسماعيل ومحافظ نينوى عبد القادر الدخيل ومدير عام شركة تعبئة وخدمات الغاز هيثم إبراهيم وعدد من المسؤولين في الوزارة والمحافظة وشرطة الطاقة./انتهى8",
+      "originalTextLength": 1619,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "프로젝트는 니니와 주 하마 알릴에서 진행됨.",
+        "총 12,000m³의 가스 저장 용량을 목표로 함.",
+        "새로운 3개의 구형 저장소가 추가되어 기존 저장소와 합쳐짐.",
+        "프로젝트는 이라크 정부의 경제 지원을 위한 중요한 단계로 평가됨.",
+        "장관은 미국 기업들과의 협력도 언급함.",
+        "프로젝트 개소식에는 여러 고위 관계자들이 참석함."
+      ],
+      "reportBullet": "2026-12-22, 이라크 석유부, 가스 저장소 확장 프로젝트 착공.",
+      "reportSubBullets": [
+        "프로젝트는 니니와 주 하마 알릴에서 진행됨.",
+        "총 12,000m³의 가스 저장 용량을 목표로 함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T14:36:58.882Z",
+      "aiInputFingerprint": "9c839a7eb1351c82e83f0845d9ee48ab1d749602bd5cc7854b17533dfee512cf",
+      "aiProcessedAt": "2026-12-22T14:36:58.882Z"
+    },
+    {
       "title": "وزير التجارة يبحث مع رئيس ديوان الرقابة المالية تعزيز التعاون والتنسيقِ المُشترك",
       "titleKo": "이라크 상무부, 재정 감시 기관과 협력 강화 논의",
       "summaryKo": "이라크 상무부 장관 무스타파 나자르 알아니가 재정 감시 기관의 수장 아마르 수브히 칼레프와 공식 회의를 가졌다.\n두 기관은 협력과 조정의 중요성을 강조하며, 행정 및 재정 성과 향상을 위한 노력을 지속하기로 했다.\n또한, 공공 자산 보호와 투명성 원칙을 준수하는 것이 중요하다고 언급했다.",
@@ -17196,6 +17296,47 @@
       "firstSeenAt": "2026-12-22T10:37:42.592Z",
       "aiInputFingerprint": "16f56c58682b2d1bbf51ab15bb32a0d0d98f2c9e8219d4e94f41be3ecdd34952",
       "aiProcessedAt": "2026-12-22T10:37:42.592Z"
+    },
+    {
+      "title": "يُصوّت عليهم اليوم.. رووداو تنشر أسماء مرشحي عدد من الوزارات العراقية الشاغرة - rudawarabia.net",
+      "titleKo": "이라크, 여러 부처 장관 후보자 투표 예정",
+      "summaryKo": "이라크에서 여러 부처의 장관 후보자에 대한 투표가 예정되어 있다.\n후보자 명단은 로우다우에서 공개되었다.",
+      "source": "rudawarabia.net",
+      "publishedAt": "2026-12-22T08:34:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxNS0NHb2ZjaVpuQ3pEZU82WWFzbVJDS3oydFFaamtHS2g0ZnhWcGdQUlM3MEpTOUVNU3V3LU92dzVwOGxBWl9iSlhuNUYxN1RQRFlrU1R4ZUZrRVJGNmw1OVVUTEZZZHp6Q1o2WnhGQl9rOEhRNU9scjRSQnVaUF9pcWFpTF9wd2xaTXM5WTZkSUh2RE4yNHBCa1o5Zk54QjFyMWVCdDI4RE1WdU5Vc3hTWUk4aXZtNHdfUVpac04xRjJJcERDWDV5akExUUUwV01lQ2JwVndqeDk1UGZLT1hpUzhKX3J1TlliMXEyZmprTjRHSFZMRzZjVDl5X2YwbVRKYWhud0g0T1V4LWdxYy1wejFWWG5QNU5yQ1pQRXRzMGF1eW5uZk5OTlpWWXJpV0RMQUJJdzhIMmlSQ2JXWW1ZREo5dEI3c0p2QzZrQ2IxS2tlR1VxdWNOU0cxdmhQdVB2bFZ2ZENhbFVIaGNjS1NMU0NLQWh1X2prcXpDRzV1MzZJXzZ3MHY0U2dhYkR5WGdzMDhBelhkdVhYamYxU3pvOC1lWWVqRkZjcjhFd3hpMjVfMFBMbk9CazBETTVxOE9RYTJXZ3VJREZCQzJ5MkJiSUVBdWJEQUp5UWpjckswQnJSUG9fTGcyVUhzZGlhTkR1YTlwM0VaRGVpM2UyVURMQ3owejRLTlFjSEJ4Ul80UkItZUV0VFJVVEhxQ05GNjhIbEpaSVlHWFA0NXJraXdNVTh0Yy1JUHVWeEU0VmZBWEVBVnhHRjl1cElmMjV1Um9GWHlkb0RLaFgxSlpldnpidWs0b2NMRnRKMldxQ1dPbWY3dmk5ZU5JdzRn?oc=5",
+      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
+      "category": "overseas",
+      "description": "يُصوّت عليهم اليوم.. رووداو تنشر أسماء مرشحي عدد من الوزارات العراقية الشاغرة rudawarabia.net",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부는 여러 부처의 장관 후보자를 발표하였다.",
+        "후보자에 대한 투표가 오늘 진행될 예정이다.",
+        "후보자 명단은 로우다우에서 확인할 수 있다."
+      ],
+      "reportBullet": "12.22, 이라크 정부, 여러 부처 장관 후보자 투표 예정.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T14:36:58.882Z",
+      "aiInputFingerprint": "a023a88123a3f0d189afaadba61c64c934664591d55400644f3ff56ee1e1f9f0",
+      "aiProcessedAt": "2026-12-22T14:36:58.882Z"
     },
     {
       "title": "العراق يكشف عن خطة لتمويل بناء أراضي \"مبادرة وطن\" - الحدث",
@@ -49974,23 +50115,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 197,
-    "aiProcessed": 6,
-    "added": 4,
+    "aiProcessed": 3,
+    "added": 3,
     "changed": 0,
-    "excluded": 12,
+    "excluded": 6,
     "failed": 0,
-    "retained": 895,
+    "retained": 899,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T13:35:57.999Z",
+  "lastNewArticleAt": "2026-12-22T14:36:58.882Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
