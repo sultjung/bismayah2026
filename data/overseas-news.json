@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T01:33:37.532Z",
+  "generatedAt": "2026-12-22T02:08:25.547Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -245,21 +245,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 15
-    },
-    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
+      "afterFilter": 14
+    },
+    {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
       "afterFilter": 14
     },
     {
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 7
+      "beforeFilter": 19,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -488,15 +488,6 @@
       "afterFilter": 12
     },
     {
-      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 21
-    },
-    {
       "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
@@ -504,6 +495,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"residential project\"",
@@ -557,19 +557,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"حيدر مكيه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -583,7 +574,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"حيدر مكيه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -596,15 +596,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 1
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -612,6 +603,15 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 2
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 22,
+      "afterFilter": 1
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 328,
-      "afterFilter": 24,
+      "beforeFilter": 314,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 2
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 1
+          "parsedCount": 30,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -48388,13 +48388,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 196,
+    "reused": 199,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 10,
     "failed": 0,
-    "retained": 870,
+    "retained": 867,
     "pending": 0,
     "deferred": 0
   },
@@ -48405,7 +48405,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 4,
     "sourceFailed": 0
   }
 }
