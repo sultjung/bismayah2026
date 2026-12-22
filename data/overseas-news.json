@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T22:38:52.326Z",
+  "generatedAt": "2026-12-22T23:42:10.096Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -137,6 +137,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,15 +153,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
-    },
-    {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 25,
       "afterFilter": 14
     },
     {
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 5
+      "beforeFilter": 25,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 12
+      "beforeFilter": 24,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -362,12 +362,21 @@
       "afterFilter": 17
     },
     {
-      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
+      "afterFilter": 15
+    },
+    {
+      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 28,
       "afterFilter": 14
     },
     {
@@ -387,15 +396,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 27,
-      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 22
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 27,
+      "beforeFilter": 273,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -678,41 +678,41 @@
             {
               "url": "https://www.alsumaria.tv/rss.xml",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/feed/",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "sitemap": [
             {
               "url": "https://www.alsumaria.tv/sitemap.xml",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "list": [
             {
               "url": "https://www.alsumaria.tv/",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/news",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
-          "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 4
+          "candidateCount": 0,
+          "parsedCount": 0,
+          "matchedCount": 0
         },
         {
           "id": "iraq-parliament",
@@ -51282,13 +51282,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 197,
-    "aiProcessed": 3,
-    "added": 2,
+    "reused": 198,
+    "aiProcessed": 1,
+    "added": 0,
     "changed": 0,
     "excluded": 12,
     "failed": 0,
-    "retained": 922,
+    "retained": 923,
     "pending": 0,
     "deferred": 0
   },
@@ -51299,7 +51299,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
