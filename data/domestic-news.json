@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-22T10:37:42.592Z",
+  "generatedAt": "2026-12-22T11:36:33.037Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -55,7 +55,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 2
     },
     {
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
+      "beforeFilter": 37,
       "afterFilter": 5
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
+      "beforeFilter": 32,
       "afterFilter": 2
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 2
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 18,
       "afterFilter": 6
     },
     {
@@ -154,8 +154,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 3
+      "beforeFilter": 13,
+      "afterFilter": 4
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -167,15 +167,6 @@
       "afterFilter": 13
     },
     {
-      "query": "\"이라크\" \"주택\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 1
-    },
-    {
       "query": "\"이라크\" \"신도시\"",
       "lookbackDays": 7,
       "ok": true,
@@ -185,13 +176,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"이라크\" \"주택\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
+      "afterFilter": 1
+    },
+    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 75,
-      "afterFilter": 54
+      "beforeFilter": 80,
+      "afterFilter": 57
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 98,
-      "afterFilter": 78
+      "beforeFilter": 99,
+      "afterFilter": 79
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
+      "beforeFilter": 55,
       "afterFilter": 3
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
+      "beforeFilter": 57,
       "afterFilter": 7
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 43,
+      "beforeFilter": 45,
       "afterFilter": 24
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
-      "afterFilter": 60
+      "beforeFilter": 58,
+      "afterFilter": 57
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -254,7 +254,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 84,
-      "afterFilter": 71
+      "afterFilter": 70
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 60,
       "afterFilter": 41
     },
     {
@@ -271,7 +271,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 20
     },
     {
@@ -14860,11 +14860,11 @@
   "incremental": {
     "reused": 355,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 387,
+    "retained": 389,
     "pending": 0,
     "deferred": 0
   },
@@ -14875,7 +14875,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
