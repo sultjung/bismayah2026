@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-22T08:51:44.879Z",
+  "generatedAt": "2026-12-22T09:36:59.507Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 741,
+  "count": 742,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,7 +46,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 10,
       "afterFilter": 3
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 16,
       "afterFilter": 5
     },
     {
@@ -86,21 +86,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 39,
+      "afterFilter": 5
+    },
+    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 5
-    },
-    {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 43,
+      "beforeFilter": 20,
       "afterFilter": 5
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 33,
+      "beforeFilter": 31,
       "afterFilter": 2
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 2
     },
     {
@@ -154,8 +154,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 4
+      "beforeFilter": 13,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
-      "afterFilter": 13
+      "beforeFilter": 29,
+      "afterFilter": 12
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 76,
-      "afterFilter": 57
+      "beforeFilter": 74,
+      "afterFilter": 53
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 96,
-      "afterFilter": 78
+      "beforeFilter": 99,
+      "afterFilter": 79
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 55,
+      "beforeFilter": 54,
       "afterFilter": 3
     },
     {
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
-      "afterFilter": 42
+      "beforeFilter": 59,
+      "afterFilter": 41
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -3461,6 +3461,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ - 기후에너지데이터뱅크",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "기후에너지데이터뱅크",
+      "publishedAt": "2026-12-22T09:10:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EeWJxU21OOUlfTDlsbVRST3IxSk9BeU9fdmt1d2NhQ285UGNfSEFaUVBLY1ktUm9uRHYweEhxcjBEWnZlMGJDMFUweUhvNHhkU3JTYjJ4U1Q0eVlxOWc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ 기후에너지데이터뱅크",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-22T09:36:59.507Z"
     },
     {
       "title": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ - 에너지경제신문",
@@ -14800,24 +14820,24 @@
     }
   ],
   "incremental": {
-    "reused": 355,
+    "reused": 354,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 386,
+    "retained": 387,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T08:38:55.139Z",
+  "lastNewArticleAt": "2026-12-22T09:36:59.507Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
