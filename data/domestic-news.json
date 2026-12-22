@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-22T08:38:55.139Z",
+  "generatedAt": "2026-12-22T08:51:44.879Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 6
+      "beforeFilter": 17,
+      "afterFilter": 5
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -86,21 +86,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 42,
-      "afterFilter": 5
-    },
-    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
+      "afterFilter": 5
+    },
+    {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 43,
       "afterFilter": 5
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 57,
+      "beforeFilter": 58,
       "afterFilter": 7
     },
     {
@@ -14800,10 +14800,10 @@
     }
   ],
   "incremental": {
-    "reused": 351,
+    "reused": 355,
     "aiProcessed": 0,
-    "added": 3,
-    "changed": 1,
+    "added": 0,
+    "changed": 0,
     "excluded": 0,
     "failed": 0,
     "retained": 386,
@@ -14817,7 +14817,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

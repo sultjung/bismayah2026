@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T08:38:55.139Z",
+  "generatedAt": "2026-12-22T08:51:44.879Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1075,
+  "count": 1077,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
@@ -344,7 +344,7 @@
       "afterFilter": 7
     },
     {
-      "query": "\"العراق\" \"توزيع الأراضي\"",
+      "query": "\"العراق\" \"توزيع الاراضي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -353,13 +353,13 @@
       "afterFilter": 16
     },
     {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -416,6 +416,15 @@
       "afterFilter": 6
     },
     {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 23,
+      "afterFilter": 12
+    },
+    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -432,15 +441,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 24,
-      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 11
+    },
+    {
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -495,15 +504,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"residential project\"",
@@ -569,21 +569,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكيه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"حيدر مكيه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
+      "beforeFilter": 321,
       "afterFilter": 16,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 8
         },
         {
           "id": "alawla",
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 14,
           "parsedCount": 14,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "hathalyoum",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
+          "parsedCount": 32,
           "matchedCount": 1
         },
         {
@@ -27690,6 +27690,53 @@
       "aiProcessedAt": "2026-12-01T23:48:27.719Z"
     },
     {
+      "title": "من 15 مدينة جديدة إلى طريق التنمية والمترو.. العراق يسعى إلى توسيع مشاركة الشركات المصرية في مشروعاته - سكاي نيوز عربية",
+      "titleKo": "이라크, 이집트 기업의 프로젝트 참여 확대 추진",
+      "summaryKo": "이라크 정부는 15개 새로운 도시와 개발 도로 및 지하철 프로젝트에 이집트 기업의 참여를 확대하려고 한다.\n이 조치는 이라크의 인프라 개발을 촉진하고, 경제 성장을 도모하기 위한 전략의 일환이다.",
+      "source": "سكاي نيوز عربية",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPRnlfOW9nZjdTMndpS3RxQjFJYjJ3VjNFTWNvRUs4VUNnZ25HQTAxb3BtQUppWGZ5bHo0cTQ2OTVOdGZpLW8ydEE3Vk43Z1pzRE9BN1RwaEQ4UUR0WWRKamJGa0pYQlgzNkFlOG9PQnIzLXlid25xRXEtR1lROVlzckUxcG1RUloxV1pjMHFIUzNRdXZ1MnBRX1JWZlBGY0tENlF2VXpQYWJoTERRUkpnTUdGMTlNMHNsTzlzQ2hwbFp2UHpKNHpQZkJBblUxd09NWWxrTjhYQkx6ampLZndNNVlOX21OVGx6VVkyS0RvWkVxSTVyRHJnYjBfcWRpbGJWZmVxQ2JEWXdRNnJpbmlva2VjcnJmdUxoQmVtWi1IeUoxcGpVaFNsNEFhdThYUEdfbEdxT1ZOeWt6cHp2WUlMUkVxamZTZGNxbUVzd2kyUGFVNEV6UFc5U0VtMjlFd3hPQ3Y5NDJMSkFmZ2dLSHExdnBXVXJtOFFxeTdB?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "من 15 مدينة جديدة إلى طريق التنمية والمترو.. العراق يسعى إلى توسيع مشاركة الشركات المصرية في مشروعاته سكاي نيوز عربية",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부가 15개 새로운 도시 개발 계획을 발표함.",
+        "개발 도로 및 지하철 프로젝트에 이집트 기업의 참여를 유도.",
+        "이 조치는 이라크의 인프라 개선을 목표로 함.",
+        "경제 성장을 위한 전략으로 이집트와의 협력 강화.",
+        "이라크의 건설 및 인프라 프로젝트에 대한 외국 기업의 참여 확대 필요성 강조."
+      ],
+      "reportBullet": "12.1, 이라크 정부, 이집트 기업의 프로젝트 참여 확대 추진.",
+      "reportSubBullets": [
+        "15개 새로운 도시 개발 계획 발표.",
+        "개발 도로 및 지하철 프로젝트에 이집트 기업 참여 유도."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T08:51:44.879Z",
+      "aiInputFingerprint": "c6b6109dd57f5f76be38f396d8f163c1994097e551218f03cb3b6966a76d4fbb",
+      "aiProcessedAt": "2026-12-22T08:51:44.879Z"
+    },
+    {
       "title": "وزير الاستثمار يبحث مع وزير الكهرباء العراقي فرص تعزيز الشراكة الاستثمارية - بوابة أخبار اليوم الإلكترونية",
       "titleKo": "이라크 투자부 장관, 전력부 장관과 투자 파트너십 강화 논의",
       "summaryKo": "이라크 투자부 장관이 전력부 장관과 함께 투자 파트너십 강화를 위한 기회를 논의하였다.\n투자 파트너십 강화는 이라크의 전력 인프라 개선에 기여할 가능성.",
@@ -31709,6 +31756,56 @@
       "firstSeenAt": "2026-12-22T06:35:16.564Z",
       "aiInputFingerprint": "fcdb07031521d13d681dd8c674b252861d4c6148301effbf5bf4fb1491c1a3d8",
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
+    },
+    {
+      "title": "خاص.. قانون هيكلية وتقاعد الحشد يتصدر أولويات البرلمان بعد عطلته التشريعية",
+      "titleKo": "이라크 의회, 하샤드 법안 우선 처리 예정",
+      "summaryKo": "이라크 의회가 하샤드 법안의 통과를 우선 과제로 삼기로 결정했다.\n정부는 법안의 여러 조항을 수정하여 통과를 위한 정치적 합의를 이끌어냈다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-22T08:49:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287185",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- بغداد كشف مصدر حكومي، يوم الثلاثاء، عنتوجه سياسي وحكومي لتمرير مشروع قانون \"هيكلية وتقاعد\" الحشد الشعبي،بعد استكمال تعديل عدد من فقراته بما يتوافق مع رؤية الحكومة، وبالاتفاق مع القوىالسياسية الداعمة لتشريعه. وأوضح المصدر، لوكالة شفق نيوز، أنمشروع القانون سيكون من أبرز أولويات مجلس النواب...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "하샤드 법안이 의회의 주요 우선 과제로 설정됨.",
+        "법안 수정이 정부의 비전과 일치하도록 진행됨.",
+        "정치적 지지 세력과의 합의가 이루어짐.",
+        "법안 통과를 위한 정치적 노력 강화.",
+        "의회 재개 후 법안 처리 속도 증가 예상."
+      ],
+      "reportBullet": "12.22, 이라크 의회, 하샤드 법안 우선 처리 결정.",
+      "reportSubBullets": [
+        "정부의 비전과 일치하는 방향으로 법안 수정.",
+        "정치적 지지 세력과의 합의 도출."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T08:51:44.879Z",
+      "aiInputFingerprint": "45504721bdec932507f9422c2984ae74635d85b43134c4c2498f4096cfa69759",
+      "aiProcessedAt": "2026-12-22T08:51:44.879Z"
     },
     {
       "title": "الحكيم : البصرة ركيزة العراق وبوابته الاقتصادية التي توفر الجزء الأكبر من قوت العراقيين",
@@ -48847,18 +48944,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 193,
-    "aiProcessed": 2,
-    "added": 1,
+    "reused": 187,
+    "aiProcessed": 3,
+    "added": 2,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 881,
+    "retained": 888,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T08:38:55.139Z",
+  "lastNewArticleAt": "2026-12-22T08:51:44.879Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
