@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T06:35:16.564Z",
+  "generatedAt": "2026-12-22T07:33:27.414Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1070,
+  "count": 1074,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -124,7 +124,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 8
     },
     {
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -236,15 +236,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Bismayah\" \"Hanwha\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"العراق\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -252,6 +243,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 14
+    },
+    {
+      "query": "\"Bismayah\" \"Hanwha\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -272,22 +272,22 @@
       "afterFilter": 6
     },
     {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 15,
+      "afterFilter": 9
+    },
+    {
       "query": "\"العراق\" \"وحدات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
-    },
-    {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 15,
-      "afterFilter": 9
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 6
+      "beforeFilter": 19,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 14
+      "beforeFilter": 30,
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -434,22 +434,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 13,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 12,
       "afterFilter": 4
+    },
+    {
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 2,
+      "rateLimits": 2,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,16 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
-    },
-    {
-      "query": "\"Iraq\" \"housing project\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"residential project\"",
@@ -515,11 +506,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -529,6 +520,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"Iraq\" \"new city\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 1
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
+      "beforeFilter": 319,
       "afterFilter": 20,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 12
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 4
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 11,
-          "parsedCount": 11,
-          "matchedCount": 3
+          "candidateCount": 14,
+          "parsedCount": 14,
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 1
+          "parsedCount": 31,
+          "matchedCount": 4
         },
         {
           "id": "dijlah",
@@ -16593,6 +16593,50 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "العراق يكشف عن خطة لتمويل بناء أراضي \"مبادرة وطن\" - العربية",
+      "titleKo": "이라크, '국가 이니셔티브' 토지 건설 자금 조달 계획 발표",
+      "summaryKo": "이라크 정부가 '국가 이니셔티브'에 따른 토지 건설 자금 조달 계획을 발표하였다.\n이 계획은 주택 건설을 촉진하기 위한 것으로, 구체적인 자금 출처와 사용 방안이 포함될 예정이다.",
+      "source": "العربية",
+      "publishedAt": "2026-12-22T07:22:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQaFM2clNoa2ItS2VoQ3R6ZjY0NEZUempaMUlPV3AwckwwaWg2SUkxdHhqNjFTNl8tdHZJTnkzNS1oMi1pUFdTLUhBTUp2WHV6ZXl0UFNUVjlDU255ZWNObjlnSThYUWV4SFprVEpyVThaZG12a2lNN21GMGM5UVZ3QTZkb1NRcFdWVGxGUVFDd0g1YkJIRlZrMkd2Nm5OQnZvdDRkRkY4ZGJCUkEwU2R6Mnd1anVLYktpdjdYMUpVeGJKVm5OM2Nwc1JrTVhDYm5QS2FpMEhaVTdURXF5d3Awa2hHeEdaZ3dvc0IyXzUyLWRJMW5jTW1VVVpUbS12VmFGUjZRVTNqMU96aDVtbkVOSFlKSURZbXVyVUNDUnYteUN3ektyamlaUVhoYUxwaWVSTDBMRkpQeGpHeWxHOGR3Y2VaSG9wbGMyeGhjOVhnR2RfYnBNWVNtMnA4TmxFeS1vY1d1d0RSSldEUU96SXZCSnNyMnFiLUJFYi1pckZNd1lDRjNYUnFiQ2c4RzNKX2s4M2U2dW84ZFd3T3RXR05wTF9fdlNYcUpIOUHSAa8DQVVfeXFMUGxGSlhZZE1xWUNQbXNYMWh4akpJNXpVVnd4Y3g1OUJuQUtSZ2VXNlVJeGRyZy1yd1RwUTRlOElLdWEtZU1lWWRGWEItRTNjS1YySHd4TXNkWWtncG1CODk0X2JqeWNrUVdpOVNyV01tNlc3bWZfaDdOUmpubUxtZUN1cW1ISHdjTy01aE5KMzlzczNQTFB1c1NJQmN1S2Q3a1lEc2xzVGxpSDhhVEEzdllhcjlBdVdsd1ZDc2psY1pqaFVnZ2t0SEZKNlZ2emFVbHBQY1Z5TDBjMUlUdENSLU9LRWFoX1lSaWpYbDBrRk1ET25xdEo1SlZ0ZlVJYzFZdEZNQk1BaHlQaEd6a1NNMVFabVhpTEZHeVVobDRWSTJ0aVBIbEFSck14R0daUFkyRWN2SVBZcGJZeE1xRU9IWmk2Q1pXdVYtcllEX05tMGtpdzFyZEdWLWlmQXVtemp5alVOZHBETkNRSUF0REFSWXNGTGFzMVd2ZXc2bUhHS0ZJbWZlZERKanpRM3VrelBldXdSbEo3Tnh0Qmd0c1VfUVNqUE1iQkNmSjhVOS1raGc?oc=5",
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "category": "overseas",
+      "description": "العراق يكشف عن خطة لتمويل بناء أراضي \"مبادرة وطن\" العربية",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부가 '국가 이니셔티브'에 따른 건설 자금 조달 계획 발표.",
+        "주택 건설 촉진을 위한 자금 출처 및 사용 방안 포함 예정.",
+        "구체적인 시행 일정 및 참여 기업에 대한 정보는 미제공."
+      ],
+      "reportBullet": "2026-12-22, 이라크 정부, '국가 이니셔티브' 건설 자금 조달 계획 발표.",
+      "reportSubBullets": [
+        "주택 건설을 위한 자금 조달 방안 포함.",
+        "구체적인 자금 출처 및 사용 방안은 추후 공개 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T07:33:27.414Z",
+      "aiInputFingerprint": "a5b8c31b3e95dad55d0ca5ed0d5c5de5a80f6c87c93d0e31b2ef7743fb345b3b",
+      "aiProcessedAt": "2026-12-22T07:33:27.414Z"
+    },
+    {
       "title": "ماذا نعرف عن منطقة مهران الحرة بين إيران والعراق؟",
       "titleKo": "이라크와 이란, 메란 자유무역지대 설계 추진",
       "summaryKo": "이라크와 이란은 메란-자르바티아 국경에서 공동 자유무역지대를 설계하고 있다.\n이는 경제 협력을 강화하기 위한 노력으로, 안전 문제와 미국의 국경 무역 제한 압박 속에서 진행되고 있다.",
@@ -31667,6 +31711,106 @@
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
     },
     {
+      "title": "سباق على غنيمة تتآكل.. خلافات الإطار وحسابات أربيل يعرقلان ولادة موازنة 2027",
+      "titleKo": "2027년 예산안, 이라크 정부 내 갈등으로 지연",
+      "summaryKo": "이라크 정부는 2027년 예산안 법안이 여전히 내각에서 지연되고 있다고 보고.\n이 갈등은 재정적 수치와 예상되는 적자를 넘어, 각 부처와 지방 정부 간 자원 분배의 성격 및 바그다드와 에르빌 간의 재정 관계에 대한 문제로 확대됨.\n알리 자이디 정부는 이러한 상황에서 중요한 시험대에 직면.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-22T07:13:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287145",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "مع اقتراب العراق من دخول عام مالي جديد، لا يزال مشروع قانون الموازنة العامة لعام 2027 عالقاً داخل مجلس الوزراء، وسط خلافات تتجاوز الأرقام المالية وحجم العجز المتوقع إلى طبيعة توزيع الموارد بين الوزارات والمحافظات، فضلاً عن العلاقة المالية بين بغداد وأربيل، فيما تواجه حكومة علي الزيدي اختباراً يتعلق ...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "2027년 예산안 법안이 내각에서 지연되고 있음.",
+        "갈등은 재정적 수치와 적자 예상 외에도 자원 분배 문제로 확대됨.",
+        "바그다드와 에르빌 간의 재정 관계가 주요 쟁점으로 부각됨.",
+        "알리 자이디 정부가 이 문제를 해결해야 하는 상황에 직면.",
+        "각 부처와 지방 정부 간의 자원 분배 방식에 대한 논의가 필요.",
+        "정부 내 갈등이 예산안 통과에 영향을 미치고 있음."
+      ],
+      "reportBullet": "12.22, 이라크 정부, 2027년 예산안 법안 지연.",
+      "reportSubBullets": [
+        "예산안 지연의 주요 원인은 정부 내 갈등.",
+        "바그다드와 에르빌 간의 재정 관계가 핵심 쟁점."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T07:33:27.414Z",
+      "aiInputFingerprint": "f0bb276cd74002eee0eb6f014f775c0d12c4a4180f323248d2ed411c0a40b52c",
+      "aiProcessedAt": "2026-12-22T07:33:27.414Z"
+    },
+    {
+      "title": "عقد عسكري يجمع السعودية والعراق وإسرائيل وأوكرانيا في تكساس",
+      "titleKo": "이라크, 미국과 군사 훈련 프로그램 계약 체결",
+      "summaryKo": "미국 국방부는 이라크를 포함한 15개국의 군사 훈련 프로그램을 지원하기 위해 3,010만 달러 규모의 계약을 체결했다고 발표하였다.\n계약에는 사우디아라비아, 이스라엘, 우크라이나 등도 포함되어 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-22T06:58:06.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287137",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أعلن البنتاغون إبرام عقد بسقف مالي يبلغ 30.1 مليون دولار لدعم برامج تدريب عسكريين من 15 دولة وشريكا، بينها السعودية والإمارات وقطر والعراق والمغرب وإسرائيل وأوكرانيا....",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "미국 국방부, 3,010만 달러 규모의 군사 훈련 프로그램 계약 체결",
+        "계약에 이라크, 사우디아라비아, 이스라엘, 우크라이나 포함",
+        "15개국의 군사 훈련 지원 목적",
+        "계약 발표일: 2026년 12월 22일"
+      ],
+      "reportBullet": "12.22, 미국 국방부, 이라크 포함 15개국 군사 훈련 계약 체결.",
+      "reportSubBullets": [
+        "계약 규모: 3,010만 달러",
+        "주요 참여국: 이라크, 사우디아라비아, 이스라엘, 우크라이나"
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T07:33:27.414Z",
+      "aiInputFingerprint": "6fff692e2edd887b856302317d5a3655b08df86ed03242da7fb2a5257c49debc",
+      "aiProcessedAt": "2026-12-22T07:33:27.414Z"
+    },
+    {
       "title": "تحرك حكومي لمعالجة رستمية بغداد.. اجتماع اليوم والتنفيذ غداً",
       "titleKo": "이라크 정부, 바그다드 동부 교통 혼잡 해소를 위한 긴급 조치 착수",
       "summaryKo": "이라크 정부는 바그다드 동부의 러스티미야 지역에서 교통 혼잡 문제를 해결하기 위해 특별 작업팀을 구성하였다.\n이 팀은 12월 23일 수요일부터 긴급 계획을 실행할 예정이다.\n이 조치는 바그다드의 동부 입구에서 발생하는 교통 체증을 완화하기 위한 것이다.",
@@ -31714,6 +31858,59 @@
       "firstSeenAt": "2026-12-22T06:35:16.564Z",
       "aiInputFingerprint": "0d7e3de43f437df506952c86d353d29b84116039e4edda78fbd332d6c45b2ffa",
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
+    },
+    {
+      "title": "نائب رئيس الوزراء لشؤون الخدمات يوجه بتشكيل فريق ميداني لمعالجة الاختناقات المرورية في الرستمية",
+      "titleKo": "이라크, 교통 혼잡 문제 해결을 위한 현장 팀 구성 지시",
+      "summaryKo": "이라크 부총리 리스 알카자일이 교통 혼잡 문제를 해결하기 위해 특별 현장 팀을 구성하라는 지시를 내렸다.\n이 팀은 시민들의 요청에 따라 러스티미야 지역에서 활동할 예정이다.\n팀은 오늘 아침 현장에 출동하여 관련 기관과 회의를 진행하고, 도로의 문제를 파악하여 우선 순위를 정할 계획이다.\n내일은 긴급 대응 계획을 실행할 예정이다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-22T06:02:07.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?key=1332564",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا /وجه نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، اليوم الثلاثاء، بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، لمعالجة الاختناقات المرورية التي تؤخر وصول المواطنين إلى أعمالهم ومدارسهم ومنازلهم. وقال بيان لمكتبه الاعلامي : إن \"نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، وجه بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، استجابةً لمناشدات المواطنين بشأن الاختناقات المرورية التي تؤخر وصولهم إلى أعمالهم ومدارسهم ومنازلهم\". وأضاف أنه \"من المقرر أن يتوجه الفريق صباح اليوم الثلاثاء إلى موقع الطريق لعقد اجتماع ميداني مع الجهات الخدمية والمرورية المعنية، للوقوف على معوقات الطريق وتحديد أولويات المعالجة\"، مشيرا الى أن \"الجهات المعنية ستباشر يوم غد الأربعاء بتنفيذ خطة الطوارئ لمعالجة معوقات الطريق وتحسين انسيابية حركة السير\"./انتهى2",
+      "cleanText": "بغداد/ نينا /وجه نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، اليوم الثلاثاء، بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، لمعالجة الاختناقات المرورية التي تؤخر وصول المواطنين إلى أعمالهم ومدارسهم ومنازلهم. وقال بيان لمكتبه الاعلامي : إن \"نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، وجه بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، استجابةً لمناشدات المواطنين بشأن الاختناقات المرورية التي تؤخر وصولهم إلى أعمالهم ومدارسهم ومنازلهم\". وأضاف أنه \"من المقرر أن يتوجه الفريق صباح اليوم الثلاثاء إلى موقع الطريق لعقد اجتماع ميداني مع الجهات الخدمية والمرورية المعنية، للوقوف على معوقات الطريق وتحديد أولويات المعالجة\"، مشيرا الى أن \"الجهات المعنية ستباشر يوم غد الأربعاء بتنفيذ خطة الطوارئ لمعالجة معوقات الطريق وتحسين انسيابية حركة السير\"./انتهى2",
+      "articleLead": "بغداد/ نينا /وجه نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، اليوم الثلاثاء، بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، لمعالجة الاختناقات المرورية التي تؤخر وصول المواطنين إلى أعمالهم ومدارسهم ومنازلهم. وقال بيان لمكتبه الاعلامي : إن \"نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، وجه بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، استجابةً لمناشدات المواطنين بشأن الاختناقات المرورية التي تؤخر وصولهم إلى أعمالهم ومدارسهم ومنازلهم\". وأضاف أنه \"من المقرر أن يتوجه الفريق صباح اليوم الثلاثاء إلى موقع الطريق لعقد اجتماع ميداني مع الجهات الخدمية والمرورية المعنية، للوقوف على معوقات الطريق وتحديد أولويات المعالجة\"، مشيرا الى أن \"الجهات المعنية ستباشر يوم غد الأربعاء بتنفيذ خطة الطوارئ لمعالجة معوقات الطريق وتحسين انسيابية حركة السير\"./انتهى2",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /وجه نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، اليوم الثلاثاء، بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، لمعالجة الاختناقات المرورية التي تؤخر وصول المواطنين إلى أعمالهم ومدارسهم ومنازلهم. وقال بيان لمكتبه الاعلامي : إن \"نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، وجه بتشكيل فريق عمل خاص للتحرّك ميدانياً في منطقة الرستمية، استجابةً لمناشدات المواطنين بشأن الاختناقات المرورية التي تؤخر وصولهم إلى أعمالهم ومدارسهم ومنازلهم\". وأضاف أنه \"من المقرر أن يتوجه الفريق صباح اليوم الثلاثاء إلى موقع الطريق لعقد اجتماع ميداني مع الجهات الخدمية والمرورية المعنية، للوقوف على معوقات الطريق وتحديد أولويات المعالجة\"، مشيرا الى أن \"الجهات المعنية ستباشر يوم غد الأربعاء بتنفيذ خطة الطوارئ لمعالجة معوقات الطريق وتحسين انسيابية حركة السير\"./انتهى2",
+      "originalTextLength": 777,
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "부총리 리스 알카자일, 러스티미야 지역의 교통 혼잡 문제 해결을 위한 팀 구성 지시.",
+        "팀은 시민들의 요청에 따라 현장 활동 예정.",
+        "오늘 아침, 팀이 도로 현장으로 출동하여 관련 기관과 회의 진행.",
+        "회의를 통해 도로의 문제를 파악하고 우선 순위 설정.",
+        "내일, 긴급 대응 계획 실행 예정."
+      ],
+      "reportBullet": "12.22, 이라크 부총리, 러스티미야 지역 교통 혼잡 문제 해결을 위한 팀 구성 지시.",
+      "reportSubBullets": [
+        "팀은 시민 요청에 따라 현장 활동.",
+        "내일 긴급 대응 계획 실행."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T07:33:27.414Z",
+      "aiInputFingerprint": "2330abeb71b0acdc78cc706c599ff8633693d0143ecbfc76372e58de4223065e",
+      "aiProcessedAt": "2026-12-22T07:33:27.414Z"
     },
     {
       "title": "نائب رئيس الوزراء لشؤون الخدمات يوجه بتشكيل فريق ميداني لمعالجة الاختناقات المرورية في الرستمية",
@@ -48594,24 +48791,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 191,
-    "aiProcessed": 3,
-    "added": 3,
+    "reused": 190,
+    "aiProcessed": 4,
+    "added": 4,
     "changed": 0,
-    "excluded": 7,
+    "excluded": 6,
     "failed": 0,
-    "retained": 876,
+    "retained": 880,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T06:35:16.564Z",
+  "lastNewArticleAt": "2026-12-22T07:33:27.414Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 5,
     "sourceFailed": 0
   }
 }
