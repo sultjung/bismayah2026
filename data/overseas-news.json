@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T03:38:26.068Z",
+  "generatedAt": "2026-12-22T04:31:48.163Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -128,15 +128,6 @@
       "afterFilter": 8
     },
     {
-      "query": "\"شقق بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 2
-    },
-    {
       "query": "\"خدمات بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,6 +135,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"شقق بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 3,
+      "afterFilter": 2
     },
     {
       "query": "\"كهرباء بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 4,
+      "afterFilter": 3
+    },
+    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 14
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 12
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 12
     },
     {
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -524,7 +524,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -533,11 +533,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 1
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
+      "beforeFilter": 313,
       "afterFilter": 23,
       "details": [
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 2
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 30,
           "matchedCount": 0
         },
         {
@@ -1332,7 +1332,7 @@
       "titleKo": "비스마야, 대기 오염 측정소 설치 절차 시작",
       "summaryKo": "비스마야 지역에서 대기 오염을 측정하기 위한 측정소 설치 절차가 시작됨.",
       "source": "وكالة بغداد اليوم الاخبارية",
-      "publishedAt": "2026-12-16T10:51:14.000Z",
+      "publishedAt": "2026-12-16T10:50:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tVFZKWEtISUdqWlh2QzJIdFJwMkhNTUN1NUJWYzgwQTFFcWM5eEU2WW8xdkdyVUhzV1BxZUVwSDJGckNZcVloYmg5dU1QRUE?oc=5",
       "query": "\"بسماية\"",
@@ -48388,13 +48388,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 196,
+    "reused": 195,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 10,
     "failed": 0,
-    "retained": 870,
+    "retained": 871,
     "pending": 0,
     "deferred": 0
   },
@@ -48405,7 +48405,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
