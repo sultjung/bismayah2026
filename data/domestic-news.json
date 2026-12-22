@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-22T11:36:33.037Z",
+  "generatedAt": "2026-12-22T12:40:20.646Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 37,
+      "beforeFilter": 36,
       "afterFilter": 5
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 32,
+      "beforeFilter": 33,
       "afterFilter": 2
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 17,
       "afterFilter": 6
     },
     {
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 14,
       "afterFilter": 4
     },
     {
@@ -163,8 +163,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
+      "beforeFilter": 32,
       "afterFilter": 13
+    },
+    {
+      "query": "\"이라크\" \"주택\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -176,22 +185,13 @@
       "afterFilter": 0
     },
     {
-      "query": "\"이라크\" \"주택\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
-      "afterFilter": 1
-    },
-    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 80,
-      "afterFilter": 57
+      "beforeFilter": 81,
+      "afterFilter": 58
     },
     {
       "query": "\"한화 건설부문\"",
@@ -230,22 +230,22 @@
       "afterFilter": 13
     },
     {
-      "query": "\"한화\" \"이라크\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 45,
-      "afterFilter": 24
-    },
-    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
-      "afterFilter": 57
+      "beforeFilter": 56,
+      "afterFilter": 55
+    },
+    {
+      "query": "\"한화\" \"이라크\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 45,
+      "afterFilter": 24
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 84,
-      "afterFilter": 70
+      "beforeFilter": 85,
+      "afterFilter": 71
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
+      "beforeFilter": 59,
       "afterFilter": 41
     },
     {
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 66,
+      "beforeFilter": 65,
       "afterFilter": 20
     }
   ],
