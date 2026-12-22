@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T18:37:16.320Z",
+  "generatedAt": "2026-12-22T19:43:13.144Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1115,
+  "count": 1116,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -281,15 +281,6 @@
       "afterFilter": 9
     },
     {
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 18
-    },
-    {
       "query": "\"العراق\" \"أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
@@ -299,12 +290,21 @@
       "afterFilter": 12
     },
     {
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 18
+    },
+    {
       "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 9
     },
     {
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,7 +376,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 14
     },
     {
@@ -394,8 +394,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 3
+      "beforeFilter": 9,
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -479,15 +479,6 @@
       "afterFilter": 17
     },
     {
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 11
-    },
-    {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -495,6 +486,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 21
+    },
+    {
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 11
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -551,15 +551,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 19
-    },
-    {
       "query": "\"حيدر مكية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -567,6 +558,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكيه\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 1
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 322,
+      "beforeFilter": 330,
       "afterFilter": 24,
       "details": [
         {
@@ -711,7 +711,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 42,
           "matchedCount": 4
         },
         {
@@ -811,7 +811,7 @@
             {
               "url": "https://miliq.news/",
               "ok": true,
-              "count": 44
+              "count": 45
             }
           ],
           "candidateCount": 45,
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 10
+              "count": 8
             }
           ],
-          "candidateCount": 10,
-          "parsedCount": 10,
+          "candidateCount": 8,
+          "parsedCount": 8,
           "matchedCount": 2
         },
         {
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 11,
-          "matchedCount": 3
+          "matchedCount": 4
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 2
+          "parsedCount": 44,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -32767,6 +32767,60 @@
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
     },
     {
+      "title": "Iraq to assemble Caterpillar heavy machinery and generators locally - Iraqi News",
+      "titleKo": "이라크, 캐터필러 중장비 및 발전기 현지 조립 계획",
+      "summaryKo": "이라크 산업광물부 산하의 일반 수력 산업 회사가 이라크 내 캐터필러의 공식 대리점인 이라트락과 산업 파트너십을 체결하였다.\n이 프로젝트는 연간 500대의 중장비와 500대 이상의 발전기를 조립하는 것을 목표로 한다.\n조립될 장비는 불도저, 굴착기, 도로 건설 장비 등이며, 캐터필러 및 퍼킨스 브랜드가 포함된다.\n또한, 일부 부품의 현지 생산과 장비 테스트, 보증 및 유지보수 서비스도 포함된다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-22T19:06:17.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-to-assemble-caterpillar-heavy-machinery-and-generators-locally/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq’s General Company for Hydraulic Industries, operating under the Ministry of Industry and Minerals, has announced an industrial partnership with Iratrac, Caterpillar’s authorized dealer in Iraq, to [&hellip;] Baghdad (IraqiNews.com) – Iraq’s General Company for Hydraulic Industries, operating under the Ministry of Industry and Minerals, has announced an industrial partnership with Iratrac, Caterpillar’s authorized dealer in Iraq, to assemble and refurbish heavy machinery and electrical generators locally. The project aims to achieve an annual capacity of 500 heavy equipment units and over 500 electrical generators with power ratings ranging from 20 to 3,500 kVA. The partnership covers bulldozers, excavators, motor graders, wheel loaders, forklifts, road construction equipment, and generators carrying the Caterpillar and Perkins brands. The project also involves local production of certain components, equipment testing, warranties, and maintenance services. Iratrac is a subsidiary of Dubai-based Mantrac Group, a global distributor of Caterpillar machinery. The cooperation seeks to boost Iraq’s industrial skills, localize equipment assembly, and lessen dependency on entirely imported machinery. Tags: iraq United Arab Emirates",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq’s General Company for Hydraulic Industries, operating under the Ministry of Industry and Minerals, has announced an industrial partnership with Iratrac, Caterpillar’s authorized dealer in Iraq, to assemble and refurbish heavy machinery and electrical generators locally. The project aims to achieve an annual capacity of 500 heavy equipment units and over 500 electrical generators with power ratings ranging from 20 to 3,500 kVA. The partnership covers bulldozers, excavators, motor graders, wheel loaders, forklifts, road construction equipment, and generators carrying the Caterpillar and Perkins brands. The project also involves local production of certain components, equipment testing, warranties, and maintenance services. Iratrac is a subsidiary of Dubai-based Mantrac Group, a global distributor of Caterpillar machinery. The cooperation seeks to boost Iraq’s industrial skills, localize equipment assembly, and lessen dependency on entirely imported machinery. Tags: iraq United Arab Emirates",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq’s General Company for Hydraulic Industries, operating under the Ministry of Industry and Minerals, has announced an industrial partnership with Iratrac, Caterpillar’s authorized dealer in Iraq, to assemble and refurbish heavy machinery and electrical generators locally. The project aims to achieve an annual capacity of 500 heavy equipment units and over 500 electrical generators with power ratings ranging from 20 to 3,500 kVA. The partnership covers bulldozers, excavators, motor graders, wheel loaders, forklifts, road construction equipment, and generators carrying the Caterpillar and Perkins brands. The project also involves local production of certain components, equipment testing, warranties, and maintenance services. Iratrac is a subsidiary of Dubai-based",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq’s General Company for Hydraulic Industries, operating under the Ministry of Industry and Minerals, has announced an industrial partnership with Iratrac, Caterpillar’s authorized dealer in Iraq, to assemble and refurbish heavy machinery and electrical generators locally. The project aims to achieve an annual capacity of 500 heavy equipment units and over 500 electrical generators with power ratings ranging from 20 to 3,500 kVA. The partnership covers bulldozers, excavators, motor graders, wheel loaders, forklifts, road construction equipment, and generators carrying the Caterpillar and Perkins brands. The project also involves local production of certain components, equipment testing, warranties, and maintenance services. Iratrac is a subsidiary of Dubai-based Mantrac Group, a global distributor of Caterpillar machinery. The cooperation seeks to boost Iraq’s industrial skills, localize equipment assembly, and lessen dependency on entirely imported machinery. Tags: iraq United Arab Emirates",
+      "originalTextLength": 1034,
+      "detailsKo": [
+        "이라크 일반 수력 산업 회사와 이라트락 간의 산업 파트너십 체결",
+        "연간 500대의 중장비 및 500대 이상의 발전기 조립 목표",
+        "조립될 장비에는 불도저, 굴착기, 도로 건설 장비 포함",
+        "발전기 출력 범위는 20kVA에서 3,500kVA까지",
+        "일부 부품 현지 생산 및 장비 테스트, 보증, 유지보수 서비스 포함",
+        "이라트락은 두바이 기반의 만트랙 그룹의 자회사"
+      ],
+      "reportBullet": "2026-12-22, 이라크 일반 수력 산업 회사, 이라트락과 산업 파트너십 체결.",
+      "reportSubBullets": [
+        "연간 500대의 중장비 및 발전기 조립 목표.",
+        "불도저, 굴착기 등 다양한 장비 포함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T19:43:13.144Z",
+      "aiInputFingerprint": "48c374dee485f8c8861483e037323d14f2f4c646c9810af4b076f1722fdcadaf",
+      "aiProcessedAt": "2026-12-22T19:43:13.144Z"
+    },
+    {
       "title": "العراق يفتتح مشروعا لتخزين الغاز المسال بطاقة 12 ألف متر مكعب",
       "titleKo": "이라크, 니네바에서 액화가스 저장시설 확장 프로젝트 개시",
       "summaryKo": "이라크가 니네바에서 액화가스 저장시설 확장 프로젝트를 개시하였다.\n이번 프로젝트로 저장 용량이 12,000 입방미터로 증가하며, 이는 공급 안전성을 강화하고 2030년까지 연간 700만 톤의 가스 생산을 목표로 하는 계획의 일환이다.",
@@ -50983,24 +51037,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 201,
-    "aiProcessed": 2,
-    "added": 2,
+    "reused": 202,
+    "aiProcessed": 4,
+    "added": 1,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 9,
     "failed": 0,
-    "retained": 912,
+    "retained": 913,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T18:37:16.320Z",
+  "lastNewArticleAt": "2026-12-22T19:43:13.144Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
