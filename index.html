@@ -4,6 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>비스마야 뉴스 모니터</title>
+  <meta name="description" content="비스마야 신도시와 이라크 주택·투자 동향, 국내외 최신 뉴스를 확인하세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="비스마야 뉴스 | Bismayah Brief">
+  <meta property="og:description" content="비스마야·이라크 최신 뉴스. 홈 화면에 추가해 앱처럼 이용하세요.">
+  <meta property="og:url" content="https://sultjung.github.io/bismayah2026/">
+  <meta property="og:image" content="https://sultjung.github.io/bismayah2026/assets/favicon.png">
 
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=1">
 
@@ -16,8 +22,29 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="BNCP News">
   <link rel="apple-touch-icon" href="./assets/favicon.png">
-  <script src="./pwa.js" defer></script>
+  <script src="./pwa.js?v=20261222-install" defer></script>
   <script src="./push.js?v=3" defer></script>
+  <style>
+    #installBanner[hidden], #installApp[hidden], #installOpenChrome[hidden], #installCopy[hidden] { display: none !important; }
+    #installBanner { display: flex; align-items: center; gap: 10px; margin: 0 auto 16px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); }
+    #installBanner img { width: 42px; height: 42px; border-radius: 10px; object-fit: cover; flex: none; }
+    #installBanner .install-copy { flex: 1; min-width: 0; }
+    #installBanner strong { display: block; font-size: .86rem; line-height: 1.4; }
+    #installBanner p { margin: 3px 0 0; font-size: .72rem; line-height: 1.45; color: var(--muted); word-break: keep-all; }
+    #installBanner button, #installGuide button, #installGuide a.install-primary { border: 1px solid var(--line); border-radius: 9px; padding: 9px 12px; font: inherit; font-size: .8rem; font-weight: 700; cursor: pointer; background: var(--surface); color: var(--ink); text-decoration: none; text-align: center; }
+    #installBanner .install-primary, #installGuide .install-primary { background: #c94d12; border-color: #c94d12; color: #fff; white-space: nowrap; }
+    #installBanner #installDismiss { background: transparent; border: 0; color: var(--muted); padding: 8px; font-size: 1.1rem; }
+    #installGuide { border: 1px solid var(--line); border-radius: 20px; background: var(--card); color: var(--ink); width: min(420px, calc(100% - 32px)); max-height: 85vh; padding: 24px; box-sizing: border-box; overflow-y: auto; }
+    #installGuide::backdrop { background: rgba(0,0,0,.5); }
+    #installGuide h2 { margin: 0 0 12px; font-size: 1.24rem; }
+    #installGuide ol { padding-left: 1.3rem; font-size: .92rem; line-height: 1.65; }
+    #installGuide p { font-size: .85rem; line-height: 1.55; color: var(--muted); }
+    #installGuide .install-guide-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    #installGuide .install-guide-actions > * { flex: 1; }
+    #installGuide input { display: block; width: 100%; box-sizing: border-box; margin-top: 8px; padding: 8px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+    #installGuide input[hidden] { display:none; }
+    @media (max-width: 360px) { #installBanner { gap: 6px; padding: 8px; } #installBanner img { width: 32px; height: 32px; } #installBanner button { padding: 8px; } }
+  </style>
 </head>
 <body class="news-page">
   <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
@@ -70,6 +97,12 @@
   </header>
 
   <main class="container" id="main-content" tabindex="-1">
+    <section id="installBanner" hidden aria-label="비스마야 뉴스 앱 설치">
+      <img src="./assets/favicon.png" width="42" height="42" alt="">
+      <div class="install-copy"><strong>비스마야 뉴스를 앱처럼 이용하세요</strong><p id="installBannerText">홈 화면에 추가하면 바로 열 수 있어요.</p></div>
+      <button id="installBannerAction" class="install-primary" type="button">앱 설치</button>
+      <button id="installDismiss" type="button" aria-label="설치 안내 닫기">×</button>
+    </section>
     <nav class="source-section-tabs" aria-label="뉴스 출처">
       <button class="source-tab source-tab-with-image active" data-section="domestic" type="button" aria-pressed="true">
         <img src="./assets/flag-kr.svg" alt="" width="30" height="30" />
@@ -205,6 +238,18 @@
 
   <script src="./app.js?v=20261205-editorial"></script>
   <script src="./assets/com-patch.js?v=20261205"></script>
-  <dialog id="installGuide"><h2>BNCP News 설치</h2><p><strong>아이폰:</strong> Safari에서 공유 버튼 → 홈 화면에 추가 → 추가.</p><p><strong>갤럭시:</strong> Chrome 메뉴(⋮) → 앱 설치 또는 홈 화면에 추가.</p><p>카카오톡 등 앱 내 브라우저에서는 Safari 또는 Chrome으로 열어 주세요.</p><form method="dialog"><button>닫기</button></form></dialog>
+  <dialog id="installGuide" aria-labelledby="installGuideTitle">
+    <h2 id="installGuideTitle">BNCP News 앱 설치</h2>
+    <p id="installGuideIntro">홈 화면에 추가해 앱처럼 사용하세요.</p>
+    <ol id="installGuideSteps"></ol>
+    <p id="installGuideNote">설치하지 않아도 웹에서 뉴스를 계속 이용할 수 있습니다.</p>
+    <div class="install-guide-actions">
+      <a id="installOpenChrome" class="install-primary" hidden>Chrome으로 열기</a>
+      <button id="installCopy" type="button" hidden>링크 복사</button>
+      <form method="dialog"><button type="submit" style="width:100%">닫기</button></form>
+    </div>
+    <input id="installCopyField" type="text" readonly hidden aria-label="복사할 사이트 주소">
+    <p id="installCopyStatus" role="status" aria-live="polite"></p>
+  </dialog>
 </body>
 </html>
