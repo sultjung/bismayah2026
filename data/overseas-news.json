@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T08:45:30.489Z",
+  "generatedAt": "2026-12-23T09:41:11.236Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -74,6 +74,15 @@
   ],
   "debug": [
     {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 28,
+      "afterFilter": 25
+    },
+    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -81,15 +90,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 28,
-      "afterFilter": 25
     },
     {
       "query": "\"بسمایه\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 8
+      "beforeFilter": 15,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 10
     },
     {
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 9
     },
     {
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 13,
       "afterFilter": 4
     },
     {
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 317,
+      "beforeFilter": 331,
       "afterFilter": 23,
       "details": [
         {
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 0
+              "count": 1
             }
           ],
           "candidateCount": 45,
@@ -711,7 +711,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 44,
+          "parsedCount": 45,
           "matchedCount": 3
         },
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 8
         },
         {
           "id": "alawla",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -42925,7 +42925,7 @@
       "titleKo": "이집트 기업, 이라크 및 시리아에서 프로젝트 확대 목표",
       "summaryKo": "이집트의 한 기업이 이라크와 시리아에서 건설 프로젝트를 확대할 계획을 발표함.\n이들은 해당 지역에서의 사업 기회를 모색하고 있음.",
       "source": "اليوم السابع",
-      "publishedAt": "2026-12-15T10:53:00.000Z",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxOSE82cm4takhpN1V6Snp3VTNNamVQNnE3WG9GU3ZTUE9vNmdmWFZLMzhFZjU3VVpSdThqTGZ3R3NPMmZ4WE9WaklJdlpVMHNJMVpDcXRMd2hKR3RFd25tRVo5ZG5WYlNRZVkxSUJUc0VTYVJxWnBRY09DZWNxSEhUWnRGTVU3SU5BSy1tSDU4czNDTU9nTmVlcU5SYndjTkxpVjc2eG53ZkNtd0szbmEzM1ZuR0hPTVJ6TlNjVHpzOUQyMDF0SVhoNGs4Rk05ZS1EN0tpeVI1eXRSZC1Wc3M0dHM5MERqdWtzNnlrMGNpcXhzMVRFUTh2MVdkXy1oNWIyaWVKcWN2d0g5WEZjdDNhajlBXzBRRXhRMV9ORGtSejhDSEVGdFp4RUd1dmRfV1dYcVBjRDZYei1WVjVwcHdzMjdGODBtVzBqYkw4U0lMWUdZY2pvdE9ROGRsR3RiZmxObThBV1g1dGoyMlpSVXRzcTU2TFE5RnlYeFQxNDFzaXA5ODdxbjJZdDhUUG9yVzBKYVdzOGRWZ1RjaGlVMG9UMjcyNmF0ODBVT3ZacUF4MTUzZ1pEMzNTU1R4YW1DX21XZDV0eWMwV2JJWENGMjlod1ZyTzBhNlp4T0Z6clJBS3o5M09HdnRRZ01zVnpNWXR5OWZLcXdqNWU2YndzZUFB0gH6A0FVX3lxTFBiNlpIMWJlRzlOQnVTRzQ5TTB0aXBkLUd3MjhjWUFYa3JtaUhxbzQwbWFKclJ5SURUcjlIeTdFSjJRTEo1YjdlWExpeExSUmRmbVlaWjM2Mm9BYUluNWNkZTJKaFRwb2Y0b3R0V2YzYm5QS19qM2ZxMmFXRUlxU3FwU0NCdVRJWDNFYzJHemFTUjFTY0t6bFZXUkdPVDhvUnhrb2tkRGFaZ1VfRmdyMGZLLWI3cnA3Q1JJUlV2SEVnV0JPVVA2NUROaE9VczQyTXU3Q3dLNHVMZko2cGhFRWRYU3Q3NTFULWxfcGI5RWdJZGtibWt2VXJVLVd1MmZya3RMS0lyMGhMa2RMUl9fMkV1QUtuLTFLYkZnaG82c3BzQUVrT0VXdWcyRkd3dmd6Zkg3MERkeXJwbjlMRE94dFZVbThKQnRFUDJQUTRFckxWaTJaUlRBbVA3Q1ZXQmZGaUxNN2RNWVpFRzFSTURZWEM1dnNmdWRJQ19aZ0VSUmVFTDR4UkkwWDZKd1R4ZzBMbl9pYWROYkx0MUJPRjRaQUFqX19tSEljVzhrcDB6VWhvNG14eEpjR1p0ZlFfM094Smt0SjRCSW1yLXprMVJ2dldnaWVBS0dyNEZmU3paTGVOVWhpVnhEaFowSjFHd0h4M3Jib2R5MUVtal9R?oc=5",
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -51683,11 +51683,11 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 191,
-    "aiProcessed": 2,
-    "added": 1,
+    "reused": 192,
+    "aiProcessed": 3,
+    "added": 0,
     "changed": 0,
-    "excluded": 12,
+    "excluded": 13,
     "failed": 0,
     "retained": 937,
     "pending": 0,
@@ -51700,7 +51700,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
