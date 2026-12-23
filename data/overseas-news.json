@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T18:34:20.117Z",
+  "generatedAt": "2026-12-23T19:36:43.451Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1175,
+  "count": 1178,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 5
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 8
+      "beforeFilter": 23,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 15,
       "afterFilter": 4
     },
     {
@@ -479,22 +479,22 @@
       "afterFilter": 16
     },
     {
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 10
+    },
+    {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
-    },
-    {
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 22
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -596,15 +596,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 1
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -612,6 +603,15 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 2
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 23,
+      "afterFilter": 1
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 321,
+      "beforeFilter": 316,
       "afterFilter": 33,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 18
+          "matchedCount": 20
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 8
+              "count": 6
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 13,
+          "candidateCount": 12,
           "parsedCount": 12,
-          "matchedCount": 5
+          "matchedCount": 3
         },
         {
           "id": "hathalyoum",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 36,
+          "parsedCount": 31,
           "matchedCount": 2
         },
         {
@@ -16996,6 +16996,61 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "Basra refinery upgrade targets January 15 for gasoline production - Iraqi News",
+      "titleKo": "바스라 정유소 업그레이드, 2027년 1월 15일 가솔린 생산 목표",
+      "summaryKo": "일본 국제협력기구(JICA)는 바스라 정유소 업그레이드 프로젝트의 가솔린 생산이 2027년 1월 15일에 시작될 것이라고 발표하였다.\n이 시설은 하루 24,000배럴의 가솔린을 생산할 계획이며, 이는 약 380만 리터에 해당한다.\n프로젝트는 일본 JGC와 한국 현대건설이 협력하여 개발하였고, 일본 정부의 약 48억 달러 대출이 포함된다.\n완공식은 2025년 10월에 개최되었으나, 가솔린 생산은 아직 시작되지 않았다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-23T19:21:27.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/basra-refinery-upgrade-targets-january-15-for-gasoline-production/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – The Japan International Cooperation Agency (JICA) announced on December 21 that gasoline production at the Japanese-backed Basra Refinery Upgrading Project would commence on January 15, 2027. The [&hellip;] Baghdad (IraqiNews.com) – The Japan International Cooperation Agency (JICA) announced on December 21 that gasoline production at the Japanese-backed Basra Refinery Upgrading Project would commence on January 15, 2027. The facility is planned to generate 24,000 barrels of gasoline per day, or about 3.8 million liters, by converting heavy petroleum wastes into higher-value fuel products. The project was developed by Japan’s JGC Corporation in partnership with South Korea’s Hyundai Engineering & Construction, with approximately $4.8 billion in Japanese government loans. A completion ceremony was held in October 2025, but gasoline production has yet to begin, and Iraq’s Ministry of Planning was still working through funding and implementation issues earlier this month. The revamped refinery aims to increase Iraq’s domestic fuel production capacity and enhance the quality of domestically produced petroleum products. Tags: Basra iraq",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – The Japan International Cooperation Agency (JICA) announced on December 21 that gasoline production at the Japanese-backed Basra Refinery Upgrading Project would commence on January 15, 2027. The facility is planned to generate 24,000 barrels of gasoline per day, or about 3.8 million liters, by converting heavy petroleum wastes into higher-value fuel products. The project was developed by Japan’s JGC Corporation in partnership with South Korea’s Hyundai Engineering & Construction, with approximately $4.8 billion in Japanese government loans. A completion ceremony was held in October 2025, but gasoline production has yet to begin, and Iraq’s Ministry of Planning was still working through funding and implementation issues earlier this month. The revamped refinery aims to increase Iraq’s domestic fuel production capacity and enhance the quality of domestically produced petroleum products. Tags: Basra iraq",
+      "articleLead": "Baghdad (IraqiNews.com) – The Japan International Cooperation Agency (JICA) announced on December 21 that gasoline production at the Japanese-backed Basra Refinery Upgrading Project would commence on January 15, 2027. The facility is planned to generate 24,000 barrels of gasoline per day, or about 3.8 million liters, by converting heavy petroleum wastes into higher-value fuel products. The project was developed by Japan’s JGC Corporation in partnership with South Korea’s Hyundai Engineering & Construction, with approximately $4.8 billion in Japanese government loans. A completion ceremony was held in October 2025, but gasoline production has yet to begin, and Iraq’s Ministry of Planning was still working through funding and implementation issues earlier this month. The revamped refinery ai",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – The Japan International Cooperation Agency (JICA) announced on December 21 that gasoline production at the Japanese-backed Basra Refinery Upgrading Project would commence on January 15, 2027. The facility is planned to generate 24,000 barrels of gasoline per day, or about 3.8 million liters, by converting heavy petroleum wastes into higher-value fuel products. The project was developed by Japan’s JGC Corporation in partnership with South Korea’s Hyundai Engineering & Construction, with approximately $4.8 billion in Japanese government loans. A completion ceremony was held in October 2025, but gasoline production has yet to begin, and Iraq’s Ministry of Planning was still working through funding and implementation issues earlier this month. The revamped refinery aims to increase Iraq’s domestic fuel production capacity and enhance the quality of domestically produced petroleum products. Tags: Basra iraq",
+      "originalTextLength": 941,
+      "detailsKo": [
+        "가솔린 생산 시작일: 2027년 1월 15일",
+        "하루 생산량: 24,000배럴 (약 380만 리터)",
+        "프로젝트 개발: 일본 JGC와 한국 현대건설 협력",
+        "총 비용: 약 48억 달러 (일본 정부 대출 포함)",
+        "완공식: 2025년 10월",
+        "현재 진행 상황: 자금 및 실행 문제 해결 중"
+      ],
+      "reportBullet": "2027년 1월 15일, JICA, 바스라 정유소 가솔린 생산 시작.",
+      "reportSubBullets": [
+        "하루 24,000배럴의 가솔린 생산 목표.",
+        "일본 JGC와 현대건설의 협력 프로젝트."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T19:36:43.451Z",
+      "aiInputFingerprint": "a362b312e526d280eb6825347b3e115b39be74c5ffd33e3cdf65d7fc6ca85bbf",
+      "aiProcessedAt": "2026-12-23T19:36:43.451Z"
     },
     {
       "title": "طالبة عراقية تحظى بدعم كوري لنشر بحث علمي عن توظيف الذكاء الاصطناعي في مجلة دولية",
@@ -34150,6 +34205,114 @@
       "firstSeenAt": "2026-12-23T07:42:48.555Z",
       "aiInputFingerprint": "3b02c0d7ec3f563f06ffb4a5649a9dafd49e5206aba87b02f9c3fc8e917849d9",
       "aiProcessedAt": "2026-12-23T07:42:48.555Z"
+    },
+    {
+      "title": "وزير العمل يعلن عن انجاز المرحلة الاولى لمشروع الشمول الاقتصادي في مُحافظةِ ذي قار",
+      "titleKo": "이라크, 경제적 포용 프로젝트 1단계 완료 발표",
+      "summaryKo": "이라크 노동사회부 장관이 디카르 주에서 경제적 포용 프로젝트의 1단계를 완료했다고 발표.\n8,000가구 이상을 대상으로 한 현장 조사와 데이터 수집이 2주 이내에 완료됨.\n이 프로젝트는 국제은행과 협력하여 사회적 보호를 위한 경제적 지원을 목표로 함.\n다음 단계로 데이터 분석 및 적격 가구 선정이 예정됨.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-23T19:09:42.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332964",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / اعلن وزير العمل والشؤون الاجتماعية، محمد رعد الموسوي، إنجاز المرحلة الأولى، من مشروعِ الشمول الاقتصادي التجريبي، في مُحافظةِ ذي قار، بعد استكمالِ أعمال المسح الميداني وجمعِ البيانات، وزيارةِ أكثر من (8,000) أسرةً، بقضاءي الجبايش والفهود وناحيةِ المنار، خلال مُدةً قياسية، لم تتجاوز أسبوعين. وقال الوزير في بيانٍ: \"إن تنفيذ هذه المرحلة، يأتي ضمن جُهود وزارة العمل والشؤون الاجتماعية، بالتعاونِ مع البنكِ الدولي، لإطلاقِ مشروعٍ يهدف لتمكين الأسر المُستفيدة، من إعانةِ الحماية الاجتماعية اقتصادياً، وتهيئةِ الفُرص أمامها، للانتقالِ من الاعتمادِ على الإعاناتِ، إلى الإنتاجِ وتوفيرِ مصادرِ دخلٍ مُستدامة\". وأضاف :\" أوعزنا إلى هيئةِ الحماية الاجتماعية، بالتهيئةِ للمرحلةِ الثانية، والبدءِ بتدقيقِ البيانات وتحليلها، واختيارِ الأسر المُؤهلة، وفقاً للآليةِ المُقترحة، ومعاييرِ الاستهداف المُعتمدة، تمهيداً لتحديدِ الأصول الإنتاجية، والمشاريعِ المُناسبة لكلِ أسرةٍ، بما يتلاءم مع طبيعةِ المنطقة ومواردها، وإمكاناتها الاقتصادية\". واكد الموسوي ، مواصلة دعم المشروع، ومُتابعةِ تنفيذ مراحلهِ، لتعزيزِ دور منظومة الحماية الاجتماعية، في الانتقالِ من تقديمِ الدعم النقدي، إلى التمكينِ الاقتصادي، بما يُسهم بتحقيقِ الاستقلال الاقتصادي للأسر المُستفيدة، وتحسينِ مُستوياتها المعيشية، وفتحِ آفاقٍ أوسع أمامها، للاعتمادِ على الذاتِ./انتهى ت",
+      "cleanText": "بغداد/ نينا / اعلن وزير العمل والشؤون الاجتماعية، محمد رعد الموسوي، إنجاز المرحلة الأولى، من مشروعِ الشمول الاقتصادي التجريبي، في مُحافظةِ ذي قار، بعد استكمالِ أعمال المسح الميداني وجمعِ البيانات، وزيارةِ أكثر من (8,000) أسرةً، بقضاءي الجبايش والفهود وناحيةِ المنار، خلال مُدةً قياسية، لم تتجاوز أسبوعين. وقال الوزير في بيانٍ: \"إن تنفيذ هذه المرحلة، يأتي ضمن جُهود وزارة العمل والشؤون الاجتماعية، بالتعاونِ مع البنكِ الدولي، لإطلاقِ مشروعٍ يهدف لتمكين الأسر المُستفيدة، من إعانةِ الحماية الاجتماعية اقتصادياً، وتهيئةِ الفُرص أمامها، للانتقالِ من الاعتمادِ على الإعاناتِ، إلى الإنتاجِ وتوفيرِ مصادرِ دخلٍ مُستدامة\". وأضاف :\" أوعزنا إلى هيئةِ الحماية الاجتماعية، بالتهيئةِ للمرحلةِ الثانية، والبدءِ بتدقيقِ البيانات وتحليلها، واختيارِ الأسر المُؤهلة، وفقاً للآليةِ المُقترحة، ومعاييرِ الاستهداف المُعتمدة، تمهيداً لتحديدِ الأصول الإنتاجية، والمشاريعِ المُناسبة لكلِ أسرةٍ، بما يتلاءم مع طبيعةِ المنطقة ومواردها، وإمكاناتها الاقتصادية\". واكد الموسوي ، مواصلة دعم المشروع، ومُتابعةِ تنفيذ مراحلهِ، لتعزيزِ دور منظومة الحماية الاجتماعية، في الانتقالِ من تقديمِ الدعم النقدي، إلى التمكينِ الاقتصادي، بما يُسهم بتحقيقِ الاستقلال الاقتصادي للأسر المُستفيدة، وتحسينِ مُستوياتها المعيشية، وفتحِ آفاقٍ أوسع أمامها، للاعتمادِ على الذاتِ./انتهى ت",
+      "articleLead": "بغداد/ نينا / اعلن وزير العمل والشؤون الاجتماعية، محمد رعد الموسوي، إنجاز المرحلة الأولى، من مشروعِ الشمول الاقتصادي التجريبي، في مُحافظةِ ذي قار، بعد استكمالِ أعمال المسح الميداني وجمعِ البيانات، وزيارةِ أكثر من (8,000) أسرةً، بقضاءي الجبايش والفهود وناحيةِ المنار، خلال مُدةً قياسية، لم تتجاوز أسبوعين. وقال الوزير في بيانٍ: \"إن تنفيذ هذه المرحلة، يأتي ضمن جُهود وزارة العمل والشؤون الاجتماعية، بالتعاونِ مع البنكِ الدولي، لإطلاقِ مشروعٍ يهدف لتمكين الأسر المُستفيدة، من إعانةِ الحماية الاجتماعية اقتصادياً، وتهيئةِ الفُرص أمامها، للانتقالِ من الاعتمادِ على الإعاناتِ، إلى الإنتاجِ وتوفيرِ مصادرِ دخلٍ مُستدامة\". وأضاف :\" أوعزنا إلى هيئةِ الحماية الاجتماعية، بالتهيئةِ للمرحلةِ الثانية، والبدءِ بتدقيقِ البيانات وتحليلها، واختيارِ الأسر المُؤهلة، وفقاً للآليةِ المُقترحة، ومعاييرِ الاستهداف المُعتم",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اعلن وزير العمل والشؤون الاجتماعية، محمد رعد الموسوي، إنجاز المرحلة الأولى، من مشروعِ الشمول الاقتصادي التجريبي، في مُحافظةِ ذي قار، بعد استكمالِ أعمال المسح الميداني وجمعِ البيانات، وزيارةِ أكثر من (8,000) أسرةً، بقضاءي الجبايش والفهود وناحيةِ المنار، خلال مُدةً قياسية، لم تتجاوز أسبوعين. وقال الوزير في بيانٍ: \"إن تنفيذ هذه المرحلة، يأتي ضمن جُهود وزارة العمل والشؤون الاجتماعية، بالتعاونِ مع البنكِ الدولي، لإطلاقِ مشروعٍ يهدف لتمكين الأسر المُستفيدة، من إعانةِ الحماية الاجتماعية اقتصادياً، وتهيئةِ الفُرص أمامها، للانتقالِ من الاعتمادِ على الإعاناتِ، إلى الإنتاجِ وتوفيرِ مصادرِ دخلٍ مُستدامة\". وأضاف :\" أوعزنا إلى هيئةِ الحماية الاجتماعية، بالتهيئةِ للمرحلةِ الثانية، والبدءِ بتدقيقِ البيانات وتحليلها، واختيارِ الأسر المُؤهلة، وفقاً للآليةِ المُقترحة، ومعاييرِ الاستهداف المُعتمدة، تمهيداً لتحديدِ الأصول الإنتاجية، والمشاريعِ المُناسبة لكلِ أسرةٍ، بما يتلاءم مع طبيعةِ المنطقة ومواردها، وإمكاناتها الاقتصادية\". واكد الموسوي ، مواصلة دعم المشروع، ومُتابعةِ تنفيذ مراحلهِ، لتعزيزِ دور منظومة الحماية الاجتماعية، في الانتقالِ من تقديمِ الدعم النقدي، إلى التمكينِ الاقتصادي، بما يُسهم بتحقيقِ الاستقلال الاقتصادي للأسر المُستفيدة، وتحسينِ مُستوياتها المعيشية، وفتحِ آفاقٍ أوسع أمامها، للاعتمادِ على الذاتِ./انتهى ت",
+      "originalTextLength": 1233,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "디카르 주에서 경제적 포용 프로젝트 1단계 완료.",
+        "8,000가구 이상을 대상으로 현장 조사 및 데이터 수집 실시.",
+        "조사는 2주 이내에 완료됨.",
+        "프로젝트는 국제은행과 협력하여 진행됨.",
+        "다음 단계로 데이터 분석 및 적격 가구 선정 예정.",
+        "가구의 경제적 자립을 위한 지원 방안 마련."
+      ],
+      "reportBullet": "2026-12-23, 이라크 노동사회부, 경제적 포용 프로젝트 1단계 완료.",
+      "reportSubBullets": [
+        "디카르 주에서 8,000가구 이상 조사 완료.",
+        "다음 단계로 데이터 분석 및 적격 가구 선정 계획."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T19:36:43.451Z",
+      "aiInputFingerprint": "208e4c06b47efe4d41543f4ea7561e9f73064b8d864fcfc514ef2aae2e98ef3d",
+      "aiProcessedAt": "2026-12-23T19:36:43.451Z"
+    },
+    {
+      "title": "وزارة العمل تؤكد اهمية تنظيم العمالة الاجنبية و تشغيلِ الوطنية",
+      "titleKo": "이라크, 외국인 노동자 관리 및 국내 노동자 고용 중요성 강조",
+      "summaryKo": "이라크 노동사회부의 후다 사자드 차관이 외국인 노동자 관리의 중요성을 강조하였다.\n이 회의에서는 외국인 노동자 고용 규정과 그에 따른 시장 영향에 대해 논의되었다.\n정부는 프로젝트에서 이라크 노동자 80%와 외국인 노동자 20% 비율을 준수하도록 요구하고 있다.\n이를 위해 이라크 노동자의 교육 및 훈련 프로그램을 강화할 필요성이 제기되었다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-23T19:00:22.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332949",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / اكدت وكيل وزارة العمل والشؤون الاجتماعية، هدى سجاد، اهمية تنظيم ملف العمالة الأجنبية، ومُتابعةِ الإلتزام بالضوابطِ المُحددة لاستقدامها وتشغيلها. جاء ذلك خلال لقائها النائب، ألق جليل الغرابي، حيث جرى بحثِ ملف العمالة الأجنبية، وآلياتِ تنظيم استقدامها، وضوابطِ تشغيلها، فضلاً عن مُناقشةِ الآثار المُترتبة على وجودها، وانعكاساتها على سوقِ العمل والمُجتمع. وقالت الوكيل، أن قرار مجلس الوزراء واضح، وقد ألزم أصحاب المشاريع والشركاتِ، باعتمادِ تشغيل نسبة 80%، من العمالةِ العراقية، مُقابل 20%، من العمالةِ الأجنبية في المشاريعِ، الأمر الذي يستدعي تعزيز برامج التدريب والتأهيلِ، لتمكينِ العامل المحلي، من تلبيةِ احتياجات سوق العمل. وشهد الاجتماع، الإتفاق على تنظيمِ ورشِ عملٍ تخصصية، لتدريبِ وتأهيلِ العمالة العراقية، وفقاً لمُتطلباتِ سوق العمل، واحتياجاتِ المشاريع والشركات، بما يُسهم في تطويرِ مهارات العاملين المحليين، وتوسيعِ فُرص تشغيلهم، وتقليلِ الاعتماد على العمالةِ الأجنبية./انتهى ت",
+      "cleanText": "بغداد/ نينا / اكدت وكيل وزارة العمل والشؤون الاجتماعية، هدى سجاد، اهمية تنظيم ملف العمالة الأجنبية، ومُتابعةِ الإلتزام بالضوابطِ المُحددة لاستقدامها وتشغيلها. جاء ذلك خلال لقائها النائب، ألق جليل الغرابي، حيث جرى بحثِ ملف العمالة الأجنبية، وآلياتِ تنظيم استقدامها، وضوابطِ تشغيلها، فضلاً عن مُناقشةِ الآثار المُترتبة على وجودها، وانعكاساتها على سوقِ العمل والمُجتمع. وقالت الوكيل، أن قرار مجلس الوزراء واضح، وقد ألزم أصحاب المشاريع والشركاتِ، باعتمادِ تشغيل نسبة 80%، من العمالةِ العراقية، مُقابل 20%، من العمالةِ الأجنبية في المشاريعِ، الأمر الذي يستدعي تعزيز برامج التدريب والتأهيلِ، لتمكينِ العامل المحلي، من تلبيةِ احتياجات سوق العمل. وشهد الاجتماع، الإتفاق على تنظيمِ ورشِ عملٍ تخصصية، لتدريبِ وتأهيلِ العمالة العراقية، وفقاً لمُتطلباتِ سوق العمل، واحتياجاتِ المشاريع والشركات، بما يُسهم في تطويرِ مهارات العاملين المحليين، وتوسيعِ فُرص تشغيلهم، وتقليلِ الاعتماد على العمالةِ الأجنبية./انتهى ت",
+      "articleLead": "بغداد/ نينا / اكدت وكيل وزارة العمل والشؤون الاجتماعية، هدى سجاد، اهمية تنظيم ملف العمالة الأجنبية، ومُتابعةِ الإلتزام بالضوابطِ المُحددة لاستقدامها وتشغيلها. جاء ذلك خلال لقائها النائب، ألق جليل الغرابي، حيث جرى بحثِ ملف العمالة الأجنبية، وآلياتِ تنظيم استقدامها، وضوابطِ تشغيلها، فضلاً عن مُناقشةِ الآثار المُترتبة على وجودها، وانعكاساتها على سوقِ العمل والمُجتمع. وقالت الوكيل، أن قرار مجلس الوزراء واضح، وقد ألزم أصحاب المشاريع والشركاتِ، باعتمادِ تشغيل نسبة 80%، من العمالةِ العراقية، مُقابل 20%، من العمالةِ الأجنبية في المشاريعِ، الأمر الذي يستدعي تعزيز برامج التدريب والتأهيلِ، لتمكينِ العامل المحلي، من تلبيةِ احتياجات سوق العمل. وشهد الاجتماع، الإتفاق على تنظيمِ ورشِ عملٍ تخصصية، لتدريبِ وتأهيلِ العمالة العراقية، وفقاً لمُتطلباتِ سوق العمل، واحتياجاتِ المشاريع والشركات، بما يُسهم في تطوي",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اكدت وكيل وزارة العمل والشؤون الاجتماعية، هدى سجاد، اهمية تنظيم ملف العمالة الأجنبية، ومُتابعةِ الإلتزام بالضوابطِ المُحددة لاستقدامها وتشغيلها. جاء ذلك خلال لقائها النائب، ألق جليل الغرابي، حيث جرى بحثِ ملف العمالة الأجنبية، وآلياتِ تنظيم استقدامها، وضوابطِ تشغيلها، فضلاً عن مُناقشةِ الآثار المُترتبة على وجودها، وانعكاساتها على سوقِ العمل والمُجتمع. وقالت الوكيل، أن قرار مجلس الوزراء واضح، وقد ألزم أصحاب المشاريع والشركاتِ، باعتمادِ تشغيل نسبة 80%، من العمالةِ العراقية، مُقابل 20%، من العمالةِ الأجنبية في المشاريعِ، الأمر الذي يستدعي تعزيز برامج التدريب والتأهيلِ، لتمكينِ العامل المحلي، من تلبيةِ احتياجات سوق العمل. وشهد الاجتماع، الإتفاق على تنظيمِ ورشِ عملٍ تخصصية، لتدريبِ وتأهيلِ العمالة العراقية، وفقاً لمُتطلباتِ سوق العمل، واحتياجاتِ المشاريع والشركات، بما يُسهم في تطويرِ مهارات العاملين المحليين، وتوسيعِ فُرص تشغيلهم، وتقليلِ الاعتماد على العمالةِ الأجنبية./انتهى ت",
+      "originalTextLength": 898,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "후다 사자드 차관, 외국인 노동자 관리의 중요성 강조.",
+        "외국인 노동자 고용 규정 및 시장 영향 논의.",
+        "정부, 프로젝트에서 이라크 노동자 80% 고용 요구.",
+        "외국인 노동자 비율 20% 준수 필요.",
+        "이라크 노동자 교육 및 훈련 프로그램 강화 필요성 제기.",
+        "전문 교육 워크숍 조직 계획."
+      ],
+      "reportBullet": "12.23, 이라크 노동사회부, 외국인 노동자 관리 중요성 강조.",
+      "reportSubBullets": [
+        "외국인 노동자 고용 규정 및 시장 영향 논의.",
+        "이라크 노동자 80% 고용 요구에 따른 교육 프로그램 강화 필요."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T19:36:43.451Z",
+      "aiInputFingerprint": "a6411b74c8419d40cda1a1bbed0dffe8cefead13c4ab9bbfd4d1424aaebb13e7",
+      "aiProcessedAt": "2026-12-23T19:36:43.451Z"
     },
     {
       "title": "من موسكو .. تأكيد عراقي روسي على اهمية تجنب العودة الى الحرب واحترام سيادة الدول والقانون الدولي",
@@ -54070,13 +54233,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 198,
-    "aiProcessed": 8,
-    "added": 6,
+    "reused": 203,
+    "aiProcessed": 6,
+    "added": 3,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 7,
     "failed": 1,
-    "retained": 971,
+    "retained": 972,
     "pending": 1,
     "deferred": 0
   },
@@ -54111,7 +54274,7 @@
       "firstSeenAt": "2026-12-23T16:40:09.612Z"
     }
   ],
-  "lastNewArticleAt": "2026-12-23T18:34:20.117Z",
+  "lastNewArticleAt": "2026-12-23T19:36:43.451Z",
   "collectionStatus": "partial",
   "apiError": "",
   "sourceHealth": {
