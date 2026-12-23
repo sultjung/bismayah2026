@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T09:41:11.236Z",
+  "generatedAt": "2026-12-23T10:34:38.989Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1129,
+  "count": 1133,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -137,15 +137,6 @@
       "afterFilter": 2
     },
     {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -153,6 +144,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
+    },
+    {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 24,
       "afterFilter": 5
     },
     {
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 9
     },
     {
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 22
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -596,22 +596,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 1
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 23,
+      "afterFilter": 1
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 331,
-      "afterFilter": 23,
+      "beforeFilter": 276,
+      "afterFilter": 22,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -677,8 +677,8 @@
           "rss": [
             {
               "url": "https://www.alsumaria.tv/rss.xml",
-              "ok": false,
-              "error": "HTTP 404 Not Found"
+              "ok": true,
+              "count": 0
             },
             {
               "url": "https://www.alsumaria.tv/feed/",
@@ -706,13 +706,13 @@
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 6,
+          "matchedCount": 0
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 8
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -986,12 +986,12 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 5
+              "count": 4
             }
           ],
-          "candidateCount": 5,
-          "parsedCount": 5,
-          "matchedCount": 1
+          "candidateCount": 4,
+          "parsedCount": 4,
+          "matchedCount": 0
         },
         {
           "id": "iraqinews",
@@ -1028,8 +1028,8 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
-          "matchedCount": 5
+          "parsedCount": 10,
+          "matchedCount": 4
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 31,
+          "matchedCount": 5
         },
         {
           "id": "dijlah",
@@ -16891,6 +16891,56 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "مستشار الأمن القومي يترأس اجتماعاً أمنياً لمتابعة نتائج التحقيقات بشأن الاعتداءات بالمياه الإقليمية",
+      "titleKo": "이라크, 국방 보안 회의 개최",
+      "summaryKo": "이라크 국방 보안 회의가 개최되었다.\n회의는 국방 보안 고문인 카심 알아부디가 주재하였다.\n회의의 주요 목적은 이라크의 해양 영토에서 발생한 공격에 대한 조사 결과를 검토하는 것이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-23T10:33:31.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287903",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع ترأس مستشار الأمن القومي، قاسم العبودي، اليوم الأربعاء، اجتماعاً أمنياً رفيع المستوى لمتابعة نتائج التحقيقات بشأن الاعتداءات في المياه الإقليمية العراقية. وقالت مستشارية الأمن القومي في بيان تلقته وكالة الأنباء العراقية (واع): إنه \"بناءً على تكليف رئيس مجلس الوزراء، القائد العام للقو...",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "회의는 고위급 보안 회의로 진행되었다.",
+        "회의는 이라크 총리의 지시에 따라 개최되었다.",
+        "조사 결과에 대한 논의가 주요 안건으로 다루어졌다.",
+        "해양 영토에서의 공격 사건에 대한 후속 조치가 논의되었다.",
+        "회의는 이라크의 국가 안보를 강화하기 위한 방안도 포함되었다."
+      ],
+      "reportBullet": "12.23, 이라크 국방 보안 회의, 해양 공격 조사 결과 검토.",
+      "reportSubBullets": [
+        "카심 알아부디가 회의를 주재하였다.",
+        "이라크 총리의 지시에 따라 회의가 소집되었다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T10:34:38.989Z",
+      "aiInputFingerprint": "4c3544c0e71dde642143b31374e408ee38754f902c39e4ba43ab77afa093ae8e",
+      "aiProcessedAt": "2026-12-23T10:34:38.989Z"
     },
     {
       "title": "الزيدي يوفد العامري إلى طهران.. ناقلات النفط ودماء ذي قار على طاولة التحقيق",
@@ -33019,6 +33069,163 @@
       "firstSeenAt": "2026-12-23T07:42:48.555Z",
       "aiInputFingerprint": "3b02c0d7ec3f563f06ffb4a5649a9dafd49e5206aba87b02f9c3fc8e917849d9",
       "aiProcessedAt": "2026-12-23T07:42:48.555Z"
+    },
+    {
+      "title": "وزير الدفاع يبحث مع شركة هيونداي روتيم الكورية الجنوبية التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية",
+      "titleKo": "이라크 국방부, 현대 로템과 군사 협력 논의",
+      "summaryKo": "이라크 국방부 장관 나이프 마키프 알샤므리와 현대 로템의 대표가 군사적 필요와 관련된 협력 및 경험 교환에 대해 논의하였다.\n국방부 대변인에 따르면, 장관은 현대 로템의 군사 장비 생산에 대한 자세한 설명을 들었다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-23T10:17:51.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332843",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "امنية بغداد / نينا / بحث وزير الدفاع، نايف مكيف الشمري، اليوم الأربعاء، مع شركة هيونداي روتيم الكورية الجنوبية ، التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية. وقال الناطق الإعلامي لوزارة الدفاع، اللواء يحيى رسول عبد الله، في بيان : إن \"وزير الدفاع ، نايف مكيف الشمري، استقبل رئيس شركة هيونداي روتيم الكورية المختصة بصناعة الدبابات والمدرعات والأنظمة الدفاعية البرية والوفد المرافق له\". وأضاف أن \"الشمري استمع إلى إيجاز مفصل عن أعمال الشركة وما تنتجه من معدات وتجهيزات عسكرية\"، لافتا الى ان \"اللقاء ناقش آفاق التعاون وتبادل الخبرات الفنية والموضوعات المرتبطة باحتياجات المؤسسة العسكرية\"./انتهى9",
+      "cleanText": "بغداد / نينا / بحث وزير الدفاع، نايف مكيف الشمري، اليوم الأربعاء، مع شركة هيونداي روتيم الكورية الجنوبية ، التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية. وقال الناطق الإعلامي لوزارة الدفاع، اللواء يحيى رسول عبد الله، في بيان : إن \"وزير الدفاع ، نايف مكيف الشمري، استقبل رئيس شركة هيونداي روتيم الكورية المختصة بصناعة الدبابات والمدرعات والأنظمة الدفاعية البرية والوفد المرافق له\". وأضاف أن \"الشمري استمع إلى إيجاز مفصل عن أعمال الشركة وما تنتجه من معدات وتجهيزات عسكرية\"، لافتا الى ان \"اللقاء ناقش آفاق التعاون وتبادل الخبرات الفنية والموضوعات المرتبطة باحتياجات المؤسسة العسكرية\"./انتهى9",
+      "articleLead": "بغداد / نينا / بحث وزير الدفاع، نايف مكيف الشمري، اليوم الأربعاء، مع شركة هيونداي روتيم الكورية الجنوبية ، التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية. وقال الناطق الإعلامي لوزارة الدفاع، اللواء يحيى رسول عبد الله، في بيان : إن \"وزير الدفاع ، نايف مكيف الشمري، استقبل رئيس شركة هيونداي روتيم الكورية المختصة بصناعة الدبابات والمدرعات والأنظمة الدفاعية البرية والوفد المرافق له\". وأضاف أن \"الشمري استمع إلى إيجاز مفصل عن أعمال الشركة وما تنتجه من معدات وتجهيزات عسكرية\"، لافتا الى ان \"اللقاء ناقش آفاق التعاون وتبادل الخبرات الفنية والموضوعات المرتبطة باحتياجات المؤسسة العسكرية\"./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / بحث وزير الدفاع، نايف مكيف الشمري، اليوم الأربعاء، مع شركة هيونداي روتيم الكورية الجنوبية ، التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية. وقال الناطق الإعلامي لوزارة الدفاع، اللواء يحيى رسول عبد الله، في بيان : إن \"وزير الدفاع ، نايف مكيف الشمري، استقبل رئيس شركة هيونداي روتيم الكورية المختصة بصناعة الدبابات والمدرعات والأنظمة الدفاعية البرية والوفد المرافق له\". وأضاف أن \"الشمري استمع إلى إيجاز مفصل عن أعمال الشركة وما تنتجه من معدات وتجهيزات عسكرية\"، لافتا الى ان \"اللقاء ناقش آفاق التعاون وتبادل الخبرات الفنية والموضوعات المرتبطة باحتياجات المؤسسة العسكرية\"./انتهى9",
+      "originalTextLength": 601,
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "국방부 장관과 현대 로템 대표 간 회의 진행",
+        "군사적 필요에 대한 협력 방안 논의",
+        "현대 로템의 군사 장비 생산 소개",
+        "협력 및 경험 교환에 대한 논의",
+        "회의는 이라크 바그다드에서 개최"
+      ],
+      "reportBullet": "2026-12-23, 이라크 국방부, 현대 로템과 군사 협력 논의.",
+      "reportSubBullets": [
+        "국방부 장관이 현대 로템의 군사 장비 생산에 대한 설명을 청취.",
+        "군사적 필요와 관련된 협력 방안에 대한 논의 진행."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T10:34:38.989Z",
+      "aiInputFingerprint": "c621c37ea9fb8ba5537584d1aff4a7145518c454f42744b9df2aaf59094fbe75",
+      "aiProcessedAt": "2026-12-23T10:34:38.989Z"
+    },
+    {
+      "title": "وزير الدفاع يبحث مع شركة هيونداي روتيم التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية",
+      "titleKo": "이라크 국방부, 현대 로템과 군사 필요 관련 협력 논의",
+      "summaryKo": "이라크 국방부 장관 나이프 마키프 알샤므리와 현대 로템이 군사 기관의 필요에 따른 협력 및 경험 교환에 대해 논의하였다.\n국방부 대변인인 야히야 라술 아브둘라 준장은 이 회의의 내용을 발표하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-23T10:12:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287895",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد - واع بحث وزير الدفاع، نايف مكيف الشمري، اليوم الأربعاء، مع شركة هيونداي روتيم، التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية. وقال الناطق الإعلامي لوزارة الدفاع، اللواء قوات خاصة يحيى رسول عبد الله، في بيان تلقته وكالة الأنباء العراقية (واع): إن \"وزير الدفاع، نايف مكيف الشمري...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 국방부 장관과 현대 로템 간의 회의 진행",
+        "군사 기관의 필요에 따른 협력 방안 논의",
+        "경험 교환에 대한 논의 포함",
+        "국방부 대변인 발표 내용",
+        "회의 날짜: 2026년 12월 23일"
+      ],
+      "reportBullet": "12.23, 이라크 국방부, 현대 로템과 군사 필요 협력 논의.",
+      "reportSubBullets": [
+        "이라크 국방부 장관과 현대 로템 간의 협력 방안 논의.",
+        "군사 기관의 필요에 따른 경험 교환 논의."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 40,
+      "importance_score": 40,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T10:34:38.989Z",
+      "aiInputFingerprint": "38a72a0d7ee25167694607f17dbecda89e2af216666f45b8a80af031db2fb9df",
+      "aiProcessedAt": "2026-12-23T10:34:38.989Z"
+    },
+    {
+      "title": "المحكمة الاتحادية تحكم بعدم دستورية مادتين بقانون التعديل الثاني لقانون مؤسسة السجناء السياسيين",
+      "titleKo": "이라크 연방 대법원, 정치범 기구 법 개정안 두 조항 위헌 판결",
+      "summaryKo": "이라크 연방 대법원이 정치범 기구 법 개정안의 두 조항이 위헌이라고 판결하였다.\n법원은 재무부 장관이 국회의장에 대해 제기한 소송을 심리한 결과, 해당 조항들이 이라크 헌법 제47조 및 제80조에 위배된다고 밝혔다.\n이 판결은 법 개정안이 관보에 게재된 날부터 효력을 발휘한다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-23T10:08:43.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332841",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد / نينا / أصدرت المحكمة الاتحادية العليا ،اليوم الأربعاء، حكماً بعدم دستورية مادتين وردتا في قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين. وذكر بيان صادر عن المحكمة : إن \"المحكمة الاتحادية العليا عقدت جلسة برئاسة القاضي، منذر إبراهيم حسين، وبحضور جميع القضاة الأعضاء، ونظرت دعوى أقامها وزير المالية إضافة لوظيفته، على رئيس مجلس النواب إضافةً لوظيفته\". وأضاف البيان أن \"المحكمة قررت الحكم بعدم دستورية المادتين (2 و3/ رابع عشر وخامس عشر) من القانون رقم (10) لسنة 2025 (قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين رقم (4) لسنة 2006)\". وأشار إلى أن \"المحكمة وجدت أن هذين النصين يخالفان أحكام المادتين (47) و(80) من دستور جمهورية العراق لسنة 2005\". وأوضح أن \"القرار يسري اعتباراً من تاريخ نفاذ القانون محل الطعن بنشره في جريدة الوقائع العراقية، بالعدد (4841) في (22/ 9/ 2025)، وصدر القرار بالاتفاق حكماً باتاً وملزماً للسلطات كافة وفق المادة (94) من الدستور، وقد أُفهم علناً بتاريخ اليوم\"./انتهى9",
+      "cleanText": "بغداد / نينا / أصدرت المحكمة الاتحادية العليا ،اليوم الأربعاء، حكماً بعدم دستورية مادتين وردتا في قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين. وذكر بيان صادر عن المحكمة : إن \"المحكمة الاتحادية العليا عقدت جلسة برئاسة القاضي، منذر إبراهيم حسين، وبحضور جميع القضاة الأعضاء، ونظرت دعوى أقامها وزير المالية إضافة لوظيفته، على رئيس مجلس النواب إضافةً لوظيفته\". وأضاف البيان أن \"المحكمة قررت الحكم بعدم دستورية المادتين (2 و3/ رابع عشر وخامس عشر) من القانون رقم (10) لسنة 2025 (قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين رقم (4) لسنة 2006)\". وأشار إلى أن \"المحكمة وجدت أن هذين النصين يخالفان أحكام المادتين (47) و(80) من دستور جمهورية العراق لسنة 2005\". وأوضح أن \"القرار يسري اعتباراً من تاريخ نفاذ القانون محل الطعن بنشره في جريدة الوقائع العراقية، بالعدد (4841) في (22/ 9/ 2025)، وصدر القرار بالاتفاق حكماً باتاً وملزماً للسلطات كافة وفق المادة (94) من الدستور، وقد أُفهم علناً بتاريخ اليوم\"./انتهى9",
+      "articleLead": "بغداد / نينا / أصدرت المحكمة الاتحادية العليا ،اليوم الأربعاء، حكماً بعدم دستورية مادتين وردتا في قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين. وذكر بيان صادر عن المحكمة : إن \"المحكمة الاتحادية العليا عقدت جلسة برئاسة القاضي، منذر إبراهيم حسين، وبحضور جميع القضاة الأعضاء، ونظرت دعوى أقامها وزير المالية إضافة لوظيفته، على رئيس مجلس النواب إضافةً لوظيفته\". وأضاف البيان أن \"المحكمة قررت الحكم بعدم دستورية المادتين (2 و3/ رابع عشر وخامس عشر) من القانون رقم (10) لسنة 2025 (قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين رقم (4) لسنة 2006)\". وأشار إلى أن \"المحكمة وجدت أن هذين النصين يخالفان أحكام المادتين (47) و(80) من دستور جمهورية العراق لسنة 2005\". وأوضح أن \"القرار يسري اعتباراً من تاريخ نفاذ القانون محل الطعن بنشره في جريدة الوقائع العراقية، بالعدد (4841) في (22/ 9/ 2025)، وصدر ال",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / أصدرت المحكمة الاتحادية العليا ،اليوم الأربعاء، حكماً بعدم دستورية مادتين وردتا في قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين. وذكر بيان صادر عن المحكمة : إن \"المحكمة الاتحادية العليا عقدت جلسة برئاسة القاضي، منذر إبراهيم حسين، وبحضور جميع القضاة الأعضاء، ونظرت دعوى أقامها وزير المالية إضافة لوظيفته، على رئيس مجلس النواب إضافةً لوظيفته\". وأضاف البيان أن \"المحكمة قررت الحكم بعدم دستورية المادتين (2 و3/ رابع عشر وخامس عشر) من القانون رقم (10) لسنة 2025 (قانون التعديل الثاني لقانون مؤسسة السجناء السياسيين رقم (4) لسنة 2006)\". وأشار إلى أن \"المحكمة وجدت أن هذين النصين يخالفان أحكام المادتين (47) و(80) من دستور جمهورية العراق لسنة 2005\". وأوضح أن \"القرار يسري اعتباراً من تاريخ نفاذ القانون محل الطعن بنشره في جريدة الوقائع العراقية، بالعدد (4841) في (22/ 9/ 2025)، وصدر القرار بالاتفاق حكماً باتاً وملزماً للسلطات كافة وفق المادة (94) من الدستور، وقد أُفهم علناً بتاريخ اليوم\"./انتهى9",
+      "originalTextLength": 912,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "이라크 연방 대법원이 정치범 기구 법 개정안의 두 조항을 위헌으로 판결",
+        "재무부 장관이 국회의장에 대해 제기한 소송을 심리",
+        "위헌으로 판결된 조항은 법 개정안 제10호의 제2조 및 제3조",
+        "해당 조항들이 이라크 헌법 제47조 및 제80조에 위배됨",
+        "판결은 법 개정안이 관보에 게재된 날부터 효력 발생",
+        "판결은 모든 권한에 대해 법적 구속력이 있음"
+      ],
+      "reportBullet": "2026-12-23, 이라크 연방 대법원, 정치범 기구 법 개정안 두 조항 위헌 판결.",
+      "reportSubBullets": [
+        "법원은 재무부 장관이 제기한 소송을 심리하여 판결.",
+        "위헌 판결은 이라크 헌법에 근거하여 내려짐."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T10:34:38.989Z",
+      "aiInputFingerprint": "f93aa956d8998b778734725080886abcf511fb538503a2755e9f45446e6d5f54",
+      "aiProcessedAt": "2026-12-23T10:34:38.989Z"
     },
     {
       "title": "مكتب ليث الخزعلي : الفرق الخدمية تباشر بتأهيل طريق الرستمية",
@@ -51683,24 +51890,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 192,
-    "aiProcessed": 3,
-    "added": 0,
+    "reused": 188,
+    "aiProcessed": 7,
+    "added": 4,
     "changed": 0,
-    "excluded": 13,
+    "excluded": 12,
     "failed": 0,
-    "retained": 937,
+    "retained": 941,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T08:45:30.489Z",
+  "lastNewArticleAt": "2026-12-23T10:34:38.989Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
