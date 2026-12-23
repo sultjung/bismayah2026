@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T06:42:09.391Z",
+  "generatedAt": "2026-12-23T07:42:48.555Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1123,
+  "count": 1126,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 5
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -117,6 +108,15 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
+    },
+    {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 5
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
+      "beforeFilter": 29,
       "afterFilter": 15
     },
     {
@@ -269,7 +269,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 25,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 10
     },
     {
@@ -305,7 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -331,17 +331,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 6
-    },
-    {
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -351,6 +342,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 18
+    },
+    {
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 21,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 16
+      "beforeFilter": 28,
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 16
+      "beforeFilter": 28,
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 12
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -533,15 +533,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"رئيس هيئة الاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
@@ -551,13 +542,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"Iraq\" \"construction contract\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
+      "beforeFilter": 287,
       "afterFilter": 25,
       "details": [
         {
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -683,7 +683,7 @@
             {
               "url": "https://www.alsumaria.tv/feed/",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "sitemap": [
@@ -701,18 +701,18 @@
             },
             {
               "url": "https://www.alsumaria.tv/news",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 0,
+          "matchedCount": 0
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 11
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 11,
-          "matchedCount": 4
+          "matchedCount": 5
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 3
+          "parsedCount": 45,
+          "matchedCount": 6
         },
         {
           "id": "dijlah",
@@ -16893,6 +16893,59 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "الزيدي يوفد العامري إلى طهران.. ناقلات النفط ودماء ذي قار على طاولة التحقيق",
+      "titleKo": "이라크, 테헤란에 조사단 파견 결정",
+      "summaryKo": "이라크 정부는 바그다드에서의 긴급 회의 후, 테헤란에 조사단을 파견하기로 결정하였다.\n이번 조치는 이라크의 석유 운송선이 바스라 항구 근처에서 공격받고, 디카르에서 민간 차량이 폭격당한 사건과 관련이 있다.\n알리 자이디 총리는 책임자를 규명하고 향후 공격을 방지하기 위한 외교적 및 조사적 조치를 취할 예정이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-23T07:13:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287806",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم - بغداد بين استهداف ناقلات النفط العراقية قرب موانئ البصرة، والقصف الذي طال عجلة مدنية في ذي قار، تتصاعد الضغوط الأمنية على بغداد، فيما اختار رئيس الوزراء علي الزيدي التحرك على مسارين: دبلوماسي وتحقيقي، لتحديد الجهات المسؤولة ومنع تكرار الاعتداءات. ووجّه الزيدي، خلال جلسة استثنائية ل...",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 정부, 테헤란에 조사단 파견 결정",
+        "바그다드에서 긴급 회의 개최",
+        "석유 운송선 공격 사건 관련",
+        "디카르 민간 차량 폭격 사건 관련",
+        "알리 자이디 총리, 책임자 규명 및 공격 방지 조치 지시",
+        "외교적 및 조사적 조치 병행"
+      ],
+      "reportBullet": "2026-12-23, 이라크 정부, 테헤란에 조사단 파견 결정.",
+      "reportSubBullets": [
+        "바그다드에서 긴급 회의 후 결정.",
+        "석유 운송선과 민간 차량 공격 사건 관련."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T07:42:48.555Z",
+      "aiInputFingerprint": "1067d7e02439828f5a5b832189881addc694fc07cad9ea727cac7292d888ddfe",
+      "aiProcessedAt": "2026-12-23T07:42:48.555Z"
+    },
+    {
       "title": "الأمم المتحدة تبحث دعم إعمار سنجار وتنفيذ مشاريع التنمية والاستثمار في نينوى",
       "titleKo": "유엔, 신자르 재건 지원 및 니니와 개발 프로젝트 추진 논의",
       "summaryKo": "유엔 개발 프로그램이 니니와 지방 정부와 함께 신자르 재건 및 인프라 복원 계획을 지원하기 위한 방안을 논의하였다.\n니니와 주지사 압둘 카디르 다히일은 유엔 대표단의 방문이 신자르 재건 프로젝트를 실행하기 위한 협력을 강화하는 차원에서 이루어졌다고 밝혔다.\n이는 총리의 지침에 따라 안정화 및 피난민 귀환을 가속화하기 위한 노력의 일환이다.",
@@ -25501,49 +25554,6 @@
       "aiProcessedAt": "2026-12-11T10:13:37.178Z"
     },
     {
-      "title": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "피해 지역 재건 기금, 6개 주에서 2140개 프로젝트 완료 발표",
-      "summaryKo": "피해 지역 재건 기금이 6개 주에서 2140개의 프로젝트를 완료했다고 발표함.\n이 프로젝트들은 지역 사회의 재건과 발전에 기여할 것으로 기대됨.\n피해 지역 재건 기금의 프로젝트 수 증가.\n지역 사회 발전에 기여할 것으로 예상.\n재건 프로젝트의 지역적 분포.\n프로젝트 완료로 지역 사회의 재건 필요 증가.\n향후 추가 프로젝트 필요성 대두.\n지역 재건 프로젝트의 확대 가능성.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zbnh3YmJhM29ZSlVmRkpOeG5NWUdRUGc3UHM2RkNBdVFGSDNPNzJhbWktazRldXE1TTlFYV9oa2NTOUFtUHNaWWNHS0VkX3BpdVE?oc=5",
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "category": "overseas",
-      "description": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "피해 지역 재건 기금의 프로젝트 수 증가",
-        "지역 사회 발전에 기여할 것으로 예상",
-        "재건 프로젝트의 지역적 분포"
-      ],
-      "reportBullet": "12.15, 피해 지역 재건 기금, 2140개 프로젝트 완료 발표.",
-      "reportSubBullets": [
-        "프로젝트 완료로 지역 사회의 재건 필요 증가.",
-        "향후 추가 프로젝트 필요성 대두."
-      ],
-      "reportImplication": "지역 재건 프로젝트의 확대 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
-      "firstSeenAt": "2026-12-15T14:58:51.465Z",
-      "aiInputFingerprint": "f29e37e794d84bdfbf376032246e0a7f3c446d3c8f9f589bbb29a1409e72c331",
-      "aiProcessedAt": "2026-12-15T14:58:51.465Z"
-    },
-    {
       "title": "ائتلاف الإعمار والتنمية في الذكرى التاسعة لإعلان النصر : العراق يستحق دولة قوية - المسلة الحدث كما حدث",
       "titleKo": "이라크, 강력한 국가를 요구하다",
       "summaryKo": "이라크의 재건과 발전을 위한 연합이 9주년 기념일을 맞아 강력한 국가의 필요성을 강조하였다.\n이라크의 정치적 안정과 경제적 발전을 위한 강력한 국가의 필요성이 부각됨.",
@@ -26126,6 +26136,49 @@
       "firstSeenAt": "2026-12-09T06:09:57.743Z",
       "aiInputFingerprint": "a9e91e309c7ccc6e7e81e89d17d5a007b697b101b9f8ca99f8460ef87d02f05c",
       "aiProcessedAt": "2026-12-09T06:09:57.743Z"
+    },
+    {
+      "title": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "피해 지역 재건 기금, 6개 주에서 2140개 프로젝트 완료 발표",
+      "summaryKo": "피해 지역 재건 기금이 6개 주에서 2140개의 프로젝트를 완료했다고 발표함.\n이 프로젝트들은 지역 사회의 재건과 발전에 기여할 것으로 기대됨.\n피해 지역 재건 기금의 프로젝트 수 증가.\n지역 사회 발전에 기여할 것으로 예상.\n재건 프로젝트의 지역적 분포.\n프로젝트 완료로 지역 사회의 재건 필요 증가.\n향후 추가 프로젝트 필요성 대두.\n지역 재건 프로젝트의 확대 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zbnh3YmJhM29ZSlVmRkpOeG5NWUdRUGc3UHM2RkNBdVFGSDNPNzJhbWktazRldXE1TTlFYV9oa2NTOUFtUHNaWWNHS0VkX3BpdVE?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "피해 지역 재건 기금의 프로젝트 수 증가",
+        "지역 사회 발전에 기여할 것으로 예상",
+        "재건 프로젝트의 지역적 분포"
+      ],
+      "reportBullet": "12.15, 피해 지역 재건 기금, 2140개 프로젝트 완료 발표.",
+      "reportSubBullets": [
+        "프로젝트 완료로 지역 사회의 재건 필요 증가.",
+        "향후 추가 프로젝트 필요성 대두."
+      ],
+      "reportImplication": "지역 재건 프로젝트의 확대 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-15T14:58:51.465Z",
+      "aiInputFingerprint": "f29e37e794d84bdfbf376032246e0a7f3c446d3c8f9f589bbb29a1409e72c331",
+      "aiProcessedAt": "2026-12-15T14:58:51.465Z"
     },
     {
       "title": "لجنة نيابية ترسم خارطة طريق لإنقاذ كهرباء العراق من أزمة الوقود والاعتماد على الخارج - شبكة الساعة",
@@ -32917,6 +32970,55 @@
       "firstSeenAt": "2026-12-22T06:35:16.564Z",
       "aiInputFingerprint": "fcdb07031521d13d681dd8c674b252861d4c6148301effbf5bf4fb1491c1a3d8",
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
+    },
+    {
+      "title": "Iraq Archives - Page 652 of 652 - Iraqi News",
+      "titleKo": "이라크 총리, 바빌론에서 에티하드 제분소 건설 착공",
+      "summaryKo": "이라크 총리 모하메드 시아 알수다니가 바빌론 주에서 에티하드 제분소 건설을 착공하였다.\n이 프로젝트는 중앙 이라크에 위치하고 있다.",
+      "source": "Iraqi News",
+      "publishedAt": "",
+      "publishedDateSource": "unknown",
+      "url": "https://www.iraqinews.com/iraq/page/652/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Iraqi News - Iraq Iraqi PM launches construction of Etihad Mills project in Babylon Amr Salem May 9, 2024 Baghdad (IraqiNews.com) – The Iraqi Prime Minister, Mohammed Shia Al-Sudani, launched on Thursday the construction of the Etihad Mills project in Babylon governorate in central Iraq. The project, which has [&hellip;] Read More",
+      "cleanText": "Iraq Iraqi PM launches construction of Etihad Mills project in Babylon Amr Salem May 9, 2024 Baghdad (IraqiNews.com) – The Iraqi Prime Minister, Mohammed Shia Al-Sudani, launched on Thursday the construction of the Etihad Mills project in Babylon governorate in central Iraq. The project, which has [&hellip;] Read More",
+      "articleLead": "Iraq Iraqi PM launches construction of Etihad Mills project in Babylon Amr Salem May 9, 2024 Baghdad (IraqiNews.com) – The Iraqi Prime Minister, Mohammed Shia Al-Sudani, launched on Thursday the construction of the Etihad Mills project in Babylon governorate in central Iraq. The project, which has [&hellip;] Read More",
+      "sourceContentLevel": "body",
+      "fullText": "Iraq Iraqi PM launches construction of Etihad Mills project in Babylon Amr Salem May 9, 2024 Baghdad (IraqiNews.com) – The Iraqi Prime Minister, Mohammed Shia Al-Sudani, launched on Thursday the construction of the Etihad Mills project in Babylon governorate in central Iraq. The project, which has [&hellip;] Read More",
+      "originalTextLength": 319,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "en",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "모하메드 시아 알수다니 총리가 바빌론 주에서 에티하드 제분소 건설을 시작함.",
+        "프로젝트는 중앙 이라크에 위치.",
+        "착공식은 2024년 5월 9일에 진행됨."
+      ],
+      "reportBullet": "5.9, 이라크 총리, 에티하드 제분소 건설 착공.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T07:42:48.555Z",
+      "aiInputFingerprint": "3b02c0d7ec3f563f06ffb4a5649a9dafd49e5206aba87b02f9c3fc8e917849d9",
+      "aiProcessedAt": "2026-12-23T07:42:48.555Z"
     },
     {
       "title": "بغداد تشكّل لجنتين بشأن ضربة ذي قار واستهداف ناقلات نفط عراقية",
@@ -48929,6 +49031,52 @@
       "publishedDateSource": "publisher"
     },
     {
+      "title": "العراق يتسلّم من مصر مدير موانئه السابق المتهم بالكسب غير المشروع - Anadolu Ajansı",
+      "titleKo": "이라크, 이집트에서 부패 혐의로 기소된 전 항만 관리자 송환",
+      "summaryKo": "이라크가 이집트로부터 부패 혐의로 기소된 전 항만 관리자를 송환받았다.\n이 사건은 이라크의 부패 척결 노력의 일환으로 진행되었다.",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxObDZsS3lUOE56a2ZUa3hoeWNaSndDQ2RMMjlITURzYktibktlNzR3RVB4V1lVTTRmLVNScl9uME1rSXlIVTNVcnM1UlNPTnUxVl81XzJpTTVVdElveDgtRWtfamd2VU00U3ByTmZuNTl0TnJtd3RaRXpoMW1FOEJSbUFOTUNSQ09mcmhEb2xpd0hiSjlmdFNhMlBSMVdWOElscWMzSzlZaFctVk9wVlhhUlJ2dW9UTDU1LXdzSU1VbG02S0RyeXdIUDNBZlhxa0Z1NkFpdmpJSFRRYjBsaDNib2RQSXpJbDQ1QXBscFNqSHVrbTJWaHVxeWZhNnVLMk5RWTZTYm5KOXBueXQtcXZaNVg3RTJzNzNJdy13V0NxWlZ4UklSY2J2Rmd3czFWeEpreHVkN0cxcFFWNTJjOGZySWtxM0x4dS01eHB0clhMbUU0RDFjZks1bTVCNDV1MTNJTGRsMTlNRkxDQXAtWHp0ZzAybnhEVmpobjNNM0llWGl2NVU1X25nVGZXVXdqUjFHZVEtaFZGTmZrNXpsNzdKMWxPcFFHdWhZTkF6ZXdmbjA1U3FNb25tSmpVQVhIMVVxOHdxeU1qS042UzFFaGF4LUJJU3ZXTHNpZk02M2M0aTU1cFowb1gybUM5YVJ5UklYTjcyQkNqeWhpaHlZY0NIVFZXcFFvaDVFWHBfLTJtUGJXUlphY05rVG9tMGxkN2JpYlBPU2hkcHdkV1FLc1VZSVNYQkd5VGJjcDF0MXZkOGc3aFVMNkNoMEF4ZHQ2NDZ2aVpDQjE2SEtyZDdKQzVYMlRZdjJTY19EV3hydnEtU24?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "العراق يتسلّم من مصر مدير موانئه السابق المتهم بالكسب غير المشروع Anadolu Ajansı",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부가 이집트에서 전 항만 관리자를 송환받음.",
+        "송환된 관리자는 부패 혐의로 기소된 상태.",
+        "이번 송환은 이라크의 부패 척결 노력의 일환.",
+        "부패 문제는 이라크 정부의 주요 관심사 중 하나.",
+        "송환 과정은 이라크와 이집트 간의 협력으로 이루어짐."
+      ],
+      "reportBullet": "2026-11-28, 이라크 정부, 부패 혐의 전 항만 관리자 송환.",
+      "reportSubBullets": [
+        "이집트에서 송환된 관리자는 부패 혐의로 기소됨.",
+        "이라크 정부의 부패 척결 노력의 일환으로 송환됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T07:42:48.555Z",
+      "aiInputFingerprint": "ab5fd6ee98def8ed91bb53768f3476def1e4b30ee28a66f47cff5b6fde805b04",
+      "aiProcessedAt": "2026-12-23T07:42:48.555Z"
+    },
+    {
       "title": "بريطانيا تقرض العراق 29ر12 مليار دولار لتمويل مشاريع للبنى التحتية - كونا",
       "titleKo": "영국, 이라크에 12.9억 달러 대출로 인프라 프로젝트 지원",
       "summaryKo": "영국이 이라크에 12.9억 달러를 대출하여 인프라 프로젝트를 지원한다는 소식이 전해졌다.\n이라크의 인프라 개발에 긍정적인 영향을 미칠 것으로 예상.",
@@ -51386,24 +51534,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 194,
-    "aiProcessed": 3,
-    "added": 1,
+    "reused": 191,
+    "aiProcessed": 9,
+    "added": 3,
     "changed": 0,
     "excluded": 12,
     "failed": 0,
-    "retained": 928,
+    "retained": 932,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T06:42:09.391Z",
+  "lastNewArticleAt": "2026-12-23T07:42:48.555Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }

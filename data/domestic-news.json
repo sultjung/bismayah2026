@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-23T06:42:09.391Z",
+  "generatedAt": "2026-12-23T07:42:48.555Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -64,7 +64,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 42,
-      "afterFilter": 7
+      "beforeFilter": 41,
+      "afterFilter": 6
     },
     {
       "query": "\"한화 건설부문\"",
@@ -101,7 +101,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 18,
-      "afterFilter": 7
+      "afterFilter": 6
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 1
+      "beforeFilter": 18,
+      "afterFilter": 0
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 13,
       "afterFilter": 0
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
+      "beforeFilter": 37,
       "afterFilter": 15
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
-      "afterFilter": 19
+      "beforeFilter": 54,
+      "afterFilter": 17
     },
     {
       "query": "\"한화 건설부문\"",
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 47,
-      "afterFilter": 21
+      "afterFilter": 19
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 55,
-      "afterFilter": 3
+      "beforeFilter": 54,
+      "afterFilter": 2
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
+      "beforeFilter": 53,
       "afterFilter": 5
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 70
+      "beforeFilter": 84,
+      "afterFilter": 69
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -275,6 +275,15 @@
       "afterFilter": 21
     },
     {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 10
+    },
+    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 60,
       "ok": true,
@@ -282,15 +291,6 @@
       "rateLimits": 0,
       "beforeFilter": 100,
       "afterFilter": 99
-    },
-    {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 11,
-      "afterFilter": 11
     },
     {
       "query": "\"한화 건설부문\"",
@@ -2939,26 +2939,6 @@
       "firstSeenAt": "2026-12-22T00:36:26.231Z"
     },
     {
-      "title": "대우건설, 이라크 알포 침매터널 준공…중동 최초 - 더팩트",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "더팩트",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0Sk9NY0lFeU5jOWU2VmVyTTBFS1R5d0FhQ3ROd0ZrVk93SmRPdmRpc2kyWU9zM3Zuejg3eUo0WkR0LWxJVEU5ZldFeF9STmpKRXNCN2hsZEhtZ9IBVEFVX3lxTE5ianpnRmZqQlhlclRneW5nNUtPYWdmcTNHWm1jVUFaeU50alhSUy00blFweGlTNll0aE0wMnBEWk9HOVVoenNBY1VkRG1VSGJDbmw4MA?oc=5",
-      "query": "\"이라크\" \"사업\"",
-      "category": "domestic",
-      "description": "대우건설, 이라크 알포 침매터널 준공…중동 최초 더팩트",
-      "relevanceScore": 78,
-      "priority": "high",
-      "matchedRules": [
-        "제목:이라크+건설",
-        "제목:이라크 단독"
-      ],
-      "excludedRules": [],
-      "firstSeenAt": "2026-12-22T13:35:57.999Z"
-    },
-    {
       "title": "대우건설, '이라크 침매터널' 준공확인서 접수 - 파이낸셜뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -3231,6 +3211,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-05T02:26:12.121Z"
+    },
+    {
+      "title": "대우건설, 이라크 알포 침매터널 준공…중동 최초 - 더팩트",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더팩트",
+      "publishedAt": "2026-11-18T02:13:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0Sk9NY0lFeU5jOWU2VmVyTTBFS1R5d0FhQ3ROd0ZrVk93SmRPdmRpc2kyWU9zM3Zuejg3eUo0WkR0LWxJVEU5ZldFeF9STmpKRXNCN2hsZEhtZ9IBVEFVX3lxTE5ianpnRmZqQlhlclRneW5nNUtPYWdmcTNHWm1jVUFaeU50alhSUy00blFweGlTNll0aE0wMnBEWk9HOVVoenNBY1VkRG1VSGJDbmw4MA?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "대우건설, 이라크 알포 침매터널 준공…중동 최초 더팩트",
+      "relevanceScore": 78,
+      "priority": "high",
+      "matchedRules": [
+        "제목:이라크+건설",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-22T13:35:57.999Z"
     },
     {
       "title": "대우건설, 이라크 침매터널 준공…중동 최초 - KB Think",
@@ -15174,9 +15174,9 @@
     }
   ],
   "incremental": {
-    "reused": 326,
+    "reused": 327,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -15191,7 +15191,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
