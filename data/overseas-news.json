@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-22T23:42:10.096Z",
+  "generatedAt": "2026-12-23T00:28:18.321Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1121,
+  "count": 1122,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -133,7 +133,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
+      "beforeFilter": 4,
       "afterFilter": 2
     },
     {
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 24,
       "afterFilter": 6
     },
     {
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 11
+      "beforeFilter": 25,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 11
+      "beforeFilter": 24,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -362,6 +362,15 @@
       "afterFilter": 17
     },
     {
+      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 14
+    },
+    {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
       "lookbackDays": 60,
       "ok": true,
@@ -369,15 +378,6 @@
       "rateLimits": 0,
       "beforeFilter": 28,
       "afterFilter": 15
-    },
-    {
-      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 28,
-      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -389,21 +389,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 3
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
       "afterFilter": 3
     },
     {
@@ -425,15 +425,6 @@
       "afterFilter": 12
     },
     {
-      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -448,8 +439,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 4
+      "beforeFilter": 11,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 2,
+      "rateLimits": 2,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -491,8 +491,8 @@
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 21
     },
@@ -500,8 +500,8 @@
       "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 5,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 273,
+      "beforeFilter": 272,
       "afterFilter": 23,
       "details": [
         {
@@ -678,19 +678,19 @@
             {
               "url": "https://www.alsumaria.tv/rss.xml",
               "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "error": "HTTP 404 Not Found"
             },
             {
               "url": "https://www.alsumaria.tv/feed/",
               "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "error": "HTTP 404 Not Found"
             }
           ],
           "sitemap": [
             {
               "url": "https://www.alsumaria.tv/sitemap.xml",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 45
             }
           ],
           "list": [
@@ -710,7 +710,7 @@
               "error": "The operation was aborted due to timeout"
             }
           ],
-          "candidateCount": 0,
+          "candidateCount": 45,
           "parsedCount": 0,
           "matchedCount": 0
         },
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 4
         },
         {
@@ -32865,6 +32865,56 @@
       "aiProcessedAt": "2026-12-22T06:35:16.564Z"
     },
     {
+      "title": "بغداد تشكّل لجنتين بشأن ضربة ذي قار واستهداف ناقلات نفط عراقية",
+      "titleKo": "이라크, 최근 공격 관련 두 개의 위원회 구성",
+      "summaryKo": "이라크 국가안전보장회의가 특별 회의를 개최하고, 최근 발생한 디카르 공격 및 이라크 석유 운반차량에 대한 공격과 관련하여 두 개의 위원회를 구성하기로 결정하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-23T00:36:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287725",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "عقد المجلس الوزاري للأمن الوطني في العراق، مساء الثلاثاء، جلسة استثنائية برئاسة رئيس الوزراء علي الزيدي، وجّه خلالها بتشكيل لجنتين لمتابعة التطورات الأخيرة...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 국가안전보장회의가 특별 회의를 개최함.",
+        "회의는 알리 자이디 총리 주재로 진행됨.",
+        "최근 디카르에서 발생한 공격에 대한 대응 조치로 위원회 구성 결정.",
+        "석유 운반차량에 대한 공격 상황도 논의됨.",
+        "두 개의 위원회가 각각의 사건을 조사할 예정임."
+      ],
+      "reportBullet": "12.23, 이라크 국가안전보장회의, 두 개의 위원회 구성 결정.",
+      "reportSubBullets": [
+        "디카르 공격 및 석유 운반차량 공격에 대한 조사 진행.",
+        "알리 자이디 총리가 회의를 주재함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T00:28:18.321Z",
+      "aiInputFingerprint": "3f40964f638f98dd351eda239e667547ed1db6634ddedc91eab04a8ba8479370",
+      "aiProcessedAt": "2026-12-23T00:28:18.321Z"
+    },
+    {
       "title": "الحرس الثوري الإيراني يتوعد واشنطن برد حاسم وقاس على هجوم العراق",
       "titleKo": "이란 혁명수비대, 미국에 강력한 보복 예고",
       "summaryKo": "이란 혁명수비대가 미국에 대해 강력하고 단호한 보복을 예고하였다.\n이는 이란인 관광객이 이라크에서 공격을 받았다는 주장에 따른 것이다.",
@@ -51282,24 +51332,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 198,
+    "reused": 197,
     "aiProcessed": 1,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 12,
     "failed": 0,
-    "retained": 923,
+    "retained": 924,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-22T22:38:52.326Z",
+  "lastNewArticleAt": "2026-12-23T00:28:18.321Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 4,
     "sourceFailed": 0
   }
 }
