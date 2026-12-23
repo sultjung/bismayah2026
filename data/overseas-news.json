@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T08:33:58.691Z",
+  "generatedAt": "2026-12-23T08:45:30.489Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1128,
+  "count": 1129,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,16 +74,25 @@
   ],
   "debug": [
     {
-      "query": "\"بسماية\"",
+      "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 28,
       "afterFilter": 25
     },
     {
-      "query": "\"بسمايه\"",
+      "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -99,15 +108,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 5
-    },
-    {
-      "query": "\"بسمایه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 9
+      "beforeFilter": 14,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,6 +295,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 23,
+      "afterFilter": 10
+    },
+    {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 24,
       "afterFilter": 10
     },
@@ -306,15 +315,6 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 24,
-      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 12,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 0
     },
     {
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 23,
       "afterFilter": 1
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
+      "beforeFilter": 317,
       "afterFilter": 23,
       "details": [
         {
@@ -711,7 +711,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 44,
           "matchedCount": 3
         },
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 8
+          "matchedCount": 9
         },
         {
           "id": "alawla",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 32,
-          "matchedCount": 3
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -33021,6 +33021,60 @@
       "aiProcessedAt": "2026-12-23T07:42:48.555Z"
     },
     {
+      "title": "مكتب ليث الخزعلي : الفرق الخدمية تباشر بتأهيل طريق الرستمية",
+      "titleKo": "이라크, 러스트미야 도로 재건축 착수",
+      "summaryKo": "이라크 러스트미야 지역에서 도로 재건축 작업이 시작되었다.\n이는 교통 혼잡을 해소하고 시민의 이동을 용이하게 하기 위한 긴급 계획의 일환이다.\n이라크 부총리 서비스 담당 리스 알카자리의 지시에 따라 진행되며, 현장 점검이 이루어졌다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-23T08:44:34.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332822",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد / نينا / باشرت الفرق الخدمية، اليوم الأربعاء، أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين. وذكر بيان صدر عن المكتب الإعلامي لنائب رئيس مجلس الوزراء لشؤون الخدمات : أن \"الفرق الخدمية باشرت أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ التي وجّه بها نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين\". وأضاف البيان أن \"خالد السراي، ممثلاً عن مكتب نائب رئيس مجلس الوزراء لشؤون الخدمات، تفقد موقع الأعمال، وتابع ميدانياً بدء التنفيذ في الموعد المعلن، عقب وصول الآليات الخدمية إلى الموقع\". وأشار إلى أن \"هذه الأعمال تأتي استجابةً لمناشدات الأهالي، وتهدف إلى معالجة معوقات الطريق وتحسين انسيابية حركة السير في المنطقة\"./انتهى9",
+      "cleanText": "بغداد / نينا / باشرت الفرق الخدمية، اليوم الأربعاء، أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين. وذكر بيان صدر عن المكتب الإعلامي لنائب رئيس مجلس الوزراء لشؤون الخدمات : أن \"الفرق الخدمية باشرت أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ التي وجّه بها نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين\". وأضاف البيان أن \"خالد السراي، ممثلاً عن مكتب نائب رئيس مجلس الوزراء لشؤون الخدمات، تفقد موقع الأعمال، وتابع ميدانياً بدء التنفيذ في الموعد المعلن، عقب وصول الآليات الخدمية إلى الموقع\". وأشار إلى أن \"هذه الأعمال تأتي استجابةً لمناشدات الأهالي، وتهدف إلى معالجة معوقات الطريق وتحسين انسيابية حركة السير في المنطقة\"./انتهى9",
+      "articleLead": "بغداد / نينا / باشرت الفرق الخدمية، اليوم الأربعاء، أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين. وذكر بيان صدر عن المكتب الإعلامي لنائب رئيس مجلس الوزراء لشؤون الخدمات : أن \"الفرق الخدمية باشرت أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ التي وجّه بها نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين\". وأضاف البيان أن \"خالد السراي، ممثلاً عن مكتب نائب رئيس مجلس الوزراء لشؤون الخدمات، تفقد موقع الأعمال، وتابع ميدانياً بدء التنفيذ في الموعد المعلن، عقب وصول الآليات الخدمية إلى الموقع\". وأشار إلى أن \"هذه الأعمال تأتي استجابةً لمناشدات الأهالي، وتهدف إلى معالجة معوقات الطريق وتحسين انسيابية حركة السير في المنطقة\"./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / باشرت الفرق الخدمية، اليوم الأربعاء، أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين. وذكر بيان صدر عن المكتب الإعلامي لنائب رئيس مجلس الوزراء لشؤون الخدمات : أن \"الفرق الخدمية باشرت أعمال إعادة تأهيل الطريق في منطقة الرستمية، ضمن خطة الطوارئ التي وجّه بها نائب رئيس مجلس الوزراء لشؤون الخدمات، ليث الخزعلي، لمعالجة الاختناقات المرورية وتسهيل تنقّل المواطنين\". وأضاف البيان أن \"خالد السراي، ممثلاً عن مكتب نائب رئيس مجلس الوزراء لشؤون الخدمات، تفقد موقع الأعمال، وتابع ميدانياً بدء التنفيذ في الموعد المعلن، عقب وصول الآليات الخدمية إلى الموقع\". وأشار إلى أن \"هذه الأعمال تأتي استجابةً لمناشدات الأهالي، وتهدف إلى معالجة معوقات الطريق وتحسين انسيابية حركة السير في المنطقة\"./انتهى9",
+      "originalTextLength": 760,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "러스트미야 지역에서 도로 재건축 작업 시작.",
+        "교통 혼잡 해소 및 시민 이동 편의 목적.",
+        "부총리 서비스 담당 리스 알카자리의 긴급 계획에 따라 진행.",
+        "현장 점검은 서비스 담당 부총리의 대표가 수행.",
+        "서비스 차량이 현장에 도착하여 작업 시작.",
+        "주민들의 요청에 대한 응답으로 진행."
+      ],
+      "reportBullet": "2026-12-23, 이라크 부총리, 러스트미야 도로 재건축 착수.",
+      "reportSubBullets": [
+        "교통 혼잡 해소를 위한 긴급 계획의 일환.",
+        "현장 점검을 통해 작업 시작 확인."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T08:45:30.489Z",
+      "aiInputFingerprint": "9fac983805b369119f8f0e0825ad6a19b424e214e0e1671b1c6e68bc01ab9fd9",
+      "aiProcessedAt": "2026-12-23T08:45:30.489Z"
+    },
+    {
       "title": "العراق ضمن عقد أمريكي لدعم التدريب العسكري حتى 2032.. والمعلومات «صفر» لدى البرلمان",
       "titleKo": "이라크, 2032년까지 군사 훈련 지원을 위한 미국 계약 체결",
       "summaryKo": "미국 국방부가 2032년까지 이라크를 포함한 15개국에 대한 공중 훈련 프로그램 지원을 위해 3,010만 달러 규모의 계약을 체결했다.\n이라크 의회 안전 및 방어 위원회는 이 소식을 언론을 통해서만 알게 되었으며, 바그다드의 훈련 인원 및 비용에 대한 세부 사항은 여전히 불확실하다.",
@@ -51629,24 +51683,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 192,
-    "aiProcessed": 5,
-    "added": 2,
+    "reused": 191,
+    "aiProcessed": 2,
+    "added": 1,
     "changed": 0,
     "excluded": 12,
     "failed": 0,
-    "retained": 934,
+    "retained": 937,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T08:33:58.691Z",
+  "lastNewArticleAt": "2026-12-23T08:45:30.489Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
