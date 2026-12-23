@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T10:34:38.989Z",
+  "generatedAt": "2026-12-23T11:39:05.079Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1133,
+  "count": 1137,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -137,6 +137,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,15 +153,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
-    },
-    {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -290,15 +290,6 @@
       "afterFilter": 20
     },
     {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 10
-    },
-    {
       "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
@@ -308,7 +299,16 @@
       "afterFilter": 10
     },
     {
-      "query": "\"العراق\" \"حل أزمة السكن\"",
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 24,
+      "afterFilter": 10
+    },
+    {
+      "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -317,11 +317,11 @@
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"حل ازمة السكن\"",
+      "query": "\"العراق\" \"حل أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 8,
       "afterFilter": 3
     },
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 9
     },
     {
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 12,
       "afterFilter": 4
     },
     {
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -596,6 +596,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 24,
+      "afterFilter": 1
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -603,15 +612,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 2
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 23,
-      "afterFilter": 1
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -628,14 +628,14 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 1
+      "beforeFilter": 2,
+      "afterFilter": 0
     },
     {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 276,
+      "beforeFilter": 272,
       "afterFilter": 22,
       "details": [
         {
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 0
+              "count": 1
             }
           ],
           "candidateCount": 45,
@@ -677,41 +677,41 @@
           "rss": [
             {
               "url": "https://www.alsumaria.tv/rss.xml",
-              "ok": true,
-              "count": 0
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             },
             {
               "url": "https://www.alsumaria.tv/feed/",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "HTTP 403 Forbidden"
             }
           ],
           "sitemap": [
             {
               "url": "https://www.alsumaria.tv/sitemap.xml",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             }
           ],
           "list": [
             {
               "url": "https://www.alsumaria.tv/",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             },
             {
               "url": "https://www.alsumaria.tv/news",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
               "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 45,
-          "parsedCount": 6,
+          "candidateCount": 0,
+          "parsedCount": 0,
           "matchedCount": 0
         },
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 10
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 4
+              "count": 5
             }
           ],
-          "candidateCount": 4,
-          "parsedCount": 4,
+          "candidateCount": 5,
+          "parsedCount": 5,
           "matchedCount": 0
         },
         {
@@ -1028,8 +1028,8 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
-          "matchedCount": 4
+          "parsedCount": 11,
+          "matchedCount": 5
         },
         {
           "id": "hathalyoum",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 5
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -15393,6 +15393,62 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
+      "title": "Iraq targets 2027 construction start for delayed $17 billion Development Road - Iraqi News",
+      "titleKo": "이라크, 170억 달러 개발 도로 건설 2027년 시작 목표",
+      "summaryKo": "이라크는 170억 달러 규모의 개발 도로 프로젝트의 주요 부분을 2027년 초에 착공할 계획이다.\n이는 이 프로젝트가 처음 제안된 지 거의 4년 만이다.\n알리 알자이디 총리는 기술적 및 물류 준비 상황을 평가하기 위해 회의를 소집하였다.\n이미 바스라의 코르 알주바이르 강 아래에 중동 최초의 잠수 터널이 건설되었으며, 2025년 12월에는 그랜드 파우 항구와 사프완을 연결하는 63킬로미터 도로가 완공되었다.\n그러나 주요 국가 철도 및 교통망 건설은 아직 시작되지 않았다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-23T11:05:27.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-targets-2027-construction-start-for-delayed-17-billion-development-road/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) — Iraq intends to start construction on the major portions of its $17 billion Development Road project in early 2027, almost four years after the key transit route [&hellip;] An aerial view of the Grand Faw Port project showing the Khor Al-Zubair channel and the connecting road. Baghdad (IraqiNews.com) — Iraq intends to start construction on the major portions of its $17 billion Development Road project in early 2027, almost four years after the key transit route was first proposed. Prime Minister Ali al-Zaidi convened a meeting on Monday to evaluate technical and logistical preparations for the scheduled groundbreaking ceremony. Several significant infrastructural components have already been constructed, including the Middle East’s first immersed tunnel, under the Khor Al-Zubair River in Basra, according to Iraqi port officials. The roughly 2.8-kilometer, six-lane tunnel, built by South Korea’s Daewoo Engineering & Construction, was formally opened on November 12, 2026. A 63-kilometer roadway linking Grand Faw Port and Safwan was also finished in December 2025. Despite these advances, construction of the primary countrywide railroad and transportation network has yet to commence. Iraq’s National Development Plan initially set 2028 as the completion date for the project’s first phase, but the Ministry of Transport said in October 2026 that the first operational phase would be finished by 2033. The roughly 1,200-kilometer transit corridor will link Basra’s Grand Faw Port to the Turkish border, offering access to European markets while also promoting the development of industrial and economic centers in 11 Iraqi governorates. In April 2024, Iraq, Turkey, Qatar, and the UAE signed a preliminary cooperation agreement to facilitate the project’s realization. The Iraqi government has yet to set a specific groundbreaking date or confirm the awarding of significant building contracts for the main route. Tags: Basra iraq Qatar Turkey",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "An aerial view of the Grand Faw Port project showing the Khor Al-Zubair channel and the connecting road. Baghdad (IraqiNews.com) — Iraq intends to start construction on the major portions of its $17 billion Development Road project in early 2027, almost four years after the key transit route was first proposed. Prime Minister Ali al-Zaidi convened a meeting on Monday to evaluate technical and logistical preparations for the scheduled groundbreaking ceremony. Several significant infrastructural components have already been constructed, including the Middle East’s first immersed tunnel, under the Khor Al-Zubair River in Basra, according to Iraqi port officials. The roughly 2.8-kilometer, six-lane tunnel, built by South Korea’s Daewoo Engineering & Construction, was formally opened on November 12, 2026. A 63-kilometer roadway linking Grand Faw Port and Safwan was also finished in December 2025. Despite these advances, construction of the primary countrywide railroad and transportation network has yet to commence. Iraq’s National Development Plan initially set 2028 as the completion date for the project’s first phase, but the Ministry of Transport said in October 2026 that the first operational phase would be finished by 2033. The roughly 1,200-kilometer transit corridor will link Basra’s Grand Faw Port to the Turkish border, offering access to European markets while also promoting the development of industrial and economic centers in 11 Iraqi governorates. In April 2024, Iraq, Turkey, Qatar, and the UAE signed a preliminary cooperation agreement to facilitate the project’s realization. The Iraqi government has yet to set a specific groundbreaking date or confirm the awarding of significant building contracts for the main route. Tags: Basra iraq Qatar Turkey",
+      "articleLead": "An aerial view of the Grand Faw Port project showing the Khor Al-Zubair channel and the connecting road. Baghdad (IraqiNews.com) — Iraq intends to start construction on the major portions of its $17 billion Development Road project in early 2027, almost four years after the key transit route was first proposed. Prime Minister Ali al-Zaidi convened a meeting on Monday to evaluate technical and logistical preparations for the scheduled groundbreaking ceremony. Several significant infrastructural components have already been constructed, including the Middle East’s first immersed tunnel, under the Khor Al-Zubair River in Basra, according to Iraqi port officials. The roughly 2.8-kilometer, six-lane tunnel, built by South Korea’s Daewoo Engineering & Construction, was formally opened on Novembe",
+      "sourceContentLevel": "body",
+      "fullText": "An aerial view of the Grand Faw Port project showing the Khor Al-Zubair channel and the connecting road. Baghdad (IraqiNews.com) — Iraq intends to start construction on the major portions of its $17 billion Development Road project in early 2027, almost four years after the key transit route was first proposed. Prime Minister Ali al-Zaidi convened a meeting on Monday to evaluate technical and logistical preparations for the scheduled groundbreaking ceremony. Several significant infrastructural components have already been constructed, including the Middle East’s first immersed tunnel, under the Khor Al-Zubair River in Basra, according to Iraqi port officials. The roughly 2.8-kilometer, six-lane tunnel, built by South Korea’s Daewoo Engineering & Construction, was formally opened on November 12, 2026. A 63-kilometer roadway linking Grand Faw Port and Safwan was also finished in December 2025. Despite these advances, construction of the primary countrywide railroad and transportation network has yet to commence. Iraq’s National Development Plan initially set 2028 as the completion date for the project’s first phase, but the Ministry of Transport said in October 2026 that the first operational phase would be finished by 2033. The roughly 1,200-kilometer transit corridor will link Basra’s Grand Faw Port to the Turkish border, offering access to European markets while also promoting the development of industrial and economic centers in 11 Iraqi governorates. In April 2024, Iraq, Turkey, Qatar, and the UAE signed a preliminary cooperation agreement to facilitate the project’s realization. The Iraqi government has yet to set a specific groundbreaking date or confirm the awarding of significant building contracts for the main route. Tags: Basra iraq Qatar Turkey",
+      "originalTextLength": 1784,
+      "detailsKo": [
+        "170억 달러 개발 도로 프로젝트의 주요 부분 2027년 초 착공 예정",
+        "알리 알자이디 총리, 기술적 및 물류 준비 평가 회의 소집",
+        "중동 최초의 잠수 터널, 바스라의 코르 알주바이르 강 아래에 건설 완료",
+        "63킬로미터 도로, 그랜드 파우 항구와 사프완 연결, 2025년 12월 완공",
+        "국가 철도 및 교통망 건설은 아직 시작되지 않음",
+        "이라크, 터키, 카타르, UAE, 프로젝트 실현을 위한 협력 협정 체결"
+      ],
+      "reportBullet": "2027년 초, 이라크, 170억 달러 개발 도로 프로젝트 착공 예정.",
+      "reportSubBullets": [
+        "알리 알자이디 총리, 기술적 및 물류 준비 상황 평가 회의 소집.",
+        "중동 최초의 잠수 터널, 바스라의 코르 알주바이르 강 아래에 건설 완료."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 80,
+      "importance_score": 80,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T11:39:05.079Z",
+      "aiInputFingerprint": "533ef82ec616999c854f4da367be009674fa4c950cbfd5a795540e6f2e1cacef",
+      "aiProcessedAt": "2026-12-23T11:39:05.079Z"
+    },
+    {
       "title": "Iraq reports surge in foreign investment applications - Iraqi News",
       "titleKo": "이라크, 외국 투자 신청 급증 보고",
       "summaryKo": "이라크 국가투자위원회(NIC)는 외국 기업의 투자 신청이 급증했다고 발표.\nNIC 의장 아델 알-야시리는 이탈리아, 이집트, 터키, 중국, 카타르 등에서의 강한 투자 관심을 강조.\nNIC는 투자자 입국 절차를 가속화하고 3년 거주 허가를 부여하기 위한 규제 조정을 추진 중.\nNIC는 모든 투자자를 위한 개방 정책을 채택하고 단일 창구 시스템을 활성화하여 거래 처리를 간소화.",
@@ -16891,6 +16947,61 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "نائب رئيس مجلس الوزراء لشؤون الطاقة يصل إلى العاصمة التركية على رأس وفد حكومي",
+      "titleKo": "이라크 에너지 부총리, 터키 앙카라 방문",
+      "summaryKo": "이라크 에너지 부총리 모신 알만달라위가 정부 대표단과 함께 터키 앙카라에 도착하였다.\n이번 방문은 이라크 총리 알리 파흘 자이디의 지시에 따라 이루어졌으며, 두 가지 양해각서의 최종 수정 사항을 협상하기 위한 것이다.\n첫 번째 양해각서는 이라크 내 교통 인프라 개발과 관련된 것이고, 두 번째는 이라크와 터키 간의 물 관련 실행 메커니즘에 관한 것이다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-23T11:11:28.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1332861",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "اقتصادية بغداد/ نينا /وصل نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي ، اليوم الأربعاء، إلى العاصمة التركية - أنقرة على رأس وفد حكومي، ضم كلًّا من وزير النقل، ووزير الموارد المائية، ورئيس هيئة المستشارين، وعدد من المسؤولين التنفيذيين. وذكر بيان لمكتبه الاعلامي ،أن الزيارة تأتي بناءً على توجيه رئيس مجلس الوزراء علي فالح الزيدي؛ للتفاوض بشأن التعديلات النهائية المطلوبة على مذكرتَي التفاهم، الأولى المعنية بتطوير البنية التحتية للنقل داخل العراق من خلال تبادل الموارد الطبيعية (طريق التنمية)، والثانية بشأن الآلية التنفيذية للاتفاق الإطاري للمياه بين العراق وتركيــا./انتهى8",
+      "cleanText": "بغداد/ نينا /وصل نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي ، اليوم الأربعاء، إلى العاصمة التركية - أنقرة على رأس وفد حكومي، ضم كلًّا من وزير النقل، ووزير الموارد المائية، ورئيس هيئة المستشارين، وعدد من المسؤولين التنفيذيين. وذكر بيان لمكتبه الاعلامي ،أن الزيارة تأتي بناءً على توجيه رئيس مجلس الوزراء علي فالح الزيدي؛ للتفاوض بشأن التعديلات النهائية المطلوبة على مذكرتَي التفاهم، الأولى المعنية بتطوير البنية التحتية للنقل داخل العراق من خلال تبادل الموارد الطبيعية (طريق التنمية)، والثانية بشأن الآلية التنفيذية للاتفاق الإطاري للمياه بين العراق وتركيــا./انتهى8",
+      "articleLead": "بغداد/ نينا /وصل نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي ، اليوم الأربعاء، إلى العاصمة التركية - أنقرة على رأس وفد حكومي، ضم كلًّا من وزير النقل، ووزير الموارد المائية، ورئيس هيئة المستشارين، وعدد من المسؤولين التنفيذيين. وذكر بيان لمكتبه الاعلامي ،أن الزيارة تأتي بناءً على توجيه رئيس مجلس الوزراء علي فالح الزيدي؛ للتفاوض بشأن التعديلات النهائية المطلوبة على مذكرتَي التفاهم، الأولى المعنية بتطوير البنية التحتية للنقل داخل العراق من خلال تبادل الموارد الطبيعية (طريق التنمية)، والثانية بشأن الآلية التنفيذية للاتفاق الإطاري للمياه بين العراق وتركيــا./انتهى8",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /وصل نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي ، اليوم الأربعاء، إلى العاصمة التركية - أنقرة على رأس وفد حكومي، ضم كلًّا من وزير النقل، ووزير الموارد المائية، ورئيس هيئة المستشارين، وعدد من المسؤولين التنفيذيين. وذكر بيان لمكتبه الاعلامي ،أن الزيارة تأتي بناءً على توجيه رئيس مجلس الوزراء علي فالح الزيدي؛ للتفاوض بشأن التعديلات النهائية المطلوبة على مذكرتَي التفاهم، الأولى المعنية بتطوير البنية التحتية للنقل داخل العراق من خلال تبادل الموارد الطبيعية (طريق التنمية)، والثانية بشأن الآلية التنفيذية للاتفاق الإطاري للمياه بين العراق وتركيــا./انتهى8",
+      "originalTextLength": 572,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "모신 알만달라위, 터키 앙카라 도착",
+        "정부 대표단에 교통부 장관, 수자원부 장관 포함",
+        "총리 알리 파흘 자이디의 지시로 방문 진행",
+        "첫 번째 양해각서: 이라크 내 교통 인프라 개발",
+        "두 번째 양해각서: 이라크-터키 물 관련 실행 메커니즘",
+        "협상 내용: 최종 수정 사항"
+      ],
+      "reportBullet": "2026-12-23, 이라크 에너지 부총리, 터키 앙카라 방문.",
+      "reportSubBullets": [
+        "정부 대표단과 함께 방문.",
+        "양해각서 최종 수정 사항 협상."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T11:39:05.079Z",
+      "aiInputFingerprint": "ba965f6a6a650932e1cf46462ca04b0ee18cad945726dd849cf141cad306d987",
+      "aiProcessedAt": "2026-12-23T11:39:05.079Z"
     },
     {
       "title": "مستشار الأمن القومي يترأس اجتماعاً أمنياً لمتابعة نتائج التحقيقات بشأن الاعتداءات بالمياه الإقليمية",
@@ -24935,41 +25046,6 @@
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
-      "title": "مشاركة مصرية بمعرض العراق الدولي تتوج باتفاق لتوريد مستلزمات البناء - بوابة الأهرام",
-      "titleKo": "이라크 국제 전시회에서 이집트 기업과 건설 자재 공급 계약 체결",
-      "summaryKo": "이라크 국제 전시회에서 이집트 기업이 건설 자재 공급 계약을 체결하였다.",
-      "source": "بوابة الأهرام",
-      "publishedAt": "2026-12-12T16:18:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZjVKZ2daWXhiTVdFX3RDckxvdmRHVFJ3dUU0SWgxMk9uN3J4Y2VFaGFwMHdac21GRER2Q0FQNEpON1NfQWNnZHFBa2JoZkxOSzB1cC1B?oc=5",
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "category": "overseas",
-      "description": "مشاركة مصرية بمعرض العراق الدولي تتوج باتفاق لتوريد مستلزمات البناء بوابة الأهرام",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.12, 이집트 기업, 이라크 국제 전시회에서 건설 자재 공급 계약 체결.",
-      "reportSubBullets": [],
-      "reportImplication": "이집트와 이라크 간의 건설 자재 공급 협력이 확대될 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-13T00:01:00.439Z",
-      "aiInputFingerprint": "af826c9064b3ba2504a55a0790b3565b84cafde8520eda728550ffa852de0e89",
-      "aiProcessedAt": "2026-12-13T00:01:00.439Z"
-    },
-    {
       "title": "رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل المبعوث الخاص للرئيس الأمريكي •••••••••• استقبل رئيس مجلس الوزراء السيد علي فالح الزيدي، اليوم السبت، المبعوث الخاص للرئيس الأمريكي السفير توم باراك، بحضور القائم بالأعمال الأمريكي في العراق. وشهد اللقاء البحث في العلاقات الثنائية بين العراق والولايات المتحدة، وسبل تطويرها، فضلاً عن استعراض الأوضاع العامة الإقليمية والدولية، والجهود المبذولة لتعزيز الاستقرار في المنطقة. وأشار السيد رئيس مجلس الوزراء، خلال اللقاء، إلى أن الحكومة ماضية في نهجها الإصلاحي، وتحقيق مستهدفات الحفاظ على الأموال العامة والثروة الوطنية، وتعظيم الإيرادات، وتقوية علاقات الشراكة الإيجابية مع الشركات العالمية، ومنها الشركات الأمريكية في جميع المجالات. كما أكد سيادته على أن تطوير بيئة التنمية والاستثمار والاقتصاد في العراق، يتطلب من الحكومة التشديد على مكافحة الفساد، وتعزيز رموز السيادة، وضبط الحدود، واستكمال مشاريع البنى التحتية، من أجل تحقيق انتقالة اقتصادية راسخة تلبي طموحات المواطنين. ••••• المكتب الإعلامي لرئيس مجلس الوزراء 12-كانون الأول -2026 - Facebook",
       "titleKo": "이라크 총리, 미국 대통령 특사와 회담",
       "summaryKo": "이라크 총리 알리 파흘 알자이디가 미국 대통령 특사 톰 바라크를 접견하였다.\n양국 간의 관계 발전 방안과 지역 안정화 노력이 논의되었다.\n이라크 정부는 공공 자산 보호 및 국가 재산 증대를 목표로 하는 개혁을 지속하고 있음.\n미국 기업과의 긍정적인 파트너십 강화를 강조함.\n부패 방지 및 국경 통제를 강화하고 인프라 프로젝트를 완수할 필요성을 언급함.\n양국 간의 관계 발전 방안 논의.\n지역 안정화 노력에 대한 의견 교환.\n인프라 프로젝트 완수 필요성 강조.\n이번 주 이라크 정부의 개혁 의지가 강조됨.\n미국 기업과의 협력이 건설 및 투자 프로젝트에 긍정적인 영향을 미칠 가능성.",
@@ -25254,6 +25330,41 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
       "firstSeenAt": "2026-12-13T00:01:00.439Z",
       "aiInputFingerprint": "bb599b72cadbd6cf7d52e3941c38f983bc1cb03eb34a17368c5cb213f945488e",
+      "aiProcessedAt": "2026-12-13T00:01:00.439Z"
+    },
+    {
+      "title": "مشاركة مصرية بمعرض العراق الدولي تتوج باتفاق لتوريد مستلزمات البناء - بوابة الأهرام",
+      "titleKo": "이라크 국제 전시회에서 이집트 기업과 건설 자재 공급 계약 체결",
+      "summaryKo": "이라크 국제 전시회에서 이집트 기업이 건설 자재 공급 계약을 체결하였다.",
+      "source": "بوابة الأهرام",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZjVKZ2daWXhiTVdFX3RDckxvdmRHVFJ3dUU0SWgxMk9uN3J4Y2VFaGFwMHdac21GRER2Q0FQNEpON1NfQWNnZHFBa2JoZkxOSzB1cC1B?oc=5",
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "مشاركة مصرية بمعرض العراق الدولي تتوج باتفاق لتوريد مستلزمات البناء بوابة الأهرام",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.12, 이집트 기업, 이라크 국제 전시회에서 건설 자재 공급 계약 체결.",
+      "reportSubBullets": [],
+      "reportImplication": "이집트와 이라크 간의 건설 자재 공급 협력이 확대될 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-13T00:01:00.439Z",
+      "aiInputFingerprint": "af826c9064b3ba2504a55a0790b3565b84cafde8520eda728550ffa852de0e89",
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
@@ -33069,6 +33180,105 @@
       "firstSeenAt": "2026-12-23T07:42:48.555Z",
       "aiInputFingerprint": "3b02c0d7ec3f563f06ffb4a5649a9dafd49e5206aba87b02f9c3fc8e917849d9",
       "aiProcessedAt": "2026-12-23T07:42:48.555Z"
+    },
+    {
+      "title": "العراق يفتح ملف طريق التنمية مجدداً في مباحثات رفيعة مع تركيا",
+      "titleKo": "이라크, 터키와의 개발 도로 프로젝트 논의 재개",
+      "summaryKo": "이라크 에너지 담당 부총리 모신 알만달라위가 터키 앙카라를 방문하여 양국 간의 최종 합의서 수정에 대한 논의를 진행하였다.\n이번 회의는 개발 도로 및 수자원 협력 프로젝트와 관련된 사항을 다루고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-23T11:36:58.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287953",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- بغداد/ أنقرة وصل نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي، اليوم الأربعاء، إلى العاصمة التركية أنقرة على رأس وفد حكومي، لإجراء مباحثات بشأن التعديلات النهائية على مذكرات تفاهم بين البلدين، تتعلق بمشروع طريق التنمية والتعاون في ملف المياه. وذكر المكتب الإعلامي للمندلاوي، في بيان...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "모신 알만달라위 부총리가 터키 앙카라를 방문함.",
+        "양국 간의 최종 합의서 수정 논의 진행.",
+        "개발 도로 및 수자원 협력 프로젝트 관련 사항 포함."
+      ],
+      "reportBullet": "12.23, 이라크 부총리, 터키와 개발 도로 프로젝트 논의.",
+      "reportSubBullets": [
+        "양국 간의 협력 강화를 위한 최종 합의서 수정 논의.",
+        "수자원 협력 프로젝트에 대한 구체적인 사항 검토."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T11:39:05.079Z",
+      "aiInputFingerprint": "e7a53bce4de810386b86fdfcc6d6f7629e0a86503ba911fb67f3eb7b64c44d5a",
+      "aiProcessedAt": "2026-12-23T11:39:05.079Z"
+    },
+    {
+      "title": "Iraq plans new museums to expand cultural tourism - Iraqi News",
+      "titleKo": "이라크, 문화 관광 확대를 위한 새로운 박물관 계획",
+      "summaryKo": "이라크 정부는 문화 관광을 촉진하고 고대 유산을 강조하기 위해 박물관 네트워크를 확장할 계획이다.\n관광 및 고고학부는 니네베, 디알라, 디와니야에 박물관을 건설할 의사를 밝혔다.\n또한 바빌 주의 고대 대통령 궁전에서 별도의 박물관 프로젝트도 추진 중이다.\n이라크 당국은 카타르 박물관과 협력하여 고고학 및 예술 전시, 전문 교육, 도난된 유물 회수 방안을 모색하고 있다.\n바그다드 이라크 박물관은 약 2년의 보수 작업 후 12월 10일에 재개관하였다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-23T10:45:19.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/lifestyle/iraq-plans-new-museums-to-expand-cultural-tourism/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) — Iraq plans to broaden its museum network as part of efforts to promote cultural tourism and highlight the country’s archeological and historical treasures. The Ministry of Tourism [&hellip;] This 2,700 year old relief uncovered by archaeologists in northern Iraq depicts a lamassu, an Assyrian deity portrayed with a human head, the body of a bull and the wings of a bird Baghdad (IraqiNews.com) — Iraq plans to broaden its museum network as part of efforts to promote cultural tourism and highlight the country’s archeological and historical treasures. The Ministry of Tourism and Antiquities had previously announced intentions to build museums in Nineveh, Diyala, and Diwaniyah, as well as a separate museum project at Babil Governorate’s ancient presidential palace. The government is also looking at regional collaboration to improve museum management, host exhibits, train tourist experts, and repair archeological sites. Iraqi authorities met earlier this month with Qatar Museums to explore cooperative archeological and artistic displays, professional training, and the recovery of stolen Iraqi artifacts. The expansion comes after the Iraq Museum in Baghdad reopened on December 10 after about two years of renovation and maintenance work. The proposed museums are designed to broaden Iraq’s cultural tourism offerings outside Baghdad, providing tourists with new opportunity to learn about the country’s past civilizations. Tags: Babil Baghdad Diwaniyah Diyala iraq Qatar",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "This 2,700 year old relief uncovered by archaeologists in northern Iraq depicts a lamassu, an Assyrian deity portrayed with a human head, the body of a bull and the wings of a bird Baghdad (IraqiNews.com) — Iraq plans to broaden its museum network as part of efforts to promote cultural tourism and highlight the country’s archeological and historical treasures. The Ministry of Tourism and Antiquities had previously announced intentions to build museums in Nineveh, Diyala, and Diwaniyah, as well as a separate museum project at Babil Governorate’s ancient presidential palace. The government is also looking at regional collaboration to improve museum management, host exhibits, train tourist experts, and repair archeological sites. Iraqi authorities met earlier this month with Qatar Museums to explore cooperative archeological and artistic displays, professional training, and the recovery of stolen Iraqi artifacts. The expansion comes after the Iraq Museum in Baghdad reopened on December 10 after about two years of renovation and maintenance work. The proposed museums are designed to broaden Iraq’s cultural tourism offerings outside Baghdad, providing tourists with new opportunity to learn about the country’s past civilizations. Tags: Babil Baghdad Diwaniyah Diyala iraq Qatar",
+      "articleLead": "This 2,700 year old relief uncovered by archaeologists in northern Iraq depicts a lamassu, an Assyrian deity portrayed with a human head, the body of a bull and the wings of a bird Baghdad (IraqiNews.com) — Iraq plans to broaden its museum network as part of efforts to promote cultural tourism and highlight the country’s archeological and historical treasures. The Ministry of Tourism and Antiquities had previously announced intentions to build museums in Nineveh, Diyala, and Diwaniyah, as well as a separate museum project at Babil Governorate’s ancient presidential palace. The government is also looking at regional collaboration to improve museum management, host exhibits, train tourist experts, and repair archeological sites. Iraqi authorities met earlier this month with Qatar Museums to ",
+      "sourceContentLevel": "body",
+      "fullText": "This 2,700 year old relief uncovered by archaeologists in northern Iraq depicts a lamassu, an Assyrian deity portrayed with a human head, the body of a bull and the wings of a bird Baghdad (IraqiNews.com) — Iraq plans to broaden its museum network as part of efforts to promote cultural tourism and highlight the country’s archeological and historical treasures. The Ministry of Tourism and Antiquities had previously announced intentions to build museums in Nineveh, Diyala, and Diwaniyah, as well as a separate museum project at Babil Governorate’s ancient presidential palace. The government is also looking at regional collaboration to improve museum management, host exhibits, train tourist experts, and repair archeological sites. Iraqi authorities met earlier this month with Qatar Museums to explore cooperative archeological and artistic displays, professional training, and the recovery of stolen Iraqi artifacts. The expansion comes after the Iraq Museum in Baghdad reopened on December 10 after about two years of renovation and maintenance work. The proposed museums are designed to broaden Iraq’s cultural tourism offerings outside Baghdad, providing tourists with new opportunity to learn about the country’s past civilizations. Tags: Babil Baghdad Diwaniyah Diyala iraq Qatar",
+      "originalTextLength": 1291,
+      "detailsKo": [
+        "이라크 정부, 문화 관광 촉진을 위한 박물관 네트워크 확장 계획.",
+        "관광 및 고고학부, 니네베, 디알라, 디와니야에 박물관 건설 의사 발표.",
+        "바빌 주 고대 대통령 궁전에서 별도의 박물관 프로젝트 추진.",
+        "이라크 당국, 카타르 박물관과 협력하여 고고학 및 예술 전시 모색.",
+        "전문 교육 및 도난된 유물 회수 방안 논의.",
+        "바그다드 이라크 박물관, 12월 10일 재개관."
+      ],
+      "reportBullet": "12.10, 이라크 박물관, 재개관.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T11:39:05.079Z",
+      "aiInputFingerprint": "8f6e6046f811029c402b52f6a233250e900281a0edc467baacffa62ff8b453ac",
+      "aiProcessedAt": "2026-12-23T11:39:05.079Z"
     },
     {
       "title": "وزير الدفاع يبحث مع شركة هيونداي روتيم الكورية الجنوبية التعاون وتبادل الخبرات المرتبطة باحتياجات المؤسسة العسكرية",
@@ -43909,41 +44119,6 @@
       "aiProcessedAt": "2026-12-13T08:34:40.302Z"
     },
     {
-      "title": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لمشروع «مدينة الورد» بالعراق - بوابة الأهرام",
-      "titleKo": "이라크 '도시의 꽃' 프로젝트에 대한 이집트 화학제품 수출 협상 진전",
-      "summaryKo": "이집트 화학제품 수출 기관이 이라크의 '도시의 꽃' 프로젝트를 위한 파이프 수출 협상에서 진전을 발표함.\n구체적인 협상 내용은 언급되지 않음.\n이라크 건설 프로젝트에 대한 외국 기업의 참여 확대 가능성.",
-      "source": "بوابة الأهرام",
-      "publishedAt": "2026-12-12T16:28:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hSS1ya1pKZnI4SFFZOXp1aG41UEh1Z05XeVlBZ1VCNmJlSmFKR0htOC0wUzNvb3BFNE03czBRT0oteXctb0Y3Q2RqY2tPY2JabWNnRHJB?oc=5",
-      "query": "\"العراق\" \"مشروع سكني\"",
-      "category": "overseas",
-      "description": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لمشروع «مدينة الورد» بالعراق بوابة الأهرام",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.12, 이집트 화학제품 수출 기관, 이라크 '도시의 꽃' 프로젝트 수출 협상 진전 발표.",
-      "reportSubBullets": [],
-      "reportImplication": "이라크 건설 프로젝트에 대한 외국 기업의 참여 확대 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-13T00:01:00.439Z",
-      "aiInputFingerprint": "ca22b304bcf3a787c0c213346d3aaab98d7acaca0d7b5c627ce862fd38fe0c8d",
-      "aiProcessedAt": "2026-12-13T00:01:00.439Z"
-    },
-    {
       "title": "المجلس التصديري للصناعات الكيماوية يعلن نجاح «نصار للمواسير» في التوسع بالسوق العراقي والاقتراب من توريد منتجاتها لمشروع «مدينة الورد» - العالم اليوم",
       "titleKo": "이라크 시장 진출에 성공한 '나사르 파이프스', '장미 도시' 프로젝트에 제품 공급 근접",
       "summaryKo": "이라크 시장에서 '나사르 파이프스'의 성공적인 확장이 보고되었다.\n이 회사는 '장미 도시' 프로젝트에 제품을 공급할 준비가 되어 있다.",
@@ -44211,6 +44386,41 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
       "firstSeenAt": "2026-12-13T00:01:00.439Z",
       "aiInputFingerprint": "8f78ea562401dd66f48bd9845c49eea415c04745750316f6647491036af83a27",
+      "aiProcessedAt": "2026-12-13T00:01:00.439Z"
+    },
+    {
+      "title": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لمشروع «مدينة الورد» بالعراق - بوابة الأهرام",
+      "titleKo": "이라크 '도시의 꽃' 프로젝트에 대한 이집트 화학제품 수출 협상 진전",
+      "summaryKo": "이집트 화학제품 수출 기관이 이라크의 '도시의 꽃' 프로젝트를 위한 파이프 수출 협상에서 진전을 발표함.\n구체적인 협상 내용은 언급되지 않음.\n이라크 건설 프로젝트에 대한 외국 기업의 참여 확대 가능성.",
+      "source": "بوابة الأهرام",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hSS1ya1pKZnI4SFFZOXp1aG41UEh1Z05XeVlBZ1VCNmJlSmFKR0htOC0wUzNvb3BFNE03czBRT0oteXctb0Y3Q2RqY2tPY2JabWNnRHJB?oc=5",
+      "query": "\"العراق\" \"مشروع سكني\"",
+      "category": "overseas",
+      "description": "التصديري للكيماويات يعلن تقدم مفاوضات تصدير مواسير مصرية لمشروع «مدينة الورد» بالعراق بوابة الأهرام",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.12, 이집트 화학제품 수출 기관, 이라크 '도시의 꽃' 프로젝트 수출 협상 진전 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "이라크 건설 프로젝트에 대한 외국 기업의 참여 확대 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-13T00:01:00.439Z",
+      "aiInputFingerprint": "ca22b304bcf3a787c0c213346d3aaab98d7acaca0d7b5c627ce862fd38fe0c8d",
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
@@ -51890,18 +52100,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 188,
+    "reused": 189,
     "aiProcessed": 7,
     "added": 4,
     "changed": 0,
-    "excluded": 12,
+    "excluded": 11,
     "failed": 0,
-    "retained": 941,
+    "retained": 944,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T10:34:38.989Z",
+  "lastNewArticleAt": "2026-12-23T11:39:05.079Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
