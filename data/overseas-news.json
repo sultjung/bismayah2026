@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T07:42:48.555Z",
+  "generatedAt": "2026-12-23T08:33:58.691Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1126,
+  "count": 1128,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -92,11 +92,20 @@
       "afterFilter": 0
     },
     {
-      "query": "\"بسمایه\"",
+      "query": "\"مشروع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 5
+    },
+    {
+      "query": "\"بسمایه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -108,15 +117,6 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
-    },
-    {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 5
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 15
+      "beforeFilter": 30,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,17 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 10
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -315,6 +306,15 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 3
+    },
+    {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 24,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -331,8 +331,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 6
+    },
+    {
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 21,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -342,15 +351,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 18
-    },
-    {
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 21,
-      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 13,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -533,6 +533,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"Iraq\" \"construction contract\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"رئيس هيئة الاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
@@ -542,22 +551,13 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"حيدر مكية\"",
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 5,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 287,
-      "afterFilter": 25,
+      "beforeFilter": 318,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -683,7 +683,7 @@
             {
               "url": "https://www.alsumaria.tv/feed/",
               "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "error": "HTTP 404 Not Found"
             }
           ],
           "sitemap": [
@@ -701,18 +701,18 @@
             },
             {
               "url": "https://www.alsumaria.tv/news",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 45
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 45
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 0,
-          "matchedCount": 0
+          "parsedCount": 45,
+          "matchedCount": 3
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 10
+          "matchedCount": 8
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 6
+              "count": 5
             }
           ],
-          "candidateCount": 6,
-          "parsedCount": 6,
+          "candidateCount": 5,
+          "parsedCount": 5,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 6
+          "parsedCount": 32,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -17956,51 +17956,6 @@
       "aiProcessedAt": "2026-12-21T18:33:58.403Z"
     },
     {
-      "title": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크 기획부 장관, 국가 이니셔티브에 따른 분배된 토지 건설 자금 계획 발표",
-      "summaryKo": "이라크 기획부 장관이 국가 이니셔티브에 따라 분배된 토지의 건설을 위한 자금 조달 계획을 발표함.\n이 계획은 대출을 통해 이루어질 예정이며, 구체적인 세부 사항은 아직 공개되지 않음.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-21T17:45:30.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQ0pNc0xpZUVVTmVlT1FKNExxUzAtWGZrTEtPWHVBem5jY01SNUZiNjc0OVFMNGU4SHQ1Y0h1RkZqajh4eUgzb1RuSTQ?oc=5",
-      "query": "\"العراق\" \"حل أزمة السكن\"",
-      "category": "overseas",
-      "description": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "normal",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발"
-      ],
-      "excludedRules": [],
-      "sourceContentLevel": "snippet",
-      "bodyFetchStatus": "unresolved-google-link",
-      "detailsKo": [
-        "이라크 기획부 장관의 발표 내용",
-        "국가 이니셔티브에 따른 분배된 토지 건설",
-        "대출을 통한 자금 조달 계획",
-        "구체적인 세부 사항 미제공"
-      ],
-      "reportBullet": "2026-12-21, 이라크 기획부, 국가 이니셔티브에 따른 건설 자금 계획 발표.",
-      "reportSubBullets": [
-        "분배된 토지의 건설을 위한 자금 조달 방식으로 대출 활용.",
-        "구체적인 실행 계획 및 세부 사항은 추후 공개 예정."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 60,
-      "importance_score": 60,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-21T18:33:58.403Z",
-      "aiInputFingerprint": "76614cf77291fc92b5acda1274f85a55d71bbd0e2f62ccb97757ed963054c7c8",
-      "aiProcessedAt": "2026-12-21T18:33:58.403Z"
-    },
-    {
       "title": "مصانع سيارات وتحول رقمي ومدن خضراء.. السفير الصيني لـ/ نينا / : نتطلع لتوسيع شراكتنا مع العراق نحو الصناعة والتكنولوجيا",
       "titleKo": "중국 대사, 이라크와의 산업 및 기술 파트너십 확대 기대",
       "summaryKo": "이라크와 중국 간의 상업 및 경제 관계가 지속적으로 발전하고 있으며, 중국은 이라크의 최대 무역 파트너로 자리잡았다.\n지난해 양국 간의 무역 규모는 510억 달러에 달했다.\n그러나 올해 초 지역 상황으로 인해 무역이 감소했으나, 긴장 완화와 함께 회복될 것으로 기대된다.\n이라크는 석유 및 전력 분야를 넘어 산업 및 디지털 전환 분야에서도 협력을 확대하고자 한다.\n중국 기업들은 이라크 내에서 자동차 조립 공장을 건설하는 프로젝트에 참여하고 있으며, 이는 비석유 분야 협력의 좋은 모델이 될 것으로 보인다.",
@@ -18866,6 +18821,51 @@
       "firstSeenAt": "2026-12-21T04:38:53.429Z",
       "aiInputFingerprint": "0b0edddc8f6aced32dabee542ace1476274460017b7748b905b447a8e0a468e9",
       "aiProcessedAt": "2026-12-21T04:38:53.429Z"
+    },
+    {
+      "title": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 기획부 장관, 국가 이니셔티브에 따른 분배된 토지 건설 자금 계획 발표",
+      "summaryKo": "이라크 기획부 장관이 국가 이니셔티브에 따라 분배된 토지의 건설을 위한 자금 조달 계획을 발표함.\n이 계획은 대출을 통해 이루어질 예정이며, 구체적인 세부 사항은 아직 공개되지 않음.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-21T01:41:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQ0pNc0xpZUVVTmVlT1FKNExxUzAtWGZrTEtPWHVBem5jY01SNUZiNjc0OVFMNGU4SHQ1Y0h1RkZqajh4eUgzb1RuSTQ?oc=5",
+      "query": "\"العراق\" \"حل أزمة السكن\"",
+      "category": "overseas",
+      "description": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 기획부 장관의 발표 내용",
+        "국가 이니셔티브에 따른 분배된 토지 건설",
+        "대출을 통한 자금 조달 계획",
+        "구체적인 세부 사항 미제공"
+      ],
+      "reportBullet": "2026-12-21, 이라크 기획부, 국가 이니셔티브에 따른 건설 자금 계획 발표.",
+      "reportSubBullets": [
+        "분배된 토지의 건설을 위한 자금 조달 방식으로 대출 활용.",
+        "구체적인 실행 계획 및 세부 사항은 추후 공개 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T18:33:58.403Z",
+      "aiInputFingerprint": "76614cf77291fc92b5acda1274f85a55d71bbd0e2f62ccb97757ed963054c7c8",
+      "aiProcessedAt": "2026-12-21T18:33:58.403Z"
     },
     {
       "title": "وزير الكهرباء: تخفيض التعرفة الكهربائية للقطاعات الاقتصادية خطوة لدعم الإنتاج الوطني",
@@ -33019,6 +33019,57 @@
       "firstSeenAt": "2026-12-23T07:42:48.555Z",
       "aiInputFingerprint": "3b02c0d7ec3f563f06ffb4a5649a9dafd49e5206aba87b02f9c3fc8e917849d9",
       "aiProcessedAt": "2026-12-23T07:42:48.555Z"
+    },
+    {
+      "title": "العراق ضمن عقد أمريكي لدعم التدريب العسكري حتى 2032.. والمعلومات «صفر» لدى البرلمان",
+      "titleKo": "이라크, 2032년까지 군사 훈련 지원을 위한 미국 계약 체결",
+      "summaryKo": "미국 국방부가 2032년까지 이라크를 포함한 15개국에 대한 공중 훈련 프로그램 지원을 위해 3,010만 달러 규모의 계약을 체결했다.\n이라크 의회 안전 및 방어 위원회는 이 소식을 언론을 통해서만 알게 되었으며, 바그다드의 훈련 인원 및 비용에 대한 세부 사항은 여전히 불확실하다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-23T08:00:09.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4287819",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "في تطور لافت، أعلن البنتاغون منح شركة أمريكية عقداً بقيمة 30.1 مليون دولار لدعم برامج تدريب جوي تمتد حتى عام 2032، وتشمل العراق و14 دولة أخرى، منها دول عربية وإسرائيل. وبينما أكدت لجنة الأمن والدفاع النيابية علمها بالخبر عبر الإعلام فقط، تبقى تفاصيل حصة بغداد وأعداد المتدربين والتكلفة المالية غامضة،...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "미국 국방부, 3,010만 달러 계약 체결.",
+        "계약 기간: 2032년까지.",
+        "훈련 프로그램, 이라크 포함 15개국 대상.",
+        "이라크 의회, 계약 내용에 대한 정보 부족.",
+        "훈련 인원 및 비용 세부 사항 불명확.",
+        "언론을 통해서만 정보 확인."
+      ],
+      "reportBullet": "2026.12.23, 미국 국방부, 군사 훈련 지원 계약 체결.",
+      "reportSubBullets": [
+        "계약 금액: 3,010만 달러.",
+        "계약 기간: 2032년까지."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T08:33:58.691Z",
+      "aiInputFingerprint": "10502e2d216f915184253f47565fff39ea6439d79744796814dbcc49e8b0b821",
+      "aiProcessedAt": "2026-12-23T08:33:58.691Z"
     },
     {
       "title": "بغداد تشكّل لجنتين بشأن ضربة ذي قار واستهداف ناقلات نفط عراقية",
@@ -48935,6 +48986,50 @@
       "aiProcessedAt": "2026-12-01T03:36:21.798Z"
     },
     {
+      "title": "العراق لمصر: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية - www.economy-news.net",
+      "titleKo": "이라크, 이집트 기업에 현대 도시 프로젝트 기회 제공",
+      "summaryKo": "이라크는 이집트 기업들에게 현대 도시 프로젝트를 수행할 기회를 제공하고 있다.\n이란, 시리아와의 국경 근처에서의 건설 사업이 강조되고 있으며, 이집트 기업들의 참여가 기대된다.",
+      "source": "www.economy-news.net",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5alduRThtNWlBWWVOQUx0bFhaVkEyZVVfTzE1LTlEa1JTV2Z3U2lvS3Nka1U5aS1UY21WVnR5czFhaGYtMktQNDFhZG9wNE9WQ1F1UjgybWFOVFFkUk9xZGRScFFMVUk?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "العراق لمصر: الشركات المصرية أمامها فرص واعدة في تنفيذ مشاريع المدن العصرية www.economy-news.net",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부가 이집트 기업들에게 현대 도시 프로젝트 참여를 권장.",
+        "프로젝트는 이란, 시리아 국경 근처에서 진행될 예정.",
+        "이라크의 건설 시장에서 이집트 기업의 역할이 중요해질 것으로 예상."
+      ],
+      "reportBullet": "11.30, 이라크 정부, 이집트 기업 현대 도시 프로젝트 참여 권장.",
+      "reportSubBullets": [
+        "이란, 시리아 국경 근처에서의 건설 사업 강조.",
+        "이집트 기업들의 참여 기대."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-23T08:33:58.691Z",
+      "aiInputFingerprint": "07f42fb1393d377959c662624eb826be9f39c725444ecb2d15761926008c048a",
+      "aiProcessedAt": "2026-12-23T08:33:58.691Z"
+    },
+    {
       "title": "خلاف يسبق كردستان إلى «حوار بغداد» | هذا اليوم",
       "titleKo": "쿠르드 자치정부, 바그다드 대화에 앞서 갈등 지속",
       "summaryKo": "쿠르드 자치정부의 두 주요 정당인 민주당과 연합당 간의 회의가 최종 합의에 이르지 못함.\n이들은 바그다드에서 예정된 국가 대화에 참여하기 전 갈등을 겪고 있음.",
@@ -51534,24 +51629,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 191,
-    "aiProcessed": 9,
-    "added": 3,
+    "reused": 192,
+    "aiProcessed": 5,
+    "added": 2,
     "changed": 0,
     "excluded": 12,
     "failed": 0,
-    "retained": 932,
+    "retained": 934,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T07:42:48.555Z",
+  "lastNewArticleAt": "2026-12-23T08:33:58.691Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
