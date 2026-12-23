@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-23T00:28:18.321Z",
+  "generatedAt": "2026-12-23T01:20:32.486Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 754,
+  "count": 755,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -37,7 +37,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 3,
       "afterFilter": 0
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 5,
       "afterFilter": 0
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 6,
       "afterFilter": 2
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 41,
-      "afterFilter": 6
+      "beforeFilter": 46,
+      "afterFilter": 7
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 19,
       "afterFilter": 6
     },
     {
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 36,
-      "afterFilter": 2
+      "beforeFilter": 38,
+      "afterFilter": 1
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -118,17 +118,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 2
-    },
-    {
-      "query": "비스마야",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
     },
     {
       "query": "\"한화\" \"이라크\"",
@@ -136,7 +127,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
+      "afterFilter": 0
+    },
+    {
+      "query": "비스마야",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 6
     },
     {
@@ -158,22 +158,22 @@
       "afterFilter": 2
     },
     {
-      "query": "\"이라크\" \"투자\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 36,
-      "afterFilter": 14
-    },
-    {
       "query": "\"이라크\" \"주택\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
+      "beforeFilter": 3,
       "afterFilter": 2
+    },
+    {
+      "query": "\"이라크\" \"투자\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 35,
+      "afterFilter": 14
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -185,22 +185,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 67,
+      "afterFilter": 40
+    },
+    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 93,
-      "afterFilter": 72
-    },
-    {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 83,
-      "afterFilter": 58
+      "beforeFilter": 72,
+      "afterFilter": 51
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
+      "beforeFilter": 54,
       "afterFilter": 3
     },
     {
@@ -218,7 +218,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 53,
-      "afterFilter": 7
+      "afterFilter": 6
     },
     {
       "query": "비스마야",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 72
+      "beforeFilter": 86,
+      "afterFilter": 71
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 60,
       "afterFilter": 40
     },
     {
@@ -271,7 +271,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 25,
       "afterFilter": 21
     },
     {
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 11
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 100
+      "afterFilter": 99
     },
     {
       "query": "\"한화 건설부문\"",
@@ -302,22 +302,22 @@
       "afterFilter": 100
     },
     {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 79,
-      "afterFilter": 67
-    },
-    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 65,
+      "beforeFilter": 66,
       "afterFilter": 21
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 80,
+      "afterFilter": 68
     }
   ],
   "articles": [
@@ -3501,6 +3501,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-23T00:28:18.321Z"
+    },
+    {
+      "title": "[분양맵] 한화 건설부문, 청주 북서벨트에 1621가구 공급 - 한스경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한스경제",
+      "publishedAt": "2026-12-23T00:10:46.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaaDRUTUttSTZSeERfZnRVT3B4MV84ZmFnQjhkcmxiMGZ6THlkOHJoWjctN21ubGcyMWtmNnlYSFdtenRELVk1TlhuMWlGUjFMdnNRMXdsYUpHdm9CR1AySG5UMzZ0eWFYN1lF0gFvQVVfeXFMTmtmWWRfV082aXNndjdTVndhdzItd2w1Z28xek94UEN0clNuU3ZFbkpQQUNOTG80V05RdWZ3dDJfUVItNmRnV1A3bkVYZGw0YUpLSDVnZXRlOE04djhHbFhVZTFOMUptbGFuYU9nMk9Z?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[분양맵] 한화 건설부문, 청주 북서벨트에 1621가구 공급 한스경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-23T01:20:32.486Z"
     },
     {
       "title": "한화 건설부문, 정비사업 역대급 2.5조 수주…브랜드 신뢰도 강화 - 블로터",
@@ -15055,24 +15075,24 @@
     }
   ],
   "incremental": {
-    "reused": 349,
+    "reused": 343,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 404,
+    "retained": 411,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T00:28:18.321Z",
+  "lastNewArticleAt": "2026-12-23T01:20:32.486Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
