@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-24T01:35:33.378Z",
+  "generatedAt": "2026-12-24T02:34:49.553Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1188,
+  "count": 1190,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 22
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
@@ -104,8 +104,8 @@
       "query": "\"مشروع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 10,
       "afterFilter": 5
     },
@@ -113,8 +113,8 @@
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 2,
       "afterFilter": 2
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 6
+      "beforeFilter": 26,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 9
     },
     {
@@ -287,10 +287,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
-      "query": "\"العراق\" \"أزمة السكن\"",
+      "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -299,11 +299,11 @@
       "afterFilter": 11
     },
     {
-      "query": "\"العراق\" \"ازمة السكن\"",
+      "query": "\"العراق\" \"أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 25,
       "afterFilter": 11
     },
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -506,7 +506,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -515,11 +515,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 316,
+      "beforeFilter": 329,
       "afterFilter": 30,
       "details": [
         {
@@ -945,8 +945,8 @@
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 0
             }
           ],
           "list": [
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
+          "parsedCount": 45,
           "matchedCount": 2
         },
         {
@@ -6089,6 +6089,47 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "رسالة إنسانية من كربلاء.. بناء مجمع سكني متكامل للعوائل المتعففة - بالبلدي",
+      "titleKo": "인도적 메시지, 카르발라에서 저소득 가정을 위한 주택 단지 건설",
+      "summaryKo": "카르발라에서 저소득 가정을 위한 주택 단지가 건설된다.\n이 프로젝트는 지역 사회의 복지를 증진하기 위한 인도적 노력의 일환으로 진행된다.",
+      "source": "بالبلدي",
+      "publishedAt": "2026-12-23T20:30:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAxWTR0aVU5YnpJeFhpV2NZY1VId3VPdjlCN2RSVmEzWDUyaTlPV0RJcnllTVhydF9XOWN4YVlsOW9sQmM?oc=5",
+      "query": "\"العراق\" \"مجمع سكني\"",
+      "category": "overseas",
+      "description": "رسالة إنسانية من كربلاء.. بناء مجمع سكني متكامل للعوائل المتعففة بالبلدي",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "카르발라 지역에서 저소득 가정을 위한 주택 단지 건설 계획.",
+        "프로젝트는 지역 사회의 복지 증진을 목표로 함.",
+        "건설 일정 및 예산에 대한 구체적인 정보는 미제공."
+      ],
+      "reportBullet": "2026-12-23, 카르발라, 저소득 가정을 위한 주택 단지 건설.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T02:34:49.553Z",
+      "aiInputFingerprint": "ae39fbf7e66d68a859980fb45081400804c1336bb08c882b6475382dc160002a",
+      "aiProcessedAt": "2026-12-24T02:34:49.553Z"
     },
     {
       "title": "رسالة إنسانية من كربلاء.. بناء مجمع سكني متكامل للعوائل المتعففة - شفقنا العربي",
@@ -27378,6 +27419,53 @@
       "aiProcessedAt": "2026-12-09T16:31:29.523Z"
     },
     {
+      "title": "الحكومة العراقية تخصص 25 مليار دينار لإعادة إعمار العوجة وعودة نازحيها بعد 13 عاماً - rudawarabia.net",
+      "titleKo": "이라크 정부, 알 아우자 재건에 250억 디나르 배정",
+      "summaryKo": "이라크 정부가 알 아우자 지역의 재건과 이주민 귀환을 위해 250억 디나르를 배정하였다.\n이 사업은 13년 만에 이루어지는 재건 프로젝트로, 지역 주민들의 생활 개선을 목표로 하고 있다.",
+      "source": "rudawarabia.net",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxOSnVlQWwyY2trZ3NkZkFRR281Mm5EY0xuaXZXTTdIT2xVR2NZMGM5eTBMUU8zdWgyZmlWaXlpS3ktdUZRN09hZkhDWDN0M0dWbkdsaVJ2eE9BMUdkTjR3ZzhBU2VQNm01ODNpXzdNLXhrUnZUenVwUV8yM0xodVZsRDdrZ3ZHbzJ6MThXUm1sOWI4dHVlNnRRQU9TOHNiUXY3cGV6TThOUC04bVBnUExqMloyQW9NZkVUai1fOVBzQTFyaWNSdlB3LU01QVdfTFJDUGRtSnc2d3JScU5KQWVJY3d6NFJ1QnhvdWljRTFVTm9zU2pXZDJSdXd1NUFFNnhiUkNGYTgxRFdyalV3WGdMci1ZUDZGWVplQjJ3aFI4RGVYWmlfX2tMMkN1YnMxUGR0SmlOcGtxUFN6cWNhVVdMS1RNTVlXQVFHU1FBZjJCSkRvZzRZU2x6UzI1Z3pqMjdGWU9wSGlhb3RObF9faFdPSGhUaDU2bXhiQUZFLWNxTE5EZEdkX2N1dmk5X2x3T3lzY3M3OGZ3dmRRa1g0WHY5a29GMEFGUWNHbm0yUV9LQ0g3dXczMDQzZUl2NldBWjhaNWduNnNOVFdDbmVXLVRDOElJd3p3Q2poZDBEdmxaQXJxVHFnNl9RMy1PNVdBYjFEdExvaE1IWnRKRW1SOXU0VXRGdG9xNktDVHBIU1YxcnJSeWNKdG1ObFgyeHlNczFSMU9RRnFncVl3djNWby02dkg2Z1NVRFVuVk5XQWpVLVFkUWZvWTRBb2lFUk5qN0lVdEtZcEhrSXpYUk9VcE1lTnZtRUVuOUZSMUxmazNEb2VINkc1cjl3Z2wzZUJwZE1Wa0xUSWF1b2hlZk9MeGtIZ3Nn?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "الحكومة العراقية تخصص 25 مليار دينار لإعادة إعمار العوجة وعودة نازحيها بعد 13 عاماً rudawarabia.net",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 정부, 알 아우자 재건을 위한 250억 디나르 배정",
+        "재건 프로젝트는 13년 만에 실시됨",
+        "이주민 귀환을 위한 지원 포함",
+        "지역 주민의 생활 개선 목표",
+        "재건 사업의 구체적인 일정은 미제공",
+        "기타 세부사항은 원문에 미제공"
+      ],
+      "reportBullet": "2026-12-09, 이라크 정부, 알 아우자 재건 프로젝트에 250억 디나르 배정.",
+      "reportSubBullets": [
+        "이주민 귀환 지원 포함.",
+        "지역 주민 생활 개선 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T02:34:49.553Z",
+      "aiInputFingerprint": "77305819e74955f968c2981775aff0caf0a53ced46ad4d2442d1224438457f4b",
+      "aiProcessedAt": "2026-12-24T02:34:49.553Z"
+    },
+    {
       "title": "رفع كهرباء العراق إلى 30 ألف ميكاواط الصيف المقبل.. الوزارة تعلن خطتها",
       "titleKo": "이라크, 여름철 전력 생산량 3만 메가와트 목표",
       "summaryKo": "이라크 전력부가 여름철 전력 생산량을 3만 메가와트로 늘리겠다고 발표.\n이를 위한 구체적인 계획이 수립되었다고 전해짐.\n전력 생산량 증대는 건설 및 인프라 프로젝트에 긍정적 영향을 미칠 가능성.",
@@ -34395,7 +34483,7 @@
       "summaryKo": "이라크 에너지 담당 부총리 모신 알멘달라위가 수요일에 이라크와 터키 간의 '발전의 길' 프로젝트 자금 조달 방식에 대한 초기 합의가 체결되었다고 발표하였다.",
       "source": "Hath Alyaoum",
       "publishedAt": "2026-12-24T00:15:07.000Z",
-      "publishedDateSource": "rss",
+      "publishedDateSource": "publisher",
       "url": "https://hathalyoum.net/articles/4288386",
       "query": "iraq-media-rss:hathalyoum",
       "category": "overseas",
@@ -54716,24 +54804,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 204,
-    "aiProcessed": 0,
-    "added": 0,
+    "reused": 208,
+    "aiProcessed": 2,
+    "added": 2,
     "changed": 0,
     "excluded": 4,
     "failed": 0,
-    "retained": 984,
+    "retained": 980,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-24T00:19:27.923Z",
+  "lastNewArticleAt": "2026-12-24T02:34:49.553Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 4,
     "sourceFailed": 0
   }
 }
