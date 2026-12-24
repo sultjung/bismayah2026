@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-24T07:40:10.736Z",
+  "generatedAt": "2026-12-24T08:40:55.538Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 847,
+  "count": 853,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,15 +23,6 @@
   ],
   "debug": [
     {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
@@ -41,12 +32,21 @@
       "afterFilter": 0
     },
     {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 4
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 5,
       "afterFilter": 2
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
-      "afterFilter": 46
+      "beforeFilter": 54,
+      "afterFilter": 49
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
-      "afterFilter": 44
+      "beforeFilter": 50,
+      "afterFilter": 49
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 94,
-      "afterFilter": 60
+      "beforeFilter": 98,
+      "afterFilter": 64
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 58
+      "beforeFilter": 87,
+      "afterFilter": 62
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
-      "afterFilter": 14
+      "beforeFilter": 49,
+      "afterFilter": 15
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -239,6 +239,15 @@
       "afterFilter": 24
     },
     {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 54,
+      "afterFilter": 53
+    },
+    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 60,
       "ok": true,
@@ -255,15 +264,6 @@
       "rateLimits": 0,
       "beforeFilter": 61,
       "afterFilter": 40
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 54,
-      "afterFilter": 53
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 88,
-      "afterFilter": 79
+      "beforeFilter": 89,
+      "afterFilter": 80
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -3504,6 +3504,46 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "[건설레이더] 한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상 3개 부문 서울시장 표창 - 매일일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "매일일보",
+      "publishedAt": "2026-12-24T08:17:44.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRTUFUYk4wTnBYX0dPTURZMXBOQmRlVVctZ1Q1d2trcF9pX25rMXdlV2d5Y1lfa0NlbEcwTHd4dFg4ejR4aGd0Sm5nWW9FcjBrUzllRDhIS21adzlXOGFLcWhKd2s?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[건설레이더] 한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상 3개 부문 서울시장 표창 매일일보",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
+    },
+    {
+      "title": "한화 건설부문, 서울형 친환경 공사장 관리 성과 인정받아 - 소비자가 만드는 신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "소비자가 만드는 신문",
+      "publishedAt": "2026-12-24T08:08:35.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrLWFRMDV4dVNQQXkwQVhabGJoSlBmN1A3ODZzQV9PaEZ2b2ZJeURBNHdiNWs4bHYwTHAwX1ZZU3NMTzdHeUVIZG51U1RqeE1vME5JdW1Bd3FrVmtkdXpUNEpIRjZoZnVKcWJLZkdkQktfaTQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 서울형 친환경 공사장 관리 성과 인정받아 소비자가 만드는 신문",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
+    },
+    {
       "title": "[오늘의 건설] GS건설·대우건설·IPARK현대산업개발·한화 건설부문 - 파이낸셜리뷰",
       "titleKo": "",
       "summaryKo": "",
@@ -3542,6 +3582,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T07:40:10.736Z"
+    },
+    {
+      "title": "한화 건설부문, 친환경 공사장 조성 성과…임직원 3명 서울시장 표창 - 메가경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "메가경제",
+      "publishedAt": "2026-12-24T06:24:46.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTRE5zTElqQ25wRExwbjhqRWNzaXc0VTMzdWlHc2lVSEtXYzNTWmlYYjlkbEZnaVB1UnBFSXhHTGFnNW1TSlc2M0NTQXFab2J5UVRjb1E3Ml9vRW5OOGVYUkVSTUJzV002RWxPQ2ZTdThaZ9IBckFVX3lxTFBTRE5zTElqQ25wRExwbjhqRWNzaXc0VTMzdWlHc2lVSEtXYzNTWmlYYjlkbEZnaVB1UnBFSXhHTGFnNW1TSlc2M0NTQXFab2J5UVRjb1E3Ml9vRW5OOGVYUkVSTUJzV002RWxPQ2ZTdThaZw?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 친환경 공사장 조성 성과…임직원 3명 서울시장 표창 메가경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
     },
     {
       "title": "한화 건설부문, 서울형 친환경 공사장 유공자 포상서 서울시장 표창 3건 수상 - 퍼블릭뉴스통신",
@@ -3882,6 +3942,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T02:34:49.553Z"
+    },
+    {
+      "title": "㈜한화 건설부문, '서울형 친환경 공사장' 유공자 포상서 3개 부문 서울시장 표창 - 한화그룹",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한화그룹",
+      "publishedAt": "2026-12-24T01:30:32.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FVVkxV0dHVjFUZlBkUUFOQTlWRXFVc2pIN0NQOE9xSXRHaTZjb2lyNWFnWXFZNmN2MmRYdS1CNVJFSFR3V195a0p0MlVpTGVRYXJxQ0w5azF5Njh0VDI2b0Jjem5na29ydE1UVU5jdTg4Yjh2VXk2VGtSNURhZWc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, '서울형 친환경 공사장' 유공자 포상서 3개 부문 서울시장 표창 한화그룹",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
     },
     {
       "title": "㈜한화 건설부문, ‘서울형 친환경 공사장’ 3개 부문 서울시장 표창 - 헤럴드경제",
@@ -11596,6 +11676,25 @@
       "firstSeenAt": "2026-12-06T09:29:38.735Z"
     },
     {
+      "title": "KB證, 한화·삼성·유진투자증권과 토큰증권 '동맹'...인프라부터 유통까지 맞손 - 이투데이",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "이투데이",
+      "publishedAt": "2026-12-24T07:44:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsS010X1BWUllHbmhOVGE1MFUxbzZTR0hoZFRIYTVGRm5Od0d0aDQzRHNSMnF5RTlnb3hrYTlKRjh3bFZSVGwxdXVMVzQ2N2Z6cFl6MQ?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB證, 한화·삼성·유진투자증권과 토큰증권 '동맹'...인프라부터 유통까지 맞손 이투데이",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
+    },
+    {
       "title": "KB·한화·삼성·유진투자증권, 토큰증권 사업 협력…인프라 공동 활용 추진 - 한국면세뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -14797,6 +14896,25 @@
       "firstSeenAt": "2026-12-23T06:42:09.391Z"
     },
     {
+      "title": "2330억원 이라크 컨테이너터미널 공사 따낸 대우 - 토목신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "토목신문",
+      "publishedAt": "2026-12-22T21:45:45.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Q0d4QnVpYnBZQVpmWW1BaTQydGNybEVuYlg0V3g3X0Y5UTkxdzJGYmZhRWxJbzFwRG9sS3JheHZCWHNmc21VT2hRM045Q0s1ZkJwTFNiV0NfNUl4aWVDemh6TEZmZlJP?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "2330억원 이라크 컨테이너터미널 공사 따낸 대우 토목신문",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
+    },
+    {
       "title": "“이라크서 차량 피격에 혁수대원 사망”…이란, 미국에 보복 예고 - 서울경제",
       "titleKo": "",
       "summaryKo": "",
@@ -16891,18 +17009,18 @@
     }
   ],
   "incremental": {
-    "reused": 357,
+    "reused": 362,
     "aiProcessed": 0,
-    "added": 7,
+    "added": 6,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 483,
+    "retained": 485,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-24T07:40:10.736Z",
+  "lastNewArticleAt": "2026-12-24T08:40:55.538Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
