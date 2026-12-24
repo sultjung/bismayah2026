@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-24T02:34:49.553Z",
+  "generatedAt": "2026-12-24T03:36:46.562Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 822,
+  "count": 826,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 40,
+      "beforeFilter": 38,
       "afterFilter": 32
     },
     {
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 34,
-      "afterFilter": 31
+      "beforeFilter": 36,
+      "afterFilter": 33
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 6
+      "beforeFilter": 29,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 9
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 34,
+      "beforeFilter": 36,
       "afterFilter": 11
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 75,
-      "afterFilter": 44
+      "beforeFilter": 79,
+      "afterFilter": 47
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 70,
-      "afterFilter": 45
+      "beforeFilter": 72,
+      "afterFilter": 47
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 56,
-      "afterFilter": 10
+      "beforeFilter": 54,
+      "afterFilter": 11
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
+      "beforeFilter": 51,
       "afterFilter": 5
     },
     {
@@ -284,6 +284,15 @@
       "afterFilter": 10
     },
     {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 100,
+      "afterFilter": 99
+    },
+    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 60,
       "ok": true,
@@ -293,21 +302,12 @@
       "afterFilter": 100
     },
     {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 100,
-      "afterFilter": 99
-    },
-    {
       "query": "\"한화\" \"인프라\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
+      "beforeFilter": 84,
       "afterFilter": 75
     },
     {
@@ -3504,6 +3504,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "[굿모닝! 24일 건설업계 소식] GS건설·대우건설·한화 건설부문·LH·LX하우시스·DK아시아 - 굿모닝경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "굿모닝경제",
+      "publishedAt": "2026-12-24T02:39:22.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PRVlGc2FqeWJZYVk1OVd6X0Y2d3pTWnRRZGZreDRXS2NtRVA3X3l1OVlCYzhNSkRSaDdSNnk4SW1nUHJQZVgzdndNVVJyNWRfd25fWTdNcGVEc0FQUENzZXZ5U1FBUXhZekxFRw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "[굿모닝! 24일 건설업계 소식] GS건설·대우건설·한화 건설부문·LH·LX하우시스·DK아시아 굿모닝경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T03:36:46.562Z"
+    },
+    {
       "title": "한화 건설부문, 건설현장 환경관리 성과 인정…서울시장 표창 3건 수상 - 로이슈",
       "titleKo": "",
       "summaryKo": "",
@@ -3522,6 +3542,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T02:34:49.553Z"
+    },
+    {
+      "title": "한화 건설부문, '서울형 친환경 공사장' 우수 현장 선정 - 뉴스락",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스락",
+      "publishedAt": "2026-12-24T02:17:25.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KaTdtMUNjMU9RbHI5OFVMU1NXTUhoTlJ1YW5aU3JUVWtXbjdkLVBTTFc2YmZUWlAwLUJSbmROaXRxNVYzMUdkVmViV1BLY0trRS1sNFdXY1BydF90eWFKNUhucUJxS3VPblRHdA?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, '서울형 친환경 공사장' 우수 현장 선정 뉴스락",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T03:36:46.562Z"
     },
     {
       "title": "한화 건설부문, 친환경 공사장 3개 부문서 서울시장 표창 - 컨슈머타임스",
@@ -11331,6 +11371,25 @@
       "firstSeenAt": "2026-12-24T02:34:49.553Z"
     },
     {
+      "title": "KB증권, 한화·삼성·유진투자증권과 맞손…토큰증권 인프라 협력 추진 - 직썰",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "직썰",
+      "publishedAt": "2026-12-24T00:48:45.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zbkNNcmxWc09qM0NXQkpSUlNOZTlHNDVmaUFjTGFGZjk2aWxTdTVSajQtdlBTVTdCMTdGN3ZNaEd4U1UzUW8ya2huSnRwUzVaT1hIc1AwaGxOTXkyNDZnVFFEanpwRlZV0gFsQVVfeXFMUDBKRHBpZF9ockdiNERFemZMdWRXcVBwV0hxSEhOc2dTdEVJNDJwTHFNcGp0RTA1S0RmazZwbmVka3BmN2VjSzZZbE51Zm13MHVTQ3VVWEJreXUtcTlqelE3dmVQWm5yU3c3S2gw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB증권, 한화·삼성·유진투자증권과 맞손…토큰증권 인프라 협력 추진 직썰",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T03:36:46.562Z"
+    },
+    {
       "title": "KB證, 삼성·한화·유진과 '토큰증권 동맹'…인프라·상품개발 협력 - 글로벌이코노믹",
       "titleKo": "",
       "summaryKo": "",
@@ -14177,6 +14236,25 @@
       "source": "더구루",
       "publishedAt": "2026-12-24T02:17:52.000Z",
       "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3X0FEb1dSeHdIVWZVTngwaTdVLW4xNTVGdldIM25CSE43eTNuT3FFb0trdmh4RVEwTXYyM1c3OE9SdWdMRTZzUE1jWFJnWmc0U0JTZkMzUHZIVW5uWFJpQ3VJSQ?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "현대로템, 이라크 국방 수장 만나 'K2 세일즈'…9조 잭팟 기대감 고조 더구루",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T03:36:46.562Z"
+    },
+    {
+      "title": "현대로템, 이라크 국방 수장 만나 'K2 세일즈'…9조 잭팟 기대감 고조 - 더구루",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더구루",
+      "publishedAt": "2026-12-24T02:17:52.000Z",
+      "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8waEVQaFh1VEhUU2tXYzFEU0JZMnVlUVF1WWdFa1pPZjdEUmt3TWJ6NzVJMTZkRmlseDZtYjAtSGtnV2hZS3RVSHUxTC1oODNwUk43ck5OdWxqQ0xaUXV1ZE5WTHI2QQ?oc=5",
       "query": "\"이라크\" \"사업\"",
       "category": "domestic",
@@ -16398,24 +16476,24 @@
     }
   ],
   "incremental": {
-    "reused": 338,
+    "reused": 349,
     "aiProcessed": 0,
-    "added": 17,
+    "added": 4,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 467,
+    "retained": 473,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-24T02:34:49.553Z",
+  "lastNewArticleAt": "2026-12-24T03:36:46.562Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
