@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-24T09:41:39.808Z",
+  "generatedAt": "2026-12-24T10:39:03.446Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 858,
+  "count": 862,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -37,7 +37,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
-      "afterFilter": 50
+      "beforeFilter": 52,
+      "afterFilter": 51
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 28,
       "afterFilter": 15
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 5,
       "afterFilter": 2
     },
     {
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 8
+      "beforeFilter": 26,
+      "afterFilter": 9
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 39,
-      "afterFilter": 14
+      "beforeFilter": 37,
+      "afterFilter": 12
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 62
+      "beforeFilter": 85,
+      "afterFilter": 61
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -209,7 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 48,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
+      "beforeFilter": 50,
       "afterFilter": 5
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 60,
-      "afterFilter": 40
+      "afterFilter": 39
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 100
+      "afterFilter": 99
     },
     {
       "query": "\"한화 건설부문\"",
@@ -302,15 +302,6 @@
       "afterFilter": 100
     },
     {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 80
-    },
-    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
@@ -318,6 +309,15 @@
       "rateLimits": 0,
       "beforeFilter": 60,
       "afterFilter": 20
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 89,
+      "afterFilter": 80
     }
   ],
   "articles": [
@@ -3524,6 +3524,26 @@
       "firstSeenAt": "2026-12-24T09:41:39.808Z"
     },
     {
+      "title": "건설현장도 친환경 경쟁···한화 건설부문, 서울시장 표창 3명 배출 - 스마트비즈",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "스마트비즈",
+      "publishedAt": "2026-12-24T08:35:26.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BQ2d4U2E3elRXZmVva2VYWEpyMVM5cDQ4YlFzWkdvc3NoTVM2RjZNdmc3UnJZVzQtWTJ2VmlNS3Z4Q2QteEc4SThGZHc1UW52NG53RHJkTnJQeXVOdDdMNjNSSzVkOWE5WUdwbw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "건설현장도 친환경 경쟁···한화 건설부문, 서울시장 표창 3명 배출 스마트비즈",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T10:39:03.446Z"
+    },
+    {
       "title": "[건설레이더] 한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상 3개 부문 서울시장 표창 - 매일일보",
       "titleKo": "",
       "summaryKo": "",
@@ -3582,6 +3602,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T09:41:39.808Z"
+    },
+    {
+      "title": "한화 건설부문, '서울형 친환경 공사장' 유공자 포상서 3개 부문 서울시장 표창 - 내외뉴스통신",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "내외뉴스통신",
+      "publishedAt": "2026-12-24T07:50:36.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZ1FOV3Y1VG5pd3gzdHVfNWxZSUIxVkh1dFAtSHFpZWtPYTF4R2RhSHRBMEUwYTNMRTBKR040emFldUFzdmJCMEpyeExYeWNDTWtJM1l4R01CbngwVnpZNlZGTFF0eFREOWpROVdn?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, '서울형 친환경 공사장' 유공자 포상서 3개 부문 서울시장 표창 내외뉴스통신",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T10:39:03.446Z"
     },
     {
       "title": "[오늘의 건설] GS건설·대우건설·IPARK현대산업개발·한화 건설부문 - 파이낸셜리뷰",
@@ -11908,6 +11948,25 @@
       "firstSeenAt": "2026-12-24T02:34:49.553Z"
     },
     {
+      "title": "KB·한화·삼성·유진證, 토큰증권 협력…인프라 공유·교차판매 추진 - 파이낸셜뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-24T01:14:58.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84TUNoUXpUOC1GSGtidTR2anA3UFd4QVk0cGFhSlM5eXoxZERqMzI4cS1kcENTcHpKTUtQYVp4ZldGOUFtME9NT0RVWTBKaEw2QWFUQzZwS3Jpdw?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB·한화·삼성·유진證, 토큰증권 협력…인프라 공유·교차판매 추진 파이낸셜뉴스",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T10:39:03.446Z"
+    },
+    {
       "title": "KB·한화·삼성·유진證, 토큰증권 협력…인프라 공유·교차판매 추진 - 뉴스1",
       "titleKo": "",
       "summaryKo": "",
@@ -14906,6 +14965,25 @@
       "source": "더구루",
       "publishedAt": "2026-12-24T00:25:50.000Z",
       "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkMy1RZk4xNGNKdnBGUVZyejNmR1ZwcEsySU9XcFdFTmZEREpWd0lneUxLbGNsYlZaZDg0QVNUQWhUeWJNNmZtTGNyVFY1Rm9UOHVhRkhReUF5a1AtUUdFeUEtOA?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "'천궁-II 도입' 이라크 軍당국, 신형 대드론시스템 탐지·격추 역량 검증 더구루",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T10:39:03.446Z"
+    },
+    {
+      "title": "'천궁-II 도입' 이라크 軍당국, 신형 대드론시스템 탐지·격추 역량 검증 - 더구루",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더구루",
+      "publishedAt": "2026-12-24T00:25:50.000Z",
+      "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95T290T2pPdUEwaWRiYXoydjlFTmtZb0kxN2psSUM2bUwzQTk2cG5XMmVNeWtuYmhsRHpiYzJJdG0yY2FmcW5ZNmx2XzZDYTlOVWFwY0FIUTNJdi1jSE1Vaw?oc=5",
       "query": "\"이라크\" \"사업\"",
       "category": "domestic",
@@ -17110,22 +17188,22 @@
   "incremental": {
     "reused": 365,
     "aiProcessed": 0,
-    "added": 5,
-    "changed": 1,
+    "added": 4,
+    "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 487,
+    "retained": 493,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-24T09:41:39.808Z",
+  "lastNewArticleAt": "2026-12-24T10:39:03.446Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
