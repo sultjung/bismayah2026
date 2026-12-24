@@ -1,13 +1,13 @@
 {
   "category": "politicalActors",
   "label": "이라크 정치세력 동향",
-  "generatedAt": "2026-12-24T00:19:27.923Z",
+  "generatedAt": "2026-12-24T08:49:20.754Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 90,
   "translatedBy": "openai",
   "politicalActorMinScore": 38,
-  "count": 2144,
+  "count": 2155,
   "queries": [
     "\"الإطار التنسيقي\"",
     "\"قوى الإطار التنسيقي\"",
@@ -61,8 +61,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 16
+      "beforeFilter": 17,
+      "afterFilter": 17
     },
     {
       "query": "\"تحالف الإطار التنسيقي\"",
@@ -92,7 +92,7 @@
       "afterFilter": 30
     },
     {
-      "query": "\"دولة القانون\" \"العراق\"",
+      "query": "\"نوري المالكي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -101,11 +101,11 @@
       "afterFilter": 30
     },
     {
-      "query": "\"نوري المالكي\"",
+      "query": "\"دولة القانون\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -124,7 +124,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 1
     },
     {
@@ -142,8 +142,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 6
+      "beforeFilter": 4,
+      "afterFilter": 4
     },
     {
       "query": "\"تيار الفراتين\"",
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 29
     },
     {
       "query": "\"الاتحاد الوطني الكردستاني\"",
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 26
+      "beforeFilter": 28,
+      "afterFilter": 27
     },
     {
       "query": "\"الانتخابات العراقية\"",
@@ -356,10 +356,10 @@
       "query": "\"المفوضية العليا للانتخابات\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 9,
-      "afterFilter": 1
+      "afterFilter": 0
     }
   ],
   "articles": [
@@ -2426,7 +2426,7 @@
       "titleKo": "이라크 하즈볼라, 총리의 즉흥적 결정 비판",
       "summaryKo": "이라크 하즈볼라가 총리의 결정이 조정 프레임워크 회의에서 합의된 내용과 일치하지 않는다고 주장함.",
       "source": "المصري اليوم",
-      "publishedAt": "2026-12-15T20:42:00.000Z",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SS21nYndsNGotTGxZSkR3dklEb1RuZnY4OFJSOTJLUndLeTJZWWU2SEthdVBCQW9lSU5VZldFMC0tSUtIWFlSRk85X3NITDNyYVZGcXI3Vi1ZNi1QN3Y0?oc=5",
       "query": "\"الإطار التنسيقي\"",
@@ -10795,6 +10795,52 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics"
     },
     {
+      "title": "الزيدي يؤكد عزم الحكومة على بناء دولة القانون والعدالة - موقع كلمة الإخباري",
+      "titleKo": "이라크 정부, 법치와 정의 국가 건설 의지 표명",
+      "summaryKo": "이라크 정부는 법치와 정의 국가 건설에 대한 의지를 재확인하였다.\n이와 관련하여 법치국가연합의 지도자인 말리키가 발언하였다.",
+      "source": "موقع كلمة الإخباري",
+      "publishedAt": "2026-12-24T07:05:42.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wdDdYLUtiMkRtUFhOT2dTTl8tY0ZBZkNJbE1KMG1nWWxVZEQ2NDFUdXFVSm52bGRWN05EVFliTFRwZ05xejFhWDJKWDJXVVVK?oc=5",
+      "query": "\"دولة القانون\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "الزيدي يؤكد عزم الحكومة على بناء دولة القانون والعدالة موقع كلمة الإخباري",
+      "relevanceScore": 76,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:법치국가연합/말리키",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "법치국가연합",
+        "말리키"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "이라크 정부의 법치와 정의 국가 건설 의지 재확인",
+        "법치국가연합의 말리키 지도자 발언",
+        "정치적 안정과 법치주의 강조"
+      ],
+      "reportBullet": "2026-12-24, 이라크 정부, 법치와 정의 국가 건설 의지 표명.",
+      "reportSubBullets": [
+        "법치국가연합의 말리키가 발언.",
+        "정치적 안정과 법치주의 강조."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "43a91f7b5b7031cac5a302ccf49eac42c8c12ab80a3d0e6b65c41e4ea329aefe",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
       "title": "ما بعد جرف الصخر.. حصر السلاح يختبر تماسك الإطار التنسيقي والحكومة تتهيأ لإعادة النازحين - جريدة المدى",
       "titleKo": "이라크 정부, 무기 통제 및 난민 재정착 준비",
       "summaryKo": "이라크 정부는 무기 통제를 통해 조정 프레임워크의 결속력을 시험하고 있다.\n또한, 난민 재정착을 위한 준비 작업이 진행 중이다.",
@@ -12849,6 +12895,54 @@
       "firstSeenAt": "2026-12-08T06:45:07.356Z",
       "aiInputFingerprint": "953a47f6ca965c8f3ee90ac7ae19a51046314d90fb8020482645b5c241e047c2",
       "aiProcessedAt": "2026-12-08T06:45:07.356Z"
+    },
+    {
+      "title": "اجتماع لجنة أصول بنك الإستثمار القومي - بنكي",
+      "titleKo": "국가투자위원회 자산위원회 회의 개최",
+      "summaryKo": "이라크 국가투자위원회 자산위원회가 회의를 개최하였다.\n이번 회의에서는 자산 관리와 관련된 여러 가지 안건이 논의되었다.",
+      "source": "بنكي",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wTnFYRHFlUVY3RG5XWTIxMjVxWWhQSVFkVWtsV1ZUNUc0bFRQc2htRFFHaUF3SkZBM2kwZ3Q1bW1GcXVUSHRJ?oc=5",
+      "query": "\"لجنة الاستثمار\" \"مجلس النواب\"",
+      "category": "politicalActors",
+      "description": "اجتماع لجنة أصول بنك الإستثمار القومي بنكي",
+      "relevanceScore": 76,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "의회",
+        "감사"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "회의에서 자산 관리 방안이 논의됨.",
+        "자산위원회 구성원들이 참석함.",
+        "자산 관리의 중요성에 대한 의견 교환.",
+        "회의 결과는 향후 정책 결정에 반영될 예정.",
+        "자산 관리의 효율성을 높이기 위한 방안 모색."
+      ],
+      "reportBullet": "2026-12-07, 이라크 국가투자위원회, 자산위원회 회의 개최.",
+      "reportSubBullets": [
+        "자산 관리 방안 논의.",
+        "자산 관리의 중요성 강조."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "a1f08bd601af4bf09ae6084a289d143afa51c940f047b9a30408a96085b56344",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
     },
     {
       "title": "الصدر يستعيد زمام المبادرة في الشارع... عودة سياسية من خارج البرلمان؟ - annahar.com",
@@ -20210,6 +20304,54 @@
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
+      "title": "الزيدي: تحرك الحكومة لإنهاء تهريب النفط يشمل كركوك وأربيل والسليمانية ولا يقتصر على جرف النصر - وكالة موازين نيوز",
+      "titleKo": "이라크 정부, 석유 밀수 방지 조치 확대",
+      "summaryKo": "이라크 정부가 석유 밀수 방지를 위한 조치를 강화하고 있으며, 이는 커르쿠크, 에르빌, 수레마니야 지역을 포함한다.\n이번 조치는 주로 자프르 알나스르 지역에 국한되지 않는다.",
+      "source": "وكالة موازين نيوز",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYRUtPSVBSQzRqOTJnM1hiMTRadmlVNnNwZnkyLWdqeVZlX19hazFLOE9VSldudVVfTVdlM3hSUllIcUJJN2R0UUNIdENwajh3WVhaX3RVUldoMzE5ZklF?oc=5",
+      "query": "\"لجنة النزاهة\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "الزيدي: تحرك الحكومة لإنهاء تهريب النفط يشمل كركوك وأربيل والسليمانية ولا يقتصر على جرف النصر وكالة موازين نيوز",
+      "relevanceScore": 76,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "이라크 정부",
+        "의회"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "이라크 정부의 석유 밀수 방지 조치가 커르쿠크, 에르빌, 수레마니야로 확대됨.",
+        "이번 조치는 자프르 알나스르 지역에만 국한되지 않음.",
+        "정부의 밀수 방지 노력은 지역 경제에 긍정적인 영향을 미칠 것으로 예상됨.",
+        "석유 밀수 방지 조치는 이라크의 에너지 자원 보호를 목표로 함.",
+        "정부의 조치가 지역 내 석유 산업의 안정성을 높일 것으로 기대됨."
+      ],
+      "reportBullet": "11.19, 이라크 정부, 석유 밀수 방지 조치 확대.",
+      "reportSubBullets": [
+        "커르쿠크, 에르빌, 수레마니야 지역 포함.",
+        "자프르 알나스르 지역에 국한되지 않음."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "fcc275b1aa5c1dc0228321a8bdbe5f893f31584a612dc5d2111f5d06ad21d109",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
       "title": "عضو بنزاهة البرلمان الاتحادي: موازنة 2027 تتضمن 120 ألف درجة وظيفية غير كافية - Kurdistan24",
       "titleKo": "이라크 의회, 2027년 예산안 12만 개 일자리 포함",
       "summaryKo": "이라크 의회 의원이 2027년 예산안에 포함된 12만 개의 일자리가 충분하지 않다고 언급.\n이는 국가의 고용 문제를 심화시킬 가능성이 있음.\n2027년 예산안에 포함된 일자리 수가 부족하다는 지적.\n고용 문제 해결을 위한 추가 조치 필요성.\n예산안의 사회적 영향에 대한 우려.\n일자리 수가 국가의 고용 수요를 충족하지 못할 가능성.\n추가적인 고용 창출 방안 모색 필요.\n이번 주 고용 문제에 대한 논의가 활발해질 것으로 예상.\n고용 문제 해결을 위한 정책 변화가 건설 및 투자 사업에 영향을 미칠 수 있음.\n고용 문제 해결을 위한 정책적 대응 필요.",
@@ -25434,6 +25576,95 @@
       "aiProcessedAt": "2026-12-10T08:50:05.694Z"
     },
     {
+      "title": "«حزب الله» يعتزم «شل بغداد» بنشر 2000 سيارة - الشرق الأوسط",
+      "titleKo": "헤즈볼라, 바그다드 마비 계획 발표",
+      "summaryKo": "헤즈볼라가 바그다드를 마비시키기 위해 2000대의 차량을 배치할 계획을 발표했다.\n이 계획은 이란과의 관계가 깊은 친이란 세력과 관련이 있다.",
+      "source": "الشرق الأوسط",
+      "publishedAt": "2026-12-24T01:44:47.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNaHY2ckdPZUo2VEp0WnBqb2RyemhBQi1wM09KbFlXNUt0VDBPcTVvZUhOSmctVEdwWFhJR3VmbC1EUXdfbTJmUnEyMnJBQlpPYmpjaXppb3hna2tVZEw1dGptTFRhZ1VCTG5TMWp3V2NfbUFEOFhVNm9QZWttYnZkeFRpNC1fY0s5X044TEtjSUhSN19fYVB5WGFLYUlqbEhEaXlIeTIzWjZMS29sUWRraERHWjJmU1NGNTZ5WTdYOTZ1RGxseENVWENqSVEtYlVNN1VnZy1iT3RfRzBkSy1JY2tmR3Q2ekhtZWJQamQ1YVMzMjJhd0hyTEV4Y0dIWWoxZnoyYkNqM3BpYmxYQzBIZ3hSNzBhcWd4X1J0ZnBIa1ZmVXpad1VNdV96a1JreGdjQ3B6MmZFSlRsWC1RNVFhYVBtWFVUYTZFaHplUzJJQURpV09uVGt4ei1oNHJDWDhVTUhiNUw1LXlpaks1SnZyRVFfV2Rtb3JLYm9PN3hkZzRVa0k4bUlfM0p3M1dmMzc4RkhKSTRCanExdXRmOG9yVXBjblppSDNUbEFZTmhtaXRvQTdnclB3M3Bza0l3T0hYQjYxVzVVdU1Ka1FhMDUyNW1Nbkh0RFppSzZNcElpYW1ROGdfOGl1R2YwN3lOOWdkNzZpaQ?oc=5",
+      "query": "\"كتائب حزب الله\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "«حزب الله» يعتزم «شل بغداد» بنشر 2000 سيارة الشرق الأوسط",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "헤즈볼라가 바그다드에서의 활동을 강화할 계획.",
+        "2000대의 차량을 배치하여 도시를 마비시키려는 의도.",
+        "친이란 세력과의 연관성 확인.",
+        "바그다드의 치안 상황에 대한 우려 증가.",
+        "지역 내 정치적 긴장감 고조.",
+        "PMF와의 관계가 이 계획에 영향을 미칠 가능성."
+      ],
+      "reportBullet": "2026-12-24, 헤즈볼라, 바그다드 마비 계획 발표.",
+      "reportSubBullets": [
+        "2000대 차량 배치 계획.",
+        "친이란 세력과의 관계 확인."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "5e14c5a20301ef28fd2e592d87fe98929ea37d527ef895482ddbfbcce4b7c2aa",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
+      "title": "حرب ايرانية على ناقلات النفط العراقي.. حليفة الاطار التنسيقي تهدد أرزاق 45 مليون عراقي - NIRIJ",
+      "titleKo": "이라크 석유 수송선에 대한 이란의 공격 위협",
+      "summaryKo": "이란의 공격이 이라크 석유 수송선에 대한 위협으로 부각되고 있다.\n조정프레임워크의 동맹이 4500만 이라크인의 생계를 위협하고 있다는 경고가 제기되었다.",
+      "source": "NIRIJ",
+      "publishedAt": "2026-12-23T21:15:36.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZHlPeS1MY2kzM0dNaEh4YURoUXI4X0lkSlFWWXc5WHpLWDZOdF81U0diTk1uNFdwN0sxejkydjB6OWs4SVlYSVR3ZWZNTkZjNFVPTFhLeG1teUoydUhVNl9NeEtqYXBUdjk5OE1fN1hPVXkzTmZfMHV2N09RbnFpdFVEUEhrZ3dkOHp2NmNjcmMyaEdZeUE5RnFRajE3RGJJUW5TSE9hdDB6NlJjTnhDUDU4ZGxwV3FJeXg4M0YyNEY0WVdGMklRNmJzWkRfMy1TMHJPNXA5VGFGbi1qSDg3bTFxSi1Rc092eGdLSVhKSmtsMXhBUUNSNi15QkxQUkxUeEJTVjhaM1VjQVFwNEZ3T19ndWVDMDZuazdKMENQdkpIV0RxY0NjYzR4eE56WlYtV2NTcWFOYW15RGFsUC1QOEVqZmxGQmtVTEpqNw?oc=5",
+      "query": "\"قوى الإطار التنسيقي\"",
+      "category": "politicalActors",
+      "description": "حرب ايرانية على ناقلات النفط العراقي.. حليفة الاطار التنسيقي تهدد أرزاق 45 مليون عراقي NIRIJ",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:조정프레임워크"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "조정프레임워크"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "이란의 공격이 이라크 석유 수송선에 대한 위협으로 나타남.",
+        "조정프레임워크의 동맹이 이란의 공격을 지지하고 있음.",
+        "4500만 이라크인의 생계에 부정적인 영향을 미칠 가능성이 있음."
+      ],
+      "reportBullet": "2026-12-23, 조정프레임워크, 이란의 석유 수송선 공격 위협 경고.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "6abb059092a9a40a3c5beadaaf069af9d8b3fcc365ae581797967c6ebf6a6cab",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
       "title": "«حرب الناقلات» تغضب الزيدي... وإيران ترفض تحييد العراق - جريدة الجريدة الكويتية",
       "titleKo": "이라크, 전쟁과 관련된 긴장 고조",
       "summaryKo": "이라크의 정치적 긴장이 고조되고 있으며, 이란은 이라크의 중립성을 거부하고 있다.\n이란의 입장은 이라크 내 친이란 세력과의 관계를 더욱 복잡하게 만들고 있다.",
@@ -25569,6 +25800,92 @@
       "firstSeenAt": "2026-12-24T00:19:27.923Z",
       "aiInputFingerprint": "ea8572a3f416c5ad3387663fbdd2d4cc9030d4c9faf4ea2462d64f4d86f140de",
       "aiProcessedAt": "2026-12-24T00:19:27.923Z"
+    },
+    {
+      "title": "رئيس مجلس الأمة الكويتي بالإنابة يستقبل نائب الرئيس العراقي - كونا",
+      "titleKo": "쿠웨이트 국회의장 대행, 이라크 부통령 접견",
+      "summaryKo": "쿠웨이트 국회의장 대행이 이라크 부통령과의 회담을 진행하였다.\n이 회담은 양국 간의 협력 강화를 위한 논의가 포함되었다.",
+      "source": "كونا",
+      "publishedAt": "2026-12-23T17:02:11.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XT2cyR083ZnB6NEJNUVF1UGVuY2xMRHZPUXNNTXZucGZxdGI4bDk0S19wRm55ejkxSVZOV3RTM2d6T1ZETFpGXzZLOUxVdGM1TzRRMG9SQ1J1QQ?oc=5",
+      "query": "\"نوري المالكي\"",
+      "category": "politicalActors",
+      "description": "رئيس مجلس الأمة الكويتي بالإنابة يستقبل نائب الرئيس العراقي كونا",
+      "relevanceScore": 66,
+      "priority": "watch",
+      "matchedRules": [
+        "정치세력:법치국가연합/말리키"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "법치국가연합",
+        "말리키"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "쿠웨이트 국회의장 대행과 이라크 부통령 간의 회담 진행",
+        "양국 간의 협력 강화를 위한 논의 포함"
+      ],
+      "reportBullet": "2026-12-23, 쿠웨이트 국회의장 대행, 이라크 부통령 접견.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "79f57d9715e78067a8ee721800c8191af36d64e415dbd4a72379574008e40311",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
+      "title": "الزيدي يلمّح لمسؤولية إيران عن الهجمات على سفن قبالة العراق - أخبار 24",
+      "titleKo": "이라크 근처 선박 공격에 대한 이란의 책임 암시",
+      "summaryKo": "이라크 정치인 알제이디가 이란의 선박 공격 책임을 암시하는 발언을 했다.\n이란과의 긴장 관계가 심화되고 있는 가운데, 이란의 군사적 개입에 대한 우려가 커지고 있다.",
+      "source": "أخبار 24",
+      "publishedAt": "2026-12-23T14:40:43.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOckUtcG4wZmN3NEVnT0dPZHR0OVdoM0pwS29jUXh1dG5KUTBVVTAwUDhrcnNzTnV4LU9DOUxiQWhTOTc4dFpZaWJNQXR0Z1NQSXZ5QjBuUGFnbHQ4cDlWeFhjZFRtSW9paHZUckotdHIzdE9OaXNRVWo4TDJRN0pqNllnZ0tVS2dTNU9nU3Fkb2hYS29aekgwWDlnUGNUUFRTNmtWbWFBaWptdVlubTdDaFY2VWFnYjlJR0cxR0hTSUF5OGJyM0dYbFVmNm9NY0pRTTdybWoyLUxVSzNnSnBYWVdQTXdBSVk2RkpvSkZTWEZZbXNVTVVGaUZNankzbzlLbGRaSjA4ZFNrM1NqSHJxUnFjRDFwZVprWFAwa3E4YU1seFVCbTdOS2ZEektZcVpNa2tzNE1lSXRzT3VmT05KVXBDcGFvcjhPb3J6RGVUM3JlR3JxN05nVUl0MW1SV3FLQ3RrRC1wYnRJd2ZhdDRYSHQ0TF9HYUlsR3haTXFuQTVySm1SeWo5c3l3MDZDdTF4VHVkUlJKRDhMYjRobUVvdVZ3dWZhZ1lGVGpjV3RGQVBUdUp3Q1lNeDVQNUo5aklKRUZCVkp0UjEySzhNcWlWTWsyZ1U1RGxfdzJwUUM1bi1ZVk9xalpndTJrLUxlckFPVlBkdGRkcTM5cXJBUzNJOEN1WU1lbTlPcFVPTUdR?oc=5",
+      "query": "\"هادي العامري\"",
+      "category": "politicalActors",
+      "description": "الزيدي يلمّح لمسؤولية إيران عن الهجمات على سفن قبالة العراق أخبار 24",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "알제이디는 이란의 공격이 이라크의 해양 안전에 위협이 된다고 언급.",
+        "이란의 군사적 개입이 이라크 내 정치적 불안정을 초래할 수 있다고 경고.",
+        "선박 공격 사건이 이란과의 외교 관계에 부정적인 영향을 미칠 것으로 예상."
+      ],
+      "reportBullet": "2026-12-23, 이라크 정치인, 이란의 선박 공격 책임 암시.",
+      "reportSubBullets": [
+        "이란의 군사적 개입에 대한 우려 증가.",
+        "이란과의 긴장 관계 심화."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "e459d069ced7b9623f09d4afdd30575c5d5ab738a3451a15ff655b47c7417b9c",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
     },
     {
       "title": "العراق یكلّف لجنة برئاسة هادي العامري بمتابعة الاعتداءات على السفن العراقية - خبرگزاری مهر",
@@ -29494,16 +29811,16 @@
       "aiProcessedAt": "2026-12-17T01:24:55.193Z"
     },
     {
-      "title": "كتائب حزب الله العراقية.. من هي وما تداعيات قرارات الزيدي الأخيرة تجاهها؟ - Euronews",
-      "titleKo": "이라크 친이란 무장단체, 최근 결정의 영향은?",
-      "summaryKo": "이라크의 친이란 무장단체인 카타이브 헤즈볼라에 대한 최근 결정이 논의되고 있다.\n이 결정은 이라크 내 정치적 긴장과 관련이 있으며, 무장단체의 활동에 영향을 미칠 것으로 예상된다.",
-      "source": "Euronews",
+      "title": "كتائب حزب الله العراقية.. من هي وما تداعيات قرارات الزيدي الأخيرة تجاهها؟ - Euronews.com",
+      "titleKo": "이라크 하즈볼라, 최근 지디의 결정과 그 영향",
+      "summaryKo": "최근 이라크 하즈볼라에 대한 지디의 결정이 주목받고 있다.\n이 결정은 하즈볼라의 활동에 중대한 영향을 미칠 것으로 예상된다.",
+      "source": "Euronews.com",
       "publishedAt": "2026-12-16T19:19:42.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdS1IVUFULWpIZHZncUpPdWtPS1NtOTNlckxZOUd4b3RBZlFtVTZDdkdudkNMcGtVM09iR0xnbkVqcmVtOHduWUFlRGlRSElzTXpxUFBydm5yQjF2YWpKa3FDY0l0cDBpUmpQNl90bHNERmxuaTJiNm5tOHNxR2VWbEZHbjlWQnFYYlVUNS1ORUgzVnRjdnNvR2I5clZ4OHpyWDBJ?oc=5",
       "query": "\"كتائب حزب الله\" \"العراق\"",
       "category": "politicalActors",
-      "description": "كتائب حزب الله العراقية.. من هي وما تداعيات قرارات الزيدي الأخيرة تجاهها؟ Euronews",
+      "description": "كتائب حزب الله العراقية.. من هي وما تداعيات قرارات الزيدي الأخيرة تجاهها؟ Euronews.com",
       "relevanceScore": 66,
       "priority": "normal",
       "matchedRules": [
@@ -29516,14 +29833,14 @@
       ],
       "reportCategory": "politics",
       "detailsKo": [
-        "카타이브 헤즈볼라의 최근 결정이 이라크 정치에 미치는 영향 분석.",
-        "친이란 세력의 활동과 관련된 정치적 긴장 증가.",
-        "무장단체의 활동에 대한 정부의 대응 방안 논의."
+        "지디의 결정이 하즈볼라의 군사적 및 정치적 입지에 영향을 미칠 것으로 보인다.",
+        "하즈볼라의 활동이 이란과의 관계에 따라 달라질 가능성이 있다.",
+        "이번 결정은 이라크 내 정치적 긴장을 고조시킬 수 있다."
       ],
-      "reportBullet": "12.16, 이라크 정치, 카타이브 헤즈볼라에 대한 결정 논의.",
+      "reportBullet": "12.16, 이라크 하즈볼라, 지디의 결정에 따른 영향 분석.",
       "reportSubBullets": [
-        "최근 결정이 무장단체의 활동에 미치는 영향 분석.",
-        "정치적 긴장과 관련된 정부의 대응 방안 논의."
+        "하즈볼라의 군사적 활동에 대한 제약 가능성.",
+        "이란과의 관계 변화에 따른 정치적 긴장 증가."
       ],
       "reportImplication": "",
       "weeklySignal": "",
@@ -29535,8 +29852,8 @@
       "reportUsefulness": "watch",
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-16T21:41:33.424Z",
-      "aiInputFingerprint": "31f04da8f135eaeb53a6b60355290bc96950dd74ee56c2bba4c26542f1446561",
-      "aiProcessedAt": "2026-12-23T08:45:30.489Z"
+      "aiInputFingerprint": "fdb75eab1ed942ae7cab2f40fb945987ae7a4f38666220656c73867e1e149a32",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
     },
     {
       "title": "إلغاء 3 ألوية بالحشد العراقي.. إعادة هيكلة أمنية أم ضغط على السلاح الإستراتيجي؟ - الجزيرة نت",
@@ -31151,50 +31468,6 @@
       "aiProcessedAt": "2026-12-16T03:38:12.418Z"
     },
     {
-      "title": "العراق: رئيس الوزراء يأمر بدمج عناصر كتائب حزب الله بهيئة الحشد الشعبي الرسمية \"خلال 72 ساعة\" - France 24",
-      "titleKo": "이라크: 총리, 카타이브 헤즈볼라 요소를 공식 하시드 샤비에 통합 지시",
-      "summaryKo": "이라크 총리가 카타이브 헤즈볼라의 요소들을 공식 하시드 샤비에 통합하라는 지시를 내렸다.\n이 통합은 72시간 이내에 이루어질 예정이다.",
-      "source": "France 24",
-      "publishedAt": "2026-12-15T17:55:33.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxPMkd3U0Fha2lDSXo0S09mQU5OR1hZbFRQRGFTYjNUeXJSYXBfdzFfUFE3RGN6Uld3STNxODEzTnBRWTVBUE5MOUM3S2FUMFRhVTB1Nnc3cVBNSnhlcjk1OGl6S1dpWWNBNkNUMUktZ0JxQndxd01ZSEFMN1BlYm9IWThneFFTU3VaR0hqVnRDOGRpYW8zWnNwcU1YeVhTNTM5UlBXUVBaMzVOS2tKdjNpRGtmOS1kUnRweEI0WURUUm9sQWdHelNNT1p5RnhkMEhKZWxLVUxQZzd1YXBQQjNwWDliN3dkQXNmRG1TV29YQ3ZrWEhRUHk4dlFiU1UwcXJRelMyczVKc3lBQTJRRDVQUnc4dlM5a1FoLW5KdmFFclZlOXRPRTdmV3B3MWVneHJwaGp4cHJ3Z19qWEF5NkI3MFZ1bFhaUHRtWjc2UnVDblJ1NTFIaFJyT3J4Q0hfUDhUZ0g4Q0NtMF9MN1NmT1hoMUZsWGo0TkFSa3lmeXZ6TElENWpqSlBHSWdROV9oMkxPTERXc0xLalpLLVhhWEJKZzlBWTFGMkhNMTBiQUN3U0kwSW9uYUo2dkZtZFZMMGJrZGt0TmV6aGhDbTlqODJ5ZTFSX2VpdEtTSk9jQzFxNThjRjNOeGdvcElkVTY4Rjd0TnVySXJIb1lHaWFJeDJ4U0tHb29RVTM3TTJhV05zRjFTdlRva0Q3YzhMY1Y3b29MTVQwVEFUOXk4a3ZoTHNSMmhibmJ3LXNaY2xuaEc2RnRWS0VKR3lnOUFjU21ENDdDcmVDYWxiTmZReGZqcERpdDlXQ3R3ZC1YZHE2ZmpKdFY0TFZnQXRfMUFnQV9tYkRna0FQel9heFV1bVJOOWZZQ2FrQWxlUVBwdmE5QXh1X3cxRTZ1bmc2TTdqQWJvamFUaElRaFRIT2ZmS3FManFTdnU4ajM0MFZORGpFTmpVSFRLc3VqdElCVG1ZMHNKRW1BeEhHWS0tT3hpbE9JZmE2aEtBR0liVWVXRUFqRFBJNzlRS21xcUl3?oc=5",
-      "query": "\"كتائب حزب الله\" \"العراق\"",
-      "category": "politicalActors",
-      "description": "العراق: رئيس الوزراء يأمر بدمج عناصر كتائب حزب الله بهيئة الحشد الشعبي الرسمية \"خلال 72 ساعة\" France 24",
-      "relevanceScore": 66,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:친이란/PMF"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "친이란",
-        "PMF"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "총리의 통합 지시는 하시드 샤비의 공식적인 구조 내에서 이루어질 예정이다.",
-        "카타이브 헤즈볼라는 친이란 성향의 무장단체로 알려져 있다."
-      ],
-      "reportBullet": "2026-12-15, 이라크 총리, 카타이브 헤즈볼라 요소 통합 지시.",
-      "reportSubBullets": [
-        "통합은 72시간 이내에 완료될 예정이다.",
-        "하시드 샤비의 공식적인 구조 내에서 진행된다."
-      ],
-      "reportImplication": "",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-16T03:38:12.418Z",
-      "aiInputFingerprint": "1e5e46d272d0ff16ca3444c8191fb905fca83a102ec9e35e96fe32e1ed5c810e",
-      "aiProcessedAt": "2026-12-16T03:38:12.418Z"
-    },
-    {
       "title": "رئيس الوزراء العراقي يأمر بحل كتائب حزب الله ودمج مقاتليها في الحشد الشعبي - Masrawy",
       "titleKo": "이라크 총리, 하즈드 알샤비에 카타이브 하즈볼라 통합 명령",
       "summaryKo": "이라크 총리가 하즈드 알샤비에 카타이브 하즈볼라를 통합하라는 명령을 내렸다.\n이 조치는 이라크 내 무장 세력의 통합을 목표로 한다.",
@@ -31614,6 +31887,50 @@
       "firstSeenAt": "2026-12-15T14:58:51.465Z",
       "aiInputFingerprint": "e4f98845ee1b3b03ff6506e3e18c3e06f5b0bd3a0bd32c5adfeea7230d8d5c4d",
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
+    },
+    {
+      "title": "العراق: رئيس الوزراء يأمر بدمج عناصر كتائب حزب الله بهيئة الحشد الشعبي الرسمية \"خلال 72 ساعة\" - France 24",
+      "titleKo": "이라크: 총리, 카타이브 헤즈볼라 요소를 공식 하시드 샤비에 통합 지시",
+      "summaryKo": "이라크 총리가 카타이브 헤즈볼라의 요소들을 공식 하시드 샤비에 통합하라는 지시를 내렸다.\n이 통합은 72시간 이내에 이루어질 예정이다.",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxPMkd3U0Fha2lDSXo0S09mQU5OR1hZbFRQRGFTYjNUeXJSYXBfdzFfUFE3RGN6Uld3STNxODEzTnBRWTVBUE5MOUM3S2FUMFRhVTB1Nnc3cVBNSnhlcjk1OGl6S1dpWWNBNkNUMUktZ0JxQndxd01ZSEFMN1BlYm9IWThneFFTU3VaR0hqVnRDOGRpYW8zWnNwcU1YeVhTNTM5UlBXUVBaMzVOS2tKdjNpRGtmOS1kUnRweEI0WURUUm9sQWdHelNNT1p5RnhkMEhKZWxLVUxQZzd1YXBQQjNwWDliN3dkQXNmRG1TV29YQ3ZrWEhRUHk4dlFiU1UwcXJRelMyczVKc3lBQTJRRDVQUnc4dlM5a1FoLW5KdmFFclZlOXRPRTdmV3B3MWVneHJwaGp4cHJ3Z19qWEF5NkI3MFZ1bFhaUHRtWjc2UnVDblJ1NTFIaFJyT3J4Q0hfUDhUZ0g4Q0NtMF9MN1NmT1hoMUZsWGo0TkFSa3lmeXZ6TElENWpqSlBHSWdROV9oMkxPTERXc0xLalpLLVhhWEJKZzlBWTFGMkhNMTBiQUN3U0kwSW9uYUo2dkZtZFZMMGJrZGt0TmV6aGhDbTlqODJ5ZTFSX2VpdEtTSk9jQzFxNThjRjNOeGdvcElkVTY4Rjd0TnVySXJIb1lHaWFJeDJ4U0tHb29RVTM3TTJhV05zRjFTdlRva0Q3YzhMY1Y3b29MTVQwVEFUOXk4a3ZoTHNSMmhibmJ3LXNaY2xuaEc2RnRWS0VKR3lnOUFjU21ENDdDcmVDYWxiTmZReGZqcERpdDlXQ3R3ZC1YZHE2ZmpKdFY0TFZnQXRfMUFnQV9tYkRna0FQel9heFV1bVJOOWZZQ2FrQWxlUVBwdmE5QXh1X3cxRTZ1bmc2TTdqQWJvamFUaElRaFRIT2ZmS3FManFTdnU4ajM0MFZORGpFTmpVSFRLc3VqdElCVG1ZMHNKRW1BeEhHWS0tT3hpbE9JZmE2aEtBR0liVWVXRUFqRFBJNzlRS21xcUl3?oc=5",
+      "query": "\"كتائب حزب الله\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "العراق: رئيس الوزراء يأمر بدمج عناصر كتائب حزب الله بهيئة الحشد الشعبي الرسمية \"خلال 72 ساعة\" France 24",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "총리의 통합 지시는 하시드 샤비의 공식적인 구조 내에서 이루어질 예정이다.",
+        "카타이브 헤즈볼라는 친이란 성향의 무장단체로 알려져 있다."
+      ],
+      "reportBullet": "2026-12-15, 이라크 총리, 카타이브 헤즈볼라 요소 통합 지시.",
+      "reportSubBullets": [
+        "통합은 72시간 이내에 완료될 예정이다.",
+        "하시드 샤비의 공식적인 구조 내에서 진행된다."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T03:38:12.418Z",
+      "aiInputFingerprint": "1e5e46d272d0ff16ca3444c8191fb905fca83a102ec9e35e96fe32e1ed5c810e",
+      "aiProcessedAt": "2026-12-16T03:38:12.418Z"
     },
     {
       "title": "العراق يلغي 3 ألوية بالحشد الشعبي وكتائب حزب الله تصف القرار بـ\"الانفعالي\" - الجزيرة نت",
@@ -40786,50 +41103,6 @@
       "aiProcessedAt": "2026-12-17T01:24:55.193Z"
     },
     {
-      "title": "رسمياً.. \"إبداع كربلاء\" ينسحب من ائتلاف الإعمار والتنمية - شبكة الساعة",
-      "titleKo": "카라발라, 재건 발전 연합에서 공식 탈퇴",
-      "summaryKo": "카라발라의 '이브라드'가 재건 발전 연합에서 공식적으로 탈퇴하였다.\n이로 인해 연합의 구조와 향후 활동에 변화가 예상된다.\n카라발라의 '이브라드' 탈퇴 결정\n재건 발전 연합의 향후 방향성 변화 가능성\n연합의 내부 구조에 미치는 영향 가능성.\n향후 정치적 연합의 재편성 필요.\n이번 주 정치적 연합의 변화가 감지됨.\n건설 및 투자 사업에 대한 정치적 불확실성 증가.\n재건 발전 연합의 정치적 영향력 감소 우려.",
-      "source": "شبكة الساعة",
-      "publishedAt": "2026-11-30T11:40:14.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQNlFCVF9ncFIzUHZHZ1Vuc3hVYWVSTWJCR2cxV0UyUlMxUXcwQWM2aWFmdXl4VFFMVkp3RjU1aVg2M3JOWFQ1XzRiR3NPVGxBU2ZJbWU0R003ZXZyXzVUS0NEcGJVOC10NGZEN3ZPUWgwMmYtNlpENWQ1ZUZIa011bWYza2QyREVhUzJWWkdwbm1TS1BMX1VSczN2b1llQi1NSXgzTERqNGRNdjI1clJlMkJLVFlMck5TZ1ZPXy1CWnpGTVhoMTFfazhNOE5lUE9LcTFabGd6TzZhVUVQa0JuZWhULXMtNW5wR04zUXhIdUVORzVIRkJ4Ui0xRmZNN3YxTmhWS1ZZb0psTXNCZ1FHWGVGaS01WktUcXVxcTNHVEJaYzFtVmVuZS0zNWVWcjlDcXlxTmN5WDNJU0M2TkZodVdHal9QZloxYndDdWdUcDJGekxzSFBUWDc4N3ptT1BRWmNCU2Flb0lGdHNXbE1CdWhTUk85cXJtaXU0WHBScTJybEJCV1BtTThIdGFTZkozb1c1ZWFxWmoxRTExTVJOZFAxczdTeG43bFA0MF9uc2lqdGhq?oc=5",
-      "query": "\"ائتلاف الإعمار والتنمية\"",
-      "category": "politicalActors",
-      "description": "رسمياً.. \"إبداع كربلاء\" ينسحب من ائتلاف الإعمار والتنمية شبكة الساعة",
-      "relevanceScore": 66,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:알수다니/재건발전"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "알수다니",
-        "재건발전"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "카라발라의 '이브라드' 탈퇴 결정",
-        "재건 발전 연합의 향후 방향성 변화 가능성"
-      ],
-      "reportBullet": "11.30, 카라발라, 재건 발전 연합 탈퇴 결정.",
-      "reportSubBullets": [
-        "연합의 내부 구조에 미치는 영향 가능성.",
-        "향후 정치적 연합의 재편성 필요."
-      ],
-      "reportImplication": "재건 발전 연합의 정치적 영향력 감소 우려.",
-      "weeklySignal": "이번 주 정치적 연합의 변화가 감지됨.",
-      "possibleImpact": "건설 및 투자 사업에 대한 정치적 불확실성 증가.",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-01T09:23:54.684Z",
-      "aiInputFingerprint": "d4432ccadaabf0214bcf4cff20f46cd598d85a98030cd0b7f0f09473fa44d0b3",
-      "aiProcessedAt": "2026-12-01T09:23:54.684Z"
-    },
-    {
       "title": "منصور مسعود بارزاني أبرز المتهمين.. تقرير رسمي يدين كردستان بتهريب نفط الشمال - الترا العراق",
       "titleKo": "쿠르드 자치정부, 북부 석유 밀수 혐의로 공식 보고서 발표",
       "summaryKo": "쿠르드 자치정부가 북부 석유 밀수와 관련된 공식 보고서를 발표하였다.\n보고서에는 주요 인물로 만수르 바르자니가 지목되었다.\n쿠르드 자치정부의 석유 밀수 혐의에 대한 공식 보고서 발표\n만수르 바르자니가 주요 혐의자로 지목됨\n보고서는 쿠르드 지역의 석유 밀수 문제를 다룸\n보고서에서 만수르 바르자니가 주요 혐의자로 지목됨.\n쿠르드 지역의 석유 밀수 문제에 대한 심각성을 강조.\n이번 주 쿠르드 자치정부의 석유 밀수 혐의가 정치적 논란을 일으킬 가능성.\n쿠르드 자치정부의 석유 밀수 혐의가 지역 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.\n쿠르드 자치정부의 석유 밀수 문제는 지역 정치 및 경제에 중대한 영향을 미칠 가능성.",
@@ -41083,6 +41356,50 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-01T09:23:54.684Z",
       "aiInputFingerprint": "016850695a559f0d851d62d59728d6198a1542fda0194d5ee557733bd17126ee",
+      "aiProcessedAt": "2026-12-01T09:23:54.684Z"
+    },
+    {
+      "title": "رسمياً.. \"إبداع كربلاء\" ينسحب من ائتلاف الإعمار والتنمية - شبكة الساعة",
+      "titleKo": "카라발라, 재건 발전 연합에서 공식 탈퇴",
+      "summaryKo": "카라발라의 '이브라드'가 재건 발전 연합에서 공식적으로 탈퇴하였다.\n이로 인해 연합의 구조와 향후 활동에 변화가 예상된다.\n카라발라의 '이브라드' 탈퇴 결정\n재건 발전 연합의 향후 방향성 변화 가능성\n연합의 내부 구조에 미치는 영향 가능성.\n향후 정치적 연합의 재편성 필요.\n이번 주 정치적 연합의 변화가 감지됨.\n건설 및 투자 사업에 대한 정치적 불확실성 증가.\n재건 발전 연합의 정치적 영향력 감소 우려.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQNlFCVF9ncFIzUHZHZ1Vuc3hVYWVSTWJCR2cxV0UyUlMxUXcwQWM2aWFmdXl4VFFMVkp3RjU1aVg2M3JOWFQ1XzRiR3NPVGxBU2ZJbWU0R003ZXZyXzVUS0NEcGJVOC10NGZEN3ZPUWgwMmYtNlpENWQ1ZUZIa011bWYza2QyREVhUzJWWkdwbm1TS1BMX1VSczN2b1llQi1NSXgzTERqNGRNdjI1clJlMkJLVFlMck5TZ1ZPXy1CWnpGTVhoMTFfazhNOE5lUE9LcTFabGd6TzZhVUVQa0JuZWhULXMtNW5wR04zUXhIdUVORzVIRkJ4Ui0xRmZNN3YxTmhWS1ZZb0psTXNCZ1FHWGVGaS01WktUcXVxcTNHVEJaYzFtVmVuZS0zNWVWcjlDcXlxTmN5WDNJU0M2TkZodVdHal9QZloxYndDdWdUcDJGekxzSFBUWDc4N3ptT1BRWmNCU2Flb0lGdHNXbE1CdWhTUk85cXJtaXU0WHBScTJybEJCV1BtTThIdGFTZkozb1c1ZWFxWmoxRTExTVJOZFAxczdTeG43bFA0MF9uc2lqdGhq?oc=5",
+      "query": "\"ائتلاف الإعمار والتنمية\"",
+      "category": "politicalActors",
+      "description": "رسمياً.. \"إبداع كربلاء\" ينسحب من ائتلاف الإعمار والتنمية شبكة الساعة",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:알수다니/재건발전"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "알수다니",
+        "재건발전"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "카라발라의 '이브라드' 탈퇴 결정",
+        "재건 발전 연합의 향후 방향성 변화 가능성"
+      ],
+      "reportBullet": "11.30, 카라발라, 재건 발전 연합 탈퇴 결정.",
+      "reportSubBullets": [
+        "연합의 내부 구조에 미치는 영향 가능성.",
+        "향후 정치적 연합의 재편성 필요."
+      ],
+      "reportImplication": "재건 발전 연합의 정치적 영향력 감소 우려.",
+      "weeklySignal": "이번 주 정치적 연합의 변화가 감지됨.",
+      "possibleImpact": "건설 및 투자 사업에 대한 정치적 불확실성 증가.",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-01T09:23:54.684Z",
+      "aiInputFingerprint": "d4432ccadaabf0214bcf4cff20f46cd598d85a98030cd0b7f0f09473fa44d0b3",
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
@@ -44843,6 +45160,54 @@
       "aiInputFingerprint": "4d22955c68490bd98645525bad854084980f3f784a3abb1e79615a6e513006b0",
       "aiProcessedAt": "2026-11-26T02:50:37.503Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "اعتقال قائد سابق في قضية مخدرات يحرج الحشد الشعبي العراقي رغم محاولات التبرؤ - Amwaj.media",
+      "titleKo": "이라크, 마약 사건으로 하시드 샤비 대원 체포",
+      "summaryKo": "이라크에서 하시드 샤비의 전 지도자가 마약 사건으로 체포됨.\n이 사건은 하시드 샤비의 명성에 부정적인 영향을 미치고 있으며, 해당 조직은 사건과의 연관성을 부인하고 있음.",
+      "source": "Amwaj.media",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRUUzZDeDZBblpLZnJyZ21tc2U2N01CaUFuZU53WXVkQ3BnX0E2azB3LWZldVE3Mjh3Z3d1QkFsM0owdklkaEhERzBBM3RoenRYRWw5N3RmM2xIc1Vybk9jUUwzV2ctb3E2T29uU2JIVTJjZ09fQVBaQUFJTFNQdW1XQ3dpLXZuWVBLc2g3bGEydEpUMDlfUg?oc=5",
+      "query": "\"منظمة بدر\"",
+      "category": "politicalActors",
+      "description": "اعتقال قائد سابق في قضية مخدرات يحرج الحشد الشعبي العراقي رغم محاولات التبرؤ Amwaj.media",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "하신드 샤비의 전 지도자가 마약 사건으로 체포됨.",
+        "체포된 인물은 하시드 샤비의 명성에 부정적인 영향을 미침.",
+        "하시드 샤비는 사건과의 연관성을 부인하고 있음.",
+        "사건 발생일은 2026년 11월 23일.",
+        "체포는 이라크 내에서 이루어짐.",
+        "해당 사건은 정치적 논란을 일으킬 가능성이 있음."
+      ],
+      "reportBullet": "11.23, 이라크, 하시드 샤비 전 지도자 마약 사건으로 체포.",
+      "reportSubBullets": [
+        "하시드 샤비는 사건과의 연관성을 부인함.",
+        "사건은 하시드 샤비의 명성에 부정적 영향을 미침."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "b05d677d9ddd40e8e34ed96169c2f39e85251593e0194f1a0ffb3de09f6fec50",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
     },
     {
       "title": "بالفيديو / اللجنة العليا العراقية المصرية المشتركة تختتم أعمال دورتها الرابعة بتوقيع عدة مذكرات تفاهم ثنائية. - Facebook",
@@ -57836,6 +58201,96 @@
       "aiProcessedAt": "2026-12-12T10:31:16.427Z"
     },
     {
+      "title": "الزيدي: ماضون في بناء دولة قوية يحكمها القانون وتسودها العدالة - شبكة الساعة",
+      "titleKo": "이라크, 법치국가 건설 의지 표명",
+      "summaryKo": "이라크의 법치국가연합 소속 정치인 알자이디가 강력한 법치국가 건설을 위한 의지를 밝혔다.\n그는 정의가 지배하는 국가를 만들기 위해 지속적으로 노력할 것이라고 강조했다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-24T08:08:50.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOOWRDcEUxRTZ4WW12d3R5QmRBSUV0WVNnVFNla09VR3loQXdCMWUtUTN1X2hHeV9lbjllMldDTW8zd1JDbmJJSl9rd1hhWW1vSHpOSVJHdUo1QWJrcHJlT3BDUmNRa1g2NkQxRTlZbWZ1blJsMERVZjZVYndDSng0Um1oSUNOVlJpRDk0ckJ4ZzdHZlVkSUxjeWFOajFjZGpOVzdlUTBRV2pkR0tsLWJoaWxTeXppM0RWOHNlS2ZIa05zcFVzVGtqcnJfRC1QNEJmcF9LWkFVOExvVlhEM2s2Snc4ZU9walI2ZXdwYXNDNG5wcG96UkF4dHZHb05jRFdWMndZb2poLVJOU01pNDlWcXFJY0xqWll2NjhtTm9xM1BBNmlQTHNLTkhBeGJqLXNEcVZPcWxWbmV2V0wySmgtbFZyN0NOVnJWUExrS2o2WEVlbXl6bHliMmhaeVNiV1hxaHpwOS01U29mblNDTUFEUV9HcGFmNHdXZlFEc3pseXJ4ajNBTmdNUnZKQVRlZE9ERG00Rl83QU5fak9rN01qbWFIM29LbHdYeEZPblYyZmdZVGhHaElxWk85dDhmSWZnWGpJcUhxMXplNDBmaVpTdk9STXk4QzJNLVVVNmFYQU8tYy03TmJNdGNHbTUxT3FERkFyN3Rzdw?oc=5",
+      "query": "\"دولة القانون\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "الزيدي: ماضون في بناء دولة قوية يحكمها القانون وتسودها العدالة شبكة الساعة",
+      "relevanceScore": 58,
+      "priority": "watch",
+      "matchedRules": [
+        "정치세력:법치국가연합/말리키"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "법치국가연합",
+        "말리키"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "알자이디, 법치국가 건설 의지 표명.",
+        "정의가 지배하는 국가 목표.",
+        "법치국가연합 소속 정치인.",
+        "지속적인 노력 강조."
+      ],
+      "reportBullet": "2026-12-24, 법치국가연합, 법치국가 건설 의지 표명.",
+      "reportSubBullets": [
+        "알자이디, 정의가 지배하는 국가 목표 강조."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "bf38665bbd087d8638d5d423c7d202f3c0c0904737297450864121c33f97a547",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
+      "title": "هادي العامري ينفي تكليفه بمهمة في إيران لاحتواء هجمات الناقلات - ميدل ايست اونلاين",
+      "titleKo": "하디 알아미리, 이란에서의 임무 부여 부인",
+      "summaryKo": "하디 알아미리는 이란에서의 선박 공격 대응 임무를 맡지 않았다고 발표하였다.\n이란 내의 정치적 상황과 관련된 발언으로, 이란 정부와의 관계에 대한 논란이 예상된다.",
+      "source": "ميدل ايست اونلاين",
+      "publishedAt": "2026-12-24T05:40:42.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPWGdHQ0tHejFxS0RyX1VPTnREM3l2dEhWaWktcmgxSzNYc2VFekp6VmV3aGZ1WHhDUlBQX21CTmg5U3IzSmt0MjN4R3RZaTlVOTdleHRYR0xsSmI4blg0Z2xNVHJDZzNjd0pwYmNCT0VCRmRhRmtaTlNobkE1OFA0a1hKMEZmLVQwc2tPem5kaExuLUQzRjFJR1NaSXdNQTdzOEotdkI2clB2YTVYSk9GWjR3NnM5RTNTSVcweVEtZks0SzBZNno0d2oxU0xzSUl4RW9ZOEFVYmFEblM4bmpFU2Y3YnMyNVBDalJQeTdBUWdBM056TFFBYWZ2d283dHVRRGMwMDZrZV9mWS1QVUJmdUJyVl9IbTY2MUZOeUZSRDdtZXcxRlBIT1BVMF9XV1I5SWc4Wjd5cVNmNjNiWEkwbjNqZ1kxT1lpZjB5Q1RicndkRHNSREFtNEFzQTRONkJSTk5VNXpNYnZ1TjhLeENfU0FWRDNkTUZDYzltdllhalY4RFVuaEhEanhNU1VpOVA0RUpfdEpiV3VpZXJaMWRvMmV3WDUzVTVjbWowQUpqaXV2MDVMajRlSTlUT1ZDWTEtWFNscmNJVmVONjJNWGtuSzk0aW95TEliMkc3MjhVb2cxQ3YtYV93RFNaTjdjdnZHOFpqLUZBS0ljZw?oc=5",
+      "query": "\"منظمة بدر\"",
+      "category": "politicalActors",
+      "description": "هادي العامري ينفي تكليفه بمهمة في إيران لاحتواء هجمات الناقلات ميدل ايست اونلاين",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "하디 알아미리",
+        "친이란",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "하디 알아미리, 이란에서의 임무 부여를 부인함.",
+        "선박 공격 대응과 관련된 논의가 진행 중임.",
+        "이란 정부와의 관계가 주목받고 있음.",
+        "친이란 정치세력의 입장이 반영된 발언으로 해석됨.",
+        "이란 내 정치적 긴장감이 지속되고 있음."
+      ],
+      "reportBullet": "2026-12-24, 하디 알아미리, 이란에서의 임무 부여 부인.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "0e5adeb37423863de97b1f6527baa57ed820060168aa264b9f1dc0e442a1c3c2",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
+    },
+    {
       "title": "هجمات ناقلات النفط.. الزيدي يوفد العامري إلى إيران - اخبارك نت",
       "titleKo": "이라크, 친이란 세력의 이란 방문",
       "summaryKo": "이라크의 친이란 정치세력인 알자이디가 이란으로의 고위급 대표단을 파견하였다.\n이란 방문은 최근 발생한 유조선 공격과 관련이 있는 것으로 보인다.",
@@ -58325,6 +58780,48 @@
       "firstSeenAt": "2026-12-22T21:40:27.333Z",
       "aiInputFingerprint": "ad0358f34cf6f91b792f445f1244f1ca4abe81daa23796c2116c93de04db4faf",
       "aiProcessedAt": "2026-12-22T21:40:27.333Z"
+    },
+    {
+      "title": "العامري يدين القصف الأمريكي ويطالب بمحاسبة المتسببين وإعادة تقييم العلاقة مع واشنطن - Kurdistan24",
+      "titleKo": "알아미리, 미국의 공습을 비난하고 책임자 처벌 요구",
+      "summaryKo": "이라크 정치인 알아미리가 미국의 공습을 강력히 비난하며, 책임자 처벌과 미국과의 관계 재평가를 촉구하였다.",
+      "source": "Kurdistan24",
+      "publishedAt": "2026-12-22T11:32:42.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxON0Voc2NjTnRBMDBUcEJTVFJ2Z1BkTE9FcDBtWlVQQ0MwcDlLSzF3VWVKLTFOXzR2QXhyaDFEbEdodkVGQnRPWHZtYUtsOTc4dC0zOXlHUS1Xa3F5U1ZvcEtfVGxVemFuYUdaQXl4US1CdUwxM0dWZk9YOVRIWEhmRDhVeUlDOG9JejUyWUoxcFY4UW1GSjZKXzBBZk1NczRiYlNxOVZ0c1F1aGtFQ1IxbmxyMW14LVRnWk12TE5jOHc2ZmRROW1uanFJaFNDbUs5NTZUaVRJNE9qTVBuQ3dCdGpaVlRNSi1KTVo2bmxsZ3E2c1hBYU5fNUNnYmRha1ZwLTE5eHNjYVc2aGFDbmtxdWI4c3Z4RWZzci1TRDhnRy03ZnF4Mndhem5NV1MxV1RKRS12Mk9qWHlUcTlNQWlWSV82OTZrZjQ2ZlVaSkJEdnVERFhRS0FOc0JqRldXY3doVDZJaWkyS3liZmc2bFlZdXFBVmZWVlZoVURNVjd3Z1ZKR1Z6bGF0TUQ4M1h5dWZHQVJJRC1od0NEVnM3SjFuVW52b0RuSi1XLXRwbEg3bklTQ09YVlBXUTJhZ0I5UVpBRWRRQzFUOTJHeTdrZGs1emZYeUdmNzJsSmE4dU1FZ2FTbHIxdjl2d3Z4cnZab084TkpfSmpzcVFlZnZyRzFSV3hoZmQ4VWh2eFl4Mmk1X21uekJGOWlIUWJFM0IyRUtQaFlMYWlRUGhVbXZNMFlqMy1DV3ZpZnJfUV9LdGt2MzRicHRVejNqU1laVlU2V0xpR1Y2b21tWUFpLUpuVm5ITTREenVmRXdwMGtFOVZwazhDUzdSVHBYRmVFYS0wTXQ1TnYxVzBuRUhEZVE5cGo1bEZGUmY0V3hkSUp3ajNvcTREanF6NEE?oc=5",
+      "query": "\"منظمة بدر\"",
+      "category": "politicalActors",
+      "description": "العامري يدين القصف الأمريكي ويطالب بمحاسبة المتسببين وإعادة تقييم العلاقة مع واشنطن Kurdistan24",
+      "relevanceScore": 58,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "알아미리",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "알아미리는 미국의 공습에 대한 강한 반발을 표명하였다.",
+        "그는 공습의 책임자를 처벌해야 한다고 주장하였다.",
+        "미국과의 관계를 재평가할 필요성을 강조하였다."
+      ],
+      "reportBullet": "12.22, 알아미리, 미국 공습 비난 및 책임자 처벌 요구.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T08:49:20.754Z",
+      "aiInputFingerprint": "f8712f85baa7729ff3960862ba423f9cbabe8a42b8d791eeeb3d0dbeb7443dbd",
+      "aiProcessedAt": "2026-12-24T08:49:20.754Z"
     },
     {
       "title": "العامري يدين القصف الأمريكي ويطالب بمحاسبة المتسببين وإعادة تقييم العلاقة مع واشنطن - Kurdistan24",
@@ -91050,20 +91547,20 @@
     }
   ],
   "incremental": {
-    "reused": 612,
-    "aiProcessed": 8,
-    "added": 7,
-    "changed": 0,
+    "reused": 609,
+    "aiProcessed": 13,
+    "added": 11,
+    "changed": 1,
     "excluded": 0,
     "failed": 1,
-    "retained": 1525,
+    "retained": 1534,
     "pending": 1,
     "deferred": 0
   },
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   },
   "pendingArticles": [
@@ -91091,7 +91588,7 @@
       "firstSeenAt": "2026-12-18T08:12:23.941Z"
     }
   ],
-  "lastNewArticleAt": "2026-12-24T00:19:27.923Z",
+  "lastNewArticleAt": "2026-12-24T08:49:20.754Z",
   "collectionStatus": "partial",
   "apiError": ""
 }

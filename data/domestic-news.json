@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-24T08:40:55.538Z",
+  "generatedAt": "2026-12-24T08:49:20.754Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -23,7 +23,7 @@
   ],
   "debug": [
     {
-      "query": "\"한화\" \"이라크\"",
+      "query": "비스마야",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
@@ -32,11 +32,11 @@
       "afterFilter": 0
     },
     {
-      "query": "비스마야",
+      "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
-      "afterFilter": 49
+      "beforeFilter": 55,
+      "afterFilter": 50
     },
     {
       "query": "\"한화 건설부문\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 25,
       "afterFilter": 14
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 37,
+      "beforeFilter": 35,
       "afterFilter": 12
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 62
+      "beforeFilter": 85,
+      "afterFilter": 61
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 49,
-      "afterFilter": 15
+      "beforeFilter": 50,
+      "afterFilter": 14
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
-      "afterFilter": 53
+      "beforeFilter": 53,
+      "afterFilter": 51
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 69
+      "beforeFilter": 82,
+      "afterFilter": 68
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 61,
-      "afterFilter": 40
+      "afterFilter": 41
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -8399,16 +8399,16 @@
       "firstSeenAt": "2026-12-01T23:48:27.719Z"
     },
     {
-      "title": "한화 건설부문, 수처리 사업 키운다…8805억원 규모 3개 사업 확보 - https://www.sisaworld.kr/",
+      "title": "한화 건설부문, 수처리 사업 키운다…8805억원 규모 3개 사업 확보 - sisaworld.kr",
       "titleKo": "",
       "summaryKo": "",
-      "source": "https://www.sisaworld.kr/",
+      "source": "sisaworld.kr",
       "publishedAt": "2026-11-20T08:00:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGM3E2dUJpdnJ5a25SYTNSR2R2UE9CT3pCNWNIa1FVY3JYdEFZWXZOUlViTFdtRWRUOFNZTFNLWVBJamFSeGl1TElwNzlPSHMzSkVlRUMySUhMWFJxbDdLclE3RWctNjNGeWc?oc=5",
-      "query": "\"한화\" \"건설\"",
+      "query": "\"한화 건설부문\"",
       "category": "domestic",
-      "description": "한화 건설부문, 수처리 사업 키운다…8805억원 규모 3개 사업 확보 https://www.sisaworld.kr/",
+      "description": "한화 건설부문, 수처리 사업 키운다…8805억원 규모 3개 사업 확보 sisaworld.kr",
       "relevanceScore": 75,
       "priority": "high",
       "matchedRules": [
@@ -17009,10 +17009,10 @@
     }
   ],
   "incremental": {
-    "reused": 362,
+    "reused": 367,
     "aiProcessed": 0,
-    "added": 6,
-    "changed": 0,
+    "added": 0,
+    "changed": 1,
     "excluded": 0,
     "failed": 0,
     "retained": 485,
@@ -17026,7 +17026,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
