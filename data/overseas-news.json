@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-23T23:38:07.299Z",
+  "generatedAt": "2026-12-24T00:19:27.923Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1186,
+  "count": 1188,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -205,16 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"شركة هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -225,6 +216,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"شركة هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Bismayah\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 12
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 25,
       "afterFilter": 6
     },
     {
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 14,
       "afterFilter": 9
     },
     {
@@ -287,7 +287,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
+    },
+    {
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 25,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -295,15 +304,6 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 11
-    },
-    {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
       "beforeFilter": 24,
       "afterFilter": 11
     },
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 9
     },
     {
@@ -394,8 +394,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 3
+      "beforeFilter": 10,
+      "afterFilter": 4
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -407,15 +407,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 6
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -423,6 +414,15 @@
       "rateLimits": 0,
       "beforeFilter": 23,
       "afterFilter": 12
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 19,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -542,6 +542,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"رئيس هيئة الاستثمار\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 0
+    },
+    {
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
@@ -549,15 +558,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 19
-    },
-    {
-      "query": "\"رئيس هيئة الاستثمار\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 0
     },
     {
       "query": "\"حيدر مكية\"",
@@ -608,17 +608,17 @@
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
+      "beforeFilter": 329,
       "afterFilter": 30,
       "details": [
         {
@@ -886,7 +886,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 44,
+          "parsedCount": 45,
           "matchedCount": 0
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 45,
           "matchedCount": 2
         },
         {
@@ -16256,7 +16256,7 @@
       "titleKo": "국방부와 국가투자위원회, 부동산 개발 프로젝트 추진을 위한 공동 메커니즘 마련",
       "summaryKo": "국방부와 국가투자위원회가 부동산 개발 프로젝트를 추진하기 위한 공동 메커니즘을 설정하였다.\n이 조치는 이라크 내 건설 및 개발 사업의 활성화를 목표로 한다.\n국방부와 국가투자위원회 간 협력 체계 구축.\n부동산 개발 프로젝트의 원활한 진행을 위한 방안 마련.\n부동산 개발 사업의 효율성을 높이기 위한 조치로 해석.\n이라크 내 건설 및 개발 사업 확대 가능성.\n부동산 개발 프로젝트의 추진은 이라크 건설 시장에 긍정적인 영향을 미칠 것으로 예상.",
       "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-05T15:03:00.000Z",
+      "publishedAt": "2026-12-04T15:03:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rXzJKbHhLODd5Sl9ubjdSbVRlQ3NfcTJBdHBpeXpZdHdfSTVWYXJEeV9QaVcyX2ZPd3g5MndiQmxNbFp3S0RPOEpwbmM?oc=5",
       "query": "\"العراق\" \"مشاريع سكنية\"",
@@ -31508,6 +31508,47 @@
     },
     {
       "title": "قيادي بحزب الجيل: الشركات المصرية أمام فرص واعدة في إعادة الإعمار بالعراق - بوابة أخبار اليوم الإلكترونية",
+      "titleKo": "이라크 재건에서 이집트 기업의 기회",
+      "summaryKo": "이집트의 정치인에 따르면, 이집트 기업들이 이라크 재건 프로젝트에서 유망한 기회를 맞이하고 있다.\n이라크의 건설 및 인프라 분야에서 외국 기업의 참여가 증가하고 있으며, 이집트 기업들도 이 기회를 활용할 수 있을 것으로 보인다.",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVXBCWEFVSEo2WXpsOHdHTUx4M0tiZWZ2T1JLRmJQTnFCWk9vMDVkaDRZRkhaUHR2RkFybnBybDV3bm51RzlkUHkyYlNTZjNEWXBHVkUtV3ZkMmpZU1ZsSXlTcW9zSjhlbmhmdkZnVHN4Qmg3Q0ctU3J4QzNWeFE0LVJUbmdRUVJXeEpBTzEwT1BMLWRiQ0VIWmI1cUhjWFdweVlSQmkzQ1NRVDZXNThEdmphSGlpY3RHTHVqN1h2Ykl6aUxNdmtiTGZ5dndZNDhZSDRYeGtWaE1qeHFtcURjZkg4T04wNHFBYnpiLUh4cmF4Tkd1?oc=5",
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "قيادي بحزب الجيل: الشركات المصرية أمام فرص واعدة في إعادة الإعمار بالعراق بوابة أخبار اليوم الإلكترونية",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이집트 정치인이 이라크 재건 프로젝트에 대한 이집트 기업의 기회를 강조함.",
+        "이라크의 건설 및 인프라 분야에서 외국 기업의 참여가 증가하고 있음.",
+        "이집트 기업들이 이라크 재건에 참여할 가능성이 있음."
+      ],
+      "reportBullet": "2026-11-24, 이집트 정치인, 이라크 재건 프로젝트에서 이집트 기업의 기회 강조.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 40,
+      "importance_score": 40,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T00:19:27.923Z",
+      "aiInputFingerprint": "250d382bc1e6d54ed5a67cbaeb09bd0e68be1f3b83295f218b0c9cfd690102be",
+      "aiProcessedAt": "2026-12-24T00:19:27.923Z"
+    },
+    {
+      "title": "قيادي بحزب الجيل: الشركات المصرية أمام فرص واعدة في إعادة الإعمار بالعراق - بوابة أخبار اليوم الإلكترونية",
       "titleKo": "이집트 기업, 이라크 재건 사업에서 기회 모색",
       "summaryKo": "이집트의 한 정치인은 이라크 재건 사업에서 이집트 기업들이 유망한 기회를 가지고 있다고 언급함.\n이라크의 건설 및 인프라 프로젝트에 대한 관심이 높아지고 있는 상황.",
       "source": "بوابة أخبار اليوم الإلكترونية",
@@ -34347,6 +34388,56 @@
       "firstSeenAt": "2026-12-23T22:36:30.276Z",
       "aiInputFingerprint": "d383ed470da31c51d301e177e207262e4f6c987e1b7eb93faef209127bede155",
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
+    },
+    {
+      "title": "العراق وتركيا يتفقان مبدئياً على آلية تمويل مشروع \"طريق التنمية\"",
+      "titleKo": "이라크와 터키, '발전의 길' 프로젝트 자금 조달 방식에 대한 초기 합의",
+      "summaryKo": "이라크 에너지 담당 부총리 모신 알멘달라위가 수요일에 이라크와 터키 간의 '발전의 길' 프로젝트 자금 조달 방식에 대한 초기 합의가 체결되었다고 발표하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-24T00:15:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4288386",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أعلن نائب رئيس الوزراء العراقي لشؤون الطاقة محسن المندلاوي، الأربعاء، توقيع محضر اتفاق أولي بين العراق وتركيا بشأن آلية تمويل مشروع \"طريق التنمية\"....",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "أعلن نائب رئيس الوزراء العراقي لشؤون الطاقة محسن المندلاوي، الأربعاء، توقيع محضر اتفاق أولي بين العراق وتركيا بشأن آلية تمويل مشروع \"طريق التنمية\".",
+      "fullText": "أعلن نائب رئيس الوزراء العراقي لشؤون الطاقة محسن المندلاوي، الأربعاء، توقيع محضر اتفاق أولي بين العراق وتركيا بشأن آلية تمويل مشروع \"طريق التنمية\".",
+      "articleLead": "أعلن نائب رئيس الوزراء العراقي لشؤون الطاقة محسن المندلاوي، الأربعاء، توقيع محضر اتفاق أولي بين العراق وتركيا بشأن آلية تمويل مشروع \"طريق التنمية\".",
+      "originalTextLength": 147,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4288386",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "이라크와 터키 간의 초기 합의 체결",
+        "'발전의 길' 프로젝트 자금 조달 방식 논의",
+        "모신 알멘달라위 부총리 발표"
+      ],
+      "reportBullet": "12.24, 이라크 부총리, '발전의 길' 프로젝트 자금 조달 초기 합의 체결.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T00:19:27.923Z",
+      "aiInputFingerprint": "19ce62df03f1146b52b3136b7d79a57ca8558d921d57c2fe7888fe41eb1ef062",
+      "aiProcessedAt": "2026-12-24T00:19:27.923Z"
     },
     {
       "title": "العراق وتركيا يوقعان محضر الاتفاق الأولي لتمويل مشروع طريق التنمية",
@@ -54625,24 +54716,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 207,
-    "aiProcessed": 1,
-    "added": 1,
+    "reused": 203,
+    "aiProcessed": 2,
+    "added": 2,
     "changed": 0,
     "excluded": 4,
     "failed": 0,
-    "retained": 978,
+    "retained": 983,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-23T23:38:07.299Z",
+  "lastNewArticleAt": "2026-12-24T00:19:27.923Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 4,
     "sourceFailed": 0
   }
 }
