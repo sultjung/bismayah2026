@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-24T20:35:34.846Z",
+  "generatedAt": "2026-12-24T21:35:01.124Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1237,
+  "count": 1238,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 21
+      "beforeFilter": 22,
+      "afterFilter": 20
     },
     {
       "query": "\"بسمايه\"",
@@ -182,6 +182,15 @@
       "afterFilter": 10
     },
     {
+      "query": "\"بغداد\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 7,
+      "afterFilter": 7
+    },
+    {
       "query": "\"السوداني\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -189,15 +198,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بغداد\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 7,
-      "afterFilter": 7
     },
     {
       "query": "\"هانوا\" \"العراق\"",
@@ -269,7 +269,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
+      "beforeFilter": 27,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -331,7 +331,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 6
     },
     {
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 6
     },
     {
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
+      "beforeFilter": 14,
       "afterFilter": 4
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -524,7 +524,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -533,11 +533,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"construction contract\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -602,7 +602,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 22,
-      "afterFilter": 1
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 32,
+      "beforeFilter": 330,
+      "afterFilter": 25,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 7
+          "matchedCount": 4
         },
         {
           "id": "iraq-parliament",
@@ -1028,8 +1028,8 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
-          "matchedCount": 4
+          "parsedCount": 11,
+          "matchedCount": 1
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -4474,7 +4474,7 @@
       "titleKo": "이라크 국가투자위원장, 프로젝트 지연 및 시민 의무 불이행 금지 선언",
       "summaryKo": "이라크 국가투자위원회 위원장이 프로젝트 지연 및 시민에 대한 의무 불이행을 허용하지 않겠다고 발표함.\n이는 이라크 내 건설 및 투자 프로젝트의 원활한 진행을 위한 의지를 나타냄.",
       "source": "شبكة الإعلام العراقي",
-      "publishedAt": "2026-12-24T05:46:34.000Z",
+      "publishedAt": "2026-12-23T23:46:34.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxQZXIwUVFvRHRzQlhoQ1lqdWUtS3E3QWRiOWh5ZjVBYWUzd3ZRSF9oVGJ3bnlycDBOQ1Y1MnJkMnptZ3huMkV2OC0xRVhSeUdwNU1xcWNDT2Q4Y25DTjRUT2Y0aVBBMjV4d3lXcExvM2h5V2REa2l3N2ZZVnI4RVZIQVNQU1BRNmxqTWtzbi1IZGVVOXB6QmV3TWdHbzI4M2ZWQkhiMmZJU1N2QlNPY1V0Zl8tZFNlUE1ac1U5Z1V3WElvTW1ZMHVCRERZYTV1YWJEZnlWVHI2ckhyRlUtcFFkTF9ZVHQ4X2R0RlNBaENiY2FrdEhwS3RITnplNV8yejZZUENZMGg4QVQ1b2ZvdUNWUmN6T3dsT1BvY09VdmNwbE9GeUFheVZFTDFuSm9CNWNEZzJUM085eDZySVdhd0VCdlU4YVdmSUJaRm16THlRRFNSUmdrdWN0VHpEMDliczdFV1NuUEtocXB5YTlOczNhYU1MUS04cG4tdDF6NXNpQ3ZiMkhnRjBZWmRMSkU1Ukpla1dTWGhxTjEtbjdLeVl3UlhiYlNGUXZLeFl4R09fRHQzVV95NlgyaWRSQVFTalp5emRkMHEtYVpDRTRCekdYX0thMGszaDFQaC1aMlhOMEZOWDNqeGw4YmI4Vk9VckUzTXRDRXFNMksyc2FTdnpLUlQyOENOa0xPd2pfc3B6bi1sam9jWl80WHNYZV9kRUdlN3JhaWU3NERSblFRVVNSaXF2V0g1VTZXY2JRbWs2d2U3VUNub0J2ZzVNOXUxam1IM3dwVGdyVFdpNm1zU3Z2emp6S0N2WTd3VUxoc081ZC13YjhyYkRlaHNaUEY5djlKMWJrYW9QT0QzNFlHdEtaVVVFYmtxQUpUSkVkT2lvUXRLbnJRVkJUYTJxS0lrbkJtbDk4QlNucGk2U1pPNHQxYzREXzhzZw?oc=5",
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
@@ -35846,6 +35846,62 @@
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
     },
     {
+      "title": "العراق يبحث مع تركيا تفعيل اتفاقية المياه وضمان حقوقه المائية",
+      "titleKo": "이라크, 터키와 수자원 협정 활성화 논의",
+      "summaryKo": "이라크 수자원부 장관인 므스나 타미미가 터키 외무장관 하칸 피단과 수자원 협정 활성화 방안을 논의하였다.\n이 회의는 양국의 공동 이익을 달성하기 위한 전략적 프로젝트의 신속한 실행을 강조하였다.\n타미미는 물 관리에 대한 기술적 비전과 실행 계획을 제시하며, 터키 측의 수문학적 데이터 교환의 중요성을 강조하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-24T21:33:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4288999",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم - بغداد بحث وزير الموارد المائية مثنى التميمي، الخميس، مع وزير الخارجية التركي هاكان فيدان، سبل تفعيل الاتفاقية الإطارية للتعاون المائي بين البلدين، فيما شدد على ضرورة ضمان الحقوق المائية للعراق وتسريع تنفيذ المشاريع الاستراتيجية المشتركة. وذكرت وزارة الموارد المائية في بيان، تلقته \"...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد اليوم - بغداد بحث وزير الموارد المائية مثنى التميمي، الخميس، مع وزير الخارجية التركي هاكان فيدان، سبل تفعيل الاتفاقية الإطارية للتعاون المائي بين البلدين، فيما شدد على ضرورة ضمان الحقوق المائية للعراق وتسريع تنفيذ المشاريع الاستراتيجية المشتركة. وذكرت وزارة الموارد المائية في بيان، تلقته \"بغداد اليوم\"، أن التميمي شارك برفقة نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي، في اجتماع مشترك مع فيدان بالعاصمة أنقرة، لبحث إجراءات تنفيذ الاتفاقية بما يحقق المصالح المشتركة للبلدين. واستعرض التميمي الرؤية الفنية والتنفيذية للوزارة بشأن إدارة ملف المياه، مؤكداً ضرورة الإسراع في تنفيذ المشاريع المائية الاستراتيجية المشتركة وفق آليات وضوابط واضحة، تضمن الحفاظ على حقوق العراق المائية وتعزز استدامة الموارد، وتسهم في مواجهة تحديات التغيرات المناخية وشح المياه. وشدد على أهمية التزام الجانب التركي بتبادل المعلومات والبيانات الهيدرولوجية المتعلقة بنهري دجلة والفرات، والعمل على إقرار آليات واضحة ومنتظمة لهذا التبادل ضمن اجتماعات اللجنة الدائمة المشتركة، بما يعزز الشفافية ويوفر قاعدة بيانات فنية موحدة تدعم التخطيط والإدارة المستدامة للموارد المائية. ويأتي الاجتماع ضمن جهود وزارة الموارد المائية لتعزيز التعاون الفني والمؤسسي مع تركيا وتفعيل الاتفاقيات الثنائية، بما يرسخ شراكة مائية قائمة على المصالح المشتركة ويحفظ حقوق العراق المائية ويدعم أمنه المائي للأجيال الحالية والمستقبلية.",
+      "fullText": "بغداد اليوم - بغداد بحث وزير الموارد المائية مثنى التميمي، الخميس، مع وزير الخارجية التركي هاكان فيدان، سبل تفعيل الاتفاقية الإطارية للتعاون المائي بين البلدين، فيما شدد على ضرورة ضمان الحقوق المائية للعراق وتسريع تنفيذ المشاريع الاستراتيجية المشتركة. وذكرت وزارة الموارد المائية في بيان، تلقته \"بغداد اليوم\"، أن التميمي شارك برفقة نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي، في اجتماع مشترك مع فيدان بالعاصمة أنقرة، لبحث إجراءات تنفيذ الاتفاقية بما يحقق المصالح المشتركة للبلدين. واستعرض التميمي الرؤية الفنية والتنفيذية للوزارة بشأن إدارة ملف المياه، مؤكداً ضرورة الإسراع في تنفيذ المشاريع المائية الاستراتيجية المشتركة وفق آليات وضوابط واضحة، تضمن الحفاظ على حقوق العراق المائية وتعزز استدامة الموارد، وتسهم في مواجهة تحديات التغيرات المناخية وشح المياه. وشدد على أهمية التزام الجانب التركي بتبادل المعلومات والبيانات الهيدرولوجية المتعلقة بنهري دجلة والفرات، والعمل على إقرار آليات واضحة ومنتظمة لهذا التبادل ضمن اجتماعات اللجنة الدائمة المشتركة، بما يعزز الشفافية ويوفر قاعدة بيانات فنية موحدة تدعم التخطيط والإدارة المستدامة للموارد المائية. ويأتي الاجتماع ضمن جهود وزارة الموارد المائية لتعزيز التعاون الفني والمؤسسي مع تركيا وتفعيل الاتفاقيات الثنائية، بما يرسخ شراكة مائية قائمة على المصالح المشتركة ويحفظ حقوق العراق المائية ويدعم أمنه المائي للأجيال الحالية والمستقبلية.",
+      "articleLead": "بغداد اليوم - بغداد بحث وزير الموارد المائية مثنى التميمي، الخميس، مع وزير الخارجية التركي هاكان فيدان، سبل تفعيل الاتفاقية الإطارية للتعاون المائي بين البلدين، فيما شدد على ضرورة ضمان الحقوق المائية للعراق وتسريع تنفيذ المشاريع الاستراتيجية المشتركة. وذكرت وزارة الموارد المائية في بيان، تلقته \"بغداد اليوم\"، أن التميمي شارك برفقة نائب رئيس مجلس الوزراء لشؤون الطاقة محسن المندلاوي، في اجتماع مشترك مع فيدان بالعاصمة أنقرة، لبحث إجراءات تنفيذ الاتفاقية بما يحقق المصالح المشتركة للبلدين. واستعرض التميمي الرؤية الفنية والتنفيذية للوزارة بشأن إدارة ملف المياه، مؤكداً ضرورة الإسراع في تنفيذ المشاريع المائية الاستراتيجية المشتركة وفق آليات وضوابط واضحة، تضمن الحفاظ على حقوق العراق المائية وتعزز استدامة الموارد، وتسهم في مواجهة تحديات التغيرات المناخية وشح المياه. وشدد على أهمية التزام الجانب الترك",
+      "originalTextLength": 1289,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4288999",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "타미미와 피단은 앙카라에서 공동 회의를 개최하였다.",
+        "회의에서 수자원 협정의 실행 절차를 논의하였다.",
+        "타미미는 물 관리에 대한 기술적 비전을 제시하였다.",
+        "터키 측의 수문학적 데이터 교환의 필요성을 강조하였다.",
+        "양국의 공동 이익을 위한 전략적 프로젝트의 신속한 실행이 필요하다.",
+        "기후 변화와 물 부족 문제에 대응하기 위한 협력이 강조되었다."
+      ],
+      "reportBullet": "12.24, 이라크 수자원부, 터키와 수자원 협정 활성화 논의.",
+      "reportSubBullets": [
+        "므스나 타미미 장관이 터키 측과의 협력 방안을 논의.",
+        "수문학적 데이터 교환의 중요성을 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-24T21:35:01.124Z",
+      "aiInputFingerprint": "91f1a1f4dea0838fc2ebae1b0c2d398e69f605f0f542c9422cf58ea77d1f6e70",
+      "aiProcessedAt": "2026-12-24T21:35:01.124Z"
+    },
+    {
       "title": "بغداد وانقرة توقعان آلية تمويل مشاريع الاتفاق الإطاري للتعاون المائي",
       "titleKo": "바그다드와 앙카라, 수자원 협력 프레임워크 프로젝트 자금 조달 메커니즘 체결",
       "summaryKo": "이라크와 터키가 수자원 협력 프로젝트를 위한 자금 조달 메커니즘을 체결하였다.\n이번 협정은 양국 간의 물 관리 및 협력을 강화하기 위한 것이다.\n구체적인 프로젝트 내용은 언급되지 않았다.",
@@ -56313,7 +56369,8 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
       "firstSeenAt": "2026-11-25T23:07:51.946Z",
       "aiInputFingerprint": "bf308098f131a0bf5aa83f52d41e7e111b1abc8d5dbbb201b4c10826733b3baf",
-      "aiProcessedAt": "2026-11-25T23:07:51.946Z"
+      "aiProcessedAt": "2026-11-25T23:07:51.946Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "\"دايو\" الكورية تسلم العراق مشروع \"النفق المغمور\" في البصرة - شفق نيوز",
@@ -57283,18 +57340,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 195,
-    "aiProcessed": 4,
-    "added": 3,
+    "reused": 197,
+    "aiProcessed": 1,
+    "added": 1,
     "changed": 0,
     "excluded": 10,
     "failed": 0,
-    "retained": 1039,
+    "retained": 1040,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-24T20:35:34.846Z",
+  "lastNewArticleAt": "2026-12-24T21:35:01.124Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
