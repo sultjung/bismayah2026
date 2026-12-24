@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-24T16:37:46.407Z",
+  "generatedAt": "2026-12-24T17:36:51.283Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 870,
+  "count": 873,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,7 +46,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 7,
       "afterFilter": 2
     },
     {
@@ -59,15 +59,6 @@
       "afterFilter": 1
     },
     {
-      "query": "\"이라크\" \"투자\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 1
-    },
-    {
       "query": "\"이라크\" \"주택\"",
       "lookbackDays": 1,
       "ok": true,
@@ -75,6 +66,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"이라크\" \"투자\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 5,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -146,7 +146,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 9
+      "afterFilter": 8
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -154,8 +154,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 3
+      "beforeFilter": 15,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
-      "afterFilter": 13
+      "beforeFilter": 37,
+      "afterFilter": 12
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
+      "beforeFilter": 46,
       "afterFilter": 16
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 82,
-      "afterFilter": 68
+      "beforeFilter": 83,
+      "afterFilter": 69
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 99
+      "afterFilter": 100
     },
     {
       "query": "\"한화 건설부문\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 91,
-      "afterFilter": 82
+      "beforeFilter": 89,
+      "afterFilter": 80
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -3943,6 +3943,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T13:36:38.904Z"
+    },
+    {
+      "title": "한화 건설부문, 건설현장 환경관리 공로 서울시장 표창 - 한스경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한스경제",
+      "publishedAt": "2026-12-24T04:18:28.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRRVhkd2lmR3hjb01WRTZ2bk1hVERYZE44TmFrakg0NHZsMEk3TmJnVTg4RndVb3p0UG4tYk5vQ2xjSjY4YldaeFgxMTU5NUpjRldpTF83NDdBYTdMcDNSWG80SUVuck9HWjFr0gFvQVVfeXFMUHVMUFZPN0l3ZzBGS2Z6ODJOSjRXRDZqWjBKb2ZrRUFaaEdQNXBuZno1a0pKNUljY2d0dHJIYk15WnhTTXVsblM2N2J1UjR6RGM3Wk1YRmZtck0tQmM1TVYySmtqTlhaQUhJMXBEMlQ0?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 건설현장 환경관리 공로 서울시장 표창 한스경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T17:36:51.283Z"
     },
     {
       "title": "한화 건설부문, 친환경 공사장 조성 공로 서울시장 표창 - 코리아리포트",
@@ -9818,6 +9838,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문, 경기 광명 하안주공 5단지 재건축 시공사 선정 - 청년일보",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "청년일보",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NDhyWGZpWjY0cFVQOEVtSTdsTFZoZHkwNmZhUDZHQUp1S2VHODE4MUkydDlGMHI0YTJJZWJtbEdCRTE1S2dHLWVKNzdmekJzN1FOTmtHVzVUbzh5c09zUG9KclpHVms?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 경기 광명 하안주공 5단지 재건축 시공사 선정 청년일보",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T17:36:51.283Z"
+    },
+    {
       "title": "한화 건설부문, 광명 하안주공5단지 수주…정비사업 2.5조 달성 - 매일일보",
       "titleKo": "",
       "summaryKo": "",
@@ -11935,6 +11975,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-06T09:29:38.735Z"
+    },
+    {
+      "title": "KB·한화·삼성·유진證, 토큰증권 4사 연합…인프라·상품 공유 - 주간한국",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "주간한국",
+      "publishedAt": "2026-12-24T15:34:53.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96aWkwN3IzZjM4UHl6NkF1TUhwSWN2bzRkd3UtLTJtTmlGdVB3U0V5NU1OdXVLMEVXUmlGNUU0bkVFVUxDWVEyT0xhNGE3bF85aV9uYXlFaUgwUlIyb0lrSHhBeloyOF9tMEp1anEyaklQSkhh0gF0QVVfeXFMT3ppaTA3cjNmMzhQeXo2QXVNSHBJY3ZvNGR3dS0tMm1OaUZ1UHdTRXk1TU51dUswRVdSaUY1RTRuRUVVTENZUTJPTGE0YTdsXzlpX25heUVpSDBSUjJvSWtIeEF6WjI4X20wSnVqcTJqSVBKSGE?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB·한화·삼성·유진證, 토큰증권 4사 연합…인프라·상품 공유 주간한국",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T17:36:51.283Z"
     },
     {
       "title": "KB證, 한화·삼성·유진투자증권과 토큰증권 '동맹'...인프라부터 유통까지 맞손 - 이투데이",
@@ -17346,24 +17405,24 @@
     }
   ],
   "incremental": {
-    "reused": 376,
+    "reused": 372,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 494,
+    "retained": 498,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-24T15:37:24.113Z",
+  "lastNewArticleAt": "2026-12-24T17:36:51.283Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
