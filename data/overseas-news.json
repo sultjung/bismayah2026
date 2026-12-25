@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T00:35:38.555Z",
+  "generatedAt": "2026-12-25T01:41:30.701Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 14
     },
     {
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 26,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 26,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 17,
       "afterFilter": 9
     },
     {
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
+      "beforeFilter": 27,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
+      "beforeFilter": 27,
+      "afterFilter": 13
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -515,7 +515,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"infrastructure project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -524,11 +524,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 2
     },
     {
@@ -901,7 +901,7 @@
             {
               "url": "https://imn.iq/feed/",
               "ok": false,
-              "error": "HTTP 525 <none>"
+              "error": "HTTP 403 Forbidden"
             }
           ],
           "sitemap": [
@@ -945,8 +945,8 @@
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": false,
-              "error": "HTTP 525 <none>"
+              "ok": true,
+              "count": 0
             }
           ],
           "list": [
@@ -57430,13 +57430,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 195,
+    "reused": 192,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 8,
     "failed": 0,
-    "retained": 1045,
+    "retained": 1048,
     "pending": 0,
     "deferred": 0
   },
@@ -57447,7 +57447,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }

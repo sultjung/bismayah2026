@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-25T00:35:38.555Z",
+  "generatedAt": "2026-12-25T01:41:30.701Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 878,
+  "count": 879,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 2
+      "beforeFilter": 5,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -55,8 +55,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 1
+      "beforeFilter": 4,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
-      "afterFilter": 48
+      "beforeFilter": 42,
+      "afterFilter": 29
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 48,
-      "afterFilter": 46
+      "beforeFilter": 29,
+      "afterFilter": 28
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 15
+      "beforeFilter": 20,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -119,7 +119,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 2
+      "afterFilter": 1
     },
     {
       "query": "비스마야",
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 10
     },
     {
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 4
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 36,
+      "beforeFilter": 37,
       "afterFilter": 12
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 100,
-      "afterFilter": 68
+      "beforeFilter": 98,
+      "afterFilter": 67
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,7 +199,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
+      "beforeFilter": 86,
       "afterFilter": 63
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 62,
       "afterFilter": 40
     },
     {
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 79
+      "beforeFilter": 88,
+      "afterFilter": 80
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -3943,6 +3943,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T04:34:32.638Z"
+    },
+    {
+      "title": "㈜한화 건설부문, '서울형 친환경 공사장' 유공자 포상서 3개 부문 서울시장 표창 - 인천타임스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "인천타임스",
+      "publishedAt": "2026-12-24T04:27:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MeWhEb0llTGlySlE4N2Rab0FhYUVvSV9QZmtmbDl0SmRZaW9JNmk2dE9ZT3Rod1UzVF9SN2N1TE5qRWNVNEZYNUlTN3Rmb3dFNG1tZS1R?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, '서울형 친환경 공사장' 유공자 포상서 3개 부문 서울시장 표창 인천타임스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-25T01:41:30.701Z"
     },
     {
       "title": "한화 건설부문, 서울형 친환경 공사장 표창 수상 - 글로벌경제신문",
@@ -17502,18 +17522,18 @@
     }
   ],
   "incremental": {
-    "reused": 370,
+    "reused": 369,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 508,
+    "retained": 509,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-25T00:13:38.752Z",
+  "lastNewArticleAt": "2026-12-25T01:41:30.701Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
