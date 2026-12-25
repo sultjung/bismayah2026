@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T05:37:57.442Z",
+  "generatedAt": "2026-12-25T06:39:43.110Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 23
+      "beforeFilter": 24,
+      "afterFilter": 22
     },
     {
       "query": "\"بسمايه\"",
@@ -110,15 +110,6 @@
       "afterFilter": 5
     },
     {
-      "query": "\"مدينة بسماية الجديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
-    },
-    {
       "query": "\"مجمع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -128,13 +119,22 @@
       "afterFilter": 7
     },
     {
+      "query": "\"مدينة بسماية الجديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 2,
+      "afterFilter": 2
+    },
+    {
       "query": "\"شقق بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 2
+      "beforeFilter": 3,
+      "afterFilter": 1
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -179,7 +179,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -188,7 +188,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 8
+      "afterFilter": 7
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 14
+      "beforeFilter": 25,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 11
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 6
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 12
     },
     {
@@ -332,7 +332,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 9
+      "beforeFilter": 16,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -380,15 +380,6 @@
       "afterFilter": 13
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -398,12 +389,21 @@
       "afterFilter": 4
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 12
+      "beforeFilter": 23,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 21,
+      "beforeFilter": 313,
+      "afterFilter": 19,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 12
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -901,7 +901,7 @@
             {
               "url": "https://imn.iq/feed/",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "HTTP 403 Forbidden"
             }
           ],
           "sitemap": [
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 0
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 2
+          "parsedCount": 31,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -6958,55 +6958,6 @@
       "aiProcessedAt": "2026-12-21T12:37:55.978Z"
     },
     {
-      "title": "لجنة نيابية: إرادة جادة لإنهاء أزمة السكن ومبادرة المليون قطعة مشروع غير مسبوق » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크, 주택 위기 해결을 위한 100만 주택 프로젝트 추진",
-      "summaryKo": "이라크 의회는 주택 위기를 해결하기 위한 진지한 의지를 표명하였다.\n100만 주택 프로젝트가 새로운 이니셔티브로 제안되었다.\n이 프로젝트는 이라크 내 주택 부족 문제를 해결하기 위한 중요한 단계로 평가된다.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-21T11:58:22.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jS0NZcXZYb3dsTXB2cDl6bjRYRkVja1VDLUZkbXd5OGRkY1lnMWVNRHY0YmJGQjltWVBNTGpwX2JQSVZPbDdUb3BTTUk?oc=5",
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "category": "overseas",
-      "description": "لجنة نيابية: إرادة جادة لإنهاء أزمة السكن ومبادرة المليون قطعة مشروع غير مسبوق » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급",
-        "이라크+주택정책/주택난",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "sourceContentLevel": "snippet",
-      "bodyFetchStatus": "unresolved-google-link",
-      "detailsKo": [
-        "이라크 의회가 주택 위기 해결을 위한 의지를 표명함.",
-        "100만 주택 프로젝트가 새로운 이니셔티브로 제안됨.",
-        "이 프로젝트는 이라크 내 주택 부족 문제 해결을 목표로 함.",
-        "주택 위기 해결을 위한 다양한 방안이 논의되고 있음.",
-        "의회 내에서 주택 문제의 심각성이 강조됨.",
-        "프로젝트의 구체적인 실행 계획은 아직 논의 중임."
-      ],
-      "reportBullet": "2026-12-21, 이라크 의회, 주택 위기 해결 의지 표명.",
-      "reportSubBullets": [
-        "100만 주택 프로젝트가 새로운 이니셔티브로 제안됨.",
-        "주택 부족 문제 해결을 위한 다양한 방안이 논의되고 있음."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-21T12:37:55.978Z",
-      "aiInputFingerprint": "aaccccbf81d1217d043f757bb17db875338ebbdd2c600fa084374dd88b9981cf",
-      "aiProcessedAt": "2026-12-21T12:37:55.978Z"
-    },
-    {
       "title": "دفعة جديدة..أربيل توزع أراضي سكنية على 500 موظف",
       "titleKo": "아르빌, 500명의 직원에게 주택용 토지 분배",
       "summaryKo": "아르빌의 지방자치단체가 500명의 직원에게 새로운 주택용 토지를 분배한다고 발표.\n이 분배는 네 개의 지방자치단체 경계 내에서 이루어지며, 추가로 10,000개의 토지 분배 절차가 진행 중임.",
@@ -7690,6 +7641,55 @@
       "firstSeenAt": "2026-12-19T18:38:12.170Z",
       "aiInputFingerprint": "1f7fd46e1a2b7f7f898d238194f8d9b03fc63d15c10c65ad58cc4b3efc3eb432",
       "aiProcessedAt": "2026-12-19T18:38:12.170Z"
+    },
+    {
+      "title": "لجنة نيابية: إرادة جادة لإنهاء أزمة السكن ومبادرة المليون قطعة مشروع غير مسبوق » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 주택 위기 해결을 위한 100만 주택 프로젝트 추진",
+      "summaryKo": "이라크 의회는 주택 위기를 해결하기 위한 진지한 의지를 표명하였다.\n100만 주택 프로젝트가 새로운 이니셔티브로 제안되었다.\n이 프로젝트는 이라크 내 주택 부족 문제를 해결하기 위한 중요한 단계로 평가된다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-19T14:55:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jS0NZcXZYb3dsTXB2cDl6bjRYRkVja1VDLUZkbXd5OGRkY1lnMWVNRHY0YmJGQjltWVBNTGpwX2JQSVZPbDdUb3BTTUk?oc=5",
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "category": "overseas",
+      "description": "لجنة نيابية: إرادة جادة لإنهاء أزمة السكن ومبادرة المليون قطعة مشروع غير مسبوق » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 의회가 주택 위기 해결을 위한 의지를 표명함.",
+        "100만 주택 프로젝트가 새로운 이니셔티브로 제안됨.",
+        "이 프로젝트는 이라크 내 주택 부족 문제 해결을 목표로 함.",
+        "주택 위기 해결을 위한 다양한 방안이 논의되고 있음.",
+        "의회 내에서 주택 문제의 심각성이 강조됨.",
+        "프로젝트의 구체적인 실행 계획은 아직 논의 중임."
+      ],
+      "reportBullet": "2026-12-21, 이라크 의회, 주택 위기 해결 의지 표명.",
+      "reportSubBullets": [
+        "100만 주택 프로젝트가 새로운 이니셔티브로 제안됨.",
+        "주택 부족 문제 해결을 위한 다양한 방안이 논의되고 있음."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T12:37:55.978Z",
+      "aiInputFingerprint": "aaccccbf81d1217d043f757bb17db875338ebbdd2c600fa084374dd88b9981cf",
+      "aiProcessedAt": "2026-12-21T12:37:55.978Z"
     },
     {
       "title": "البصرة.. استمرار إزالة الدور المتجاوزة في شارع بغداد (فيديو وصور) | هذا اليوم",
@@ -57485,13 +57485,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 187,
-    "aiProcessed": 1,
-    "added": 1,
+    "reused": 182,
+    "aiProcessed": 0,
+    "added": 0,
     "changed": 0,
-    "excluded": 9,
+    "excluded": 7,
     "failed": 0,
-    "retained": 1053,
+    "retained": 1059,
     "pending": 0,
     "deferred": 0
   },
@@ -57502,7 +57502,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
