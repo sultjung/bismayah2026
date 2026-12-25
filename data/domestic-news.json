@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-25T09:37:49.745Z",
+  "generatedAt": "2026-12-25T10:23:13.931Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -37,7 +37,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 2,
       "afterFilter": 0
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 5
+      "beforeFilter": 11,
+      "afterFilter": 4
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 4
+      "beforeFilter": 7,
+      "afterFilter": 5
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 3
+    },
+    {
+      "query": "\"한화\" \"플랜트\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
+      "afterFilter": 0
     },
     {
       "query": "비스마야",
@@ -131,21 +140,12 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"플랜트\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 3,
-      "afterFilter": 0
-    },
-    {
       "query": "\"이라크\" \"사업\"",
       "lookbackDays": 7,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 10
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 96,
-      "afterFilter": 71
+      "beforeFilter": 94,
+      "afterFilter": 70
     },
     {
       "query": "\"한화 건설부문\"",
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 86,
-      "afterFilter": 67
+      "afterFilter": 68
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
-      "afterFilter": 18
+      "beforeFilter": 46,
+      "afterFilter": 19
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 48,
+      "beforeFilter": 47,
       "afterFilter": 24
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 59,
-      "afterFilter": 39
+      "afterFilter": 40
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 21
+      "beforeFilter": 22,
+      "afterFilter": 20
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 86,
-      "afterFilter": 78
+      "afterFilter": 79
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
+      "beforeFilter": 60,
       "afterFilter": 20
     }
   ],
@@ -2207,15 +2207,15 @@
       "excludedRules": []
     },
     {
-      "title": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 - BBS",
+      "title": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 - BBS불교방송",
       "titleKo": "",
       "summaryKo": "",
-      "source": "BBS",
+      "source": "BBS불교방송",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUUx4eFJGV2RiRmxUeHA3UlpkenRpcE5QTERnYmhrNFFKRXY1NDJPcjRRSGU0SDVLbmJiUnlSSjc5Y2hqLThSbG1hMHNucEU3NVdVNmZZamNoX2xPMHNBTy1HUTZMUGF3eWRr?oc=5",
       "query": "\"이라크\" \"사업\"",
       "category": "domestic",
-      "description": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 BBS",
+      "description": "대우건설, 이라크 알포 신항만 침매터널 인수증명서 접수 BBS불교방송",
       "relevanceScore": 78,
       "priority": "high",
       "matchedRules": [
@@ -17739,13 +17739,13 @@
     }
   ],
   "incremental": {
-    "reused": 370,
+    "reused": 375,
     "aiProcessed": 0,
     "added": 0,
-    "changed": 0,
+    "changed": 1,
     "excluded": 0,
     "failed": 0,
-    "retained": 520,
+    "retained": 514,
     "pending": 0,
     "deferred": 0
   },
@@ -17756,7 +17756,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }

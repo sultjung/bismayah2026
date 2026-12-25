@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T09:37:49.745Z",
+  "generatedAt": "2026-12-25T10:23:13.931Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -133,8 +133,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 2
+      "beforeFilter": 3,
+      "afterFilter": 1
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 7,
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 7
     },
     {
@@ -205,8 +205,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 3
+      "beforeFilter": 5,
+      "afterFilter": 2
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
@@ -214,8 +214,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 3
+      "beforeFilter": 8,
+      "afterFilter": 2
     },
     {
       "query": "\"Hanwha\" \"Iraq\"",
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 13
     },
     {
@@ -269,7 +269,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 9
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,10 +287,19 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 25,
+      "afterFilter": 12
+    },
+    {
+      "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -306,15 +315,6 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 25,
-      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -443,22 +443,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 15,
+      "afterFilter": 3
+    },
+    {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
-    },
-    {
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 16,
-      "afterFilter": 4
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,10 +467,10 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -479,13 +479,13 @@
       "afterFilter": 13
     },
     {
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -506,7 +506,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -515,11 +515,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 0
     },
     {
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 312,
-      "afterFilter": 16,
+      "beforeFilter": 313,
+      "afterFilter": 15,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 8
         },
         {
           "id": "alawla",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 0
         },
         {
@@ -57587,13 +57587,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 178,
+    "reused": 177,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 6,
     "failed": 0,
-    "retained": 1065,
+    "retained": 1066,
     "pending": 0,
     "deferred": 0
   },
@@ -57604,7 +57604,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
