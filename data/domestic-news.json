@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-25T13:42:57.917Z",
+  "generatedAt": "2026-12-25T14:36:13.218Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 3
+      "beforeFilter": 12,
+      "afterFilter": 4
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,7 +100,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 7,
       "afterFilter": 4
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 10
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 84,
-      "afterFilter": 66
+      "beforeFilter": 85,
+      "afterFilter": 67
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
+      "beforeFilter": 47,
       "afterFilter": 24
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
+      "beforeFilter": 60,
       "afterFilter": 39
     },
     {
@@ -302,22 +302,22 @@
       "afterFilter": 100
     },
     {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 79
-    },
-    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 59,
-      "afterFilter": 19
+      "afterFilter": 20
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 88,
+      "afterFilter": 81
     }
   ],
   "articles": [
@@ -17739,13 +17739,13 @@
     }
   ],
   "incremental": {
-    "reused": 372,
+    "reused": 373,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 518,
+    "retained": 517,
     "pending": 0,
     "deferred": 0
   },
@@ -17756,7 +17756,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
