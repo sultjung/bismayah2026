@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-25T07:36:48.931Z",
+  "generatedAt": "2026-12-25T08:40:00.717Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 887,
+  "count": 888,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,7 +46,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 2,
       "afterFilter": 1
     },
     {
@@ -86,22 +86,22 @@
       "afterFilter": 0
     },
     {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 10
-    },
-    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 8,
+      "afterFilter": 5
+    },
+    {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 5
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 4
+      "beforeFilter": 12,
+      "afterFilter": 3
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 11
+      "beforeFilter": 26,
+      "afterFilter": 10
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 100,
-      "afterFilter": 71
+      "beforeFilter": 95,
+      "afterFilter": 70
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 67
+      "beforeFilter": 86,
+      "afterFilter": 66
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
-      "afterFilter": 18
+      "beforeFilter": 44,
+      "afterFilter": 19
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,8 +217,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 47,
-      "afterFilter": 5
+      "beforeFilter": 45,
+      "afterFilter": 4
     },
     {
       "query": "비스마야",
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 49,
+      "beforeFilter": 47,
       "afterFilter": 24
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 82,
-      "afterFilter": 68
+      "beforeFilter": 80,
+      "afterFilter": 67
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
-      "afterFilter": 39
+      "beforeFilter": 57,
+      "afterFilter": 38
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,7 +271,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 21
     },
     {
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 79
+      "beforeFilter": 85,
+      "afterFilter": 78
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,8 +316,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 19
+      "beforeFilter": 60,
+      "afterFilter": 20
     }
   ],
   "articles": [
@@ -15027,6 +15027,25 @@
       "excludedRules": []
     },
     {
+      "title": "한화오션, 해외 군함 시장 공략…'해양플랜트' 회복 주목 - 프라임경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "프라임경제",
+      "publishedAt": "2026-10-28T07:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fN09lX1ZOU3IzUEd3S2ZVN18tM21xNGU2elhUeUdVRE9DUVN0S0V5eE1vRDI5bzI3bklLc2FvRU5tZkdEckZ4akQ0MUhSSnpfa0JYVmRETnlXZ3lQZG4tMk1mdEItUQ?oc=5",
+      "query": "\"한화\" \"플랜트\"",
+      "category": "domestic",
+      "description": "한화오션, 해외 군함 시장 공략…'해양플랜트' 회복 주목 프라임경제",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+플랜트"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-25T08:40:00.717Z"
+    },
+    {
       "title": "뉴스페이스 시대를 여는 우주 인프라 - 한화그룹",
       "titleKo": "",
       "summaryKo": "",
@@ -17680,24 +17699,24 @@
     }
   ],
   "incremental": {
-    "reused": 373,
+    "reused": 367,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 513,
+    "retained": 520,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-25T07:36:48.931Z",
+  "lastNewArticleAt": "2026-12-25T08:40:00.717Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

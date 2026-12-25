@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T07:36:48.931Z",
+  "generatedAt": "2026-12-25T08:40:00.717Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1241,
+  "count": 1243,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,15 +74,6 @@
   ],
   "debug": [
     {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 22
-    },
-    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -90,6 +81,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 22,
+      "afterFilter": 20
     },
     {
       "query": "\"بسمایه\"",
@@ -124,7 +124,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 7
     },
     {
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 7,
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 7
     },
     {
@@ -205,8 +205,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 3
+      "beforeFilter": 5,
+      "afterFilter": 2
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 25,
       "afterFilter": 11
     },
     {
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 7
+      "beforeFilter": 22,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 9
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 12
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 25,
       "afterFilter": 12
     },
     {
@@ -332,7 +332,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 29,
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -403,7 +403,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -422,10 +422,19 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 23,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -439,17 +448,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 4
-    },
-    {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 13,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
-      "afterFilter": 20,
+      "beforeFilter": 238,
+      "afterFilter": 16,
       "details": [
         {
           "id": "alrabiaa",
@@ -678,41 +678,41 @@
             {
               "url": "https://www.alsumaria.tv/rss.xml",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/feed/",
               "ok": false,
-              "error": "HTTP 404 Not Found"
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "sitemap": [
             {
               "url": "https://www.alsumaria.tv/sitemap.xml",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "list": [
             {
               "url": "https://www.alsumaria.tv/",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/news",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             },
             {
               "url": "https://www.alsumaria.tv/news/politics",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
-          "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "candidateCount": 0,
+          "parsedCount": 0,
+          "matchedCount": 0
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 11
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -874,8 +874,8 @@
           "sitemap": [
             {
               "url": "https://alawla.tv/sitemap.xml",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "list": [
@@ -885,8 +885,8 @@
               "count": 0
             }
           ],
-          "candidateCount": 45,
-          "parsedCount": 45,
+          "candidateCount": 0,
+          "parsedCount": 0,
           "matchedCount": 0
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 45,
           "matchedCount": 2
         },
         {
@@ -8287,43 +8287,6 @@
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
     },
     {
-      "title": "إعلان وزارة الاعمار والاسكان والاشغال والبلديات المرقم 866 – سفارة جمهورية العراق في بوخارست - وزارة الخارجية العراقية",
-      "titleKo": "이라크 건설부, 부쿠레슈티 주재 대사관 관련 발표",
-      "summaryKo": "이라크 건설부가 부쿠레슈티에 있는 대사관과 관련된 발표를 진행하였다.\n구체적인 내용은 확인되지 않음.",
-      "source": "وزارة الخارجية العراقية",
-      "publishedAt": "2026-12-14T13:17:51.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqVzUtdnNfVGJPLUFEa3dFblhxZmJmY294TGFBRVlvakstaW16TXlWd1c0SXVuWUYxdHB3NjE3amt6YnZ6Z2dMTDRReFBPNXM?oc=5",
-      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
-      "category": "overseas",
-      "description": "إعلان وزارة الاعمار والاسكان والاشغال والبلديات المرقم 866 – سفارة جمهورية العراق في بوخارست وزارة الخارجية العراقية",
-      "relevanceScore": 65,
-      "priority": "normal",
-      "matchedRules": [
-        "주택 주제 직접 언급",
-        "이라크+주택정책/주택난",
-        "이라크+건설/인프라/도시개발"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.14, 이라크 건설부, 부쿠레슈티 대사관 관련 발표.",
-      "reportSubBullets": [],
-      "reportImplication": "대사관 관련 발표는 이라크의 해외 건설 사업에 영향을 미칠 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 50,
-      "importance_score": 50,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-14T22:28:27.700Z",
-      "aiInputFingerprint": "d16b17bd8f974da41871384369e8b514d7bf8d778c6b7bbec2a599bd0fb67602",
-      "aiProcessedAt": "2026-12-14T22:28:27.700Z"
-    },
-    {
       "title": "افتتاح مبنى سكني ضمن مشروع القرية اليابانية في الجانب الأيمن من الموصل - شبكة الساعة",
       "titleKo": "모술 우안에 일본 마을 프로젝트의 주택 건물 개관",
       "summaryKo": "모술 우안에서 일본 마을 프로젝트의 일환으로 주택 건물이 개관되었다.\n이 프로젝트는 지역 사회의 주거 환경 개선을 목표로 한다.\n모술 우안에 위치한 일본 마을 프로젝트의 주택 건물 개관.\n지역 사회의 주거 환경 개선을 위한 노력의 일환.\n프로젝트의 지속적인 진행 상황에 대한 관심 필요.\n지역 사회의 주거 환경 개선 조치로 해석.\n지역 사회의 주거 환경 개선이 기대됨.",
@@ -8398,6 +8361,43 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-14T22:28:27.700Z",
       "aiInputFingerprint": "985b1a816f1f3cebad3412c72858ea5ab34262b39e99ebf4381d816bcab2650e",
+      "aiProcessedAt": "2026-12-14T22:28:27.700Z"
+    },
+    {
+      "title": "إعلان وزارة الاعمار والاسكان والاشغال والبلديات المرقم 866 – سفارة جمهورية العراق في بوخارست - وزارة الخارجية العراقية",
+      "titleKo": "이라크 건설부, 부쿠레슈티 주재 대사관 관련 발표",
+      "summaryKo": "이라크 건설부가 부쿠레슈티에 있는 대사관과 관련된 발표를 진행하였다.\n구체적인 내용은 확인되지 않음.",
+      "source": "وزارة الخارجية العراقية",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqVzUtdnNfVGJPLUFEa3dFblhxZmJmY294TGFBRVlvakstaW16TXlWd1c0SXVuWUYxdHB3NjE3amt6YnZ6Z2dMTDRReFBPNXM?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "category": "overseas",
+      "description": "إعلان وزارة الاعمار والاسكان والاشغال والبلديات المرقم 866 – سفارة جمهورية العراق في بوخارست وزارة الخارجية العراقية",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.14, 이라크 건설부, 부쿠레슈티 대사관 관련 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "대사관 관련 발표는 이라크의 해외 건설 사업에 영향을 미칠 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-14T22:28:27.700Z",
+      "aiInputFingerprint": "d16b17bd8f974da41871384369e8b514d7bf8d778c6b7bbec2a599bd0fb67602",
       "aiProcessedAt": "2026-12-14T22:28:27.700Z"
     },
     {
@@ -11898,47 +11898,6 @@
       "publishedDateSource": "rss"
     },
     {
-      "title": "العراق يستكمل حصر العقارات إلكترونيًا تمهيدًا لتوزيع مليون قطعة أرض سكنية - صحيفة الأيام عدن",
-      "titleKo": "이라크, 전자적으로 부동산 목록화 완료 및 백만 개 주택용 토지 분배 준비",
-      "summaryKo": "이라크가 전자적으로 부동산 목록화를 완료하였다.\n이는 백만 개의 주택용 토지를 분배하기 위한 준비 작업으로 해석된다.\n부동산 목록화 작업 완료.\n주택용 토지 분배 준비 중.\n백만 개 주택용 토지 분배를 위한 기초 작업으로 해석.\n전자적 시스템 활용 가능성.\n주택 공급 확대를 위한 기반 마련.",
-      "source": "صحيفة الأيام عدن",
-      "publishedAt": "2026-11-28T10:37:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iUWxtLVVfTWlCYndqd0laRWNvS3ZFcE9QSlJfcDFaLWhqc1NqaEEyMmZmaXRHVGZaWFhvQV9yZWlBR2pEa1d0VnFDaWpLaXVHMEJwM0o1SzZOQ3E5cUlV?oc=5",
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "category": "overseas",
-      "description": "العراق يستكمل حصر العقارات إلكترونيًا تمهيدًا لتوزيع مليون قطعة أرض سكنية صحيفة الأيام عدن",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "부동산 목록화 작업 완료",
-        "주택용 토지 분배 준비 중"
-      ],
-      "reportBullet": "11.28, 이라크, 부동산 목록화 완료.",
-      "reportSubBullets": [
-        "백만 개 주택용 토지 분배를 위한 기초 작업으로 해석",
-        "전자적 시스템 활용 가능성"
-      ],
-      "reportImplication": "주택 공급 확대를 위한 기반 마련.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "bismayah",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "direct",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
-      "firstSeenAt": "2026-11-30T01:55:57.865Z",
-      "aiInputFingerprint": "b1d8886bd830132b8115fd7d2eeadd2a0af2522103b68a6cafc2b8ea24aa7af5",
-      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
-      "publishedDateSource": "rss"
-    },
-    {
       "title": "العراق يطلق مشروع توزيع مليون قطعة أرض سكنية عبر قاعدة بيانات رقمية - الخلاصة نت",
       "titleKo": "이라크, 디지털 데이터베이스를 통한 백만 개 주택용 토지 분배 프로젝트 시작",
       "summaryKo": "이라크가 디지털 데이터베이스를 활용하여 백만 개의 주택용 토지를 분배하는 프로젝트를 시작하였다.\n주택 공급 확대를 위한 정부의 노력이 지속되고 있음을 나타냄.",
@@ -12352,6 +12311,47 @@
       "firstSeenAt": "2026-11-25T23:07:51.946Z",
       "aiInputFingerprint": "43b3917ef0cb77e4dc2d31365ab9f31cbfe5b81f82f3beb80ee880e494c16df9",
       "aiProcessedAt": "2026-11-25T23:07:51.946Z"
+    },
+    {
+      "title": "العراق يستكمل حصر العقارات إلكترونيًا تمهيدًا لتوزيع مليون قطعة أرض سكنية - صحيفة الأيام عدن",
+      "titleKo": "이라크, 전자적으로 부동산 목록화 완료 및 백만 개 주택용 토지 분배 준비",
+      "summaryKo": "이라크가 전자적으로 부동산 목록화를 완료하였다.\n이는 백만 개의 주택용 토지를 분배하기 위한 준비 작업으로 해석된다.\n부동산 목록화 작업 완료.\n주택용 토지 분배 준비 중.\n백만 개 주택용 토지 분배를 위한 기초 작업으로 해석.\n전자적 시스템 활용 가능성.\n주택 공급 확대를 위한 기반 마련.",
+      "source": "صحيفة الأيام عدن",
+      "publishedAt": "2026-11-24T22:37:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iUWxtLVVfTWlCYndqd0laRWNvS3ZFcE9QSlJfcDFaLWhqc1NqaEEyMmZmaXRHVGZaWFhvQV9yZWlBR2pEa1d0VnFDaWpLaXVHMEJwM0o1SzZOQ3E5cUlV?oc=5",
+      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "category": "overseas",
+      "description": "العراق يستكمل حصر العقارات إلكترونيًا تمهيدًا لتوزيع مليون قطعة أرض سكنية صحيفة الأيام عدن",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "부동산 목록화 작업 완료",
+        "주택용 토지 분배 준비 중"
+      ],
+      "reportBullet": "11.28, 이라크, 부동산 목록화 완료.",
+      "reportSubBullets": [
+        "백만 개 주택용 토지 분배를 위한 기초 작업으로 해석",
+        "전자적 시스템 활용 가능성"
+      ],
+      "reportImplication": "주택 공급 확대를 위한 기반 마련.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-11-30T01:55:57.865Z",
+      "aiInputFingerprint": "b1d8886bd830132b8115fd7d2eeadd2a0af2522103b68a6cafc2b8ea24aa7af5",
+      "aiProcessedAt": "2026-11-30T01:55:57.865Z",
+      "publishedDateSource": "rss"
     },
     {
       "title": "محافظ كربلاء يعلن إطلاق مبادرة رئيس الوزراء لتوفير السكن - kalimaiq.com",
@@ -35846,6 +35846,62 @@
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
     },
     {
+      "title": "النقل: مشروع ساحة الترحيب الكبرى في أم قصر يوفر أكثر من 700 فرصة عمل",
+      "titleKo": "이라크, 엄 카르 항구 대형 환영 광장 프로젝트로 700개 일자리 창출",
+      "summaryKo": "이라크 교통부는 엄 카르 항구의 대형 환영 광장 프로젝트가 700개 이상의 일자리를 제공할 것이라고 발표.\n이 중 90%는 이라크인에게 제공된다.\n프로젝트는 현재 90만 제곱미터의 면적을 가지고 있으며, 향후 150만 제곱미터로 확장 가능하다.\n이 프로젝트는 물류 효율성을 높이고 세관 절차를 간소화하여 상업 비용을 절감하는 데 기여할 예정이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-25T08:36:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4289205",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع – حسن الفواز أكدت وزارة النقل، اليوم الجمعة، أن مشروع ساحة الترحيب الكبرى سيوفر أكثر من 700 فرصة عمل، 90% منها للعراقيين، فيما أشارت إلى أن ساحة الترحيب الكبرى قابلة للتوسع إلى مليون ونصف المليون متر مربع. وقال مدير مشروع ساحة الترحيب الكبرى في ميناء أم قصر، محمد السكران، لوكالة الأن...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد – واع – حسن الفواز أكدت وزارة النقل، اليوم الجمعة، أن مشروع ساحة الترحيب الكبرى سيوفر أكثر من 700 فرصة عمل، 90% منها للعراقيين، فيما أشارت إلى أن ساحة الترحيب الكبرى قابلة للتوسع إلى مليون ونصف المليون متر مربع. وقال مدير مشروع ساحة الترحيب الكبرى في ميناء أم قصر، محمد السكران، لوكالة الأنباء العراقية (واع): إن \"مشروع ساحة الترحيب الكبرى يعد أكبر مشروع لوجستي في العراق، ويجري التنسيق بشأنه من خلال عقد تشغيل مشترك مع الشركة العامة لموانئ العراق، بالإضافة إلى الجهات المعنية وكافة الشركاء في ميناء أم قصر\". وأضاف أن \"المشروع يعد أحد أهم المشاريع؛ لكونه يسهل عملية دخول البضائع إلى العراق من خلال تسهيل الإجراءات وتقليل الزمن اللازم لإنجاز المعاملات الجمركية داخل ميناء أم قصر، الأمر الذي يؤدي إلى تقليل الوقت وتوفير التكاليف على التجار، وجعل ميناء أم قصر ميناء منافسا لبقية الموانئ في المنطقة\". وأوضح أن \"المشروع قابل للتوسع بكل سهولة، لاسيما في حال زيادة أعداد البضائع التي تدخل العراق\"، مشيرا إلى أن \"مساحة المشروع حالياً تزيد على 900 ألف متر مربع، وهو قابل للتوسع ليصل إلى مليون ونصف المليون متر مربع\". وتابع أن \"المشروع تم تجهيزه بأحدث التكنولوجيا الموجودة على مستوى العالم ، من أجهزة السونار والأنظمة الذكية، فضلاً عن اعتماد التعامل الإلكتروني ونقل المعلومات بين ساحة الترحيب الكبرى والموانئ وبقية الشركاء وأصحاب المصلحة في ميناء أم قصر\". وبشأن فرص العمل، أكد السكران أن \"الميناء وساحة الترحيب الكبرى يوفران حالياً أكثر من 700 فرصة عمل، أكثر من 90% منها للعراقيين\"، مبيناً أن \"الموظفين يخضعون للتأهيل ليكونوا من أصحاب الخبرة والمعرفة، مع نقل الخبرات العالمية إليهم، بما يمكنهم من أداء الواجبات والمهام المطلوبة وفق المواصفات العالمية\". وأشار إلى أن \"المشروع يمثل شراكة مع مجموعة موانئ أبو ظبي، وبالتالي فإن الشركات العالمية تتقدم اليوم للاستثمار في العراق ونقل المعرفة والتكنولوجيا إليه\".",
+      "fullText": "بغداد – واع – حسن الفواز أكدت وزارة النقل، اليوم الجمعة، أن مشروع ساحة الترحيب الكبرى سيوفر أكثر من 700 فرصة عمل، 90% منها للعراقيين، فيما أشارت إلى أن ساحة الترحيب الكبرى قابلة للتوسع إلى مليون ونصف المليون متر مربع. وقال مدير مشروع ساحة الترحيب الكبرى في ميناء أم قصر، محمد السكران، لوكالة الأنباء العراقية (واع): إن \"مشروع ساحة الترحيب الكبرى يعد أكبر مشروع لوجستي في العراق، ويجري التنسيق بشأنه من خلال عقد تشغيل مشترك مع الشركة العامة لموانئ العراق، بالإضافة إلى الجهات المعنية وكافة الشركاء في ميناء أم قصر\". وأضاف أن \"المشروع يعد أحد أهم المشاريع؛ لكونه يسهل عملية دخول البضائع إلى العراق من خلال تسهيل الإجراءات وتقليل الزمن اللازم لإنجاز المعاملات الجمركية داخل ميناء أم قصر، الأمر الذي يؤدي إلى تقليل الوقت وتوفير التكاليف على التجار، وجعل ميناء أم قصر ميناء منافسا لبقية الموانئ في المنطقة\". وأوضح أن \"المشروع قابل للتوسع بكل سهولة، لاسيما في حال زيادة أعداد البضائع التي تدخل العراق\"، مشيرا إلى أن \"مساحة المشروع حالياً تزيد على 900 ألف متر مربع، وهو قابل للتوسع ليصل إلى مليون ونصف المليون متر مربع\". وتابع أن \"المشروع تم تجهيزه بأحدث التكنولوجيا الموجودة على مستوى العالم ، من أجهزة السونار والأنظمة الذكية، فضلاً عن اعتماد التعامل الإلكتروني ونقل المعلومات بين ساحة الترحيب الكبرى والموانئ وبقية الشركاء وأصحاب المصلحة في ميناء أم قصر\". وبشأن فرص العمل، أكد السكران أن \"الميناء وساحة الترحيب الكبرى يوفران حالياً أكثر من 700 فرصة عمل، أكثر من 90% منها للعراقيين\"، مبيناً أن \"الموظفين يخضعون للتأهيل ليكونوا من أصحاب الخبرة والمعرفة، مع نقل الخبرات العالمية إليهم، بما يمكنهم من أداء الواجبات والمهام المطلوبة وفق المواصفات العالمية\". وأشار إلى أن \"المشروع يمثل شراكة مع مجموعة موانئ أبو ظبي، وبالتالي فإن الشركات العالمية تتقدم اليوم للاستثمار في العراق ونقل المعرفة والتكنولوجيا إليه\".",
+      "articleLead": "بغداد – واع – حسن الفواز أكدت وزارة النقل، اليوم الجمعة، أن مشروع ساحة الترحيب الكبرى سيوفر أكثر من 700 فرصة عمل، 90% منها للعراقيين، فيما أشارت إلى أن ساحة الترحيب الكبرى قابلة للتوسع إلى مليون ونصف المليون متر مربع. وقال مدير مشروع ساحة الترحيب الكبرى في ميناء أم قصر، محمد السكران، لوكالة الأنباء العراقية (واع): إن \"مشروع ساحة الترحيب الكبرى يعد أكبر مشروع لوجستي في العراق، ويجري التنسيق بشأنه من خلال عقد تشغيل مشترك مع الشركة العامة لموانئ العراق، بالإضافة إلى الجهات المعنية وكافة الشركاء في ميناء أم قصر\". وأضاف أن \"المشروع يعد أحد أهم المشاريع؛ لكونه يسهل عملية دخول البضائع إلى العراق من خلال تسهيل الإجراءات وتقليل الزمن اللازم لإنجاز المعاملات الجمركية داخل ميناء أم قصر، الأمر الذي يؤدي إلى تقليل الوقت وتوفير التكاليف على التجار، وجعل ميناء أم قصر ميناء منافسا لبقية الموانئ في المنطقة",
+      "originalTextLength": 1701,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4289205",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "엄 카르 항구 대형 환영 광장 프로젝트는 이라크에서 가장 큰 물류 프로젝트로, 이라크 항만청과 협력하여 진행된다.",
+        "프로젝트는 최신 기술을 적용하여 전자적 정보 전송 및 스마트 시스템을 도입한다.",
+        "700개 이상의 일자리가 창출되며, 90% 이상이 이라크인에게 제공된다.",
+        "프로젝트는 물품 수입 절차를 간소화하여 상업 비용을 절감하고, 엄 카르 항구의 경쟁력을 높인다.",
+        "프로젝트는 아부다비 항만 그룹과의 파트너십으로 진행된다.",
+        "프로젝트의 확장 가능성은 물품 수입 증가에 따라 용이하다."
+      ],
+      "reportBullet": "2026-12-25, 이라크 교통부, 엄 카르 항구 대형 환영 광장 프로젝트 발표.",
+      "reportSubBullets": [
+        "프로젝트는 700개 이상의 일자리를 창출하며, 90%는 이라크인에게 제공된다.",
+        "최신 기술을 적용하여 물류 효율성을 높인다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-25T08:40:00.717Z",
+      "aiInputFingerprint": "843233279d0c0b44a238f27c8f4611273e95b8a6b3697d9b1c3773be90f199a2",
+      "aiProcessedAt": "2026-12-25T08:40:00.717Z"
+    },
+    {
       "title": "فيديو | توقيت دقيق وتنفيذ احترافي بعد اكتمال التحميل.. الموسوي: استهداف الناقلات رسالة لضرب اقتصاد العراق",
       "titleKo": "이라크 경제 타격을 위한 운송 수단 공격",
       "summaryKo": "이라크의 경제에 대한 공격이 이루어졌다는 주장이 제기되었다.\n이란의 무장 세력에 의해 운송 수단이 목표로 삼아졌으며, 이는 이라크 경제에 부정적인 영향을 미칠 것으로 예상된다.",
@@ -56556,6 +56612,52 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "رئيس الوزراء علي الزيدي: الحكومة عازمة على إزالة العقبات أمام مشروع أنابيب تصدير النفط العراقي - قناة دجلة الفضائية",
+      "titleKo": "이라크 총리, 석유 수출 파이프라인 프로젝트 장애물 제거 의지 표명",
+      "summaryKo": "이라크 총리 알리 자이디가 석유 수출 파이프라인 프로젝트의 장애물을 제거하겠다는 의지를 밝혔다.\n정부는 이 프로젝트의 원활한 진행을 위해 필요한 조치를 취할 예정이다.",
+      "source": "قناة دجلة الفضائية",
+      "publishedAt": "2026-11-05T19:09:56.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5FRGVibjhyTkxMWjI3bXRPcjZZb0FsY19ZbFZvbkd2RnJTc0lkaU03TWlxbHgzMGI5MHluWmViYUIxalU?oc=5",
+      "query": "\"مشروع بسماية\"",
+      "category": "overseas",
+      "description": "رئيس الوزراء علي الزيدي: الحكومة عازمة على إزالة العقبات أمام مشروع أنابيب تصدير النفط العراقي قناة دجلة الفضائية",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "알리 자이디 총리가 석유 수출 파이프라인 프로젝트의 중요성을 강조.",
+        "정부가 프로젝트 진행을 위한 장애물 제거에 집중할 것이라고 발표.",
+        "이 프로젝트는 이라크 경제에 긍정적인 영향을 미칠 것으로 기대됨."
+      ],
+      "reportBullet": "11.5, 이라크 총리, 석유 수출 파이프라인 프로젝트 장애물 제거 의지 표명.",
+      "reportSubBullets": [
+        "정부가 프로젝트 진행을 위한 조치를 취할 예정.",
+        "이 프로젝트는 이라크 경제에 긍정적인 영향을 미칠 것으로 기대됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-25T08:40:00.717Z",
+      "aiInputFingerprint": "5463e9f6128047a029621b226c24a79d5afa7011c4ee5201bd5ed9be9974ed2b",
+      "aiProcessedAt": "2026-12-25T08:40:00.717Z"
+    },
+    {
       "title": "الاستثمار توقف مبيعات مشروع \"حوراء بغداد\" وتطلق منصة إلكترونية لحصر العقود - Alsumaria",
       "titleKo": "이라크, '후르와 바그다드' 프로젝트 판매 중단 및 계약 관리 전자 플랫폼 출시",
       "summaryKo": "이라크 정부가 '후르와 바그다드' 주택 프로젝트의 판매를 중단하였다.\n이와 함께 계약 관리를 위한 전자 플랫폼을 출시하였다.\n후르와 바그다드 프로젝트의 판매 중단 결정.\n계약 관리 전자 플랫폼의 출시.\n판매 중단 조치로 해석.\n계약 관리 효율성 향상 가능성.\n주택 프로젝트의 판매 중단은 시장에 부정적 영향을 미칠 수 있음.",
@@ -57485,18 +57587,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 184,
-    "aiProcessed": 1,
-    "added": 0,
+    "reused": 179,
+    "aiProcessed": 2,
+    "added": 2,
     "changed": 0,
-    "excluded": 9,
+    "excluded": 6,
     "failed": 0,
-    "retained": 1057,
+    "retained": 1062,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-25T05:37:57.442Z",
+  "lastNewArticleAt": "2026-12-25T08:40:00.717Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
