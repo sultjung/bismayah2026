@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T04:41:49.282Z",
+  "generatedAt": "2026-12-25T05:37:57.442Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1240,
+  "count": 1241,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 20
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"شقق بسماية\"",
@@ -137,6 +137,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,15 +153,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
-    },
-    {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 7
+      "beforeFilter": 8,
+      "afterFilter": 8
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -214,8 +214,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 2
+      "beforeFilter": 9,
+      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Iraq\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 13
+      "beforeFilter": 26,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 6
     },
     {
@@ -278,7 +278,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 14,
-      "afterFilter": 9
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -448,8 +448,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 3
+      "beforeFilter": 15,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 366,
-      "afterFilter": 23,
+      "beforeFilter": 315,
+      "afterFilter": 21,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 4
+          "matchedCount": 3
         },
         {
           "id": "iraq-parliament",
@@ -901,7 +901,7 @@
             {
               "url": "https://imn.iq/feed/",
               "ok": false,
-              "error": "HTTP 525 <none>"
+              "error": "HTTP 404 Not Found"
             }
           ],
           "sitemap": [
@@ -933,31 +933,31 @@
           "rss": [
             {
               "url": "https://alsabaah.iq/rss.xml",
-              "ok": false,
-              "error": "HTTP 525 <none>"
+              "ok": true,
+              "count": 0
             },
             {
               "url": "https://alsabaah.iq/feed/",
               "ok": false,
-              "error": "HTTP 525 <none>"
+              "error": "HTTP 403 Forbidden"
             }
           ],
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 0
             }
           ],
           "list": [
             {
               "url": "https://alsabaah.iq/",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 45,
-          "parsedCount": 38,
+          "candidateCount": 0,
+          "parsedCount": 0,
           "matchedCount": 0
         },
         {
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 3
+              "count": 2
             }
           ],
-          "candidateCount": 3,
-          "parsedCount": 3,
+          "candidateCount": 2,
+          "parsedCount": 2,
           "matchedCount": 0
         },
         {
@@ -1018,8 +1018,8 @@
           "list": [
             {
               "url": "https://www.iraqinews.com/iraq/",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 1
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 10,
-          "parsedCount": 10,
-          "matchedCount": 1
+          "candidateCount": 11,
+          "parsedCount": 11,
+          "matchedCount": 0
         },
         {
           "id": "hathalyoum",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 32,
           "matchedCount": 2
         },
         {
@@ -35992,6 +35992,61 @@
       "aiProcessedAt": "2026-12-24T21:35:01.124Z"
     },
     {
+      "title": "الزيدي: لن نسمح بجهات تفرض سطوتها أو تعمل لحساب الخارج",
+      "titleKo": "이라크 총리, 외부 세력의 자원 착취 금지 강조",
+      "summaryKo": "이라크 총리 알리 자이디는 외부 세력이 이라크의 자원을 착취하거나 이익을 위해 활동하는 것을 허용하지 않겠다고 밝혔다.\n그는 크리스마스 축제를 맞아 종교 지도자들과 기독교 인사들을 접견하며 이 같은 입장을 전했다.\n정부는 외국에 있는 기독교인들의 귀환을 지원할 것이라고 강조했다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-24T21:07:31.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/alsumariaspecial/584671/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%84%D9%86-%D9%86%D8%B3%D9%85%D8%AD-%D8%A8%D8%AC%D9%87%D8%A7%D8%AA-%D8%AA%D9%81%D8%B1%D8%B6-%D8%B3%D8%B7%D9%88%D8%AA%D9%87%D8%A7-%D8%A3%D9%88-%D8%AA%D8%B9%D9%85%D9%84-%D9%84%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "الزيدي: لن نسمح باستغلال ثروات العراق أو العمل لمصلحة جهات خارجية الزيدي : لن نسمح باستغلال ثروات العراق أو العمل لمصلحة جهات خارجية شدد رئيس الوزراء علي الزيدي على عدم السماح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية. جاء ذلك خلال استقباله رجال دين وشخصيات مسيحية بمناسبة أعياد الميلاد المجيد حيث أكد الزيدي حرص الحكومة على توفير الدعم والتسهيلات اللازمة لعودة المسيحيين من الخارج إلى العراق ، وأشار الى أن الحكومة لن تسمح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية على حساب أمن العراق وسيادته، ولفت الى استمرار الحكومة بصولتها على الفساد والسلاح المنفلت وأن العراق سيشهد في المرحلة المقبلة تقدماً كبيراً مع مضي الحكومة في تنفيذ أهدافها وعزمها على نشر قواتنا الأمنية على جميع الخريطة العراقية، ومنع أي جهة من فرض سيطرتها أو التجاوز على أملاك المواطنين.",
+      "cleanText": "الزيدي : لن نسمح باستغلال ثروات العراق أو العمل لمصلحة جهات خارجية شدد رئيس الوزراء علي الزيدي على عدم السماح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية. جاء ذلك خلال استقباله رجال دين وشخصيات مسيحية بمناسبة أعياد الميلاد المجيد حيث أكد الزيدي حرص الحكومة على توفير الدعم والتسهيلات اللازمة لعودة المسيحيين من الخارج إلى العراق ، وأشار الى أن الحكومة لن تسمح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية على حساب أمن العراق وسيادته، ولفت الى استمرار الحكومة بصولتها على الفساد والسلاح المنفلت وأن العراق سيشهد في المرحلة المقبلة تقدماً كبيراً مع مضي الحكومة في تنفيذ أهدافها وعزمها على نشر قواتنا الأمنية على جميع الخريطة العراقية، ومنع أي جهة من فرض سيطرتها أو التجاوز على أملاك المواطنين.",
+      "articleLead": "الزيدي : لن نسمح باستغلال ثروات العراق أو العمل لمصلحة جهات خارجية شدد رئيس الوزراء علي الزيدي على عدم السماح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية. جاء ذلك خلال استقباله رجال دين وشخصيات مسيحية بمناسبة أعياد الميلاد المجيد حيث أكد الزيدي حرص الحكومة على توفير الدعم والتسهيلات اللازمة لعودة المسيحيين من الخارج إلى العراق ، وأشار الى أن الحكومة لن تسمح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية على حساب أمن العراق وسيادته، ولفت الى استمرار الحكومة بصولتها على الفساد والسلاح المنفلت وأن العراق سيشهد في المرحلة المقبلة تقدماً كبيراً مع مضي الحكومة في تنفيذ أهدافها وعزمها على نشر قواتنا الأمنية على جميع الخريطة العراقية، ومنع أي جهة من فرض سيطرتها أو التجاوز على أملاك المواطنين.",
+      "sourceContentLevel": "body",
+      "fullText": "الزيدي : لن نسمح باستغلال ثروات العراق أو العمل لمصلحة جهات خارجية شدد رئيس الوزراء علي الزيدي على عدم السماح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية. جاء ذلك خلال استقباله رجال دين وشخصيات مسيحية بمناسبة أعياد الميلاد المجيد حيث أكد الزيدي حرص الحكومة على توفير الدعم والتسهيلات اللازمة لعودة المسيحيين من الخارج إلى العراق ، وأشار الى أن الحكومة لن تسمح لأي طرف بمحاولة استغلال ثروات البلد أو العمل لمصلحة جهات خارجية على حساب أمن العراق وسيادته، ولفت الى استمرار الحكومة بصولتها على الفساد والسلاح المنفلت وأن العراق سيشهد في المرحلة المقبلة تقدماً كبيراً مع مضي الحكومة في تنفيذ أهدافها وعزمها على نشر قواتنا الأمنية على جميع الخريطة العراقية، ومنع أي جهة من فرض سيطرتها أو التجاوز على أملاك المواطنين.",
+      "originalTextLength": 730,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "알리 자이디 총리, 외부 세력의 자원 착취 금지 강조",
+        "정부, 기독교인 귀환 지원 방침 발표",
+        "부패 및 무장 세력 단속 지속",
+        "안전과 주권을 위한 정부의 의지 표명",
+        "국가 전역에 걸쳐 보안군 배치 계획"
+      ],
+      "reportBullet": "12.24, 이라크 총리, 외부 세력의 자원 착취 금지 강조.",
+      "reportSubBullets": [
+        "정부, 기독교인 귀환 지원 방침 발표.",
+        "부패 및 무장 세력 단속 지속."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-25T05:37:57.442Z",
+      "aiInputFingerprint": "fe02f7ee25819e1efbe3f8103bb9d3c43e0f97e57a18023ce486024b7f5f6398",
+      "aiProcessedAt": "2026-12-25T05:37:57.442Z"
+    },
+    {
       "title": "بغداد وانقرة توقعان آلية تمويل مشاريع الاتفاق الإطاري للتعاون المائي",
       "titleKo": "바그다드와 앙카라, 수자원 협력 프레임워크 프로젝트 자금 조달 메커니즘 체결",
       "summaryKo": "이라크와 터키가 수자원 협력 프로젝트를 위한 자금 조달 메커니즘을 체결하였다.\n이번 협정은 양국 간의 물 관리 및 협력을 강화하기 위한 것이다.\n구체적인 프로젝트 내용은 언급되지 않았다.",
@@ -57430,24 +57485,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 186,
-    "aiProcessed": 0,
-    "added": 0,
+    "reused": 187,
+    "aiProcessed": 1,
+    "added": 1,
     "changed": 0,
-    "excluded": 8,
+    "excluded": 9,
     "failed": 0,
-    "retained": 1054,
+    "retained": 1053,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-25T00:13:38.752Z",
+  "lastNewArticleAt": "2026-12-25T05:37:57.442Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
