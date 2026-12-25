@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-25T08:40:00.717Z",
+  "generatedAt": "2026-12-25T08:58:44.292Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 888,
+  "count": 890,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -86,6 +86,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"한화\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 7,
+      "afterFilter": 4
+    },
+    {
       "query": "\"한화 건설부문\"",
       "lookbackDays": 1,
       "ok": true,
@@ -95,21 +104,12 @@
       "afterFilter": 5
     },
     {
-      "query": "\"한화\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 5
-    },
-    {
       "query": "\"한화\" \"인프라\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 10,
       "afterFilter": 3
     },
     {
@@ -118,8 +118,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 1
+      "beforeFilter": 3,
+      "afterFilter": 0
     },
     {
       "query": "비스마야",
@@ -136,7 +136,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 10
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 95,
-      "afterFilter": 70
+      "beforeFilter": 97,
+      "afterFilter": 72
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 66
+      "beforeFilter": 87,
+      "afterFilter": 68
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 44,
+      "beforeFilter": 46,
       "afterFilter": 19
     },
     {
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 80,
-      "afterFilter": 67
+      "beforeFilter": 81,
+      "afterFilter": 68
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 21
+      "beforeFilter": 22,
+      "afterFilter": 20
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 85,
-      "afterFilter": 78
+      "beforeFilter": 86,
+      "afterFilter": 79
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
+      "beforeFilter": 59,
       "afterFilter": 20
     }
   ],
@@ -3545,6 +3545,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화 건설부문 직원 3명, 친환경 공사장 관리 공로로 서울시장 표창 - 더글로벌기빙뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더글로벌기빙뉴스",
+      "publishedAt": "2026-12-25T08:34:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90WHJrYkdheXR1WXhLY21NS0ptRExPTmdmNHZVRVFwSzJ4b25xN0RUTGY5ak8xQXFVNzRaekhkNlJQcTAtMmxKZEFBWURJb1FBdWFQaQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문 직원 3명, 친환경 공사장 관리 공로로 서울시장 표창 더글로벌기빙뉴스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-25T08:58:44.292Z"
+    },
+    {
       "title": "한화 건설부문 3명 서울시장 표창…친환경 공사장 유공 - 재경일보",
       "titleKo": "",
       "summaryKo": "",
@@ -3863,6 +3883,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-24T06:33:34.825Z"
+    },
+    {
+      "title": "한화 건설부문, 서울형 친환경 공사장 유공자 포상서 서울시장 표창 3건 수상 - 퍼블릭뉴스통신",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "퍼블릭뉴스통신",
+      "publishedAt": "2026-12-24T06:01:43.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLaHFBVHExTWVIdldMZ253dlZ1ZzdDNnhkaEhqYzRXR0p3NElzcHFDMlIzVlp3OWJmN0ZXYS1xZGpZakU4T3N1Z2RSVVhoNU8tUzVUek5EellsT29HT2hzcXhYUFFod0NUdWc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 서울형 친환경 공사장 유공자 포상서 서울시장 표창 3건 수상 퍼블릭뉴스통신",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-25T08:58:44.292Z"
     },
     {
       "title": "한화 건설부문, '서울형 친환경 공사장' 유공자 포상 - 시장경제신문",
@@ -15586,25 +15626,6 @@
       "firstSeenAt": "2026-12-23T06:42:09.391Z"
     },
     {
-      "title": "2330억원 이라크 컨테이너터미널 공사 따낸 대우 - 토목신문",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "토목신문",
-      "publishedAt": "2026-12-22T21:45:45.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Q0d4QnVpYnBZQVpmWW1BaTQydGNybEVuYlg0V3g3X0Y5UTkxdzJGYmZhRWxJbzFwRG9sS3JheHZCWHNmc21VT2hRM045Q0s1ZkJwTFNiV0NfNUl4aWVDemh6TEZmZlJP?oc=5",
-      "query": "\"이라크\" \"사업\"",
-      "category": "domestic",
-      "description": "2330억원 이라크 컨테이너터미널 공사 따낸 대우 토목신문",
-      "relevanceScore": 18,
-      "priority": "normal",
-      "matchedRules": [
-        "제목:이라크 단독"
-      ],
-      "excludedRules": [],
-      "firstSeenAt": "2026-12-24T08:40:55.538Z"
-    },
-    {
       "title": "“이라크서 차량 피격에 혁수대원 사망”…이란, 미국에 보복 예고 - 서울경제",
       "titleKo": "",
       "summaryKo": "",
@@ -15679,6 +15700,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-22T08:38:55.139Z"
+    },
+    {
+      "title": "2330억원 이라크 컨테이너터미널 공사 따낸 대우 - 토목신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "토목신문",
+      "publishedAt": "2026-12-22T00:56:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Q0d4QnVpYnBZQVpmWW1BaTQydGNybEVuYlg0V3g3X0Y5UTkxdzJGYmZhRWxJbzFwRG9sS3JheHZCWHNmc21VT2hRM045Q0s1ZkJwTFNiV0NfNUl4aWVDemh6TEZmZlJP?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "2330억원 이라크 컨테이너터미널 공사 따낸 대우 토목신문",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-24T08:40:55.538Z"
     },
     {
       "title": "미군, 이라크서 공습 단행…이란 측 인사 피해 - SBS Biz",
@@ -17699,24 +17739,24 @@
     }
   ],
   "incremental": {
-    "reused": 367,
+    "reused": 371,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 520,
+    "retained": 517,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-25T08:40:00.717Z",
+  "lastNewArticleAt": "2026-12-25T08:58:44.292Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
