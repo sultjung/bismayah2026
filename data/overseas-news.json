@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T08:58:44.292Z",
+  "generatedAt": "2026-12-25T09:37:49.745Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 7
+      "afterFilter": 6
     },
     {
       "query": "\"شقق بسماية\"",
@@ -133,8 +133,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 1
+      "beforeFilter": 4,
+      "afterFilter": 2
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 5
+      "beforeFilter": 8,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -205,8 +205,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 2
+      "beforeFilter": 6,
+      "afterFilter": 3
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
@@ -214,8 +214,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 2
+      "beforeFilter": 9,
+      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Iraq\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 6
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 8
+      "beforeFilter": 14,
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,15 +295,6 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 12
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
       "beforeFilter": 25,
       "afterFilter": 12
     },
@@ -315,6 +306,15 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 3
+    },
+    {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 25,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -376,17 +376,26 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
+      "beforeFilter": 29,
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 4
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -407,22 +416,13 @@
       "afterFilter": 6
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 3,
-      "rateLimits": 3,
-      "beforeFilter": 10,
-      "afterFilter": 4
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 11
+      "beforeFilter": 24,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -443,15 +443,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 3
-    },
-    {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -459,6 +450,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 21
+    },
+    {
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 16,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -470,15 +470,6 @@
       "afterFilter": 15
     },
     {
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
-    },
-    {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -488,13 +479,22 @@
       "afterFilter": 13
     },
     {
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -601,7 +601,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 2
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 17,
+      "beforeFilter": 312,
+      "afterFilter": 16,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 0
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 1
+          "parsedCount": 30,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -28873,49 +28873,6 @@
       "aiProcessedAt": "2026-12-09T06:09:57.743Z"
     },
     {
-      "title": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "피해 지역 재건 기금, 6개 주에서 2140개 프로젝트 완료 발표",
-      "summaryKo": "피해 지역 재건 기금이 6개 주에서 2140개의 프로젝트를 완료했다고 발표함.\n이 프로젝트들은 지역 사회의 재건과 발전에 기여할 것으로 기대됨.\n피해 지역 재건 기금의 프로젝트 수 증가.\n지역 사회 발전에 기여할 것으로 예상.\n재건 프로젝트의 지역적 분포.\n프로젝트 완료로 지역 사회의 재건 필요 증가.\n향후 추가 프로젝트 필요성 대두.\n지역 재건 프로젝트의 확대 가능성.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zbnh3YmJhM29ZSlVmRkpOeG5NWUdRUGc3UHM2RkNBdVFGSDNPNzJhbWktazRldXE1TTlFYV9oa2NTOUFtUHNaWWNHS0VkX3BpdVE?oc=5",
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "category": "overseas",
-      "description": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "피해 지역 재건 기금의 프로젝트 수 증가",
-        "지역 사회 발전에 기여할 것으로 예상",
-        "재건 프로젝트의 지역적 분포"
-      ],
-      "reportBullet": "12.15, 피해 지역 재건 기금, 2140개 프로젝트 완료 발표.",
-      "reportSubBullets": [
-        "프로젝트 완료로 지역 사회의 재건 필요 증가.",
-        "향후 추가 프로젝트 필요성 대두."
-      ],
-      "reportImplication": "지역 재건 프로젝트의 확대 가능성.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
-      "firstSeenAt": "2026-12-15T14:58:51.465Z",
-      "aiInputFingerprint": "f29e37e794d84bdfbf376032246e0a7f3c446d3c8f9f589bbb29a1409e72c331",
-      "aiProcessedAt": "2026-12-15T14:58:51.465Z"
-    },
-    {
       "title": "لجنة نيابية ترسم خارطة طريق لإنقاذ كهرباء العراق من أزمة الوقود والاعتماد على الخارج - شبكة الساعة",
       "titleKo": "이라크 전력 위기 해결을 위한 의원위원회 로드맵 수립",
       "summaryKo": "이라크 의원위원회가 전력 위기를 해결하기 위한 로드맵을 수립하였다.\n이 로드맵은 연료 문제와 외부 의존도를 줄이는 데 중점을 두고 있다.",
@@ -29663,6 +29620,49 @@
       "firstSeenAt": "2026-12-06T18:16:55.746Z",
       "aiInputFingerprint": "34f96f2a4b0f89f088693691d0fe0dfeee3326462e70ef5710e61bb4e06c5777",
       "aiProcessedAt": "2026-12-06T18:16:55.746Z"
+    },
+    {
+      "title": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "피해 지역 재건 기금, 6개 주에서 2140개 프로젝트 완료 발표",
+      "summaryKo": "피해 지역 재건 기금이 6개 주에서 2140개의 프로젝트를 완료했다고 발표함.\n이 프로젝트들은 지역 사회의 재건과 발전에 기여할 것으로 기대됨.\n피해 지역 재건 기금의 프로젝트 수 증가.\n지역 사회 발전에 기여할 것으로 예상.\n재건 프로젝트의 지역적 분포.\n프로젝트 완료로 지역 사회의 재건 필요 증가.\n향후 추가 프로젝트 필요성 대두.\n지역 재건 프로젝트의 확대 가능성.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zbnh3YmJhM29ZSlVmRkpOeG5NWUdRUGc3UHM2RkNBdVFGSDNPNzJhbWktazRldXE1TTlFYV9oa2NTOUFtUHNaWWNHS0VkX3BpdVE?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "صندوق إعمار المناطق المتضررة يعلن إنجاز 2140 مشروعاً في ست محافظات » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "피해 지역 재건 기금의 프로젝트 수 증가",
+        "지역 사회 발전에 기여할 것으로 예상",
+        "재건 프로젝트의 지역적 분포"
+      ],
+      "reportBullet": "12.15, 피해 지역 재건 기금, 2140개 프로젝트 완료 발표.",
+      "reportSubBullets": [
+        "프로젝트 완료로 지역 사회의 재건 필요 증가.",
+        "향후 추가 프로젝트 필요성 대두."
+      ],
+      "reportImplication": "지역 재건 프로젝트의 확대 가능성.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics+important-5line-guard-v1",
+      "firstSeenAt": "2026-12-15T14:58:51.465Z",
+      "aiInputFingerprint": "f29e37e794d84bdfbf376032246e0a7f3c446d3c8f9f589bbb29a1409e72c331",
+      "aiProcessedAt": "2026-12-15T14:58:51.465Z"
     },
     {
       "title": "وزير الصحة: تخصيص 300 مليار دينار لاستكمال بناء 33 مستشفى في بغداد والمحافظات | الرابعة",
@@ -57587,13 +57587,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 181,
+    "reused": 178,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
-    "excluded": 7,
+    "excluded": 6,
     "failed": 0,
-    "retained": 1062,
+    "retained": 1065,
     "pending": 0,
     "deferred": 0
   },
@@ -57604,7 +57604,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
