@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-25T10:23:13.931Z",
+  "generatedAt": "2026-12-25T11:33:34.643Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1243,
+  "count": 1244,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 5
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -126,6 +117,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 6
+    },
+    {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 2,
+      "rateLimits": 2,
+      "beforeFilter": 10,
+      "afterFilter": 5
     },
     {
       "query": "\"شقق بسماية\"",
@@ -179,7 +179,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 7
     },
     {
@@ -205,8 +205,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 2
+      "beforeFilter": 6,
+      "afterFilter": 3
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 11
     },
     {
@@ -268,17 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 7
-    },
-    {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 8
+      "beforeFilter": 22,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -288,6 +279,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 20
+    },
+    {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
+      "beforeFilter": 29,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -403,7 +403,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -421,17 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 12
-    },
-    {
-      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 23,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -443,22 +434,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 14,
       "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"استثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +458,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
+    },
+    {
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,10 +494,19 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -511,15 +520,6 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Iraq\" \"residential project\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -592,7 +592,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 3,
       "afterFilter": 0
     },
     {
@@ -611,7 +611,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 313,
-      "afterFilter": 15,
+      "beforeFilter": 311,
+      "afterFilter": 12,
       "details": [
         {
           "id": "alrabiaa",
@@ -711,8 +711,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 3
+          "parsedCount": 41,
+          "matchedCount": 1
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 8
+          "matchedCount": 7
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 2
+              "count": 3
             }
           ],
-          "candidateCount": 2,
-          "parsedCount": 2,
+          "candidateCount": 3,
+          "parsedCount": 3,
           "matchedCount": 0
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
+          "parsedCount": 31,
           "matchedCount": 0
         },
         {
@@ -17461,6 +17461,50 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "رئيس اتحاد المقاولين العرب: نريد تطبيق التجربة المصرية في إعمار العراق.. وتشكيل لجنة لإعادة بناء 5 دول - Masrawy",
+      "titleKo": "아랍 건설업 연합 회장, 이라크 재건에 이집트 모델 적용 희망",
+      "summaryKo": "아랍 건설업 연합의 회장이 이라크 재건에 이집트의 경험을 적용하고자 한다고 밝혔다.\n그는 이라크를 포함한 5개국의 재건을 위한 위원회 구성을 제안하였다.",
+      "source": "Masrawy",
+      "publishedAt": "2026-12-25T11:12:10.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxPbVJEUzlKM0pId3RleDlpUktNM0tXTW9JVnhnb0w5ZXpHT2RwSF9sbVVVNWk2RzNaTFpPWDBSUnJ0Vmc2Q0ZGbHU1bXJjWUlueVVwZVB5aTlxRVFHNV91ME9NWVJVdUwzTFA2QWxqZXFrRHIxMGRjaVY5Vjd1ZHhTLUtWdVlqdlV5SU5EOFdBeEQ0cmhWaExQclh5QWxUeURid25zM2E4Sjg5cDJ3bHBUV29weFN2MXUydktpY1lZTXNBMlhTenMyWnQ4TGN4U3p5VGdsVHpMdUNVS2VxOUJYMVRoSEFURERFeUpFZXZhcnhKWkFhb2NTSGt4aGZ5d1gxNHQxX2dXZnQxNHFzZ1I4N0tLUzhZd1BsX3ZRSlBLTER1ZlZ3eXNkb0lSTmV6ZjNUc1dDbUR5c1BtV1FSMkRISDlTTkR5UGpic1VuTzZIXzFMOEozUzU3cGdjcjh3YjBmSzNlcmFyblRYRWEzVGU0cmt3ZVJDeXBGaDk4TlF4SkNNSkR0OUs1bV8zVFVtZFd6akdMRnIySEJPeEk0TDZadUo2bU1ZcWNwYnJGeXM5dWd5MjVlM3BFaUdCckltb0wzVTZ4VFYwWmdWVlNwTzU2ckVzNTAxSktYaE5QOXZjZTZ5UW1ONUtheVpVdHRzX1VjTi1KbjdMOUhJbjBfQlFSQmhqb3F6VTNFdUFCWkdyck9NSjROYnRtV1hHdkpubGRVRWVBa3RudGdoZ0p5MVB3RVZWOUJONHFOZWhOZklxTnVlakxnZ3lZVGdUWFdqV0FRTWQ0SWlyZExabnPSAaAGQVVfeXFMT2E1UmhmdjNWVENrSVN2YUVTYlFpdG9uWE4wV0d4d2RoYTdackFuNHJMVFRtUjdVWGM4V1huWUx3LUF1NUZTVDU0dlhrcW1PbFNvMU5Wc0o0SHhVWE1vOGZFd1JNdjhzeXRBZE5Iei03UUhYVTNIX2loa3Ewb1VmTS1CajI3MkVhcUEtMV84eTFCTjF3ZldQbzZVOVl1RDBzMl9zZm95Z19OY0VqVm9LVlFFa0l2TGxSM3FTZXNqX1pUQklJbWV1UXJROEdYUFEwNXN4a0ZLMmNqWUpfTVdPTHlMRUhoaldPbWFva2FUc3ByV1Uya1l6eVdWYnFLdWNQMEFWd2hGbEZUVEYtenc5dTVkbVh3b3BLb0xXX3M1RDZ0SDNOTUNnMzBSQmUtZnkwVmVMaGxPYklNUWlQWUpVeWU5N0FsWlZNS1VwTDlrZjFBZjM3YkRsSEpoMmNyUXdVcTF6T1VxWDVSbFJ0VW1sWmhwR2FFdlRpdGxPUWVKam1sX1hDWHdDYmFvLTg2WEtyTVJRekxObEJjdkJBVkN4VEpHWnZPX3R6czZmSW42MUxuWlRmRHVueFBvQS1GWjA3bGhUOXFHZHcySG1iQXVGODFXOGhUM3Itb3ZpeklqOWowOGJpQzI0Y19xS0JJYWFCTHZ3YlYwT0Q3c1VwRHg2cnZDaXJQZDJ1Y01nOTBXOWtEYXJHelhZQnkwYW5lOEtWWmpWeWF1TDVkWWRVWlFJZ25tMmJWVlE2YkdLZUo4QUhkUGFUcHk5VTBZNHVKdDhjTzhwcHMxdjRxcHQ2eW91NjB1cVo2SlhSZ0NEVEJJSWlzb1ROSFAtNGppT2FZX3M3aE1RZ2h4U1lua29xclFpZGYxeGk4dnRYSF84SURhNzRQVXdmYkU4dUluTkxZTngtY2lMa054X0dEY0ZKMUg5RzdUYjA2dDJjSl85ZVBHeGh2MkpOdHJ1bnk5bDdlaFVNQmkwWEZnaHJvRDN6WC11SFk3bHJQck5obWtsU3ZSVXJ6UTZVaHZ2cXhfY1JIUklBVnFWaGsxX0IzUWlyRUJwbkE?oc=5",
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "رئيس اتحاد المقاولين العرب: نريد تطبيق التجربة المصرية في إعمار العراق.. وتشكيل لجنة لإعادة بناء 5 دول Masrawy",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "아랍 건설업 연합 회장이 이라크 재건에 이집트 모델 적용을 원한다고 언급.",
+        "재건을 위한 위원회 구성 제안.",
+        "위원회는 이라크를 포함한 5개국의 재건을 목표로 함."
+      ],
+      "reportBullet": "2026-12-25, 아랍 건설업 연합, 이라크 재건을 위한 이집트 모델 적용 제안.",
+      "reportSubBullets": [
+        "이집트의 재건 경험을 이라크에 적용할 계획.",
+        "5개국 재건을 위한 위원회 구성 필요성 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-25T11:33:34.643Z",
+      "aiInputFingerprint": "7768089ee7ada0547a85c8beb424ab203217fd8117eae292f34e76fa72d6bfe9",
+      "aiProcessedAt": "2026-12-25T11:33:34.643Z"
     },
     {
       "title": "Carrefour exits Iraq as Nass Al Iraq Holding acquires operations and launches LIME - Iraqi News",
@@ -57588,23 +57632,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 177,
-    "aiProcessed": 0,
-    "added": 0,
+    "aiProcessed": 1,
+    "added": 1,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 5,
     "failed": 0,
     "retained": 1066,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-25T08:40:00.717Z",
+  "lastNewArticleAt": "2026-12-25T11:33:34.643Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 4,
     "sourceFailed": 0
   }
 }
