@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-26T08:34:35.659Z",
+  "generatedAt": "2026-12-26T08:39:11.302Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 4
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 13
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 18,
       "afterFilter": 6
     },
     {
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 12
     },
     {
@@ -305,7 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -326,15 +326,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"مدن سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
-    },
-    {
       "query": "\"العراق\" \"مدن جديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -342,6 +333,15 @@
       "rateLimits": 0,
       "beforeFilter": 23,
       "afterFilter": 9
+    },
+    {
+      "query": "\"العراق\" \"مدن سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 7,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -421,7 +421,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 11
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 3
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 3
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
+      "beforeFilter": 315,
       "afterFilter": 14,
       "details": [
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 0
         },
         {
@@ -59069,13 +59069,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 184,
-    "aiProcessed": 3,
-    "added": 1,
+    "reused": 182,
+    "aiProcessed": 0,
+    "added": 0,
     "changed": 0,
     "excluded": 7,
     "failed": 0,
-    "retained": 1088,
+    "retained": 1091,
     "pending": 0,
     "deferred": 0
   },
@@ -59086,7 +59086,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
