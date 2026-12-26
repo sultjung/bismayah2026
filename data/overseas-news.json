@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-26T17:34:56.140Z",
+  "generatedAt": "2026-12-26T18:34:15.174Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1311,
+  "count": 1316,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"شقق بسماية\"",
@@ -250,8 +250,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 12
+    },
+    {
+      "query": "\"العراق\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 23,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -263,22 +272,13 @@
       "afterFilter": 6
     },
     {
-      "query": "\"العراق\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 24,
-      "afterFilter": 11
-    },
-    {
       "query": "\"العراق\" \"مجمعات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 9
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 10
+      "beforeFilter": 23,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -350,7 +350,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 16,
       "afterFilter": 3
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 21
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 12,
       "afterFilter": 2
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
+      "beforeFilter": 331,
       "afterFilter": 23,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 14
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -945,8 +945,8 @@
           "sitemap": [
             {
               "url": "https://alsabaah.iq/sitemap.xml",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 0
             }
           ],
           "list": [
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 7
+              "count": 6
             }
           ],
-          "candidateCount": 7,
-          "parsedCount": 7,
+          "candidateCount": 6,
+          "parsedCount": 6,
           "matchedCount": 1
         },
         {
@@ -1018,8 +1018,8 @@
           "list": [
             {
               "url": "https://www.iraqinews.com/iraq/",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,7 +1027,7 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 10,
+          "candidateCount": 11,
           "parsedCount": 10,
           "matchedCount": 0
         },
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 1
+          "parsedCount": 45,
+          "matchedCount": 5
         },
         {
           "id": "dijlah",
@@ -6497,6 +6497,63 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "مبادرة وطن.. الإعمار: أغلب المحافظات هيأت أراضيها وننتظر التعاقد مع المطورين لإيصال الخدمات",
+      "titleKo": "이라크, 주택 서비스 제공을 위한 개발자 계약 대기",
+      "summaryKo": "이라크 건설 및 주택부는 대부분의 지방자치단체가 주택지 구역을 준비했다고 밝혔다.\n다음 단계는 개발자 및 투자자와의 계약을 통해 서비스 제공을 시작하는 것이다.\n이 과정은 토지 준비, 설계 작성 후 개발자가 작업을 수행하는 방식으로 진행된다.\n국가투자위원회는 경제 모델을 준비하고 개발자 및 투자자를 유치하는 역할을 한다.\n이니셔티브는 각 지방자치단체의 서비스 제공 완료와 연계되어 진행된다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-26T18:36:56.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290211",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع أكدت وزارة الإعمار والإسكان والبلديات العامة، أن أغلب المحافظات استكملت تهيئة الأراضي ضمن المبادرة الحكومية لتوزيع القطع السكنية المخدومة، فيما أشارت إلى أن المرحلة المقبلة تتضمن التعاقد مع المطورين العقاريين والمستثمرين لإيصال الخدمات إليها. وقال الناطق باسم الوزارة نبيل الصفار،...",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد – واع أكدت وزارة الإعمار والإسكان والبلديات العامة، أن أغلب المحافظات استكملت تهيئة الأراضي ضمن المبادرة الحكومية لتوزيع القطع السكنية المخدومة، فيما أشارت إلى أن المرحلة المقبلة تتضمن التعاقد مع المطورين العقاريين والمستثمرين لإيصال الخدمات إليها. وقال الناطق باسم الوزارة نبيل الصفار، في حديث لوكالة الأنباء العراقية (واع): إن \"أغلب المحافظات وصلت إلى مراحل متقدمة في تهيئة الأراضي، وهي بانتظار التعاقد مع المطورين والمستثمرين والمتبرعين للشروع بإيصال الخدمات إليها\". وأضاف، أن \"آلية العمل تبدأ بتهيئة الأراضي وتخصيصها، ومن ثم إعداد التصاميم الخاصة بها، قبل دخول المطور العقاري لتنفيذ الأعمال\". وأوضح، أن \"الهيئة الوطنية للاستثمار تتولى إعداد النماذج الاقتصادية واستقطاب المطورين والمستثمرين والمتبرعين، بالتنسيق مع اللجان والجهات الحكومية المختصة\". وأشار إلى أن \"تنفيذ المبادرة يجري وفق جداول زمنية وبصورة متوازية بين الجهات المعنية، فيما يرتبط توزيع الأراضي باستكمال إيصال الخدمات إليها في كل محافظة\".",
+      "fullText": "بغداد – واع أكدت وزارة الإعمار والإسكان والبلديات العامة، أن أغلب المحافظات استكملت تهيئة الأراضي ضمن المبادرة الحكومية لتوزيع القطع السكنية المخدومة، فيما أشارت إلى أن المرحلة المقبلة تتضمن التعاقد مع المطورين العقاريين والمستثمرين لإيصال الخدمات إليها. وقال الناطق باسم الوزارة نبيل الصفار، في حديث لوكالة الأنباء العراقية (واع): إن \"أغلب المحافظات وصلت إلى مراحل متقدمة في تهيئة الأراضي، وهي بانتظار التعاقد مع المطورين والمستثمرين والمتبرعين للشروع بإيصال الخدمات إليها\". وأضاف، أن \"آلية العمل تبدأ بتهيئة الأراضي وتخصيصها، ومن ثم إعداد التصاميم الخاصة بها، قبل دخول المطور العقاري لتنفيذ الأعمال\". وأوضح، أن \"الهيئة الوطنية للاستثمار تتولى إعداد النماذج الاقتصادية واستقطاب المطورين والمستثمرين والمتبرعين، بالتنسيق مع اللجان والجهات الحكومية المختصة\". وأشار إلى أن \"تنفيذ المبادرة يجري وفق جداول زمنية وبصورة متوازية بين الجهات المعنية، فيما يرتبط توزيع الأراضي باستكمال إيصال الخدمات إليها في كل محافظة\".",
+      "articleLead": "بغداد – واع أكدت وزارة الإعمار والإسكان والبلديات العامة، أن أغلب المحافظات استكملت تهيئة الأراضي ضمن المبادرة الحكومية لتوزيع القطع السكنية المخدومة، فيما أشارت إلى أن المرحلة المقبلة تتضمن التعاقد مع المطورين العقاريين والمستثمرين لإيصال الخدمات إليها. وقال الناطق باسم الوزارة نبيل الصفار، في حديث لوكالة الأنباء العراقية (واع): إن \"أغلب المحافظات وصلت إلى مراحل متقدمة في تهيئة الأراضي، وهي بانتظار التعاقد مع المطورين والمستثمرين والمتبرعين للشروع بإيصال الخدمات إليها\". وأضاف، أن \"آلية العمل تبدأ بتهيئة الأراضي وتخصيصها، ومن ثم إعداد التصاميم الخاصة بها، قبل دخول المطور العقاري لتنفيذ الأعمال\". وأوضح، أن \"الهيئة الوطنية للاستثمار تتولى إعداد النماذج الاقتصادية واستقطاب المطورين والمستثمرين والمتبرعين، بالتنسيق مع اللجان والجهات الحكومية المختصة\". وأشار إلى أن \"تنفيذ المبادرة يجري وفق جداو",
+      "originalTextLength": 911,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4290211",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "대부분의 지방자치단체가 주택지 구역을 준비 완료.",
+        "다음 단계는 개발자 및 투자자와의 계약 체결.",
+        "작업은 토지 준비, 설계 작성 후 개발자가 수행.",
+        "국가투자위원회가 경제 모델을 준비하고 개발자 유치.",
+        "이니셔티브는 서비스 제공 완료와 연계하여 진행.",
+        "각 지방자치단체의 서비스 제공 일정에 따라 진행."
+      ],
+      "reportBullet": "2026-12-26, 이라크 건설 및 주택부, 주택지 구역 준비 완료 발표.",
+      "reportSubBullets": [
+        "대부분의 지방자치단체가 주택지 구역을 준비 완료.",
+        "다음 단계는 개발자 및 투자자와의 계약 체결."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T18:34:15.174Z",
+      "aiInputFingerprint": "af806cfc2ae4edd62f8190ee2a4da60c2e43f8d57effbf6b39089d2df94d16e3",
+      "aiProcessedAt": "2026-12-26T18:34:15.174Z"
     },
     {
       "title": "استكمال الاجراءات الخاصة بتوزيع أراض سكنية لمنتسبي جهاز الامن الوطني في ديالى",
@@ -17883,6 +17940,102 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "مخاوف من صدام وشيك بين الأمن العراقي و«الكتائب»",
+      "titleKo": "이라크 바그다드, 보안 강화 및 도로 폐쇄",
+      "summaryKo": "이라크 바그다드에서 보안 강화 조치가 시행되었으며, 여러 도로가 폐쇄되었다.\n이는 '하즈볼라'의 위협에 대한 대응으로, 외교 시설과 상업 기관을 목표로 한 공격이 우려되고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-26T18:12:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290199",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شهدت شوارع العاصمة العراقية بغداد، السبت، انتشارا أمنيا مكثفا وإغلاق لعدد من الطرق بعد تهديدات أطلقتها «كتائب حزب الله» باستهداف منشآت دبلوماسية وممؤسسات تجارية...",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "바그다드에서 보안 강화 조치 시행",
+        "여러 도로 폐쇄",
+        "'하즈볼라'의 공격 위협에 대한 대응",
+        "외교 시설 및 상업 기관 보호 목적",
+        "안전 문제로 인한 시민 불편 발생"
+      ],
+      "reportBullet": "12.26, 이라크 정부, 바그다드 보안 강화 조치 시행.",
+      "reportSubBullets": [
+        "외교 시설 및 상업 기관에 대한 공격 위협 대응.",
+        "시민의 안전을 위한 도로 폐쇄 조치."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T18:34:15.174Z",
+      "aiInputFingerprint": "fdbddfa43401899520b0ea4afaa988e9899811c8d866f6fbcfa547e07edea373",
+      "aiProcessedAt": "2026-12-26T18:34:15.174Z"
+    },
+    {
+      "title": "نريد تطبيق التجربة المصرية.. حوار ساخن مع رئيس اتحاد المقاولين العرب عن مستقبل إعمار العراق - Masrawy",
+      "titleKo": "이라크 재건의 미래에 대한 아랍 건설업체 연합 회장과의 인터뷰",
+      "summaryKo": "아랍 건설업체 연합 회장이 이라크 재건에 대한 이집트의 경험을 적용하고자 하는 의사를 밝혔다.\n그는 이라크의 건설 산업 발전을 위해 이집트의 성공적인 모델을 참고할 필요성을 강조하였다.",
+      "source": "Masrawy",
+      "publishedAt": "2026-12-26T17:39:27.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxQNTZpZGM5eWVDbHQ3ZmJlN1pZNHZyeUNvTDJVTjk3ZkVOVDlPNklOdjNCTFlPUnhkWDJGSUdzcTJnaHdGZmhMajgzc2RQWFNvcmIwb3BsRXA3SEhFdzY4LXJ5SkNMSFlHS2I1d1pvWXBpSk4yWkFnSUJuSVdBSFloUWtxV3EtTXo2QWQyTU8wdjhGbV9BRk5nQmZ3angwSlBFcktRVVNIaHdvbFNrTVY0emFYOW9hc0RGbHkzRWNnaVNiTXF6eHFzSGgwU3hXelpreWduNWVTYklZbks3Y2dUeC1zckhHY0ZvT1ptdVJITk5iWnNPQXdRS2RwM2hncjZjY1BnRkljRnpUUEx2a2dObWRIbk5QRUNuSlM4V243UWtqbVV4R0VCbUo3eUJXUzZ4NXRwTmhyZWFwOVZqZUhZbWlLUnJtZ0RXX2wtUXJPcXlJUjBYQ0FDVTNXdVFveXJ2aVBsd29sb2dSbGUwRGtuTUFSem5oTGVQZXJJNzFvSGtsVF8zcl90eGlWa1F3dThZX3FXbElieDBubElSa09YdXM4UjZjQWtZTllUUFZBR1E0dGM3bWVDQWNpTkw5ZllHUGx5eGxQb0pkMDgxdW1IVlRsZk9SOXlBNm5lSjV4allWSmpXeUlsSnJBT1l3U2JZVy16TkFSS3VjY1JlTW1GaldoVTdmc0lqX3BFX2YyMDdsZUtveXFEZ1F5VENyUXZSSXRfNXFmZV82NVVPdjJ5THhoODB1THFyYzMwLVA0NmpOOEluY0NIdjhPRXhqYXFSaGw4YzFQNFZmRThzemlrMXVSSGhCbnM5dGxGWjNWUWZ2ZVNtaF9iRnFKNkRPYTVKdkM5bE1GWGRfeVNuQi0wM3NicU0tWUo1WUY0UUdQZkRoYVpqYm56ZjBJVDY5WmY1bzhVUEIyZnEwbEZxWVItem1yMUhZeTdFZjljRzlBVFp5UzRfdjRuOFd0aTB3WTQ?oc=5",
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "نريد تطبيق التجربة المصرية.. حوار ساخن مع رئيس اتحاد المقاولين العرب عن مستقبل إعمار العراق Masrawy",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "아랍 건설업체 연합 회장이 이집트 모델을 이라크에 적용할 필요성을 언급.",
+        "이라크 재건을 위한 다양한 전략과 접근 방식에 대한 논의가 이루어짐.",
+        "이집트의 건설 경험이 이라크에 긍정적인 영향을 미칠 것으로 기대됨.",
+        "회장은 이라크의 건설 산업 발전을 위한 협력의 중요성을 강조.",
+        "이라크 정부와의 협력 방안에 대한 논의가 필요함."
+      ],
+      "reportBullet": "12.26, 아랍 건설업체 연합, 이집트 모델 이라크 적용 의사 표명.",
+      "reportSubBullets": [
+        "이라크 재건을 위한 이집트의 성공적인 모델 참고 필요성 언급.",
+        "이라크 정부와의 협력 방안 논의 필요."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T18:34:15.174Z",
+      "aiInputFingerprint": "8c658a755124cb883baabd4107b31a3d6e6e77b21792e7f21e000367b3bbfdc8",
+      "aiProcessedAt": "2026-12-26T18:34:15.174Z"
     },
     {
       "title": "المطران يونان حنو... استقرار الأمن في نينوى يشجع عودة المهاجرين.. وفرص العمل والتعويضات أبرز التحديات",
@@ -37273,6 +37426,110 @@
       "firstSeenAt": "2026-12-23T22:36:30.276Z",
       "aiInputFingerprint": "d383ed470da31c51d301e177e207262e4f6c987e1b7eb93faef209127bede155",
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
+    },
+    {
+      "title": "الجهد الخدمي: نتابع تنفيذ 271 مشروعاً في عموم المحافظات ونعمل على تذليل معوقات الإنجاز",
+      "titleKo": "이라크, 271개 프로젝트 진행 상황 점검",
+      "summaryKo": "이라크의 서비스 및 엔지니어링 팀장인 후세인 파르지가 271개의 프로젝트 진행 상황을 점검했다고 발표.\n미산주에서 산업 지역 도로 포장 작업이 시작되었으며, 총 비용은 약 25억 5천만 디나르로, 현재 공정률은 55%이다.\n또한, '산벨 알카이르' 학교가 완공되어 개교하였고, 비용은 약 8억 7천 6백만 디나르로, 공정률은 100%이다.\n미산주에서의 현장 방문은 총리의 지시에 따른 것으로, 교육, 건강, 공공 서비스 분야의 주요 프로젝트를 점검하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-26T18:18:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290202",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "ميسان – واع – نجم عبد الله أعلن رئيس فريق الجهد الخدمي والهندسي، حسين فرج، اليوم السبت، متابعة تنفيذ 271 مشروعاً في عموم المحافظات، فيما أشار إلى افتتاح مدرسة والمباشرة بأعمال إكساء شوارع منطقة العمارات الصناعية في محافظة ميسان. وقال فرج، في تصريح لوكالة الأنباء العراقية (واع): إن \"زيارتنا إ...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "ميسان – واع – نجم عبد الله أعلن رئيس فريق الجهد الخدمي والهندسي، حسين فرج، اليوم السبت، متابعة تنفيذ 271 مشروعاً في عموم المحافظات، فيما أشار إلى افتتاح مدرسة والمباشرة بأعمال إكساء شوارع منطقة العمارات الصناعية في محافظة ميسان. وقال فرج، في تصريح لوكالة الأنباء العراقية (واع): إن \"زيارتنا إلى محافظة ميسان جاءت بناءً على توجيهات رئيس مجلس الوزراء، لمتابعة المشاريع الحاكمة في قطاعات التربية والصحة والخدمات البلدية، والاطلاع على نسب الإنجاز ومعالجة المعوقات التي تواجه تنفيذها\". وأضاف أن \"الجولة الميدانية شملت مشروع إنشاء شوارع منطقة العمارات الصناعية، البالغة كلفته نحو مليارين و550 مليون دينار، إذ بلغت نسبة الإنجاز الفني 55 بالمئة، فيما بلغت نسبة الإنجاز المالي 20 بالمئة\"، مبيناً أنه \"تمت المباشرة بأعمال الإكساء بالخرسانة الأسفلتية بعد إطلاق التخصيصات المالية ومعالجة التحديات التي كانت تعترض سير العمل\". وأشار إلى أن \"الزيارة شهدت افتتاح مدرسة سنابل الخير في منطقة الفريجات، بعد استكمال أعمالها بكلفة بلغت نحو 876 مليون دينار، وبنسبة إنجاز فني ومالي بلغت 100 بالمئة\"، لافتاً إلى أن \"المدرسة كانت ضمن المشاريع المستمرة التي واجهت بعض المعوقات قبل إطلاق التخصيصات المالية اللازمة لإنجازها\". وأوضح أن \"الجولة تضمنت أيضاً متابعة أعمال تأهيل مدرسة الوثبة، والاطلاع على مشروع تأهيل وصيانة الطابق الثاني من مركز ميسان لجراحة القلب، الذي يتضمن إنشاء 14 جناحاً للأطباء، ضمن المشاريع المستمرة التي ينفذها الفريق\". وتابع أن \"الزيارة شهدت لقاءً مع محافظ ميسان، جرى خلاله بحث واقع المشاريع المستمرة والمتوقفة والمتلكئة، وآليات معالجة التحديات المالية والفنية وإزالة التعارضات التي تعترض تنفيذها، فضلاً عن مناقشة أولويات خطة عام 2027\". وأكد فرج أن \"فريق الجهد الخدمي والهندسي يتابع تنفيذ 271 مشروعاً من أصل 947 مشروعاً مستمراً في عموم المحافظات العراقية\"، مشدداً على أن \"العمل متواصل لتسريع وتيرة الإنجاز وإطلاق التخصيصات المالية وتذليل المعوقات، تمهيداً لتوسيع نطاق العمل الميداني وتقديم أفضل الخدمات للمناطق المحرومة\".",
+      "fullText": "ميسان – واع – نجم عبد الله أعلن رئيس فريق الجهد الخدمي والهندسي، حسين فرج، اليوم السبت، متابعة تنفيذ 271 مشروعاً في عموم المحافظات، فيما أشار إلى افتتاح مدرسة والمباشرة بأعمال إكساء شوارع منطقة العمارات الصناعية في محافظة ميسان. وقال فرج، في تصريح لوكالة الأنباء العراقية (واع): إن \"زيارتنا إلى محافظة ميسان جاءت بناءً على توجيهات رئيس مجلس الوزراء، لمتابعة المشاريع الحاكمة في قطاعات التربية والصحة والخدمات البلدية، والاطلاع على نسب الإنجاز ومعالجة المعوقات التي تواجه تنفيذها\". وأضاف أن \"الجولة الميدانية شملت مشروع إنشاء شوارع منطقة العمارات الصناعية، البالغة كلفته نحو مليارين و550 مليون دينار، إذ بلغت نسبة الإنجاز الفني 55 بالمئة، فيما بلغت نسبة الإنجاز المالي 20 بالمئة\"، مبيناً أنه \"تمت المباشرة بأعمال الإكساء بالخرسانة الأسفلتية بعد إطلاق التخصيصات المالية ومعالجة التحديات التي كانت تعترض سير العمل\". وأشار إلى أن \"الزيارة شهدت افتتاح مدرسة سنابل الخير في منطقة الفريجات، بعد استكمال أعمالها بكلفة بلغت نحو 876 مليون دينار، وبنسبة إنجاز فني ومالي بلغت 100 بالمئة\"، لافتاً إلى أن \"المدرسة كانت ضمن المشاريع المستمرة التي واجهت بعض المعوقات قبل إطلاق التخصيصات المالية اللازمة لإنجازها\". وأوضح أن \"الجولة تضمنت أيضاً متابعة أعمال تأهيل مدرسة الوثبة، والاطلاع على مشروع تأهيل وصيانة الطابق الثاني من مركز ميسان لجراحة القلب، الذي يتضمن إنشاء 14 جناحاً للأطباء، ضمن المشاريع المستمرة التي ينفذها الفريق\". وتابع أن \"الزيارة شهدت لقاءً مع محافظ ميسان، جرى خلاله بحث واقع المشاريع المستمرة والمتوقفة والمتلكئة، وآليات معالجة التحديات المالية والفنية وإزالة التعارضات التي تعترض تنفيذها، فضلاً عن مناقشة أولويات خطة عام 2027\". وأكد فرج أن \"فريق الجهد الخدمي والهندسي يتابع تنفيذ 271 مشروعاً من أصل 947 مشروعاً مستمراً في عموم المحافظات العراقية\"، مشدداً على أن \"العمل متواصل لتسريع وتيرة الإنجاز وإطلاق التخصيصات المالية وتذليل المعوقات، تمهيداً لتوسيع نطاق العمل الميداني وتقديم أفضل الخدمات للمناطق المحرومة\".",
+      "articleLead": "ميسان – واع – نجم عبد الله أعلن رئيس فريق الجهد الخدمي والهندسي، حسين فرج، اليوم السبت، متابعة تنفيذ 271 مشروعاً في عموم المحافظات، فيما أشار إلى افتتاح مدرسة والمباشرة بأعمال إكساء شوارع منطقة العمارات الصناعية في محافظة ميسان. وقال فرج، في تصريح لوكالة الأنباء العراقية (واع): إن \"زيارتنا إلى محافظة ميسان جاءت بناءً على توجيهات رئيس مجلس الوزراء، لمتابعة المشاريع الحاكمة في قطاعات التربية والصحة والخدمات البلدية، والاطلاع على نسب الإنجاز ومعالجة المعوقات التي تواجه تنفيذها\". وأضاف أن \"الجولة الميدانية شملت مشروع إنشاء شوارع منطقة العمارات الصناعية، البالغة كلفته نحو مليارين و550 مليون دينار، إذ بلغت نسبة الإنجاز الفني 55 بالمئة، فيما بلغت نسبة الإنجاز المالي 20 بالمئة\"، مبيناً أنه \"تمت المباشرة بأعمال الإكساء بالخرسانة الأسفلتية بعد إطلاق التخصيصات المالية ومعالجة التحديات التي كانت تعترض",
+      "originalTextLength": 1815,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4290202",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "후세인 파르지, 271개 프로젝트 진행 상황 점검 발표.",
+        "미산주에서 산업 지역 도로 포장 작업 시작, 비용 약 25억 5천만 디나르.",
+        "도로 포장 공정률 55%, 재정적 공정률 20%.",
+        "산벨 알카이르 학교 개교, 비용 약 8억 7천 6백만 디나르, 공정률 100%.",
+        "미산주에서 교육, 건강, 공공 서비스 분야 프로젝트 점검.",
+        "2027년 계획 우선 사항 논의."
+      ],
+      "reportBullet": "12.26, 이라크 서비스 및 엔지니어링 팀, 271개 프로젝트 진행 상황 점검.",
+      "reportSubBullets": [
+        "미산주에서 산업 지역 도로 포장 작업 시작.",
+        "산벨 알카이르 학교 개교."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T18:34:15.174Z",
+      "aiInputFingerprint": "fd128110a4af7ddf86d17755c700767035345bde68a2461671a10abeca800c78",
+      "aiProcessedAt": "2026-12-26T18:34:15.174Z"
+    },
+    {
+      "title": "جماعة الدولة: حكومة الزيدي فرصة لإعادة هيبة الدولة وتوثيق العقد الاجتماعي",
+      "titleKo": "이라크 정부, 국가의 위상 회복 기회로 평가",
+      "summaryKo": "이라크의 '국가 집단'의 일원인 아흐마드 알리카비는 알리 파흘 알자이디 총리 정부가 국가의 위상을 회복하고 사회 계약을 강화할 기회라고 밝혔다.\n그는 기자회견에서 이 같은 입장을 전하며, 새로운 집단의 출범을 알렸다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-26T18:06:58.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290195",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع – أحمد الفراجي أكد عضو جماعة الدولة، أحمد الركابي، اليوم السبت، أن حكومة رئيس الوزراء، علي فالح الزيدي، فرصة لإعادة هيبة الدولة وتوثيق العقد الاجتماعي. وقال الركابي في مؤتمر صحفي، حضره مراسل وكالة الأنباء العراقية (واع): \"نعلن عن انبثاق (جماعة الدولة) وهي حالة تأثير رقابية وطنية ومست...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "아흐마드 알리카비, 알리 파흘 알자이디 총리 정부의 기회 평가",
+        "국가 집단의 출범 발표",
+        "사회 계약 강화 필요성 언급"
+      ],
+      "reportBullet": "12.26, 국가 집단, 알리 파흘 알자이디 총리 정부의 기회 평가.",
+      "reportSubBullets": [
+        "아흐마드 알리카비, 기자회견에서 입장 발표.",
+        "국가의 위상 회복과 사회 계약 강화 필요성 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T18:34:15.174Z",
+      "aiInputFingerprint": "13c14d7f6a69f81124e4427c88dbd6f61cbc97266e0ecb51f8d8278827f56130",
+      "aiProcessedAt": "2026-12-26T18:34:15.174Z"
     },
     {
       "title": "موازنة 2027 على طاولة الرئاسات الأربع.. اجتماع في مكتب زيدان لحسم خلافات بغداد وأربيل",
@@ -61061,24 +61318,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 189,
-    "aiProcessed": 1,
-    "added": 0,
+    "reused": 186,
+    "aiProcessed": 5,
+    "added": 5,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 5,
     "failed": 0,
-    "retained": 1122,
+    "retained": 1125,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-26T16:19:05.021Z",
+  "lastNewArticleAt": "2026-12-26T18:34:15.174Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
