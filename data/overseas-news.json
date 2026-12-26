@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-26T23:34:33.281Z",
+  "generatedAt": "2026-12-26T23:39:48.613Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -173,6 +173,15 @@
       "afterFilter": 6
     },
     {
+      "query": "\"العراق\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 10
+    },
+    {
       "query": "\"بغداد\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -180,15 +189,6 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 7
-    },
-    {
-      "query": "\"العراق\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 10
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 4,
+      "afterFilter": 2
+    },
+    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 2
-    },
-    {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 4,
       "afterFilter": 2
     },
     {
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 11
+      "beforeFilter": 23,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 11
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 19,
+      "beforeFilter": 314,
+      "afterFilter": 18,
       "details": [
         {
           "id": "alrabiaa",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 1
+          "parsedCount": 30,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -61752,13 +61752,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 182,
+    "reused": 181,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 9,
     "failed": 0,
-    "retained": 1142,
+    "retained": 1143,
     "pending": 0,
     "deferred": 0
   },
@@ -61769,7 +61769,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }

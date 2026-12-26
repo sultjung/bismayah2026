@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-26T23:34:33.281Z",
+  "generatedAt": "2026-12-26T23:39:48.613Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -136,7 +136,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 10,
       "afterFilter": 0
     },
     {
@@ -314,8 +314,8 @@
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 49,
       "afterFilter": 18
     }
@@ -18034,13 +18034,13 @@
     }
   ],
   "incremental": {
-    "reused": 367,
+    "reused": 366,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 536,
+    "retained": 539,
     "pending": 0,
     "deferred": 0
   },
@@ -18051,7 +18051,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
