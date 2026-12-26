@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-26T06:34:12.712Z",
+  "generatedAt": "2026-12-26T07:36:19.912Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1269,
+  "count": 1272,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 4
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -209,15 +209,6 @@
       "afterFilter": 2
     },
     {
-      "query": "\"شركة هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 2
-    },
-    {
       "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
@@ -225,6 +216,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"شركة هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 2
     },
     {
       "query": "\"Hanwha\" \"Bismayah\"",
@@ -250,8 +250,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 14
+      "beforeFilter": 21,
+      "afterFilter": 13
+    },
+    {
+      "query": "\"العراق\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 25,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -259,17 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 6
-    },
-    {
-      "query": "\"العراق\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 25,
-      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 9
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 22,
       "afterFilter": 12
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 12
     },
     {
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 9
+      "beforeFilter": 23,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -358,8 +358,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -394,8 +394,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 4
+      "beforeFilter": 9,
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,8 +583,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 0
+      "beforeFilter": 8,
+      "afterFilter": 1
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 314,
-      "afterFilter": 11,
+      "beforeFilter": 315,
+      "afterFilter": 15,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 6
+          "matchedCount": 7
         },
         {
           "id": "alawla",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 0
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 1
+          "matchedCount": 4
         },
         {
           "id": "dijlah",
@@ -8814,43 +8814,6 @@
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
     },
     {
-      "title": "«نصار للمواسير» تقترب من توريد منتجاتها لمشروع «مدينة الورد» السكني بالعراق - أموال الغد",
-      "titleKo": "이라크 '도시의 꽃' 주택사업에 제품 공급 임박",
-      "summaryKo": "이라크의 '도시의 꽃' 주택사업에 '나사르 파이프'가 제품 공급을 가까스로 준비 중이다.\n주택사업의 진행 상황에 따라 건설 자재 수급에 긍정적 영향 예상.",
-      "source": "أموال الغد",
-      "publishedAt": "2026-12-12T15:20:30.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUzlldVJRb0oxVE15R0xHNE90TjRGdTdXUGlINWRPcklTNjF1YVBlVFNSRXhyck9ncmdSYW9jRTZNbGpFXzZuNEtIRHFKQW9zOWxzN0NjbjJhR2FseUs4UXVleWVKVEFIT2pzQndnV3dnU3VmMEg2VWpQajVzR1pvZ1FnN0JnYm1qdS1wcjN2LWFrV0hwSEM4dGYzYWx6V2xOdlVTQ0hoZ3N1a2JQVzAwMTMzUDNiUGRSRDNlVDE1MlJuOC1fS0lNdnhsdENmbmVld1JTd2pjWkdFOUt6TGRZbDgxa3N2cU9xZEVyUjdLOEdXa0J1RTJBREVqZ2g5aThCejJRZWlKR2N5dlRpNkoyd0VFUmR1djJob0kwNVh0R2ZhRGl6eHYzQmtJSjBscmZXTkVxd2o5SlI3NlVwQlc1b2F3TQ?oc=5",
-      "query": "\"العراق\" \"استثمار\" \"سكني\"",
-      "category": "overseas",
-      "description": "«نصار للمواسير» تقترب من توريد منتجاتها لمشروع «مدينة الورد» السكني بالعراق أموال الغد",
-      "relevanceScore": 65,
-      "priority": "high",
-      "matchedRules": [
-        "주택 주제 직접 언급",
-        "이라크+주택정책/주택난",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.12, 나사르 파이프, 도시의 꽃 주택사업 제품 공급 임박.",
-      "reportSubBullets": [],
-      "reportImplication": "주택사업의 진행 상황에 따라 건설 자재 수급에 긍정적 영향 예상.",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-13T08:34:40.302Z",
-      "aiInputFingerprint": "dcb3f21f401fadd19b5c231dc5709335c32b3b0e899a2b316924845de5b4bf47",
-      "aiProcessedAt": "2026-12-13T08:34:40.302Z"
-    },
-    {
       "title": "380 ألف قطعة أرض العطواني يحدد موعد انطلاق مبادرة «وطن» في بغداد وتفاصيل المشاريع السكنية - الاستاذ احمد مهدي شلال عباس المهداوي",
       "titleKo": "380,000개 토지, 알아투아니가 바그다드에서 '와탄' 이니셔티브 시작일 발표",
       "summaryKo": "알아투아니가 바그다드에서 380,000개의 토지에 대한 '와탄' 이니셔티브의 시작일을 발표함.\n주택 프로젝트에 대한 세부 사항도 포함됨.\n주택 프로젝트의 진행 상황이 이라크 건설 시장에 긍정적 영향을 미칠 가능성.",
@@ -9060,6 +9023,43 @@
       "firstSeenAt": "2026-12-13T00:01:00.439Z",
       "aiInputFingerprint": "e432fd7469d6c090be1fe1552fd7bc29d09992f10fb9f789549f72fc2774bb6d",
       "aiProcessedAt": "2026-12-13T00:01:00.439Z"
+    },
+    {
+      "title": "«نصار للمواسير» تقترب من توريد منتجاتها لمشروع «مدينة الورد» السكني بالعراق - أموال الغد",
+      "titleKo": "이라크 '도시의 꽃' 주택사업에 제품 공급 임박",
+      "summaryKo": "이라크의 '도시의 꽃' 주택사업에 '나사르 파이프'가 제품 공급을 가까스로 준비 중이다.\n주택사업의 진행 상황에 따라 건설 자재 수급에 긍정적 영향 예상.",
+      "source": "أموال الغد",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUzlldVJRb0oxVE15R0xHNE90TjRGdTdXUGlINWRPcklTNjF1YVBlVFNSRXhyck9ncmdSYW9jRTZNbGpFXzZuNEtIRHFKQW9zOWxzN0NjbjJhR2FseUs4UXVleWVKVEFIT2pzQndnV3dnU3VmMEg2VWpQajVzR1pvZ1FnN0JnYm1qdS1wcjN2LWFrV0hwSEM4dGYzYWx6V2xOdlVTQ0hoZ3N1a2JQVzAwMTMzUDNiUGRSRDNlVDE1MlJuOC1fS0lNdnhsdENmbmVld1JTd2pjWkdFOUt6TGRZbDgxa3N2cU9xZEVyUjdLOEdXa0J1RTJBREVqZ2g5aThCejJRZWlKR2N5dlRpNkoyd0VFUmR1djJob0kwNVh0R2ZhRGl6eHYzQmtJSjBscmZXTkVxd2o5SlI3NlVwQlc1b2F3TQ?oc=5",
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "«نصار للمواسير» تقترب من توريد منتجاتها لمشروع «مدينة الورد» السكني بالعراق أموال الغد",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.12, 나사르 파이프, 도시의 꽃 주택사업 제품 공급 임박.",
+      "reportSubBullets": [],
+      "reportImplication": "주택사업의 진행 상황에 따라 건설 자재 수급에 긍정적 영향 예상.",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-13T08:34:40.302Z",
+      "aiInputFingerprint": "dcb3f21f401fadd19b5c231dc5709335c32b3b0e899a2b316924845de5b4bf47",
+      "aiProcessedAt": "2026-12-13T08:34:40.302Z"
     },
     {
       "title": "الخدمات النيابية تدعو لإعادة النظر في منح إجازات الاستثمار السكني في بغداد - Al Daee News",
@@ -36609,6 +36609,158 @@
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
     },
     {
+      "title": "كتائب حزب الله العراقية تتبنّى هجوما على الكويت وغارة تستهدف سفينة في ميناء يمني",
+      "titleKo": "이라크 하자브당, 쿠웨이트 공격 자처",
+      "summaryKo": "이라크 하자브당이 쿠웨이트에 대한 공격을 자처하며, 이는 이란의 지원을 받는 것으로 알려졌다.\n이 공격은 이란 고위 인사의 사망에 대한 보복으로 간주된다.\n또한, 예멘에서는 공습이 발생하여 선박이 피해를 입었다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-26T07:30:06.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4289758",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "تبنت كتائب حزب الله العراقية المدعومة من إيران الجمعة الهجوم الذي استهدف الكويت الخميس، قائلة إنه جاء ردّا على ضربة أسفرت الإثنين عن مقتل قيادي في الفصيل وثلاثة إيرانيين في العراق، واتهمت طهران واشنطن بتنفيذها. وعلى صعيد آخر، قال مصدران عسكريان يمنيان إن هجوما جويا استهدف سفينة ​كانت تحاول إفراغ حمو...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 하자브당이 쿠웨이트 공격을 자처함.",
+        "공격은 이란 고위 인사와 세 명의 이란인 사망에 대한 보복으로 간주됨.",
+        "이란은 미국이 이 공격을 지시했다고 주장함.",
+        "예멘에서 공습이 발생하여 선박이 피해를 입음.",
+        "공격은 금요일에 발표됨.",
+        "쿠웨이트 공격은 목요일에 발생함."
+      ],
+      "reportBullet": "12.26, 이라크 하자브당, 쿠웨이트 공격 자처.",
+      "reportSubBullets": [
+        "이란의 지원을 받는 하자브당이 공격을 자처함.",
+        "공격은 이란 고위 인사 사망에 대한 보복으로 간주됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T07:36:19.912Z",
+      "aiInputFingerprint": "1ed7fc98e303a1d96868eac52b251b40d14101551d47950209ef2844b1d55157",
+      "aiProcessedAt": "2026-12-26T07:36:19.912Z"
+    },
+    {
+      "title": "محمود عثمان يختصر الخلاف الرئيس بين الحكومة الاتحادية والاقليم بحل \"وسط وعملي\"",
+      "titleKo": "이라크 정부와 지역 정부 간의 주요 갈등 해결 방안 제시",
+      "summaryKo": "정치인 마흐무드 우스만은 이라크 연방 정부와 지역 정부 간의 갈등이 '중간적이고 실용적인 해결책'을 통해 해결될 수 있다고 밝혔다.\n그는 현재 두 정부 간의 논의가 계속되고 있으며, 지역 정부가 제안된 모든 사항에 동의했다고 전했다.\n단, 군대의 지역 진입 문제는 여전히 논의 중이다.\n이 문제는 군과 국경 수비대의 공동 군대를 구성하여 해결할 수 있다고 제안했다.\n또한, 이란의 이라크 석유 운반선 공격과 미국의 이란 관련 무장 세력 공격이 이라크의 입장을 복잡하게 만들고 있다고 언급했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-26T07:27:10.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333302",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد/ نينا / اكد السياسي الكردي المستقل محمود عثمان ، ان نقطة الخلاف الرئيسية بين الحكومة الاتحادية وحكومة الاقليم يمكن حلها عبر حل \"وسط وعملي \". وقال عثمان في تصريح للوكالة الوطنية العراقية للانباء / نينا /: \" ان المباحثات بين الحكومة الاتحادية والاقليم ، مازالت مستمرة باعلى المستويات ، حيث وافق الاقليم على جميع النقاط التي طرحت في الحوار الوطني باستثناء نقطة واحدة ،هي دخول الجيش الى الاقليم\" . واوضح انه ، يمكن حل هذا النقطة الخلافية عبر تشكيل قوة مشتركة من قوات الجيش و الحدود وتعزيزها بقوات البيشمركة ، لمسك الحدود والمنافذ الحدودية ، وهذا الامر يمكن التوافق عليه . واوضح :\" ان قصف ايران السفن التي تحمل النفط العراقي في المياه الاقليمية العراقية ، واستهداف امريكا كتائب حزب الله والمستشارين الايرانيين عقد موقف العراق ، واخر ، بشكل او آخر ، حل المشكلة مع اقليم كردستان ، حيث اتجهت الانظار والبوصلة نحو الموقف الجديد وترك مشكلة الحكومة مع الاقليم\" . واستغرب عثمان موقف ايران الاخير بشأن استهداف السفن ،التي تحمل النفط العراقي ، مشيرا الى :\" ان هذا القصف هو رد ايراني على اجراءات رئيس الوزراء علي الزيدي باتجاه المنافذ الحدودية وحصر سلاح الفصائل المسلحة ، على الرغم من الاتفاق بين الحكومة والفصائل على نزع سلاحها ، وهذا الامر يؤثر على اقتصاد العراق بشكل عام \". وختم عثمان تصريحه بالقول :\" ان العراق اصبح ساحة صراع امريكي - ايراني ، وهذا الامر غير مقبول ، ويؤثر على البلد بشكل عام \"./انتهى9",
+      "cleanText": "بغداد/ نينا / اكد السياسي الكردي المستقل محمود عثمان ، ان نقطة الخلاف الرئيسية بين الحكومة الاتحادية وحكومة الاقليم يمكن حلها عبر حل \"وسط وعملي \". وقال عثمان في تصريح للوكالة الوطنية العراقية للانباء / نينا /: \" ان المباحثات بين الحكومة الاتحادية والاقليم ، مازالت مستمرة باعلى المستويات ، حيث وافق الاقليم على جميع النقاط التي طرحت في الحوار الوطني باستثناء نقطة واحدة ،هي دخول الجيش الى الاقليم\" . واوضح انه ، يمكن حل هذا النقطة الخلافية عبر تشكيل قوة مشتركة من قوات الجيش و الحدود وتعزيزها بقوات البيشمركة ، لمسك الحدود والمنافذ الحدودية ، وهذا الامر يمكن التوافق عليه . واوضح :\" ان قصف ايران السفن التي تحمل النفط العراقي في المياه الاقليمية العراقية ، واستهداف امريكا كتائب حزب الله والمستشارين الايرانيين عقد موقف العراق ، واخر ، بشكل او آخر ، حل المشكلة مع اقليم كردستان ، حيث اتجهت الانظار والبوصلة نحو الموقف الجديد وترك مشكلة الحكومة مع الاقليم\" . واستغرب عثمان موقف ايران الاخير بشأن استهداف السفن ،التي تحمل النفط العراقي ، مشيرا الى :\" ان هذا القصف هو رد ايراني على اجراءات رئيس الوزراء علي الزيدي باتجاه المنافذ الحدودية وحصر سلاح الفصائل المسلحة ، على الرغم من الاتفاق بين الحكومة والفصائل على نزع سلاحها ، وهذا الامر يؤثر على اقتصاد العراق بشكل عام \". وختم عثمان تصريحه بالقول :\" ان العراق اصبح ساحة صراع امريكي - ايراني ، وهذا الامر غير مقبول ، ويؤثر على البلد بشكل عام \"./انتهى9",
+      "articleLead": "بغداد/ نينا / اكد السياسي الكردي المستقل محمود عثمان ، ان نقطة الخلاف الرئيسية بين الحكومة الاتحادية وحكومة الاقليم يمكن حلها عبر حل \"وسط وعملي \". وقال عثمان في تصريح للوكالة الوطنية العراقية للانباء / نينا /: \" ان المباحثات بين الحكومة الاتحادية والاقليم ، مازالت مستمرة باعلى المستويات ، حيث وافق الاقليم على جميع النقاط التي طرحت في الحوار الوطني باستثناء نقطة واحدة ،هي دخول الجيش الى الاقليم\" . واوضح انه ، يمكن حل هذا النقطة الخلافية عبر تشكيل قوة مشتركة من قوات الجيش و الحدود وتعزيزها بقوات البيشمركة ، لمسك الحدود والمنافذ الحدودية ، وهذا الامر يمكن التوافق عليه . واوضح :\" ان قصف ايران السفن التي تحمل النفط العراقي في المياه الاقليمية العراقية ، واستهداف امريكا كتائب حزب الله والمستشارين الايرانيين عقد موقف العراق ، واخر ، بشكل او آخر ، حل المشكلة مع اقليم كردستان ، حيث اتجهت الانظار وا",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اكد السياسي الكردي المستقل محمود عثمان ، ان نقطة الخلاف الرئيسية بين الحكومة الاتحادية وحكومة الاقليم يمكن حلها عبر حل \"وسط وعملي \". وقال عثمان في تصريح للوكالة الوطنية العراقية للانباء / نينا /: \" ان المباحثات بين الحكومة الاتحادية والاقليم ، مازالت مستمرة باعلى المستويات ، حيث وافق الاقليم على جميع النقاط التي طرحت في الحوار الوطني باستثناء نقطة واحدة ،هي دخول الجيش الى الاقليم\" . واوضح انه ، يمكن حل هذا النقطة الخلافية عبر تشكيل قوة مشتركة من قوات الجيش و الحدود وتعزيزها بقوات البيشمركة ، لمسك الحدود والمنافذ الحدودية ، وهذا الامر يمكن التوافق عليه . واوضح :\" ان قصف ايران السفن التي تحمل النفط العراقي في المياه الاقليمية العراقية ، واستهداف امريكا كتائب حزب الله والمستشارين الايرانيين عقد موقف العراق ، واخر ، بشكل او آخر ، حل المشكلة مع اقليم كردستان ، حيث اتجهت الانظار والبوصلة نحو الموقف الجديد وترك مشكلة الحكومة مع الاقليم\" . واستغرب عثمان موقف ايران الاخير بشأن استهداف السفن ،التي تحمل النفط العراقي ، مشيرا الى :\" ان هذا القصف هو رد ايراني على اجراءات رئيس الوزراء علي الزيدي باتجاه المنافذ الحدودية وحصر سلاح الفصائل المسلحة ، على الرغم من الاتفاق بين الحكومة والفصائل على نزع سلاحها ، وهذا الامر يؤثر على اقتصاد العراق بشكل عام \". وختم عثمان تصريحه بالقول :\" ان العراق اصبح ساحة صراع امريكي - ايراني ، وهذا الامر غير مقبول ، ويؤثر على البلد بشكل عام \"./انتهى9",
+      "originalTextLength": 1296,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "마흐무드 우스만, 연방 정부와 지역 정부 간의 갈등 해결 방안 제시",
+        "지역 정부, 국가 대화에서 제안된 모든 사항에 동의",
+        "군대의 지역 진입 문제는 여전히 논의 중",
+        "공동 군대 구성 제안, 국경 수비대와 피쉬메르카 포함",
+        "이란의 석유 운반선 공격, 이라크 경제에 영향 미침",
+        "이라크, 미국-이란 갈등의 전장이 되고 있음"
+      ],
+      "reportBullet": "2026-12-26, 마흐무드 우스만, 이라크 정부와 지역 정부 간 갈등 해결 방안 제시.",
+      "reportSubBullets": [
+        "지역 정부, 국가 대화에서 제안된 사항에 동의.",
+        "군대의 지역 진입 문제는 여전히 논의 중."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T07:36:19.912Z",
+      "aiInputFingerprint": "327c79b7755d210c514957890dbe1e07070a4f91a0bf26e385919cfdd3131f1a",
+      "aiProcessedAt": "2026-12-26T07:36:19.912Z"
+    },
+    {
+      "title": "العراق يتوقع ارتفاع استثمارات قطاع النفط إلى 300 مليار دولار",
+      "titleKo": "이라크, 석유 부문 투자 3천억 달러 예상",
+      "summaryKo": "이라크 정부는 석유 부문에 대한 투자가 향후 3천억 달러에 이를 것으로 예상하고 있다.\n이라크 총리 알리 자이디는 투자 계약이 여러 기업과 체결되었다고 언급하였다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-26T07:12:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4289753",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "رجح رئيس الحكومة العراقية علي الزيدي، أن تصل استثمارات قطاع النفط في العراق إلى 300 مليار دولار خلال الفترة المقبلة. وأشار إلى توقيع اتفاقات مع شركات استثمارية....",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 정부, 석유 부문 투자 3천억 달러 예상",
+        "총리 알리 자이디, 투자 계약 체결 언급",
+        "향후 투자 증가 전망"
+      ],
+      "reportBullet": "2026-12-26, 이라크 정부, 석유 부문 투자 증가 예상.",
+      "reportSubBullets": [
+        "총리 알리 자이디, 여러 기업과의 계약 체결 언급."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-26T07:36:19.912Z",
+      "aiInputFingerprint": "bcef8f909906bb333ead065950c5e7eae316008fb2f9ed7bf13d08949c9a982d",
+      "aiProcessedAt": "2026-12-26T07:36:19.912Z"
+    },
+    {
       "title": "رئيس الوزراء: وقعنا شهادة وفاة السلاح خارج الدولة والاستثمارات النفطية ستصل إلى 300 مليار دولار",
       "titleKo": "이라크 정부, 외부 무기 문제 종결 및 석유 투자 확대 계획 발표",
       "summaryKo": "이라크 총리 알리 파흘리 알자이디는 외부 무기 문제를 종결하기 위한 조치를 취하고 있다고 밝혔다.\n또한, 향후 석유 투자 규모를 3000억 달러로 확대할 계획임을 언급했다.",
@@ -58870,18 +59022,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 183,
-    "aiProcessed": 2,
-    "added": 0,
+    "reused": 182,
+    "aiProcessed": 5,
+    "added": 3,
     "changed": 0,
-    "excluded": 4,
+    "excluded": 6,
     "failed": 0,
-    "retained": 1086,
+    "retained": 1087,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-26T05:36:15.863Z",
+  "lastNewArticleAt": "2026-12-26T07:36:19.912Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
