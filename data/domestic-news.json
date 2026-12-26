@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-26T16:19:05.021Z",
+  "generatedAt": "2026-12-26T17:34:56.140Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 900,
+  "count": 901,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
+      "beforeFilter": 3,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 10
+      "beforeFilter": 26,
+      "afterFilter": 11
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -172,8 +172,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 1
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 77,
-      "afterFilter": 58
+      "beforeFilter": 76,
+      "afterFilter": 57
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 67,
-      "afterFilter": 53
+      "beforeFilter": 64,
+      "afterFilter": 50
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 37,
       "afterFilter": 3
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
+      "beforeFilter": 45,
       "afterFilter": 25
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
+      "beforeFilter": 51,
       "afterFilter": 37
     },
     {
@@ -307,16 +307,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 80
+      "beforeFilter": 85,
+      "afterFilter": 78
     },
     {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 53,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 52,
       "afterFilter": 18
     }
   ],
@@ -15555,6 +15555,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "이라크 친이란 무장 단체, 바그다드 美 대사관 공격 위협 - 뉴스1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-26T16:12:28.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40X3lweUExRzRVcGxmd0tRd05Ta0lKbHJRdko5bW5nY0dicFJlWE1seElURHJETk5jSlVadDBjaE5NMk9wQTJmb1ozbzNxcUFfbGVyMFBTS1dHZDZXcjV5d0ZR?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "이라크 친이란 무장 단체, 바그다드 美 대사관 공격 위협 뉴스1",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-26T17:34:56.140Z"
+    },
+    {
       "title": "이라크 친이란 무장단체 \"쿠웨이트 미군기지 공격…지휘관 피살 보복\" - 뉴스1",
       "titleKo": "",
       "summaryKo": "",
@@ -17934,24 +17953,24 @@
     }
   ],
   "incremental": {
-    "reused": 351,
+    "reused": 349,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 549,
+    "retained": 551,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-26T11:40:55.366Z",
+  "lastNewArticleAt": "2026-12-26T17:34:56.140Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
