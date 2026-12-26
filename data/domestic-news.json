@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-26T22:40:49.418Z",
+  "generatedAt": "2026-12-26T23:34:33.281Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 903,
+  "count": 905,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
+      "beforeFilter": 4,
       "afterFilter": 2
     },
     {
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 1,
+      "afterFilter": 1
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -119,6 +119,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 3,
+      "afterFilter": 0
+    },
+    {
+      "query": "비스마야",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -140,15 +149,6 @@
       "afterFilter": 12
     },
     {
-      "query": "비스마야",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 7,
       "ok": true,
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 33,
+      "beforeFilter": 32,
       "afterFilter": 9
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 93,
-      "afterFilter": 73
+      "beforeFilter": 92,
+      "afterFilter": 72
     },
     {
       "query": "\"한화 건설부문\"",
@@ -209,7 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 47,
-      "afterFilter": 17
+      "afterFilter": 19
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 36,
       "afterFilter": 3
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
+      "beforeFilter": 52,
       "afterFilter": 38
     },
     {
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 86,
-      "afterFilter": 79
+      "beforeFilter": 89,
+      "afterFilter": 82
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 50,
+      "beforeFilter": 49,
       "afterFilter": 18
     }
   ],
@@ -697,6 +697,29 @@
         "제목:이라크 단독"
       ],
       "excludedRules": []
+    },
+    {
+      "title": "대우건설, 이라크 교통·인프라 투자 유치 지원…국제 운송 전시회서 사업 기회 모색 - 더구루",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더구루",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uRUVuenF0eXVRbXVWR0c4d1lpU3YtSTM1NU9abWpRYmZzTGFaZkxoa1djRXAyR3VfQ2s5MzdBWHg2dHJsaThVTWFZcERKTVdOWFNVY1BTeFJsVWtlcGg0aw?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "대우건설, 이라크 교통·인프라 투자 유치 지원…국제 운송 전시회서 사업 기회 모색 더구루",
+      "relevanceScore": 248,
+      "priority": "top",
+      "matchedRules": [
+        "제목:이라크+사업",
+        "제목:이라크+건설",
+        "제목:이라크+투자",
+        "제목:이라크+인프라",
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-26T23:34:33.281Z"
     },
     {
       "title": "대우건설, 이라크 교통·인프라 투자 유치 지원…국제 운송 전시회서 사업 기회 모색 - 더구루",
@@ -12336,6 +12359,25 @@
       "firstSeenAt": "2026-12-06T09:29:38.735Z"
     },
     {
+      "title": "KB·한화·삼성·유진證, 토큰증권 사업 맞손…공동 인프라 구축·교차판매 추진 - 더퍼블릭",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "더퍼블릭",
+      "publishedAt": "2026-12-26T22:53:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nc0M5elF6MVpSWTAtNGRFcVJFTmdWUGNHbk95bWNlRXJsd2ZBUWRtSDJSZkNwcWk3WFloWGtXSjVJY1U0OEZITjRTeGxDVERieC1jQUpNSTk4eWJTckE5NDJmQXNHUHZpajAw0gFvQVVfeXFMT2Z0QWljbUZoNGMyd3F6VXZqTHhpUWhvemlueGRFeldSMnI0VEJTdFJGTzR1UDdxSlZaUk52WnBrQUlMSUlGdkxYcl8yLWhVUXk5X24tYTNlZDk5ZEdabmRxU1M0YnFESkxkY2oxdHFJ?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "KB·한화·삼성·유진證, 토큰증권 사업 맞손…공동 인프라 구축·교차판매 추진 더퍼블릭",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-26T23:34:33.281Z"
+    },
+    {
       "title": "KB·한화·삼성·유진투자증권, 토큰증권 인프라 공동 활용 추진 - FETV",
       "titleKo": "",
       "summaryKo": "",
@@ -17992,24 +18034,24 @@
     }
   ],
   "incremental": {
-    "reused": 363,
+    "reused": 367,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 539,
+    "retained": 536,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-26T22:40:49.418Z",
+  "lastNewArticleAt": "2026-12-26T23:34:33.281Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
