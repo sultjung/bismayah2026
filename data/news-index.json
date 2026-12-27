@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T20:40:14.942Z",
+  "generatedAt": "2026-12-27T21:42:02.127Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
       "count": 922,
-      "generatedAt": "2026-12-27T20:40:14.942Z",
-      "status": "ok",
+      "generatedAt": "2026-12-27T21:42:02.127Z",
+      "status": "partial",
       "incremental": {
-        "reused": 360,
+        "reused": 0,
         "aiProcessed": 0,
         "added": 0,
         "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 562,
+        "retained": 922,
         "pending": 0,
         "deferred": 0
       },
@@ -23,25 +23,25 @@
       "lastNewArticleAt": "2026-12-27T19:37:25.027Z",
       "apiError": "",
       "sourceHealth": {
-        "rssFailed": 0,
+        "rssFailed": 33,
         "rssRateLimited": 0,
-        "rssRecovered": 1,
+        "rssRecovered": 0,
         "sourceFailed": 0
       }
     },
     "overseas": {
       "file": "data/overseas-news.json",
       "count": 1382,
-      "generatedAt": "2026-12-27T20:40:14.942Z",
-      "status": "ok",
+      "generatedAt": "2026-12-27T21:42:02.127Z",
+      "status": "partial",
       "incremental": {
-        "reused": 175,
-        "aiProcessed": 3,
-        "added": 2,
+        "reused": 13,
+        "aiProcessed": 1,
+        "added": 0,
         "changed": 0,
-        "excluded": 7,
+        "excluded": 4,
         "failed": 0,
-        "retained": 1205,
+        "retained": 1369,
         "pending": 0,
         "deferred": 0
       },
@@ -49,7 +49,7 @@
       "lastNewArticleAt": "2026-12-27T20:40:14.942Z",
       "apiError": "",
       "sourceHealth": {
-        "rssFailed": 0,
+        "rssFailed": 62,
         "rssRateLimited": 0,
         "rssRecovered": 0,
         "sourceFailed": 0
@@ -58,16 +58,16 @@
     "weeklyContext": {
       "file": "data/weekly-context-news.json",
       "count": 1721,
-      "generatedAt": "2026-12-27T08:48:24.181Z",
-      "status": "ok",
+      "generatedAt": "2026-12-27T21:42:02.127Z",
+      "status": "partial",
       "incremental": {
-        "reused": 395,
-        "aiProcessed": 19,
-        "added": 17,
-        "changed": 2,
+        "reused": 0,
+        "aiProcessed": 0,
+        "added": 0,
+        "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 1307,
+        "retained": 1721,
         "pending": 0,
         "deferred": 0
       },
@@ -75,7 +75,7 @@
       "lastNewArticleAt": "2026-12-27T08:48:24.181Z",
       "apiError": "",
       "sourceHealth": {
-        "rssFailed": 0,
+        "rssFailed": 24,
         "rssRateLimited": 0,
         "rssRecovered": 0,
         "sourceFailed": 0
@@ -84,16 +84,16 @@
     "politicalActors": {
       "file": "data/iraq-political-actors.json",
       "count": 2351,
-      "generatedAt": "2026-12-27T08:48:24.181Z",
+      "generatedAt": "2026-12-27T21:42:02.127Z",
       "status": "partial",
       "incremental": {
-        "reused": 628,
-        "aiProcessed": 15,
-        "added": 12,
-        "changed": 2,
+        "reused": 0,
+        "aiProcessed": 1,
+        "added": 0,
+        "changed": 0,
         "excluded": 0,
         "failed": 1,
-        "retained": 1709,
+        "retained": 2351,
         "pending": 1,
         "deferred": 0
       },
@@ -101,7 +101,7 @@
       "lastNewArticleAt": "2026-12-27T08:48:24.181Z",
       "apiError": "",
       "sourceHealth": {
-        "rssFailed": 0,
+        "rssFailed": 35,
         "rssRateLimited": 0,
         "rssRecovered": 0,
         "sourceFailed": 0
