@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-27T02:42:13.553Z",
+  "generatedAt": "2026-12-27T03:37:13.175Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 910,
+  "count": 913,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -41,15 +41,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 6
-    },
-    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
@@ -57,6 +48,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 8
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -155,7 +155,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 13,
-      "afterFilter": 3
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 36,
       "afterFilter": 11
     },
     {
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 46,
+      "beforeFilter": 45,
       "afterFilter": 19
     },
     {
@@ -248,15 +248,6 @@
       "afterFilter": 49
     },
     {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 76,
-      "afterFilter": 64
-    },
-    {
       "query": "\"이라크\" \"투자\"",
       "lookbackDays": 60,
       "ok": true,
@@ -266,13 +257,22 @@
       "afterFilter": 37
     },
     {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 77,
+      "afterFilter": 65
+    },
+    {
       "query": "\"이라크\" \"주택\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
-      "afterFilter": 14
+      "beforeFilter": 18,
+      "afterFilter": 17
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -307,8 +307,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 90,
-      "afterFilter": 83
+      "beforeFilter": 89,
+      "afterFilter": 82
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,8 +316,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 50,
-      "afterFilter": 17
+      "beforeFilter": 51,
+      "afterFilter": 18
     }
   ],
   "articles": [
@@ -14953,6 +14953,25 @@
       "firstSeenAt": "2026-12-01T03:36:21.798Z"
     },
     {
+      "title": "교통·산업·생활 인프라 갖춘 ‘한화포레나 지제역’ 오픈 - 이뉴스투데이",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "이뉴스투데이",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nYWZsbS10UGNzcGV2a2cyWnBPUmNNenpnN2wwNURIcGE2d0wxdXRtU1R2Rks3SmlPREhDN0d0U2JfM3hldDlWTmcxT1k1cnk3WVd5ZzhsRXpFbnFPUVhraTdSR0taNG5FWi1Lc0dwOWPSAXRBVV95cUxPZ20wNXpDc25SektOTzB6WXg2YnFiRFhsRFRZMVBfZzJNWi04R1lVbFZsUV9yY205OVBFamt6VFA3TDk5Vkl6Q1JhWWNvQW91bVh6N3BCNnpKRDVMOEZVLWRqT0diMGFTLUtRYXNObkpkUHhPRg?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "교통·산업·생활 인프라 갖춘 ‘한화포레나 지제역’ 오픈 이뉴스투데이",
+      "relevanceScore": 25,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-27T03:37:13.175Z"
+    },
+    {
       "title": "해양플랜트 시공 넘어 발전소까지···한화오션, 육상 플랜트 사업 키운다 - 뉴스웨이",
       "titleKo": "",
       "summaryKo": "",
@@ -15623,6 +15642,25 @@
       "source": "마이데일리",
       "publishedAt": "2026-12-27T02:08:07.000Z",
       "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MdXVRMkR3M0tkM1RoQklZaUJhSHFMUkhyc3hoenE4N0xDaEhvaXcybEsxdWh4SVd6dGhNcndvSDlrZ0txT2VuU1I4aTlLbHROUE9kY0JJVjVWeUxqVlU4Qg?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "제니, 옛 이라크 대사관 부지 200억 빌딩 매입…그것도 `전액 현금`으로 마이데일리",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-27T03:37:13.175Z"
+    },
+    {
+      "title": "제니, 옛 이라크 대사관 부지 200억 빌딩 매입…그것도 `전액 현금`으로 - 마이데일리",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "마이데일리",
+      "publishedAt": "2026-12-27T02:08:07.000Z",
+      "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfR3M3N3E2cjVvOHdVVDJteFJKRGtXSzZQNktTYlpZa0xVcTNEUDJ2SGVYSHpKbWZsZmtCaUFNQ01BSjFxTUtQLWZjUjU5WFRNQkxsU2JwLVdaWVhLMkJtWWVGQnNrdw?oc=5",
       "query": "\"이라크\" \"사업\"",
       "category": "domestic",
@@ -15634,6 +15672,25 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-27T02:42:13.553Z"
+    },
+    {
+      "title": "이라크는 안보군과 군대를 최고 수준의 전투 준비 태세로 전환했습니다. - Vietnam.vn",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-12-27T01:50:58.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT05iMTBsTjBtTW1WYU5XdXEwcHhVUlN4NEF2ajdhLVhVOW5Cak1nMFhFRHEzaTZseXo2NkNYek1OQU5MQmhaSUhkeWNnX1Q0SnptWUZNVkZfZFdYVkJIUDhmNGZFcWdWejBmaDNNTWNsZERhWWFjaE12UEZvNUpRVTJMVkhWa1NieGpsaU5PVF9WcDVuX0dQeWg1R0psWjFtczUwZzNZYUhsNHBwb0E?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "이라크는 안보군과 군대를 최고 수준의 전투 준비 태세로 전환했습니다. Vietnam.vn",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-27T03:37:13.175Z"
     },
     {
       "title": "제니, 200억 빌딩 전액 현금으로 매입..옛 이라크 대사관 부지 주인 됐다 - 스포츠조선",
@@ -18129,24 +18186,24 @@
     }
   ],
   "incremental": {
-    "reused": 365,
+    "reused": 366,
     "aiProcessed": 0,
     "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 542,
+    "retained": 544,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-27T02:42:13.553Z",
+  "lastNewArticleAt": "2026-12-27T03:37:13.175Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
