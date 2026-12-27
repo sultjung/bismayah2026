@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-27T12:40:57.973Z",
+  "generatedAt": "2026-12-27T13:38:46.556Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -55,7 +55,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -77,6 +77,15 @@
       "afterFilter": 3
     },
     {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 1,
       "ok": true,
@@ -84,15 +93,6 @@
       "rateLimits": 0,
       "beforeFilter": 13,
       "afterFilter": 1
-    },
-    {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"한화 건설부문\"",
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 3
     },
     {
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
-      "afterFilter": 13
+      "beforeFilter": 34,
+      "afterFilter": 11
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -172,7 +172,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 4
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 87,
-      "afterFilter": 68
+      "beforeFilter": 86,
+      "afterFilter": 67
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 77,
-      "afterFilter": 63
+      "beforeFilter": 76,
+      "afterFilter": 62
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 44,
+      "beforeFilter": 45,
       "afterFilter": 19
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 28,
       "afterFilter": 3
     },
     {
@@ -235,8 +235,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 49,
+      "beforeFilter": 48,
       "afterFilter": 24
+    },
+    {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 53,
+      "afterFilter": 52
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -246,15 +255,6 @@
       "rateLimits": 0,
       "beforeFilter": 74,
       "afterFilter": 63
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 52,
-      "afterFilter": 51
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 17
+      "beforeFilter": 18,
+      "afterFilter": 18
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
+      "beforeFilter": 52,
       "afterFilter": 15
     }
   ],
@@ -18281,13 +18281,13 @@
     }
   ],
   "incremental": {
-    "reused": 366,
+    "reused": 365,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 552,
+    "retained": 553,
     "pending": 0,
     "deferred": 0
   },
@@ -18298,7 +18298,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }

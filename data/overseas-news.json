@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-27T12:40:57.973Z",
+  "generatedAt": "2026-12-27T13:38:46.556Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1351,
+  "count": 1353,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 7
     },
     {
@@ -259,8 +259,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 10
+    },
+    {
+      "query": "\"العراق\" \"مجمع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 22,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -270,15 +279,6 @@
       "rateLimits": 0,
       "beforeFilter": 14,
       "afterFilter": 8
-    },
-    {
-      "query": "\"العراق\" \"مجمع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 24,
-      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 11
+      "beforeFilter": 22,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 26,
       "afterFilter": 9
     },
     {
@@ -416,15 +416,6 @@
       "afterFilter": 5
     },
     {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 11
-    },
-    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -432,6 +423,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 25,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 16,
       "afterFilter": 3
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 22
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -497,7 +497,7 @@
       "afterFilter": 21
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -506,11 +506,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"housing project\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -583,8 +583,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 1
+      "beforeFilter": 9,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
@@ -626,8 +626,8 @@
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 2,
       "afterFilter": 0
     },
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
-      "afterFilter": 25,
+      "beforeFilter": 328,
+      "afterFilter": 26,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 14
+          "matchedCount": 16
         },
         {
           "id": "alawla",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 35,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -16515,6 +16515,52 @@
       "firstSeenAt": "2026-12-02T21:29:45.647Z",
       "aiInputFingerprint": "108cf7809855945e39eea2032aaa8938a8c74c2574a6e07b2fd436fc53576e3d",
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
+    },
+    {
+      "title": "الهيئة الوطنية للاستثمار في العراق: ما زلنا في المنطقة الحمراء لدى الشركات الأوروبية - Rudaw",
+      "titleKo": "이라크 국가투자위원회, 유럽 기업들에 대한 투자 환경 여전히 불안정",
+      "summaryKo": "이라크 국가투자위원회는 유럽 기업들이 이라크에서의 투자에 대해 여전히 불안감을 느끼고 있다고 발표하였다.\n이 위원회는 이라크의 투자 환경이 개선되고 있으나, 유럽 기업들은 여전히 '적색 지역'으로 평가하고 있다.",
+      "source": "Rudaw",
+      "publishedAt": "2026-12-25T21:10:34.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxOS0FvZ3RrRkRId0JlVUgzc2VDRU1yR29iVG9Qc3RvNWhwemY2YVBnR3QzU0tkSWtPV0VSS3UyVXZQdmtsWFhpc3lnbjVTa2thczhYWFNRVFNNSEZma2Z1SmN1MnJuTEhld214cTdPQ1ZqSTZ1d0pDeU52NGtrbUY0OFFwNy05YUg4clhKbi1hTlZxbmxKNFBNYm43VWJzS05sVEJSMnUyNHR4UmRzdlF0eTlTdzZQLXF0dGI0c0Q4czRGLTIyVDROTmJHVXVkd3lwN2UzUkdhSllxU0p3RGRoY2FxOXoySXRNeFdUUVh3QXpoNzhMRVJYOUIxTnBZY2NWTko5SHFnMnVodE9uYjd4ZHhhNUp6MTZiOUVfNkpnVXY1Y284Q1NkVENyYzZXeEZXWmVtS1l2WXZiVGVweFlSanhYMFdIWnh4Q1dnTWctdk01WU11X09sUUxMdW1ydWxQelRVNVVrbWgyVzFGNGxxYkZHZU9zVnZxX0xmSGpXVXVLSFk5OGNDNzR3d09NbFVUNHBCeG5zdzFNTFhUNHoxN0xPZVNOdmRTd3FVMFptZzZHR2dkYVJUQmhqSHM2WUdKeDhzVldSb1ZVdE5KSWVNdElFMlM5SEhCbERzS1RLVVZkWGZ4V0ZocnI3WHk3Vm14dWFoZWxmanR5eEN1YVdBNGpHVUFpNWdIckV3WE5BV2ZYUERtWTJMRFNya0xpcXU2ZXRHMVMtMzhqaUFWY1JtUUtMYnMwZXhyU1JOcDBIalFrQnJaX3VJS3VhSlI2NmVWNWRhZmpJbmdTTWs3XzJOTFlpN283ZVRrbTVmcmwyWFliNUdpQ3I2QVQzS1dFdXFZTWUtRDVIZ3ZSZG5iV1Rrd1BnNTZTQjROTmtwMFR1dVlrUFJ0RUJSYm1qSHhKcW9IWUE?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "الهيئة الوطنية للاستثمار في العراق: ما زلنا في المنطقة الحمراء لدى الشركات الأوروبية Rudaw",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 국가투자위원회 발표",
+        "유럽 기업들의 투자 불안감 지속",
+        "이라크 투자 환경 개선 노력",
+        "유럽 기업들, 이라크를 '적색 지역'으로 평가",
+        "위원회, 투자 유치 방안 모색 중"
+      ],
+      "reportBullet": "12.25, 이라크 국가투자위원회, 유럽 기업 투자 환경 불안정성 발표.",
+      "reportSubBullets": [
+        "유럽 기업들의 이라크 투자에 대한 우려 지속.",
+        "이라크의 투자 환경 개선 노력에도 불구하고 불안감 해소되지 않음."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-27T13:38:46.556Z",
+      "aiInputFingerprint": "4f2face5c447234e1a12d9506c5a4a488591c036837e6ba6ee365d45cd7bc86d",
+      "aiProcessedAt": "2026-12-27T13:38:46.556Z"
     },
     {
       "title": "هيئة الاستثمار العراقية: دعم المشاريع الصناعية القائمة ركيزة لتعزيز الأمن الاقتصادي - الإمارات نيوز",
@@ -38526,6 +38572,60 @@
       "firstSeenAt": "2026-12-23T22:36:30.276Z",
       "aiInputFingerprint": "d383ed470da31c51d301e177e207262e4f6c987e1b7eb93faef209127bede155",
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
+    },
+    {
+      "title": "اللجنة الأمنية البحرية العليا تبحث مستجدات الأمن في المياه الإقليمية العراقية باجتماع طارئ",
+      "titleKo": "이라크 해양안전위원회, 긴급 회의 개최",
+      "summaryKo": "이라크 해양안전위원회가 해양 안전 상황을 논의하기 위해 긴급 회의를 개최하였다.\n이번 회의는 교통부 차관 하젬 하파지의 주재로 이라크 항만 본부에서 열렸다.\n회의에서는 선박과 화물 운송에 대한 안전 상황과 항만 보호 및 항로 안전을 위한 준비 태세 강화 방안이 논의되었다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-27T13:24:15.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333585",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا /بحثت اللجنة الأمنية البحرية العليا مستجدات الأمن في المياه الإقليمية العراقية باجتماع طارئ .. وقالت وزارة النقل في بيان\" ان اللجنة الأمنية البحرية العليا عقدت اجتماعها الطارئ الثامن والعشرين في مقر موانئ العراق برئاسة وكيل وزارة النقل الدكتور حازم الحفاظي وبحضور مدير عام الموانئ عبدالله عاتي ومديري الهيئة البحرية العليا والنقل البحري وأعضاء اللجنة . واضاف البيان\" ان الاجتماع ناقش مستجدات الوضع الأمني وانعكاساته على حركة السفن والناقلات وسبل تعزيز الجاهزية وتوحيد الجهود لحماية الموانئ والممرات الملاحية وضمان سلامة الملاحة وصون المصالح الاقتصادية والتجارية للعراق ./انتهى ص",
+      "cleanText": "بغداد/ نينا /بحثت اللجنة الأمنية البحرية العليا مستجدات الأمن في المياه الإقليمية العراقية باجتماع طارئ .. وقالت وزارة النقل في بيان\" ان اللجنة الأمنية البحرية العليا عقدت اجتماعها الطارئ الثامن والعشرين في مقر موانئ العراق برئاسة وكيل وزارة النقل الدكتور حازم الحفاظي وبحضور مدير عام الموانئ عبدالله عاتي ومديري الهيئة البحرية العليا والنقل البحري وأعضاء اللجنة . واضاف البيان\" ان الاجتماع ناقش مستجدات الوضع الأمني وانعكاساته على حركة السفن والناقلات وسبل تعزيز الجاهزية وتوحيد الجهود لحماية الموانئ والممرات الملاحية وضمان سلامة الملاحة وصون المصالح الاقتصادية والتجارية للعراق ./انتهى ص",
+      "articleLead": "بغداد/ نينا /بحثت اللجنة الأمنية البحرية العليا مستجدات الأمن في المياه الإقليمية العراقية باجتماع طارئ .. وقالت وزارة النقل في بيان\" ان اللجنة الأمنية البحرية العليا عقدت اجتماعها الطارئ الثامن والعشرين في مقر موانئ العراق برئاسة وكيل وزارة النقل الدكتور حازم الحفاظي وبحضور مدير عام الموانئ عبدالله عاتي ومديري الهيئة البحرية العليا والنقل البحري وأعضاء اللجنة . واضاف البيان\" ان الاجتماع ناقش مستجدات الوضع الأمني وانعكاساته على حركة السفن والناقلات وسبل تعزيز الجاهزية وتوحيد الجهود لحماية الموانئ والممرات الملاحية وضمان سلامة الملاحة وصون المصالح الاقتصادية والتجارية للعراق ./انتهى ص",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /بحثت اللجنة الأمنية البحرية العليا مستجدات الأمن في المياه الإقليمية العراقية باجتماع طارئ .. وقالت وزارة النقل في بيان\" ان اللجنة الأمنية البحرية العليا عقدت اجتماعها الطارئ الثامن والعشرين في مقر موانئ العراق برئاسة وكيل وزارة النقل الدكتور حازم الحفاظي وبحضور مدير عام الموانئ عبدالله عاتي ومديري الهيئة البحرية العليا والنقل البحري وأعضاء اللجنة . واضاف البيان\" ان الاجتماع ناقش مستجدات الوضع الأمني وانعكاساته على حركة السفن والناقلات وسبل تعزيز الجاهزية وتوحيد الجهود لحماية الموانئ والممرات الملاحية وضمان سلامة الملاحة وصون المصالح الاقتصادية والتجارية للعراق ./انتهى ص",
+      "originalTextLength": 590,
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "해양안전위원회, 긴급 회의 개최",
+        "회의는 이라크 항만 본부에서 진행됨",
+        "하젬 하파지 차관이 회의 주재",
+        "회의 참석자에는 항만 관리국장과 해양위원회 관계자 포함",
+        "안전 상황과 선박 운송에 미치는 영향 논의",
+        "항만 보호 및 경제적 이익 보장을 위한 노력 강화"
+      ],
+      "reportBullet": "2026-12-27, 이라크 해양안전위원회, 긴급 회의 개최.",
+      "reportSubBullets": [
+        "해양 안전 상황과 선박 운송에 대한 논의 진행.",
+        "항만 보호 및 안전 강화 방안 모색."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-27T13:38:46.556Z",
+      "aiInputFingerprint": "448d37c8217a8356ca270a892f7011d86eb5441ae0de85c06289b6efb4e5a589",
+      "aiProcessedAt": "2026-12-27T13:38:46.556Z"
     },
     {
       "title": "وزير الصناعة والمعادن يترأس الجلسة الخامسة لهيئةِ الرأي لبحثِ الخارطة الصناعية ودعم جهود عودة النازحين",
@@ -63164,18 +63264,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 174,
-    "aiProcessed": 10,
-    "added": 9,
+    "reused": 184,
+    "aiProcessed": 4,
+    "added": 2,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 7,
     "failed": 0,
-    "retained": 1168,
+    "retained": 1167,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-27T12:40:57.973Z",
+  "lastNewArticleAt": "2026-12-27T13:38:46.556Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
