@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-27T10:37:16.827Z",
+  "generatedAt": "2026-12-27T11:40:26.670Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1338,
+  "count": 1342,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 4
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -117,6 +108,15 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
+    },
+    {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 4
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -245,22 +245,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 18,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 11
-    },
-    {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 18,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 5
     },
     {
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 11
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 11
     },
     {
@@ -331,7 +331,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 6
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 23,
       "afterFilter": 12
     },
     {
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -413,7 +413,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 15,
       "afterFilter": 3
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -626,8 +626,8 @@
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 2,
       "afterFilter": 0
     },
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 316,
-      "afterFilter": 18,
+      "beforeFilter": 314,
+      "afterFilter": 22,
       "details": [
         {
           "id": "alrabiaa",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 4
+              "count": 3
             }
           ],
-          "candidateCount": 4,
-          "parsedCount": 4,
+          "candidateCount": 3,
+          "parsedCount": 3,
           "matchedCount": 0
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 1
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 1
+          "matchedCount": 5
         },
         {
           "id": "dijlah",
@@ -6600,6 +6600,108 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "تحرك نيابي لتعديل قانون الاستثمار وكبح ارتفاع أسعار الوحدات السكنية",
+      "titleKo": "이라크, 투자법 개정 추진 및 주택 가격 상승 억제",
+      "summaryKo": "이라크 투자 및 개발 위원회 위원인 압둘라 알헤이카니는 2006년 제13호 투자법 개정을 계획하고 있다고 밝혔다.\n이는 투자 기관의 운영 문제를 해결하고 주택 가격 상승을 억제하기 위한 목적이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-27T11:30:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290586",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- بغداد كشف عضو لجنة الاستثمار والتنمية النيابية عبد الله الخيكاني، يوم الأحد، عن عزم لجنته تعديل قانون الاستثمار رقم 13 لسنة 2006 خلال الفصل التشريعي المقبل، بهدف معالجة المشكلات المتعلقة بعمل الهيئات الاستثمارية والحد من ارتفاع أسعار الوحدات السكنية في البلاد. وقال الخيكاني لوكالة شفق ني...",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "압둘라 알헤이카니, 투자법 개정 계획 발표.",
+        "개정안은 2026년 다음 입법 세션에서 논의될 예정이다.",
+        "주택 가격 상승 문제 해결을 목표로 함.",
+        "투자 기관의 운영 문제를 다루기 위한 조치.",
+        "법 개정은 이라크 경제에 긍정적인 영향을 미칠 것으로 기대됨."
+      ],
+      "reportBullet": "2026년, 이라크 투자 및 개발 위원회, 투자법 개정 추진.",
+      "reportSubBullets": [
+        "법 개정은 주택 가격 상승 억제를 목표로 함.",
+        "투자 기관의 운영 문제 해결을 위한 조치."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-27T11:40:26.670Z",
+      "aiInputFingerprint": "f5200c38a2016cdbef4086c068a34d758ecd422fc95d9c5e532551f4d65fd0f4",
+      "aiProcessedAt": "2026-12-27T11:40:26.670Z"
+    },
+    {
+      "title": "فيديو | صلاح الدين.. مجمع بلد السكني - عقدٌ من الانتظار ووحدات لم تصل إلى مستحقيها",
+      "titleKo": "살라딘, 알발드 주택단지 - 10년의 기다림과 수혜자에게 도달하지 않은 주택",
+      "summaryKo": "살라딘 지역의 알발드 주택단지가 10년 동안의 기다림에도 불구하고 수혜자에게 전달되지 않고 있다.\n이 프로젝트는 지역 주민들에게 주택을 제공하기 위해 계획되었으나, 여러 가지 이유로 지연되고 있다.",
+      "source": "عقدٌ من الانتظار ووحدات لم تصل إلى مستحقيها",
+      "publishedAt": "2026-12-27T11:06:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290565",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | صلاح الدين.. مجمع بلد السكني - عقدٌ من الانتظار ووحدات لم تصل إلى مستحقيها",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "알발드 주택단지 프로젝트는 10년 전 시작되었다.",
+        "주택 단지는 지역 주민들에게 제공될 예정이었다.",
+        "프로젝트의 지연 원인은 여러 가지가 있다.",
+        "현재까지 주택이 수혜자에게 전달되지 않았다.",
+        "주택 단지의 완공 여부는 불확실하다.",
+        "지역 사회의 불만이 커지고 있다."
+      ],
+      "reportBullet": "2026-12-27, 살라딘, 알발드 주택단지 지연.",
+      "reportSubBullets": [
+        "10년 동안의 기다림에도 불구하고 주택이 수혜자에게 전달되지 않음.",
+        "지역 주민들의 불만이 증가하고 있음."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-27T11:40:26.670Z",
+      "aiInputFingerprint": "5eb5d1085d5a5df45a94a7b7f83285ed497f22ec0a8727f122bd9f54005881d1",
+      "aiProcessedAt": "2026-12-27T11:40:26.670Z"
     },
     {
       "title": "الداخلية تعد خطة لتأمين احتفالات رأس السنة الميلادية",
@@ -18139,6 +18241,108 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "إجراءات حفظ الأمن تقطع أوصال بغداد... وموظفون عالقون في الطرقات",
+      "titleKo": "바그다드, 강화된 치안 조치로 출근 어려움",
+      "summaryKo": "바그다드에서 수천 명의 직원과 사업자들이 출근에 큰 어려움을 겪고 있다.\n이는 강화된 치안 조치로 인해 발생한 상황이다.\n많은 도로가 차단되어 직원들이 직장에 도달하기 힘든 상황이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-27T11:19:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4290575",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "واجه آلاف الموظفين وأصحاب الأعمال في بغداد صعوبات كبيرة في الوصول إلى دوائرهم ومقار عملهم، صباح اليوم الأحد، مع استمرار الانتشار الأمني المشدّد في الشوارع....",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "바그다드에서 치안 조치가 강화됨.",
+        "수천 명의 직원과 사업자들이 출근에 어려움을 겪음.",
+        "많은 도로가 차단되어 이동이 제한됨."
+      ],
+      "reportBullet": "12.27, 바그다드, 치안 조치 강화.",
+      "reportSubBullets": [
+        "직원과 사업자들이 출근에 어려움을 겪음.",
+        "도로 차단으로 인해 이동 제한."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-27T11:40:26.670Z",
+      "aiInputFingerprint": "02103ad63f38cccc4a98eb2a6e7525a00d72ba15e736b81eb84143cab1af6e58",
+      "aiProcessedAt": "2026-12-27T11:40:26.670Z"
+    },
+    {
+      "title": "وزير السياحة.... قريبا إحالة فندق أوبروي إلى شركة متخصصة لاعادة إعماره",
+      "titleKo": "이라크 관광부, 모술 오브로이 호텔 재건 프로젝트 추진 예정",
+      "summaryKo": "이라크 관광부 장관 알리 다흐킬리는 모술에 위치한 오브로이 호텔의 재건 프로젝트를 전문 기업에 맡길 예정이라고 발표하였다.\n이 프로젝트는 현대적 기준에 맞춰 호텔을 재개장하는 것을 목표로 하며, 관광 산업의 활성화를 위해 중요한 역할을 할 것으로 기대된다.\n또한, 다흐킬리는 모술 구시가지의 강변 프로젝트 진행 상황을 점검하며, 관광 매력을 높이기 위한 노력을 강조하였다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-27T10:55:57.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333550",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة الموصل / نينا /أعلن وزير السياحة والآثار الدكتور علي الدخيلي قرب إحالة مشروع تأهيل فندق نينوى أوبروي في مدينة الموصل إلى إحدى الشركات الكفوءة والمتخصصة للمباشرة بأعمال إعماره وإعادته إلى الخدمة وفق المواصفات والمعايير الحديثة وقال الدخيلي خلال زيارته الموصل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" الوزارة تولي أهمية كبيرة لاعادة تأهيل الفندق واستعادة مكانته السياحية والفندقة ليكون معلما بارزا ورافدا للقطاع السياحي في المحافظة\" وأضاف الدخيلي أن زيارته شملت الاطلاع على مراحل العمل في مشروع الواجهة النهرية للمدينة القديمة الذي يمثل خطوة مهمة لاحياء المشهد الحضاري والتراثي للموصل وتعزيز جاذبيتها السياحية\"مؤكدا توجه الوزارة لدعم المشاريع التي تسهم في تنشيط السياحة في نينوى\" /انتهى",
+      "cleanText": "الموصل / نينا /أعلن وزير السياحة والآثار الدكتور علي الدخيلي قرب إحالة مشروع تأهيل فندق نينوى أوبروي في مدينة الموصل إلى إحدى الشركات الكفوءة والمتخصصة للمباشرة بأعمال إعماره وإعادته إلى الخدمة وفق المواصفات والمعايير الحديثة وقال الدخيلي خلال زيارته الموصل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" الوزارة تولي أهمية كبيرة لاعادة تأهيل الفندق واستعادة مكانته السياحية والفندقة ليكون معلما بارزا ورافدا للقطاع السياحي في المحافظة\" وأضاف الدخيلي أن زيارته شملت الاطلاع على مراحل العمل في مشروع الواجهة النهرية للمدينة القديمة الذي يمثل خطوة مهمة لاحياء المشهد الحضاري والتراثي للموصل وتعزيز جاذبيتها السياحية\"مؤكدا توجه الوزارة لدعم المشاريع التي تسهم في تنشيط السياحة في نينوى\" /انتهى",
+      "articleLead": "الموصل / نينا /أعلن وزير السياحة والآثار الدكتور علي الدخيلي قرب إحالة مشروع تأهيل فندق نينوى أوبروي في مدينة الموصل إلى إحدى الشركات الكفوءة والمتخصصة للمباشرة بأعمال إعماره وإعادته إلى الخدمة وفق المواصفات والمعايير الحديثة وقال الدخيلي خلال زيارته الموصل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" الوزارة تولي أهمية كبيرة لاعادة تأهيل الفندق واستعادة مكانته السياحية والفندقة ليكون معلما بارزا ورافدا للقطاع السياحي في المحافظة\" وأضاف الدخيلي أن زيارته شملت الاطلاع على مراحل العمل في مشروع الواجهة النهرية للمدينة القديمة الذي يمثل خطوة مهمة لاحياء المشهد الحضاري والتراثي للموصل وتعزيز جاذبيتها السياحية\"مؤكدا توجه الوزارة لدعم المشاريع التي تسهم في تنشيط السياحة في نينوى\" /انتهى",
+      "sourceContentLevel": "body",
+      "fullText": "الموصل / نينا /أعلن وزير السياحة والآثار الدكتور علي الدخيلي قرب إحالة مشروع تأهيل فندق نينوى أوبروي في مدينة الموصل إلى إحدى الشركات الكفوءة والمتخصصة للمباشرة بأعمال إعماره وإعادته إلى الخدمة وفق المواصفات والمعايير الحديثة وقال الدخيلي خلال زيارته الموصل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" الوزارة تولي أهمية كبيرة لاعادة تأهيل الفندق واستعادة مكانته السياحية والفندقة ليكون معلما بارزا ورافدا للقطاع السياحي في المحافظة\" وأضاف الدخيلي أن زيارته شملت الاطلاع على مراحل العمل في مشروع الواجهة النهرية للمدينة القديمة الذي يمثل خطوة مهمة لاحياء المشهد الحضاري والتراثي للموصل وتعزيز جاذبيتها السياحية\"مؤكدا توجه الوزارة لدعم المشاريع التي تسهم في تنشيط السياحة في نينوى\" /انتهى",
+      "originalTextLength": 697,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "모술 오브로이 호텔 재건 프로젝트를 전문 기업에 맡길 예정.",
+        "호텔 재건은 현대적 기준에 맞춰 진행될 계획.",
+        "관광부는 호텔의 재개장을 통해 관광 산업 활성화를 목표로 함.",
+        "다흐킬리 장관은 모술 구시가지 강변 프로젝트도 점검.",
+        "관광부는 관광 매력 증대를 위한 프로젝트 지원을 강조."
+      ],
+      "reportBullet": "2026-12-27, 이라크 관광부, 모술 오브로이 호텔 재건 프로젝트 추진.",
+      "reportSubBullets": [
+        "전문 기업에 재건 작업을 맡길 예정.",
+        "관광 산업 활성화를 위한 중요한 프로젝트."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-27T11:40:26.670Z",
+      "aiInputFingerprint": "6ebdbe1a4dc9373d2b9b4014d4e58ac48bfff5a4bdac7d170d43f69c89332b32",
+      "aiProcessedAt": "2026-12-27T11:40:26.670Z"
     },
     {
       "title": "النفط والغاز على طاولة الاستثمار الدولي.. العراق يطرح فرصاً كبرى أمام المستثمرين",
@@ -62479,23 +62683,23 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 175,
-    "aiProcessed": 2,
-    "added": 2,
+    "aiProcessed": 6,
+    "added": 4,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 7,
     "failed": 0,
-    "retained": 1161,
+    "retained": 1163,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-27T10:37:16.827Z",
+  "lastNewArticleAt": "2026-12-27T11:40:26.670Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
