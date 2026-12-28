@@ -380,3 +380,76 @@ body.news-page, body.parliament-page {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation-duration: .001ms !important; }
 }
+
+/* Iraq media: headline-first list, expanded detail, separate source link. */
+.news-page:has(button[data-section="global"][aria-pressed="true"]) .news-list {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+}
+.news-page .iraq-news-card { padding: 13px clamp(13px, 2vw, 19px) 9px; gap: 4px; }
+.iraq-reader { min-width: 0; }
+.news-page .iraq-reader-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  min-height: 30px;
+  padding: 4px 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+.iraq-reader-title::-webkit-details-marker { display: none; }
+.iraq-reader-title::marker { content: ""; }
+.iraq-reader-title:hover { color: var(--orange-dark); }
+.iraq-reader-title > span:first-child { min-width: 0; }
+.iraq-reader-chevron {
+  flex: 0 0 auto;
+  width: 8px;
+  height: 8px;
+  margin: 7px 4px 0;
+  border-right: 1.7px solid var(--muted);
+  border-bottom: 1.7px solid var(--muted);
+  transform: rotate(45deg);
+}
+.iraq-reader[open] > summary .iraq-reader-chevron { transform: rotate(225deg); margin-top: 12px; }
+.iraq-reader-body {
+  margin: 8px 0 10px;
+  padding: 12px 0 2px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: .91rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.iraq-reader-body p { margin: 0 0 10px; }
+.iraq-reader-label, .iraq-reader-body .iraq-reader-label {
+  color: var(--muted);
+  font-size: .72rem;
+  font-weight: 650;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+.iraq-news-actions { display: flex; justify-content: flex-end; }
+.iraq-original-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 36px;
+  padding: 3px 2px;
+  color: var(--muted);
+  font-size: .73rem;
+  text-decoration: none;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.iraq-original-link:hover { color: var(--orange-dark); text-decoration: underline; }
+.iraq-related-list { display: grid; gap: 8px; }
+.iraq-related-item { padding: 9px 0 0; border-top: 1px solid var(--line); }
+.news-page .iraq-related-item .iraq-reader-title, .news-page .iraq-top-item .iraq-reader-title { font-size: .88rem; }
+.news-page .iraq-top-item { display: block; }
+.iraq-top-item .iraq-original-link { display: flex; justify-content: flex-end; }
+.iraq-top-item .iraq-reader-body { font-size: .83rem; }
