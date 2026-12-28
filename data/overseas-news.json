@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T04:42:59.833Z",
+  "generatedAt": "2026-12-28T05:39:23.160Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -137,15 +137,6 @@
       "afterFilter": 1
     },
     {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -153,6 +144,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
+    },
+    {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 7
+      "beforeFilter": 8,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -269,7 +269,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -299,6 +299,15 @@
       "afterFilter": 9
     },
     {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 21,
+      "afterFilter": 9
+    },
+    {
       "query": "\"العراق\" \"حل أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
@@ -308,31 +317,13 @@
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 21,
-      "afterFilter": 9
-    },
-    {
       "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"مدن سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "afterFilter": 2
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -344,12 +335,21 @@
       "afterFilter": 9
     },
     {
+      "query": "\"العراق\" \"مدن سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 6
+    },
+    {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 20,
       "afterFilter": 11
     },
     {
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 10
+      "beforeFilter": 26,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 13,
       "afterFilter": 3
     },
     {
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -527,8 +527,8 @@
       "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -536,8 +536,8 @@
       "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,16 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 3,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -602,7 +593,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 2
+      "afterFilter": 1
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 3,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 329,
+      "beforeFilter": 318,
       "afterFilter": 14,
       "details": [
         {
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 0
+              "count": 1
             }
           ],
           "candidateCount": 45,
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 2
         },
         {
           "id": "iraq-parliament",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 8
+              "count": 7
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 1
+          "parsedCount": 33,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -6012,7 +6012,16 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T17:38:00.900Z",
       "aiInputFingerprint": "c18d41767cc6a5e1faa56cb35c02e7ab5f8f0aa3b4812b82e8bcfd50a3574302",
-      "aiProcessedAt": "2026-12-27T17:38:00.900Z"
+      "aiProcessedAt": "2026-12-27T17:38:00.900Z",
+      "readerBriefAttemptAt": "2026-12-28T05:39:23.160Z",
+      "readerBriefKo": [
+        "이라크 건설 및 주택부는 전자 등록 및 서비스된 토지 신청 규정을 설명했다.",
+        "이 '백만 개 토지' 이니셔티브는 토지나 주택이 없는 가구를 대상으로 하며, 이전 이니셔티브에서 혜택을 받지 못한 가구를 포함한다.",
+        "각 가구는 단 한 명만 신청할 수 있으며, 신청은 가족 단위로 이루어진다.",
+        "현재 단계는 전자 계정 생성 및 국가 통합 카드에 의한 데이터 검증에 국한되며, 이는 향후 신청 개시를 위한 준비 작업이다.",
+        "전자 계정을 통해 시민들은 자신의 주에서 신청 개시 단계와 배포 가능한 토지 수를 확인할 수 있다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "الإعمار توضح ضوابط التقديم على الأراضي المخدومة: طلب واحد لكل أسرة",
@@ -39526,7 +39535,16 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T18:41:47.857Z",
       "aiInputFingerprint": "6eabfafd0911b41a4d46b61fe1f3b5cf3e7641a21f0515058e99465944565a15",
-      "aiProcessedAt": "2026-12-27T18:41:47.857Z"
+      "aiProcessedAt": "2026-12-27T18:41:47.857Z",
+      "readerBriefAttemptAt": "2026-12-28T05:39:23.160Z",
+      "readerBriefKo": [
+        "이란 관광 및 고고학 장관 알리 압델 하디 알 다히리와 니나와 주지사 압델 카데르 알 다힐이 모술에서 현장 점검을 실시했다.",
+        "이들은 모술 구시가지의 강변 프로젝트 진행 상황과 노력을 점검하며, 이 프로젝트가 도시의 문화유산과 관광 활성화에 기여할 것이라고 강조했다.",
+        "장관은 이 프로젝트가 모술의 역사적 정체성을 부각시키고, 강변을 관광 및 문화 공간으로 변모시킬 것이라고 언급했다.",
+        "또한, 니누아 오베로이 호텔을 방문하여 현대적 기준에 맞춰 재개발할 계획의 중요성을 강조하며, 이를 통해 모술의 관광 및 호텔 산업에 기여할 것이라고 밝혔다.",
+        "다히리는 관광부가 니나와의 관광 현실을 개선하고 모술을 이라크 및 세계 관광 지도에서의 위치로 되돌리기 위한 모든 프로젝트를 지원할 것이라고 말했다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "فيديو | اجتماعاتٌ على أعلى المستوياتِ لتفكيكِ عقدةِ بغدادَ وأربيلَ | نشرة أخبار الثامنة مع ورود الموزاني",
@@ -64823,7 +64841,7 @@
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 4,
     "failed": 0,
     "retained": 1210,
     "pending": 0,
