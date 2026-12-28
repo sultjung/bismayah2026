@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T03:33:57.339Z",
+  "generatedAt": "2026-12-28T04:42:59.833Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 4
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -263,6 +263,15 @@
       "afterFilter": 10
     },
     {
+      "query": "\"العراق\" \"مجمع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 24,
+      "afterFilter": 6
+    },
+    {
       "query": "\"العراق\" \"مجمعات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -270,15 +279,6 @@
       "rateLimits": 0,
       "beforeFilter": 13,
       "afterFilter": 8
-    },
-    {
-      "query": "\"العراق\" \"مجمع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 25,
-      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -290,20 +290,11 @@
       "afterFilter": 14
     },
     {
-      "query": "\"العراق\" \"ازمة السكن\"",
+      "query": "\"العراق\" \"أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 10
-    },
-    {
-      "query": "\"العراق\" \"أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
       "beforeFilter": 21,
       "afterFilter": 9
     },
@@ -317,13 +308,22 @@
       "afterFilter": 3
     },
     {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 21,
+      "afterFilter": 9
+    },
+    {
       "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -349,7 +349,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 22,
       "afterFilter": 11
     },
     {
@@ -359,7 +359,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 3
+      "afterFilter": 4
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -488,6 +488,15 @@
       "afterFilter": 14
     },
     {
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 20
+    },
+    {
       "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
@@ -495,15 +504,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"residential project\"",
@@ -527,8 +527,8 @@
       "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -536,8 +536,8 @@
       "query": "\"Iraq\" \"construction contract\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -611,7 +611,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 13,
+      "beforeFilter": 329,
+      "afterFilter": 14,
       "details": [
         {
           "id": "alrabiaa",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 0
+          "parsedCount": 45,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -4584,7 +4584,15 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T19:37:25.027Z",
       "aiInputFingerprint": "3bd88de5b17024018ed2113551af1cf5571800f1ef46022927d188e205c9f894",
-      "aiProcessedAt": "2026-12-27T19:37:25.027Z"
+      "aiProcessedAt": "2026-12-27T19:37:25.027Z",
+      "readerBriefAttemptAt": "2026-12-28T04:42:59.833Z",
+      "readerBriefKo": [
+        "이란의 국가 투자 위원회 의장 아딜 야세리와 국방부 장관 나이프 마키프 알샤므리는 주택용 토지 배정 절차를 가속화하기 위한 논의를 진행했다.",
+        "회의에서는 국방부 소속 직원들에게 배정될 주택용 토지의 절차와 요구 사항을 논의하였으며, 부동산 개발자들과의 협력을 강조했다.",
+        "회의에는 국방부의 여러 지도자와 책임자, 부동산 개발자들이 참석하여 진행 상황과 직면한 장애물에 대해 논의하였다.",
+        "회의는 투자 위원회와 국방부 간의 협력 강화를 통해 주택 배정 절차를 신속히 진행하고, 직원들의 주거 안정성을 높이는 것을 목표로 하고 있다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "وزير الدفاع يبحث تسريع إجراءات توزيع الأراضي على المنتسبين",
@@ -39457,7 +39465,14 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T19:37:25.027Z",
       "aiInputFingerprint": "86fb94012a5a98f4dea26139904289d00188584bff09ea467f04f98e2676bb7d",
-      "aiProcessedAt": "2026-12-27T19:37:25.027Z"
+      "aiProcessedAt": "2026-12-27T19:37:25.027Z",
+      "readerBriefAttemptAt": "2026-12-28T04:42:59.833Z",
+      "readerBriefKo": [
+        "이란 교통부의 기상청 및 지진 관측소 총괄 이사인 아흐마드 칼프 알레바이와 세계식량계획(WFP) 대표단이 기후 변화 대응을 위한 협력 방안을 논의했다.",
+        "WFP 대표단에는 프로젝트 개발 관리자와 기후 변화 조정자가 포함되었다.",
+        "양측은 기상 및 기후 예측 시스템 개발, 인력 교육, 경험 교환, 기후 적응 및 지속 가능한 개발을 지원하는 프로젝트 실행에 대해 논의했다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "وزير السياحة والآثار يجري جولةً ميدانية في الموصل ويطّلع على مشروعِ الواجهة النهرية وفندق نينوى أوبروي",
@@ -64804,13 +64819,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 174,
+    "reused": 173,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
-    "excluded": 6,
+    "excluded": 5,
     "failed": 0,
-    "retained": 1209,
+    "retained": 1210,
     "pending": 0,
     "deferred": 0
   },
