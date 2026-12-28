@@ -205,7 +205,10 @@ function normalizeLegacyArticle(article, payload, segment) {
     title_original: titleOriginal,
     title_ko: normalizeBismayahText(titleKo),
     summary_ko: normalizeBismayahText(summaryKo),
-    source_content_level: article.sourceContentLevel || "",
+    source_content_level: article.sourceContentLevel || (article.cleanText || article.fullText ? "body" : ""),
+    details_ko: koreanReaderLines(article.detailsKo || article.details_ko),
+    reader_brief_ko: koreanReaderLines(article.readerBriefKo || article.reader_brief_ko),
+    original_url: article.resolvedArticleUrl || article.url || "#",
     url: article.url || "#",
     language: article.language || (segment === "domestic" ? "ko" : "ar"),
     country: article.country || (segment === "domestic" ? "Korea" : "Iraq"),
@@ -265,6 +268,9 @@ function normalizeArticle(article) {
     title_ko: normalizeBismayahText(article.title_ko || article.titleKo || article.title_original || article.title || "제목 없음"),
     summary_ko: normalizeBismayahText(article.summary_ko || article.summaryKo || article.description || article.summary || "요약 정보가 없습니다."),
     source_content_level: article.source_content_level || article.sourceContentLevel || "",
+    details_ko: koreanReaderLines(article.details_ko || article.detailsKo),
+    reader_brief_ko: koreanReaderLines(article.reader_brief_ko || article.readerBriefKo),
+    original_url: article.original_url || article.resolvedArticleUrl || article.url || "#",
     url: article.url || "#",
     language: article.language || "unknown",
     country: article.country || "Unclassified",
@@ -285,7 +291,7 @@ const SECTION_META = {
   },
   global: {
     title: "이라크 언론사",
-    desc: "이라크 현지 언론의 주택·투자 뉴스와 한국어 요약입니다."
+    desc: "이라크 현지 언론의 주택·투자 뉴스. 제목을 누르면 상세 내용이 펼쳐집니다."
   },
   sns: {
     title: "SNS",
@@ -381,6 +387,8 @@ function applyFilters() {
         a.title_original,
         a.title_ko,
         a.summary_ko,
+        ...(a.reader_brief_ko || []),
+        ...(a.details_ko || []),
         a.source,
         a.country,
         a.organization,
@@ -456,6 +464,62 @@ function renderStats() {
   els.sectionCountBadge.textContent = `${sectionArticles.length.toLocaleString()}건`;
 }
 
+// Native details/summary keeps the collapsed feed compact and works with keyboard and touch.
+function koreanReaderLines(value) {
+  const values = Array.isArray(value) ? value : typeof value === "string" ? value.split(/\r?\n+/) : [];
+  const seen = new Set();
+  return values.map(v => typeof v === "string" ? normalizeBismayahText(v).trim() : "")
+    .filter(v => {
+      const key = v.replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
+      if (!key || !/[가-힣]/.test(v) || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+}
+
+function iraqReaderContent(article) {
+  const brief = koreanReaderLines(article.reader_brief_ko);
+  const summary = koreanReaderLines(article.summary_ko);
+  const saved = koreanReaderLines(article.details_ko);
+  const lines = brief.length ? brief : koreanReaderLines([...summary, ...saved]);
+  const label = article.source_content_level === "snippet"
+    ? "원문 본문 미확보 · 제목·소개문 기준"
+    : article.source_content_level === "body"
+      ? "원문 기반 상세 한글 요약"
+      : "저장된 한글 요약 · 원문 본문 확보 여부 미확인";
+  return `<div class="iraq-reader-body">
+    <p class="iraq-reader-label">${label}</p>
+    ${lines.length ? lines.map(line => `<p>${escapeHtml(line)}</p>`).join("") : '<p>확인 가능한 한글 내용이 없습니다. 원문을 확인해 주세요.</p>'}
+  </div>`;
+}
+
+function iraqOriginalLink(article) {
+  const attrs = articleLinkAttrs(article.original_url) || articleLinkAttrs(article.url);
+  return attrs ? `<a class="iraq-original-link" ${attrs} aria-label="원문 보기 (새 탭)">원문 보기 <span aria-hidden="true">↗</span></a>` : "";
+}
+
+function iraqReader(article, extra = "") {
+  return `<details class="iraq-reader">
+    <summary class="news-title iraq-reader-title"><span dir="auto">${escapeHtml(article.title_ko)}</span><span class="iraq-reader-chevron" aria-hidden="true"></span></summary>
+    ${iraqReaderContent(article)}${extra}
+  </details>`;
+}
+
+function renderIraqCard(a) {
+  const related = a.related_articles?.length
+    ? `<details class="related-news"><summary>관련기사 (${a.related_articles.length}건)</summary><div class="iraq-related-list">${a.related_articles.map(r =>
+        `<div class="iraq-related-item"><p class="iraq-reader-label">${escapeHtml(r.source)} · ${escapeHtml(formatDate(r.published_date))}</p>${iraqReader(r)}${iraqOriginalLink(r)}</div>`
+      ).join("")}</div></details>` : "";
+  return `<article class="news-card iraq-news-card">
+    <div class="news-meta">
+      <span title="${escapeAttr(a.publication_source === "publisher" ? "원문 발행일" : a.publication_source === "rss" ? "RSS 발행일 (원문과 다를 수 있음)" : "기존 발행일 미검증")}">${escapeHtml(a.representative_date || a.published_date ? formatDate(a.representative_date || a.published_date) : "발행일 미확인")}${a.published_date && a.publication_source === "legacy" ? " (미검증)" : ""}</span>
+      <span aria-hidden="true">·</span><span>${escapeHtml(a.source)}</span>
+    </div>
+    ${iraqReader(a, `<div class="tag-row"><span class="tag importance">중요도 ${a.importance_score}</span><span class="tag">${escapeHtml(a.organization)}</span><span class="tag">${escapeHtml(a.category)}</span></div>${related}`)}
+    <div class="iraq-news-actions">${iraqOriginalLink(a)}</div>
+  </article>`;
+}
+
 function renderNewsList() {
   if (state.activeSection === "sns") {
     els.newsList.innerHTML = `
@@ -483,7 +547,7 @@ function renderNewsList() {
     return;
   }
 
-  const html = state.filtered.slice(0, state.visibleLimit).map(a => `
+  const html = state.filtered.slice(0, state.visibleLimit).map(a => a.segment === "global" ? renderIraqCard(a) : `
     <article class="news-card">
       <div class="news-meta">
         <span title="${escapeAttr(a.publication_source==="publisher"?"원문 발행일":a.publication_source==="rss"?"RSS 발행일 (원문과 다를 수 있음)":"기존 발행일 미검증")}">${escapeHtml(a.representative_date || a.published_date ? formatDate(a.representative_date || a.published_date) : "발행일 미확인")}${a.published_date && a.publication_source==="legacy" ? ' (미검증)' : ''}</span>
@@ -514,13 +578,13 @@ function renderNewsList() {
     : "");
   els.newsList.querySelector(".load-more")?.addEventListener("click", () => {
     const previousLimit = state.visibleLimit;
-    const openRelated = [...els.newsList.querySelectorAll(".news-card")].map(card => card.querySelector(".related-news")?.open);
+    const opened = [...els.newsList.querySelectorAll(".news-card")].map(card => [...card.querySelectorAll("details")].map(d => d.open));
     state.visibleLimit += 24;
     renderNewsList();
     const cards = els.newsList.querySelectorAll(".news-card");
-    openRelated.forEach((open, i) => { if (open) cards[i].querySelector(".related-news").open = true; });
+    opened.forEach((flags, i) => cards[i]?.querySelectorAll("details").forEach((d, j) => { d.open = Boolean(flags[j]); }));
     const next = cards[previousLimit];
-    const link = next?.querySelector("a[href]");
+    const link = next?.querySelector(".iraq-reader-title, a[href]");
     if (link) link.focus();
     else if (next) { next.tabIndex = -1; next.focus(); }
   });
@@ -563,7 +627,9 @@ function collapseRelatedNews(articles) {
     representative.importance_score = Math.max(...group.map(item => Number(item.importance_score || 0)));
     representative.representative_date = group[0].published_date;
     representative.related_articles = group.slice(1).map(item => ({
-      source: item.source, published_date: item.published_date, title_ko: item.title_ko, url: item.url
+      source: item.source, published_date: item.published_date, title_ko: item.title_ko, url: item.url,
+      original_url: item.original_url, source_content_level: item.source_content_level,
+      summary_ko: item.summary_ko, details_ko: item.details_ko, reader_brief_ko: item.reader_brief_ko
     }));
     return representative;
   });
@@ -822,7 +888,7 @@ function renderTopNews() {
     return;
   }
 
-  els.topNews.innerHTML = top.map(a => `
+  els.topNews.innerHTML = top.map(a => a.segment === "global" ? `<div class="top-item iraq-top-item">${iraqReader(a)}<small>${escapeHtml(a.source)} · ${escapeHtml(formatDate(a.published_date))} · 중요도 ${a.importance_score}</small>${iraqOriginalLink(a)}</div>` : `
     <a class="top-item" ${articleLinkAttrs(a.url)}>
       <strong>${escapeHtml(a.title_ko)}</strong>
       <small>${escapeHtml(a.source)} · ${escapeHtml(formatDate(a.published_date))} · 중요도 ${a.importance_score}</small>
