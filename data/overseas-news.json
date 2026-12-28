@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T05:39:23.160Z",
+  "generatedAt": "2026-12-28T06:41:08.564Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 4
+      "afterFilter": 5
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -133,8 +133,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 1
+      "beforeFilter": 2,
+      "afterFilter": 2
     },
     {
       "query": "\"كهرباء بسماية\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 9
     },
     {
@@ -326,6 +326,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"العراق\" \"مدن سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 6
+    },
+    {
       "query": "\"العراق\" \"مدن جديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -335,21 +344,12 @@
       "afterFilter": 9
     },
     {
-      "query": "\"العراق\" \"مدن سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 8,
-      "afterFilter": 6
-    },
-    {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 11
     },
     {
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 4
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 9,
       "afterFilter": 5
     },
     {
@@ -448,8 +448,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 3
+      "beforeFilter": 14,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -583,7 +583,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 4,
       "afterFilter": 0
     },
     {
@@ -593,16 +602,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 1
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 3,
-      "afterFilter": 0
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -611,7 +611,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -628,15 +628,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
+      "beforeFilter": 3,
       "afterFilter": 0
     },
     {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 14,
+      "beforeFilter": 320,
+      "afterFilter": 12,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 5
+          "matchedCount": 4
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 7
+              "count": 6
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,8 +1027,8 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 11,
-          "parsedCount": 11,
+          "candidateCount": 15,
+          "parsedCount": 15,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 33,
-          "matchedCount": 2
+          "parsedCount": 31,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -39646,7 +39646,16 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T17:38:00.900Z",
       "aiInputFingerprint": "1ab1a7bc2b72966a9265a33e1065759bde17c855acc92728bdd03b2d8e434632",
-      "aiProcessedAt": "2026-12-27T17:38:00.900Z"
+      "aiProcessedAt": "2026-12-27T17:38:00.900Z",
+      "readerBriefAttemptAt": "2026-12-28T06:41:08.564Z",
+      "readerBriefKo": [
+        "이라크 계획부는 니니와 주에서 지속 가능한 개발 목표 강화를 위한 전문 워크숍을 개최했다.",
+        "워크숍에는 지속 가능한 개발 위원회 위원과 정부 기관 대표들이 참석했다.",
+        "워크숍의 목표는 지속 가능한 개발 개념과 17개 목표의 중요성을 이해하고, 지역 개발을 지원하는 것이다.",
+        "워크숍에서는 지속 가능한 개발 위원회의 역할과 정부 기관과의 협력 방안이 논의되었다.",
+        "참가자들은 지속 가능한 개발 목표를 지역 계획 및 프로그램에 통합하는 방법을 배우고, 관련 지표와 데이터 수집 방법도 다루었다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "المالية تبحث إجراءات تأسيس قاعدة بيانات موحدة لموظفي الملاك والعقود والاجراء",
@@ -39699,7 +39708,16 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T17:38:00.900Z",
       "aiInputFingerprint": "b09f57e4c6f18b44c2f8c6e32d6a7eddd7ef0a3a47047b595b0c242a9bd31751",
-      "aiProcessedAt": "2026-12-27T17:38:00.900Z"
+      "aiProcessedAt": "2026-12-27T17:38:00.900Z",
+      "readerBriefAttemptAt": "2026-12-28T06:41:08.564Z",
+      "readerBriefKo": [
+        "이라크 재무부는 직원 데이터베이스 통합 구축 방안을 논의했다.",
+        "재무부 차관인 압달 하산 자말은 예산 및 회계 부서 관계자들과 회의를 개최했다.",
+        "회의에서는 정규직, 계약직, 일용직 직원에 대한 통합 데이터베이스 구축의 필요성이 강조되었다.",
+        "차관은 공식 문서에 기반한 신뢰할 수 있는 데이터의 중요성을 강조하며, 데이터의 검증 및 통합을 요구했다.",
+        "모든 기관은 통합된 형식으로 필요한 데이터를 예산 및 회계 부서에 신속히 제출해야 한다는 지침이 내려졌다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "وزارة النقل : تسخير 325 حافلة لخدمة زائري الرجبية",
@@ -64837,13 +64855,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 173,
+    "reused": 172,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 4,
     "failed": 0,
-    "retained": 1210,
+    "retained": 1211,
     "pending": 0,
     "deferred": 0
   },
@@ -64854,7 +64872,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
