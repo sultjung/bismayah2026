@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T06:41:08.564Z",
+  "generatedAt": "2026-12-28T07:37:51.903Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1383,
+  "count": 1385,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -133,8 +133,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
+      "beforeFilter": 1,
+      "afterFilter": 1
+    },
+    {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"كهرباء بسماية\"",
@@ -144,15 +153,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
-    },
-    {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -169,8 +169,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 6
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -188,7 +188,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -214,8 +214,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 2
+      "beforeFilter": 8,
+      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Iraq\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 9
+      "beforeFilter": 20,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -305,7 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 20,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -349,7 +349,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 11
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 11
     },
     {
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -403,7 +403,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 2
     },
     {
@@ -412,8 +412,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 5
+      "beforeFilter": 20,
+      "afterFilter": 6
     },
     {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -488,15 +488,6 @@
       "afterFilter": 14
     },
     {
-      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 20
-    },
-    {
       "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
@@ -504,6 +495,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"residential project\"",
@@ -545,8 +545,8 @@
       "query": "\"رئيس هيئة الاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 0
     },
@@ -554,10 +554,10 @@
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -587,15 +587,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 0
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -605,22 +596,22 @@
       "afterFilter": 2
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 4,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"استجواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -632,11 +623,20 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هيئة الاستثمار\" \"استجواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 320,
-      "afterFilter": 12,
+      "afterFilter": 16,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 4
+          "matchedCount": 6
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 4
+              "count": 3
             }
           ],
-          "candidateCount": 4,
-          "parsedCount": 4,
+          "candidateCount": 3,
+          "parsedCount": 3,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 1
+          "parsedCount": 32,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -5957,6 +5957,55 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "أسعار الشقق في بغداد والمحافظات تحت المجهر.. البرلمان يستعد لتعديل قانون الاستثمار - وكالة الصحافة المستقلة",
+      "titleKo": "바그다드 및 지방 아파트 가격 조사, 의회 투자법 개정 준비",
+      "summaryKo": "이라크 의회가 투자법 개정을 준비 중이다.\n이는 바그다드와 지방의 아파트 가격에 영향을 미칠 것으로 예상된다.\n아파트 가격 상승이 지속되고 있으며, 이에 대한 조사가 진행 중이다.",
+      "source": "وكالة الصحافة المستقلة",
+      "publishedAt": "2026-12-28T07:13:39.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOOF9EdkVYOVVncDZRdDg0dDItTy00R1AyNjVCT2FwTEtsb0xOVVZYNmZiVVlNeTNScGZ1a1M0SmlzcHJRUTNoWUF2YXVHak9YWnNhdzVxa1pRZThjNi1OeFVqM2dVLXg4aEVyQXg4RjZpeWRuS1dSVmlMaHlHRm9GZ0tUMm5Xb3QyNzlzcE1oMkNTZXZCY3RtWGIwUGo2WHhzOFM2U193MzZkNGsybUlHTDJQMm9ERmRReWVzSDJIRjhBelJ6T25RYXNJdF9sVk96QkpEUDkzSnRjZEh0dHFxVE9NMXJWVTZLS3FvYWlGNmRKODNIZ1o0S2ZwZnI0OTFIN0pFb2JpSURPcXZQMEdNRTJ6THJrRXdxRmJGU19Nc04xZTBBbWVTS08xZGRkdEJxbV9SU25VMFpiWG5aS1hjYXJ6dw?oc=5",
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "category": "overseas",
+      "description": "أسعار الشقق في بغداد والمحافظات تحت المجهر.. البرلمان يستعد لتعديل قانون الاستثمار وكالة الصحافة المستقلة",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+주택사업"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 의회가 투자법 개정을 논의 중.",
+        "바그다드와 지방의 아파트 가격 상승 추세.",
+        "아파트 가격 조사를 위한 특별 위원회 구성.",
+        "투자법 개정이 아파트 시장에 미치는 영향 분석.",
+        "의회 내에서 법안 통과를 위한 논의 진행."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-28T07:37:51.903Z",
+      "readerBriefVersion": "facts-reader-v1",
+      "reportBullet": "2026-12-28, 이라크 의회, 투자법 개정 논의.",
+      "reportSubBullets": [
+        "아파트 가격 상승에 대한 조사 진행.",
+        "특별 위원회가 아파트 시장 분석."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-28T07:37:51.903Z",
+      "aiInputFingerprint": "d03537aeb9f43ea8d3925defa874900a5578f7eba9dc885e51a54bf6bf26022b",
+      "aiProcessedAt": "2026-12-28T07:37:51.903Z"
     },
     {
       "title": "الإعمار توضح ضوابط التقديم على الأراضي المخدومة: طلب واحد لكل أسرة",
@@ -18869,6 +18918,62 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "عمليات بغداد ترفع الكتل الكونكريتية أمام السفارة البرازيلية ومقر حركة الوفاق بشارع الزيتون",
+      "titleKo": "이라크 바그다드, 브라질 대사관 앞 콘크리트 블록 철거 시작",
+      "summaryKo": "바그다드 작전 사령부가 브라질 대사관과 화합 운동 본부 앞의 콘크리트 블록 철거를 시작했다.\n이는 도로 개방 및 교통 혼잡 완화를 위한 계획의 일환으로 진행된다.\n해당 작업은 시청과 협력하여 수행되며, 2027년까지 콘크리트 블록 없는 환경을 목표로 하고 있다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-28T07:38:05.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333706",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "امنية بغداد/ نينا / اعلنت قيادة عمليات بغداد، اليوم الاثنين، المباشرة برفع الكتل الكونكريتية من محيط السفارة البرازيلية ومقر حركة الوفاق في شارع الزيتون . وذكرت عمليات بغداد في بيان :\" ان الجهد الهندسي ، بالتعاون مع الدوائر البلدية ،قام برفع الكتل الكونكريتية من امام مقر حركة الوفاق والسفارة البرازيلية في شارع الزيتون بجانب الكرخ\". واوضحت :\" ان ذلك يأتي ضمن خطة لفتح جميع الطرق المغلقة وازالة التجاوزات والتشوهات ، بما يسهم في انسيابية حركة المواطنين والعجلات وتخفيف الزخم المروري\". واضافت :\" ان هذا الاجراء يأتي في اطار جهود قيادة عمليات بغداد المستمرة لتحقيق الاستقرار، وجعل عام 2027 خالياً من الكتل الكونكريتية\"./ انتهى11",
+      "cleanText": "بغداد/ نينا / اعلنت قيادة عمليات بغداد، اليوم الاثنين، المباشرة برفع الكتل الكونكريتية من محيط السفارة البرازيلية ومقر حركة الوفاق في شارع الزيتون . وذكرت عمليات بغداد في بيان :\" ان الجهد الهندسي ، بالتعاون مع الدوائر البلدية ،قام برفع الكتل الكونكريتية من امام مقر حركة الوفاق والسفارة البرازيلية في شارع الزيتون بجانب الكرخ\". واوضحت :\" ان ذلك يأتي ضمن خطة لفتح جميع الطرق المغلقة وازالة التجاوزات والتشوهات ، بما يسهم في انسيابية حركة المواطنين والعجلات وتخفيف الزخم المروري\". واضافت :\" ان هذا الاجراء يأتي في اطار جهود قيادة عمليات بغداد المستمرة لتحقيق الاستقرار، وجعل عام 2027 خالياً من الكتل الكونكريتية\"./ انتهى11",
+      "articleLead": "بغداد/ نينا / اعلنت قيادة عمليات بغداد، اليوم الاثنين، المباشرة برفع الكتل الكونكريتية من محيط السفارة البرازيلية ومقر حركة الوفاق في شارع الزيتون . وذكرت عمليات بغداد في بيان :\" ان الجهد الهندسي ، بالتعاون مع الدوائر البلدية ،قام برفع الكتل الكونكريتية من امام مقر حركة الوفاق والسفارة البرازيلية في شارع الزيتون بجانب الكرخ\". واوضحت :\" ان ذلك يأتي ضمن خطة لفتح جميع الطرق المغلقة وازالة التجاوزات والتشوهات ، بما يسهم في انسيابية حركة المواطنين والعجلات وتخفيف الزخم المروري\". واضافت :\" ان هذا الاجراء يأتي في اطار جهود قيادة عمليات بغداد المستمرة لتحقيق الاستقرار، وجعل عام 2027 خالياً من الكتل الكونكريتية\"./ انتهى11",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اعلنت قيادة عمليات بغداد، اليوم الاثنين، المباشرة برفع الكتل الكونكريتية من محيط السفارة البرازيلية ومقر حركة الوفاق في شارع الزيتون . وذكرت عمليات بغداد في بيان :\" ان الجهد الهندسي ، بالتعاون مع الدوائر البلدية ،قام برفع الكتل الكونكريتية من امام مقر حركة الوفاق والسفارة البرازيلية في شارع الزيتون بجانب الكرخ\". واوضحت :\" ان ذلك يأتي ضمن خطة لفتح جميع الطرق المغلقة وازالة التجاوزات والتشوهات ، بما يسهم في انسيابية حركة المواطنين والعجلات وتخفيف الزخم المروري\". واضافت :\" ان هذا الاجراء يأتي في اطار جهود قيادة عمليات بغداد المستمرة لتحقيق الاستقرار، وجعل عام 2027 خالياً من الكتل الكونكريتية\"./ انتهى11",
+      "originalTextLength": 620,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "바그다드 작전 사령부, 브라질 대사관 앞 콘크리트 블록 철거 시작.",
+        "화합 운동 본부 앞에서도 콘크리트 블록 철거 진행.",
+        "도로 개방 및 교통 혼잡 완화를 위한 계획의 일환.",
+        "시청과 협력하여 작업 수행.",
+        "2027년까지 콘크리트 블록 없는 환경 목표."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-28T07:37:51.903Z",
+      "readerBriefVersion": "facts-reader-v1",
+      "reportBullet": "2026-12-28, 바그다드 작전 사령부, 브라질 대사관 앞 콘크리트 블록 철거.",
+      "reportSubBullets": [
+        "도로 개방 및 교통 혼잡 완화를 위한 작업.",
+        "2027년까지 콘크리트 블록 없는 환경을 목표로 함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-28T07:37:51.903Z",
+      "aiInputFingerprint": "86650c38ed1630a1985fedf05d22051485354c870df3edd5db0d0a6dd2154235",
+      "aiProcessedAt": "2026-12-28T07:37:51.903Z"
     },
     {
       "title": "الزيدي يرأس اجتماعاً لمتابعة مبادرات وطن ومليون أرض زراعية والطاقة الشمسية وخطط زيادة إنتاج النفط والغاز",
@@ -39771,7 +39876,15 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T17:38:00.900Z",
       "aiInputFingerprint": "beb25fef48168eaaa997f27e3d55558f13b96f407562d020e4e9a8eba1b03595",
-      "aiProcessedAt": "2026-12-27T17:38:00.900Z"
+      "aiProcessedAt": "2026-12-27T17:38:00.900Z",
+      "readerBriefAttemptAt": "2026-12-28T07:37:51.903Z",
+      "readerBriefKo": [
+        "이라크 교통부의 대중교통 회사는 '라즈비야' 방문을 위한 준비를 완료했다고 발표했다.",
+        "교통부의 총괄 이사인 무르타자 샤흐마니는 275대의 버스를 현장에 배치할 것이라고 밝혔다.",
+        "배치될 버스는 이중층 버스 100대, '컨크롱크' 타입 100대, 일반 버스 75대, 예비 버스 50대 등으로 구성된다.",
+        "교통 계획은 알 아자미야와 알 나디야 모스크에서 군 채널 고속도로 방향으로, 아덴 광장에서 알 알라위 버스 정류장까지 두 축으로 나뉘어 진행된다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "المالية تبحث إجراءات تأسيس قاعدة بيانات موحدة لموظفي الملاك والعقود والاجراء",
@@ -39961,7 +40074,17 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T16:34:54.939Z",
       "aiInputFingerprint": "9af30a4dccf819ef81efe17bda36444f0c298432d13f08e32bc3e673833fa59c",
-      "aiProcessedAt": "2026-12-27T16:34:54.939Z"
+      "aiProcessedAt": "2026-12-27T16:34:54.939Z",
+      "readerBriefAttemptAt": "2026-12-28T07:37:51.903Z",
+      "readerBriefKo": [
+        "2026년 이라크 세관청은 4.3조 디나르의 세수 달성을 발표했다.",
+        "세관청은 17개 회사를 자금세탁 방지 기관에 송부했으며, 25개의 전자 센터를 연결했다.",
+        "2026년 1월 1일부터 11월 30일까지 세관 수수료 차액으로 224억 6,434만 2,567 디나르를 회수했다.",
+        "쿠르드 자치구의 비석유 세수는 매달 120억 디나르로, 이는 중앙 정부에 송금된다.",
+        "이라크와 이란 간의 상업 거래 규모는 2026년 1월 1일부터 현재까지 100억에서 150억 달러 사이이다.",
+        "2026년에는 일반 화물 운송에서 28,710건의 화물이 처리되어 410% 성장률을 기록했다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "النفط تحدد توجهات جديدة لتطوير المصافي وتعزيز كفاءتها الإنتاجية والتشغيلية",
@@ -64855,24 +64978,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 172,
-    "aiProcessed": 0,
-    "added": 0,
+    "reused": 173,
+    "aiProcessed": 4,
+    "added": 2,
     "changed": 0,
-    "excluded": 4,
+    "excluded": 5,
     "failed": 0,
-    "retained": 1211,
+    "retained": 1210,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-28T00:42:10.015Z",
+  "lastNewArticleAt": "2026-12-28T07:37:51.903Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 5,
     "sourceFailed": 0
   }
 }
