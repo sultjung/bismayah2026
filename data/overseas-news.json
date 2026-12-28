@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T01:37:21.581Z",
+  "generatedAt": "2026-12-28T02:37:27.916Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 20
+      "beforeFilter": 23,
+      "afterFilter": 21
     },
     {
       "query": "\"بسمايه\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 18,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -317,15 +317,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"حل ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 3
-    },
-    {
       "query": "\"العراق\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -335,12 +326,21 @@
       "afterFilter": 6
     },
     {
+      "query": "\"العراق\" \"حل ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 2
+    },
+    {
       "query": "\"العراق\" \"مدن جديدة\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 30,
       "afterFilter": 9
     },
     {
@@ -353,6 +353,15 @@
       "afterFilter": 11
     },
     {
+      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 22,
+      "afterFilter": 12
+    },
+    {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
       "lookbackDays": 60,
       "ok": true,
@@ -360,15 +369,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 13
-    },
-    {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 22,
-      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 3
+      "afterFilter": 4
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 13,
       "afterFilter": 3
     },
     {
@@ -470,6 +470,15 @@
       "afterFilter": 16
     },
     {
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 13
+    },
+    {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -486,15 +495,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 20
-    },
-    {
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 30,
-      "afterFilter": 13
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -587,6 +587,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 3,
+      "afterFilter": 0
+    },
+    {
       "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -596,13 +605,13 @@
       "afterFilter": 2
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 3,
-      "afterFilter": 0
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -612,15 +621,6 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 316,
-      "afterFilter": 17,
+      "beforeFilter": 320,
+      "afterFilter": 16,
       "details": [
         {
           "id": "alrabiaa",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 2
+          "parsedCount": 36,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -64804,13 +64804,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 174,
+    "reused": 175,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 7,
     "failed": 0,
-    "retained": 1209,
+    "retained": 1208,
     "pending": 0,
     "deferred": 0
   },
@@ -64821,7 +64821,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 4,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
