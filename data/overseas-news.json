@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-27T23:50:28.367Z",
+  "generatedAt": "2026-12-28T00:42:10.015Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1382,
+  "count": 1383,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 20
+      "beforeFilter": 23,
+      "afterFilter": 21
     },
     {
       "query": "\"بسمايه\"",
@@ -119,6 +119,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"مجمع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 6
+    },
+    {
       "query": "\"شقق بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -126,15 +135,6 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 1
-    },
-    {
-      "query": "\"مجمع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 6
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 2
-    },
-    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
+      "afterFilter": 2
+    },
+    {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 4,
       "afterFilter": 2
     },
     {
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 10
     },
     {
@@ -268,17 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 7
-    },
-    {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 8
+      "beforeFilter": 24,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -288,6 +279,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 15
+    },
+    {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 14,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -323,7 +323,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"العراق\" \"مدن سكنية\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 30,
       "afterFilter": 9
     },
     {
@@ -422,7 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 25,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 13,
       "afterFilter": 3
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -506,7 +506,7 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"residential project\"",
+      "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -515,11 +515,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Iraq\" \"new city\"",
+      "query": "\"Iraq\" \"residential project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
-      "afterFilter": 15,
+      "beforeFilter": 329,
+      "afterFilter": 16,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 34,
-          "matchedCount": 0
+          "parsedCount": 45,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -6821,6 +6821,52 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "تخصيص الأراضي السكنية لمنتسبي الدفاع على طاولة الهيئة الوطنية للاستثمار - شفقنا العراق",
+      "titleKo": "국방부 직원 주택용 토지 배정, 이라크 국가투자위원회 논의",
+      "summaryKo": "이라크 국가투자위원회에서 국방부 직원들을 위한 주택용 토지 배정이 논의되었다.\n이 회의에서는 주택사업의 필요성과 관련된 사항들이 다루어졌다.",
+      "source": "شفقنا العراق",
+      "publishedAt": "2026-12-27T20:37:19.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yWmdKSmU1NHQweDQ5WkdaSV95YVRKSVN5aDRzYzQ4Nm82WEVxQXVVOE03X18wVFl4R2I3T0ZGdlJ6LXg0S2NScTd0VEo?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "تخصيص الأراضي السكنية لمنتسبي الدفاع على طاولة الهيئة الوطنية للاستثمار شفقنا العراق",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "국방부 직원들을 위한 주택용 토지 배정 논의",
+        "이라크 국가투자위원회 회의에서 다룸",
+        "주택사업의 필요성 강조"
+      ],
+      "reportBullet": "2026-12-27, 이라크 국가투자위원회, 국방부 직원 주택용 토지 배정 논의.",
+      "reportSubBullets": [
+        "국방부 직원들의 주택 필요성에 대한 논의 포함.",
+        "주택사업 관련 정책 방향 설정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-28T00:42:10.015Z",
+      "aiInputFingerprint": "0297041e8f8e4c1e38e5b1500ba88ec697d4b25e32a98834b7e3610a067e0619",
+      "aiProcessedAt": "2026-12-28T00:42:10.015Z"
     },
     {
       "title": "رئيس وزراء العراق يتابع مشروع مليون أرض سكنية مع الوزراء المختصين - اليوم السابع",
@@ -64758,24 +64804,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 173,
-    "aiProcessed": 0,
-    "added": 0,
+    "reused": 177,
+    "aiProcessed": 1,
+    "added": 1,
     "changed": 0,
-    "excluded": 7,
+    "excluded": 6,
     "failed": 0,
-    "retained": 1209,
+    "retained": 1205,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-27T20:40:14.942Z",
+  "lastNewArticleAt": "2026-12-28T00:42:10.015Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
