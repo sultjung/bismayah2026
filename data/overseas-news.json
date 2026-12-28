@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T10:36:46.388Z",
+  "generatedAt": "2026-12-28T11:36:20.237Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1400,
+  "count": 1403,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -133,8 +133,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
+      "beforeFilter": 1,
+      "afterFilter": 1
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -164,6 +164,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 7
+    },
+    {
       "query": "\"العراق\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -171,15 +180,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 10
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 7
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -248,8 +248,8 @@
       "query": "\"العراق\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 17,
       "afterFilter": 11
     },
@@ -257,8 +257,8 @@
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 27,
       "afterFilter": 11
     },
@@ -269,7 +269,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -416,15 +416,6 @@
       "afterFilter": 6
     },
     {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 12
-    },
-    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -432,6 +423,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 26,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -605,22 +605,22 @@
       "afterFilter": 2
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 2
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 1,
       "afterFilter": 0
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 2,
+      "rateLimits": 2,
+      "beforeFilter": 10,
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 324,
-      "afterFilter": 22,
+      "beforeFilter": 330,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 6
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 15,
-          "parsedCount": 15,
-          "matchedCount": 1
+          "candidateCount": 14,
+          "parsedCount": 14,
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 36,
+          "parsedCount": 43,
           "matchedCount": 3
         },
         {
@@ -4694,7 +4694,14 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T14:29:47.461Z",
       "aiInputFingerprint": "e86db1b4db019256ccfeacc4635153d0bbdd62b9a63b1bfa45bc9545074d6088",
-      "aiProcessedAt": "2026-12-27T14:29:47.461Z"
+      "aiProcessedAt": "2026-12-27T14:29:47.461Z",
+      "readerBriefAttemptAt": "2026-12-28T11:36:20.237Z",
+      "readerBriefKo": [
+        "2023년 10월 1일, 이라크 국방부 장관 나이프 마키프 알샤므리와 투자청장 및 여러 지방의 부동산 개발자들이 회의를 개최했다.",
+        "회의에서는 군 관계자들에게 배정될 토지의 분배 진행 상황과 장애물에 대해 논의되었으며, 행정적 및 기술적 요구사항을 완료하고 절차를 신속히 진행할 것을 지시했다.",
+        "장관은 군 관계자와 그 가족의 주거 안정이 최우선 과제임을 강조하며, 그들의 봉사와 희생에 대한 감사의 뜻을 전했다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "حملة الفساد تطال بغداد: توقيف نائب رئيس هيئة الاستثمار ومدير زراعة أبو غريب - خبر صح",
@@ -19029,6 +19036,65 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "ثلاث مدارس في بابل تعتمد الطاقة الشمسية.. التربية تثمن شراكة المجتمع في دعم التعليم المستدام",
+      "titleKo": "바빌 주의 세 학교, 태양광 에너지 도입",
+      "summaryKo": "이라크 교육부가 바빌 주의 세 학교에 태양광 시스템을 도입했다고 발표했다.,이 프로젝트는 지역 사회의 협력으로 이루어졌으며, 지속 가능한 교육 환경을 위한 노력의 일환이다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-28T11:32:36.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333774",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / اعلنت وزارة التربية عن دخول منظومات الطاقة الشمسية الخدمة في ثلاث مدارس بمحافظة بابل. و ذكرت الوزارة في بيان ، ان المبادرة تمت بجهود ذاتية وشراكة مجتمعية، ضمن المبادرات الداعمة لتوجه وزارة التربية نحو بيئة مدرسية مستدامة، وترجمة عملية لروح التعاون التي تنطلق منها مبادرة وزير التربية \"گوم التعاونت ما ذلت\"،بإشراف ومتابعة المدير العام محمود هادي كاظم الحسيني\". وشملت المبادرة مدارس الخير الابتدائية، والقبلتين الابتدائية المختلطة، والحيدري الابتدائية للبنين والبنات، مع تشغيل المنظومات فعليا لتقليل الاعتماد على الكهرباء التقليدية وتوفير طاقة أكثر استقرارا. وثمنت وزارة التربية، جهود القائمين على المبادرة، مشيدة بالشراكة المجتمعية ودورها في مساندة المدارس والارتقاء ببيئتها التعليمية./انتهى7",
+      "cleanText": "بغداد/ نينا / اعلنت وزارة التربية عن دخول منظومات الطاقة الشمسية الخدمة في ثلاث مدارس بمحافظة بابل. و ذكرت الوزارة في بيان ، ان المبادرة تمت بجهود ذاتية وشراكة مجتمعية، ضمن المبادرات الداعمة لتوجه وزارة التربية نحو بيئة مدرسية مستدامة، وترجمة عملية لروح التعاون التي تنطلق منها مبادرة وزير التربية \"گوم التعاونت ما ذلت\"،بإشراف ومتابعة المدير العام محمود هادي كاظم الحسيني\". وشملت المبادرة مدارس الخير الابتدائية، والقبلتين الابتدائية المختلطة، والحيدري الابتدائية للبنين والبنات، مع تشغيل المنظومات فعليا لتقليل الاعتماد على الكهرباء التقليدية وتوفير طاقة أكثر استقرارا. وثمنت وزارة التربية، جهود القائمين على المبادرة، مشيدة بالشراكة المجتمعية ودورها في مساندة المدارس والارتقاء ببيئتها التعليمية./انتهى7",
+      "articleLead": "بغداد/ نينا / اعلنت وزارة التربية عن دخول منظومات الطاقة الشمسية الخدمة في ثلاث مدارس بمحافظة بابل. و ذكرت الوزارة في بيان ، ان المبادرة تمت بجهود ذاتية وشراكة مجتمعية، ضمن المبادرات الداعمة لتوجه وزارة التربية نحو بيئة مدرسية مستدامة، وترجمة عملية لروح التعاون التي تنطلق منها مبادرة وزير التربية \"گوم التعاونت ما ذلت\"،بإشراف ومتابعة المدير العام محمود هادي كاظم الحسيني\". وشملت المبادرة مدارس الخير الابتدائية، والقبلتين الابتدائية المختلطة، والحيدري الابتدائية للبنين والبنات، مع تشغيل المنظومات فعليا لتقليل الاعتماد على الكهرباء التقليدية وتوفير طاقة أكثر استقرارا. وثمنت وزارة التربية، جهود القائمين على المبادرة، مشيدة بالشراكة المجتمعية ودورها في مساندة المدارس والارتقاء ببيئتها التعليمية./انتهى7",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اعلنت وزارة التربية عن دخول منظومات الطاقة الشمسية الخدمة في ثلاث مدارس بمحافظة بابل. و ذكرت الوزارة في بيان ، ان المبادرة تمت بجهود ذاتية وشراكة مجتمعية، ضمن المبادرات الداعمة لتوجه وزارة التربية نحو بيئة مدرسية مستدامة، وترجمة عملية لروح التعاون التي تنطلق منها مبادرة وزير التربية \"گوم التعاونت ما ذلت\"،بإشراف ومتابعة المدير العام محمود هادي كاظم الحسيني\". وشملت المبادرة مدارس الخير الابتدائية، والقبلتين الابتدائية المختلطة، والحيدري الابتدائية للبنين والبنات، مع تشغيل المنظومات فعليا لتقليل الاعتماد على الكهرباء التقليدية وتوفير طاقة أكثر استقرارا. وثمنت وزارة التربية، جهود القائمين على المبادرة، مشيدة بالشراكة المجتمعية ودورها في مساندة المدارس والارتقاء ببيئتها التعليمية./انتهى7",
+      "originalTextLength": 705,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "교육부는 바빌 주의 학교들에 태양광 시스템을 도입하여 전통적인 전기 의존도를 줄이고 안정적인 에너지를 제공하고자 한다.",
+        "이 프로젝트는 '협력의 정신'을 바탕으로 하며, 교육부 장관의 지휘 아래 진행되었다."
+      ],
+      "readerBriefKo": [
+        "교육부는 바빌 주의 세 학교에 태양광 시스템을 도입했다고 발표했다.",
+        "이 프로젝트는 지역 사회의 협력으로 이루어졌으며, 지속 가능한 교육 환경을 위한 노력의 일환이다.",
+        "학교들은 태양광 시스템을 통해 전통적인 전기 의존도를 줄이고 안정적인 에너지를 제공받게 된다."
+      ],
+      "readerBriefAttemptAt": "2026-12-28T11:36:20.237Z",
+      "readerBriefVersion": "facts-reader-v1",
+      "reportBullet": "바빌 주의 세 학교에 태양광 시스템 도입",
+      "reportSubBullets": [
+        "학교: الخير الابتدائية, القبلتين الابتدائية, الحيدري الابتدائية",
+        "프로젝트는 지역 사회의 자발적인 노력으로 이루어짐"
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "교육부, 지역 사회"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-28T11:36:20.237Z",
+      "aiInputFingerprint": "cb6f252b5c07f94ddb5ae7649e5411c1c1d4df72b04ed663dc079f7914c998b0",
+      "aiProcessedAt": "2026-12-28T11:36:20.237Z"
     },
     {
       "title": "مرصد : الغاز المحلي يتجاوز الايراني في إنتاج الكهرباء بالعراق",
@@ -39950,6 +40016,123 @@
       "aiProcessedAt": "2026-12-23T22:36:30.276Z"
     },
     {
+      "title": "الكمارك تباشر بتنفيذ قرار مجلس الوزراء بشأن ادخال زيوت المحركات والشحوم المتكدسة في المنافذ الحدودية",
+      "titleKo": "이라크 정부, 경계선에서 엔진 오일 및 그리스 수입 허용 결정",
+      "summaryKo": "이라크 세관청이 정부의 결정을 실행하기 시작했다.\n이 결정은 엔진 오일 및 그리스의 수입을 허용하며, 60일의 유예 기간이 주어진다.\n이 조치는 2026년 12월 22일에 열린 정부 회의에서 승인되었다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-28T11:15:28.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333767",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / اعلنت الهيئة العامة للكمارك ،اليوم الاثنين، عن المباشرة بتنفيذ قرار مجلس الوزراء بمنح مهلة (60) يوم عمل لادخال إرساليات زيوت المحركات والشحوم المتكدسة في المنافذ الحدودية. وذكرت الهيئة في بيان، انها باشرت بتوجيه من مديرها العام، ثامر قاسم داود، باتخاذ الاجراءات اللازمة لتنفيذ قرار مجلس الوزراء رقم (722) لسنة 2026، المتخذ في جلسته الاعتيادية الرابعة والثلاثين بتاريخ 22 كانون الأول 2026، بشأن إجازة استيراد زيوت المحركات والشحوم بأنواعها كافة\". واضافت:\" ان القرار تضمن منح مدة سماح تبلغ (60) يوم عمل ، لادخال ارساليات الزيوت والشحوم المتكدسة في المنافذ الحدودية كافة، بدءاً من تاريخ اصدار القرار\". ولفتت الى انها عممت القرار على المديريات والمراكز الكمركية المعنية، ومكتب ممثلية حكومة اقليم كردستان في الامانة العامة لمجلس الوزراء، لاتخاذ ما يلزم لتنفيذه وفقاً للقانون والتعليمات والضوابط النافذة، وفي حدود الاختصاص الكمركي\"./انتهى7",
+      "cleanText": "بغداد/ نينا / اعلنت الهيئة العامة للكمارك ،اليوم الاثنين، عن المباشرة بتنفيذ قرار مجلس الوزراء بمنح مهلة (60) يوم عمل لادخال إرساليات زيوت المحركات والشحوم المتكدسة في المنافذ الحدودية. وذكرت الهيئة في بيان، انها باشرت بتوجيه من مديرها العام، ثامر قاسم داود، باتخاذ الاجراءات اللازمة لتنفيذ قرار مجلس الوزراء رقم (722) لسنة 2026، المتخذ في جلسته الاعتيادية الرابعة والثلاثين بتاريخ 22 كانون الأول 2026، بشأن إجازة استيراد زيوت المحركات والشحوم بأنواعها كافة\". واضافت:\" ان القرار تضمن منح مدة سماح تبلغ (60) يوم عمل ، لادخال ارساليات الزيوت والشحوم المتكدسة في المنافذ الحدودية كافة، بدءاً من تاريخ اصدار القرار\". ولفتت الى انها عممت القرار على المديريات والمراكز الكمركية المعنية، ومكتب ممثلية حكومة اقليم كردستان في الامانة العامة لمجلس الوزراء، لاتخاذ ما يلزم لتنفيذه وفقاً للقانون والتعليمات والضوابط النافذة، وفي حدود الاختصاص الكمركي\"./انتهى7",
+      "articleLead": "بغداد/ نينا / اعلنت الهيئة العامة للكمارك ،اليوم الاثنين، عن المباشرة بتنفيذ قرار مجلس الوزراء بمنح مهلة (60) يوم عمل لادخال إرساليات زيوت المحركات والشحوم المتكدسة في المنافذ الحدودية. وذكرت الهيئة في بيان، انها باشرت بتوجيه من مديرها العام، ثامر قاسم داود، باتخاذ الاجراءات اللازمة لتنفيذ قرار مجلس الوزراء رقم (722) لسنة 2026، المتخذ في جلسته الاعتيادية الرابعة والثلاثين بتاريخ 22 كانون الأول 2026، بشأن إجازة استيراد زيوت المحركات والشحوم بأنواعها كافة\". واضافت:\" ان القرار تضمن منح مدة سماح تبلغ (60) يوم عمل ، لادخال ارساليات الزيوت والشحوم المتكدسة في المنافذ الحدودية كافة، بدءاً من تاريخ اصدار القرار\". ولفتت الى انها عممت القرار على المديريات والمراكز الكمركية المعنية، ومكتب ممثلية حكومة اقليم كردستان في الامانة العامة لمجلس الوزراء، لاتخاذ ما يلزم لتنفيذه وفقاً للقانون والتعليمات والضو",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اعلنت الهيئة العامة للكمارك ،اليوم الاثنين، عن المباشرة بتنفيذ قرار مجلس الوزراء بمنح مهلة (60) يوم عمل لادخال إرساليات زيوت المحركات والشحوم المتكدسة في المنافذ الحدودية. وذكرت الهيئة في بيان، انها باشرت بتوجيه من مديرها العام، ثامر قاسم داود، باتخاذ الاجراءات اللازمة لتنفيذ قرار مجلس الوزراء رقم (722) لسنة 2026، المتخذ في جلسته الاعتيادية الرابعة والثلاثين بتاريخ 22 كانون الأول 2026، بشأن إجازة استيراد زيوت المحركات والشحوم بأنواعها كافة\". واضافت:\" ان القرار تضمن منح مدة سماح تبلغ (60) يوم عمل ، لادخال ارساليات الزيوت والشحوم المتكدسة في المنافذ الحدودية كافة، بدءاً من تاريخ اصدار القرار\". ولفتت الى انها عممت القرار على المديريات والمراكز الكمركية المعنية، ومكتب ممثلية حكومة اقليم كردستان في الامانة العامة لمجلس الوزراء، لاتخاذ ما يلزم لتنفيذه وفقاً للقانون والتعليمات والضوابط النافذة، وفي حدود الاختصاص الكمركي\"./انتهى7",
+      "originalTextLength": 847,
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "이라크 세관청이 엔진 오일 및 그리스 수입을 허용하는 결정을 실행.",
+        "60일의 유예 기간이 부여되어 경계선에서의 수입이 가능.",
+        "결정은 2026년 12월 22일 정부 회의에서 승인됨.",
+        "세관청은 관련 부서에 이 결정을 통지.",
+        "결정은 법률 및 규정에 따라 시행될 것임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-28T11:36:20.237Z",
+      "readerBriefVersion": "facts-reader-v1",
+      "reportBullet": "12.22, 이라크 정부, 엔진 오일 및 그리스 수입 허용 결정.",
+      "reportSubBullets": [
+        "60일의 유예 기간이 부여되어 수입이 가능.",
+        "세관청이 관련 부서에 결정을 통지하고 시행 절차를 진행."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-28T11:36:20.237Z",
+      "aiInputFingerprint": "60f3c40afa00155d6ca49c0ca2eff3a240903b5c6a7690c0af1930c7fb85a463",
+      "aiProcessedAt": "2026-12-28T11:36:20.237Z"
+    },
+    {
+      "title": "Mosul prepares to restore its historic Nineveh Oberoi Hotel - Iraqi News",
+      "titleKo": "모술, 역사적인 니네베 오베로이 호텔 복원 준비",
+      "summaryKo": "모술의 니네베 오베로이 호텔이 ISIS와의 전투로 인해 광범위한 피해를 입었다.\n이라크 관광 및 고대유적부 장관 알리 알두카일리는 호텔 복원 프로젝트가 완료에 가까워지고 있으며, 전문 기업에 의해 국제 기준에 맞춰 재건될 것이라고 발표했다.\n호텔은 1986년에 개장하였으며, 전투로 인해 운영이 중단되었다.\n니네베 투자위원회는 호텔 재건을 위한 기업들에게 3개월 내에 작업을 시작하라고 통보했다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-28T11:09:44.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/mosul-prepares-to-restore-its-historic-nineveh-oberoi-hotel/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Mosul (IraqiNews.com) – Nearly a decade after the city’s recapture from ISIS, Iraq is getting closer to reconstructing the ancient Nineveh Oberoi Hotel in Mosul, as officials work to revive [&hellip;] Mosul’s historic Nineveh Oberoi Hotel showing extensive damage following the conflict with ISIS. Mosul (IraqiNews.com) – Nearly a decade after the city’s recapture from ISIS, Iraq is getting closer to reconstructing the ancient Nineveh Oberoi Hotel in Mosul, as officials work to revive the city’s hospitality and tourism industries. Iraqi Tourism and Antiquities Minister Ali Al-Dukhaili declared on Sunday that the hotel’s rehabilitation project is approaching completion and will be turned over to a specialized enterprise to rebuild and restore the property in compliance with today’s international standards. The news came during a visit to Mosul, when Al-Dukhaili and Nineveh Governor Abdul Qadir Al-Dakhil toured the hotel and discussed current tourist and urban development initiatives. The Nineveh Oberoi Hotel, which was opened in 1986 on the banks of the Tigris River, used to be one of Iraq’s most famous five-star hotels, entertaining government officials, businesspeople, and foreign guests. The iconic 11-story structure had a remarkable architectural style inspired by ancient Mesopotamian ziggurats, as well as restaurants, meeting rooms, swimming pools, and recreational amenities. The hotel was extensively damaged during the battle with ISIS and has been out of operation for years, with prior repair attempts stalled due to administrative and financial issues. In November, the Nineveh Investment Commission declared that firms previously appointed to rebuild the Nineveh Oberoi and Mosul International hotels had three months to start work or face losing their investment licenses. During their visit on Sunday, Al-Dukhaili and Al-Dakhil discussed accelerating the renovation of Mosul International Hotel and encouraging further investment in hotels, museums, and tourist facilities around the governorate. The authorities observed the renovation of Mosul’s historic riverside, which aims to restore the ancient city’s cultural character while also developing new leisure and tourism destinations along the Tigris River. According to the Iraqi Ministry of Planning, the riverfront project is 43% complete and comprises a riverside promenade, parks, infrastructural upgrades, the restoration of the ancient city’s medieval wall, and the rehabilitation of 546 damaged residential structures. The restoration of the Nineveh Oberoi Hotel would be another key step forward in Mosul’s postwar rehabilitation and attempts to restore the city as a major cultural and tourist attraction in Iraq. Tags: iraq ISIS News Islamic State Mosul",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Mosul’s historic Nineveh Oberoi Hotel showing extensive damage following the conflict with ISIS. Mosul (IraqiNews.com) – Nearly a decade after the city’s recapture from ISIS, Iraq is getting closer to reconstructing the ancient Nineveh Oberoi Hotel in Mosul, as officials work to revive the city’s hospitality and tourism industries. Iraqi Tourism and Antiquities Minister Ali Al-Dukhaili declared on Sunday that the hotel’s rehabilitation project is approaching completion and will be turned over to a specialized enterprise to rebuild and restore the property in compliance with today’s international standards. The news came during a visit to Mosul, when Al-Dukhaili and Nineveh Governor Abdul Qadir Al-Dakhil toured the hotel and discussed current tourist and urban development initiatives. The Nineveh Oberoi Hotel, which was opened in 1986 on the banks of the Tigris River, used to be one of Iraq’s most famous five-star hotels, entertaining government officials, businesspeople, and foreign guests. The iconic 11-story structure had a remarkable architectural style inspired by ancient Mesopotamian ziggurats, as well as restaurants, meeting rooms, swimming pools, and recreational amenities. The hotel was extensively damaged during the battle with ISIS and has been out of operation for years, with prior repair attempts stalled due to administrative and financial issues. In November, the Nineveh Investment Commission declared that firms previously appointed to rebuild the Nineveh Oberoi and Mosul International hotels had three months to start work or face losing their investment licenses. During their visit on Sunday, Al-Dukhaili and Al-Dakhil discussed accelerating the renovation of Mosul International Hotel and encouraging further investment in hotels, museums, and tourist facilities around the governorate. The authorities observed the renovation of Mosul’s historic riverside, which aims to restore the ancient city’s cultural character while also developing new leisure and tourism destinations along the Tigris River. According to the Iraqi Ministry of Planning, the riverfront project is 43% complete and comprises a riverside promenade, parks, infrastructural upgrades, the restoration of the ancient city’s medieval wall, and the rehabilitation of 546 damaged residential structures. The restoration of the Nineveh Oberoi Hotel would be another key step forward in Mosul’s postwar rehabilitation and attempts to restore the city as a major cultural and tourist attraction in Iraq. Tags: iraq ISIS News Islamic State Mosul",
+      "articleLead": "Mosul’s historic Nineveh Oberoi Hotel showing extensive damage following the conflict with ISIS. Mosul (IraqiNews.com) – Nearly a decade after the city’s recapture from ISIS, Iraq is getting closer to reconstructing the ancient Nineveh Oberoi Hotel in Mosul, as officials work to revive the city’s hospitality and tourism industries. Iraqi Tourism and Antiquities Minister Ali Al-Dukhaili declared on Sunday that the hotel’s rehabilitation project is approaching completion and will be turned over to a specialized enterprise to rebuild and restore the property in compliance with today’s international standards. The news came during a visit to Mosul, when Al-Dukhaili and Nineveh Governor Abdul Qadir Al-Dakhil toured the hotel and discussed current tourist and urban development initiatives. The N",
+      "sourceContentLevel": "body",
+      "fullText": "Mosul’s historic Nineveh Oberoi Hotel showing extensive damage following the conflict with ISIS. Mosul (IraqiNews.com) – Nearly a decade after the city’s recapture from ISIS, Iraq is getting closer to reconstructing the ancient Nineveh Oberoi Hotel in Mosul, as officials work to revive the city’s hospitality and tourism industries. Iraqi Tourism and Antiquities Minister Ali Al-Dukhaili declared on Sunday that the hotel’s rehabilitation project is approaching completion and will be turned over to a specialized enterprise to rebuild and restore the property in compliance with today’s international standards. The news came during a visit to Mosul, when Al-Dukhaili and Nineveh Governor Abdul Qadir Al-Dakhil toured the hotel and discussed current tourist and urban development initiatives. The Nineveh Oberoi Hotel, which was opened in 1986 on the banks of the Tigris River, used to be one of Iraq’s most famous five-star hotels, entertaining government officials, businesspeople, and foreign guests. The iconic 11-story structure had a remarkable architectural style inspired by ancient Mesopotamian ziggurats, as well as restaurants, meeting rooms, swimming pools, and recreational amenities. The hotel was extensively damaged during the battle with ISIS and has been out of operation for years, with prior repair attempts stalled due to administrative and financial issues. In November, the Nineveh Investment Commission declared that firms previously appointed to rebuild the Nineveh Oberoi and Mosul International hotels had three months to start work or face losing their investment licenses. During their visit on Sunday, Al-Dukhaili and Al-Dakhil discussed accelerating the renovation of Mosul International Hotel and encouraging further investment in hotels, museums, and tourist facilities around the governorate. The authorities observed the renovation of Mosul’s historic riverside, which aims to restore the ancient city’s cultural character while also developing new leisure and tourism destinations along the Tigris River. According to the Iraqi Ministry of Planning, the riverfront project is 43% complete and comprises a riverside promenade, parks, infrastructural upgrades, the restoration of the ancient city’s medieval wall, and the rehabilitation of 546 damaged residential structures. The restoration of the Nineveh Oberoi Hotel would be another key step forward in Mosul’s postwar rehabilitation and attempts to restore the city as a major cultural and tourist attraction in Iraq. Tags: iraq ISIS News Islamic State Mosul",
+      "originalTextLength": 2549,
+      "detailsKo": [
+        "니네베 오베로이 호텔은 ISIS 전투로 광범위한 피해를 입음.",
+        "관계자들이 호텔 복원 프로젝트의 완료를 발표.",
+        "호텔은 1986년에 개장하였으며, 이라크의 유명한 5성급 호텔 중 하나였음.",
+        "니네베 투자위원회는 재건 기업들에게 3개월 내 작업 시작 요구.",
+        "모술 국제 호텔의 개조 가속화 및 관광 시설 투자 장려 논의.",
+        "이라크 계획부에 따르면, 강변 프로젝트는 43% 완료됨."
+      ],
+      "readerBriefKo": [
+        "니네베 오베로이 호텔은 ISIS 전투로 피해를 입고 운영이 중단되었음.",
+        "관계자들은 호텔 복원 프로젝트가 국제 기준에 맞춰 진행될 것이라고 발표.",
+        "니네베 투자위원회는 재건 기업들에게 3개월 내 작업 시작을 요구함."
+      ],
+      "readerBriefAttemptAt": "2026-12-28T11:36:20.237Z",
+      "readerBriefVersion": "facts-reader-v1",
+      "reportBullet": "M.D, 이라크 관광 및 고대유적부, 니네베 오베로이 호텔 복원 프로젝트 발표.",
+      "reportSubBullets": [
+        "호텔은 1986년에 개장하였으며, 전투로 인해 운영이 중단됨.",
+        "니네베 투자위원회는 재건 기업들에게 3개월 내 작업 시작을 요구함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-28T11:36:20.237Z",
+      "aiInputFingerprint": "227c421cf552e1b2eeecc3cb4ebd2d98713c62c25c11d93499e500c801dfbd9a",
+      "aiProcessedAt": "2026-12-28T11:36:20.237Z"
+    },
+    {
       "title": "الشرطة المجتمعية تكشف عن مجمل نشاطها خلال أسبوع",
       "titleKo": "이라크 경찰, 주간 활동 보고",
       "summaryKo": "이라크 내무부 소속 커뮤니티 경찰이 지난 주 동안의 보안 및 사회적 활동을 발표했다.\n2026년 12월 16일부터 23일까지 다양한 프로그램을 통해 1568회의 순찰, 843회의 교육 세미나, 23520개의 교육 자료 배포 등의 활동을 진행했다.\n또한, 26건의 협박 사건과 27건의 폭력 사건을 처리하고, 10명의 아동과 청소년을 가족에게 돌려보냈다.",
@@ -41161,7 +41344,15 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-27T14:29:47.461Z",
       "aiInputFingerprint": "5d7d5addda804c7dd45960ad411034e3aee69c862bcccbdf5925fb476ccac229",
-      "aiProcessedAt": "2026-12-27T14:29:47.461Z"
+      "aiProcessedAt": "2026-12-27T14:29:47.461Z",
+      "readerBriefAttemptAt": "2026-12-28T11:36:20.237Z",
+      "readerBriefKo": [
+        "바그다드에서 석유부 장관 바심 무하마드 카디르 알아바디가 석유 정제소 개발 계획을 논의하기 위한 회의를 주재했다.",
+        "회의에서는 석유 정제소의 운영 효율성을 높이고 성과를 향상시키기 위한 개발 계획이 논의되었다.",
+        "장관은 개발 계획의 실행을 지속하고 석유 정제 부문의 성과를 개선할 필요성을 강조했다.",
+        "회의에는 석유부 추출 담당 차관 나시르 아지즈, 장관 고문 하미드 유니스, 정제 회사의 일반 이사들이 참석했다."
+      ],
+      "readerBriefVersion": "facts-reader-v1"
     },
     {
       "title": "اللجنة الأمنية البحرية العليا تبحث مستجدات الأمن في المياه الإقليمية العراقية باجتماع طارئ",
@@ -65854,24 +66045,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 173,
+    "reused": 181,
     "aiProcessed": 7,
-    "added": 7,
+    "added": 3,
     "changed": 0,
-    "excluded": 5,
+    "excluded": 8,
     "failed": 0,
-    "retained": 1220,
+    "retained": 1219,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-28T10:36:46.388Z",
+  "lastNewArticleAt": "2026-12-28T11:36:20.237Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 5,
     "sourceFailed": 0
   }
 }
