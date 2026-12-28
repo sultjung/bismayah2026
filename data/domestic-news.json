@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-28T20:35:54.336Z",
+  "generatedAt": "2026-12-28T21:35:08.471Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 942,
+  "count": 943,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,7 +46,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 4
     },
     {
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 41,
+      "beforeFilter": 38,
       "afterFilter": 3
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 43,
+      "beforeFilter": 42,
       "afterFilter": 1
     },
     {
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
+      "beforeFilter": 51,
       "afterFilter": 18
     },
     {
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
+      "beforeFilter": 37,
       "afterFilter": 3
     },
     {
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
+      "beforeFilter": 59,
       "afterFilter": 26
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 55,
-      "afterFilter": 54
+      "beforeFilter": 56,
+      "afterFilter": 55
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 72,
-      "afterFilter": 62
+      "beforeFilter": 70,
+      "afterFilter": 61
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
-      "afterFilter": 44
+      "beforeFilter": 59,
+      "afterFilter": 45
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 100
+      "afterFilter": 99
     },
     {
       "query": "\"한화 건설부문\"",
@@ -302,22 +302,22 @@
       "afterFilter": 100
     },
     {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 89,
-      "afterFilter": 80
-    },
-    {
       "query": "\"한화\" \"플랜트\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 18
+      "beforeFilter": 58,
+      "afterFilter": 19
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 90,
+      "afterFilter": 81
     }
   ],
   "articles": [
@@ -17861,6 +17861,25 @@
       "firstSeenAt": "2026-12-13T08:34:40.302Z"
     },
     {
+      "title": "이라크 원유 선적 지연, 아시아 구매자 대안 찾기 시작 (BTC, 원유, 아시아, 공급) - 민심뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "민심뉴스",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oNHluREo5TGZlUndBRXd6d0pIVlphTEZDUlBNRTFBNld1bnJhNnlmd2JaQmhVQ05Ba1BGV3NEc2R6MU5vUDhYNmNwNlRWajA3VHNpdFk1NEtFSmpBbFE4Q2pEaUNkWDZjVWJpQ3FR?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이라크 원유 선적 지연, 아시아 구매자 대안 찾기 시작 (BTC, 원유, 아시아, 공급) 민심뉴스",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-28T21:35:08.471Z"
+    },
+    {
       "title": "미국, 베네수엘라와 이라크의 OPEC 탈퇴 압박, 사우디아라비아 개입 - IDNFinancials",
       "titleKo": "",
       "summaryKo": "",
@@ -18747,18 +18766,18 @@
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 588,
+    "retained": 589,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-28T20:35:54.336Z",
+  "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
