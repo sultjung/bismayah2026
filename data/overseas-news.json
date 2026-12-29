@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T01:36:39.238Z",
+  "generatedAt": "2026-12-29T02:22:46.125Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -124,8 +124,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 7
+      "beforeFilter": 9,
+      "afterFilter": 6
     },
     {
       "query": "\"شقق بسماية\"",
@@ -146,6 +146,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"كهرباء بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 9
+    },
+    {
       "query": "\"ماء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -155,22 +164,13 @@
       "afterFilter": 0
     },
     {
-      "query": "\"كهرباء بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 9
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 8
+      "beforeFilter": 9,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 8
     },
     {
@@ -268,8 +268,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 5
+    },
+    {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -278,16 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
-    },
-    {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 13,
-      "afterFilter": 8
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 9
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 9
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 29,
       "afterFilter": 9
     },
     {
@@ -349,7 +349,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 10
     },
     {
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
+      "beforeFilter": 326,
       "afterFilter": 25,
       "details": [
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
+          "parsedCount": 38,
           "matchedCount": 1
         },
         {
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 181,
+    "reused": 178,
     "aiProcessed": 2,
     "added": 0,
     "changed": 0,
     "excluded": 4,
     "failed": 2,
-    "retained": 1270,
+    "retained": 1273,
     "pending": 2,
     "deferred": 0
   },
@@ -68944,7 +68944,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
