@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T04:39:42.146Z",
+  "generatedAt": "2026-12-29T05:34:01.904Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 5,
+      "afterFilter": 3
+    },
+    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -308,21 +308,21 @@
       "afterFilter": 8
     },
     {
+      "query": "\"العراق\" \"حل أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 3
+    },
+    {
       "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 3
-    },
-    {
-      "query": "\"العراق\" \"حل أزمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 3
     },
     {
@@ -349,8 +349,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 11
+      "beforeFilter": 22,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -358,8 +358,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 11
+      "beforeFilter": 21,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 4
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -542,6 +542,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"رئيس هيئة الاستثمار\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 0
+    },
+    {
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
@@ -549,15 +558,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 20
-    },
-    {
-      "query": "\"رئيس هيئة الاستثمار\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 0
     },
     {
       "query": "\"حيدر مكية\"",
@@ -614,21 +614,21 @@
       "afterFilter": 2
     },
     {
-      "query": "\"هيئة الاستثمار\" \"استجواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 4,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"استجواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -1027,7 +1027,7 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 13,
+          "candidateCount": 14,
           "parsedCount": 13,
           "matchedCount": 3
         },
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 180,
+    "reused": 183,
     "aiProcessed": 4,
     "added": 0,
     "changed": 0,
     "excluded": 4,
     "failed": 4,
-    "retained": 1271,
+    "retained": 1268,
     "pending": 4,
     "deferred": 0
   },
@@ -68997,7 +68997,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
