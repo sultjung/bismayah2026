@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T02:57:10.988Z",
+  "generatedAt": "2026-12-29T03:35:49.117Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 24
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 6
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -119,13 +110,22 @@
       "afterFilter": 2
     },
     {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 6
+    },
+    {
       "query": "\"مجمع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 7
+      "beforeFilter": 9,
+      "afterFilter": 6
     },
     {
       "query": "\"شقق بسماية\"",
@@ -259,8 +259,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 10
+      "beforeFilter": 27,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 24,
       "afterFilter": 5
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 8
+      "beforeFilter": 12,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 8
     },
     {
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -349,8 +349,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 11
+      "beforeFilter": 19,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 4
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 16,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -560,15 +560,6 @@
       "afterFilter": 20
     },
     {
-      "query": "\"حيدر مكية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"حيدر مكيه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -578,12 +569,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"حيدر مكية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"هيئة الاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -610,8 +610,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 10,
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 327,
-      "afterFilter": 25,
+      "beforeFilter": 319,
+      "afterFilter": 26,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 13,
-          "parsedCount": 13,
+          "parsedCount": 12,
           "matchedCount": 3
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 39,
-          "matchedCount": 1
+          "parsedCount": 32,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 180,
+    "reused": 182,
     "aiProcessed": 3,
     "added": 0,
     "changed": 0,
     "excluded": 4,
     "failed": 3,
-    "retained": 1271,
+    "retained": 1269,
     "pending": 3,
     "deferred": 0
   },
@@ -68974,7 +68974,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
