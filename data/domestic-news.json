@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-29T16:39:11.409Z",
+  "generatedAt": "2026-12-29T17:35:08.298Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 960,
+  "count": 962,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -56,7 +56,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 3,
-      "afterFilter": 1
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 3
+      "beforeFilter": 5,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 50,
+      "beforeFilter": 47,
       "afterFilter": 2
     },
     {
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 17
+      "beforeFilter": 30,
+      "afterFilter": 18
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -155,7 +155,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 1
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 30,
       "afterFilter": 12
     },
     {
@@ -190,7 +190,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
+      "beforeFilter": 53,
       "afterFilter": 36
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 40,
-      "afterFilter": 35
+      "beforeFilter": 41,
+      "afterFilter": 36
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -209,7 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 54,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 34,
       "afterFilter": 1
     },
     {
@@ -248,15 +248,6 @@
       "afterFilter": 55
     },
     {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 69,
-      "afterFilter": 60
-    },
-    {
       "query": "\"이라크\" \"투자\"",
       "lookbackDays": 60,
       "ok": true,
@@ -264,6 +255,15 @@
       "rateLimits": 0,
       "beforeFilter": 62,
       "afterFilter": 48
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 68,
+      "afterFilter": 59
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -290,7 +290,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 99
+      "afterFilter": 100
     },
     {
       "query": "\"한화 건설부문\"",
@@ -15949,6 +15949,25 @@
       "firstSeenAt": "2026-12-29T10:38:33.425Z"
     },
     {
+      "title": "이라크, 호르무즈 우회로 두 번째 원유 물량 수출 - 데일리바이트",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "데일리바이트",
+      "publishedAt": "2026-12-29T06:47:41.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3JfeU4tb2FnNkZIZkxGNU5vakEzdE5oWEozVXJtaDczYi16SjY1OEQ3UFlhVXBoVmpKRTZ4ZkhPOXZFWGRCeVNpSjI4eUI4VmFrWGpHcVI4YXlybDZHakNxOUhEb1ZqZmoxR2huQndzY3JTRlRTWnlBQmJaN0JXazMtbUNRTFFiOHkwM05fYlhEV21aZUpHYQ?oc=5",
+      "query": "\"이라크\" \"건설\"",
+      "category": "domestic",
+      "description": "이라크, 호르무즈 우회로 두 번째 원유 물량 수출 데일리바이트",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T17:35:08.298Z"
+    },
+    {
       "title": "이란의 지원을 받는 무장 단체와의 긴장이 고조되는 가운데 이라크군은 최고 수준의 경계 태세를 유지하고 있으며, 테헤란은 바그다드에 '미국의 함정'을 피하라고 경고했다. - Vietnam.vn",
       "titleKo": "",
       "summaryKo": "",
@@ -17716,6 +17735,25 @@
       "firstSeenAt": "2026-12-07T23:18:46.289Z"
     },
     {
+      "title": "이란 전쟁에 가려진 OPEC+ 균열···이라크 할당량 갈등으로 분열 심화 - Benzinga",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRWQ3WG5NQjZsVHRNVnlua1c5ZGlCZUtaRXJnYVdBRy1FaFh1SFVlRVhIa0NLODMzakQ0ZG5MZWNqYUxNVnh1NGtNN1kwNFdVMEI4RDFwRW1OVUFLdGsyT0pmN3R0b1dpeHlJMGhnREFzOElaODczeFROS21wNU00aDZBOG1xb3g5b09DYlFYam9YS2hQbmJ3NHJJaHJfazRNaThMcTd5bjJ0eXlZTk1pWl9Ea3liR1Q1WkVZRnFlc3VOWWdzQWhRQkUxdXZ4NDZ3ZmozTnQwbV81Rzdpb3hrckhBRTdPS3B4Yk5QMFlqUmE0Yzd0V3ZreGZNTWs2SnVuOS1FRU5ETjV6S0NWSVJaVmF4cVhOa3J3bEIzS2tTRzZIMlUzX094RDZpVDlCbjdtTzR0blNydmdOdlBpNzJta0pmckU2VWFRYUdILQ?oc=5",
+      "query": "\"이라크\" \"투자\"",
+      "category": "domestic",
+      "description": "이란 전쟁에 가려진 OPEC+ 균열···이라크 할당량 갈등으로 분열 심화 Benzinga",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T17:35:08.298Z"
+    },
+    {
       "title": "사우디, OPEC 해체 위기설 일축…\"이라크, 탈퇴 검토 안 해\" - 뉴스1",
       "titleKo": "",
       "summaryKo": "",
@@ -19090,7 +19128,7 @@
   "incremental": {
     "reused": 344,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -19099,13 +19137,13 @@
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-29T14:40:05.591Z",
+  "lastNewArticleAt": "2026-12-29T17:35:08.298Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
