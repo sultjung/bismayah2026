@@ -1,7 +1,7 @@
 {
   "category": "politicalActors",
   "label": "이라크 정치세력 동향",
-  "generatedAt": "2026-12-29T02:57:10.988Z",
+  "generatedAt": "2026-12-29T15:40:17.891Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 90,
@@ -61,8 +61,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 20
+      "beforeFilter": 18,
+      "afterFilter": 18
     },
     {
       "query": "\"تحالف الإطار التنسيقي\"",
@@ -101,15 +101,6 @@
       "afterFilter": 30
     },
     {
-      "query": "\"نوري المالكي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
-    },
-    {
       "query": "\"Nouri al-Maliki\"",
       "lookbackDays": 60,
       "ok": true,
@@ -119,12 +110,21 @@
       "afterFilter": 1
     },
     {
+      "query": "\"نوري المالكي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
       "query": "\"حزب الدعوة الإسلامية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 12,
       "afterFilter": 1
     },
     {
@@ -137,22 +137,22 @@
       "afterFilter": 30
     },
     {
-      "query": "\"تحالف الإعمار والتنمية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 4
-    },
-    {
       "query": "\"تيار الفراتين\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
+      "beforeFilter": 1,
+      "afterFilter": 1
+    },
+    {
+      "query": "\"تحالف الإعمار والتنمية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 4,
+      "afterFilter": 4
     },
     {
       "query": "\"محمد شياع السوداني\"",
@@ -182,15 +182,6 @@
       "afterFilter": 30
     },
     {
-      "query": "\"الكتلة الصدرية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
-    },
-    {
       "query": "\"عصائب أهل الحق\"",
       "lookbackDays": 60,
       "ok": true,
@@ -200,16 +191,16 @@
       "afterFilter": 30
     },
     {
-      "query": "\"قيس الخزعلي\"",
+      "query": "\"الكتلة الصدرية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
-      "query": "\"منظمة بدر\"",
+      "query": "\"قيس الخزعلي\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -223,6 +214,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
+    },
+    {
+      "query": "\"منظمة بدر\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 30
     },
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
-      "afterFilter": 14
+      "beforeFilter": 16,
+      "afterFilter": 16
     },
     {
       "query": "\"خميس الخنجر\"",
@@ -259,8 +259,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 29
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"محمد الحلبوسي\"",
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 30
+      "beforeFilter": 29,
+      "afterFilter": 28
     },
     {
       "query": "\"الحزب الديمقراطي الكردستاني\"",
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 30
+      "afterFilter": 29
     },
     {
       "query": "\"الاتحاد الوطني الكردستاني\"",
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 24
+      "beforeFilter": 26,
+      "afterFilter": 26
     },
     {
       "query": "\"الانتخابات العراقية\"",
@@ -7325,51 +7325,6 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
-      "title": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لإيجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم - الوكالة الوطنية العراقية للأنباء| نينا",
-      "titleKo": "하르부시, 중앙정부와 지역 간 문제 해결을 위한 헌법적 방안 지지",
-      "summaryKo": "하르부시 의장이 중앙정부와 지역 간의 갈등 해결을 위한 헌법적 방안을 지지한다고 발표.\n이는 정치적 안정성을 높이는 데 기여할 것으로 기대됨.\n하르부시 의장이 중앙정부와 지역 간의 문제 해결을 위한 헌법적 방안 지지.\n정치적 안정성을 위한 노력으로 해석.\n수니 정치권의 입장 반영.\n중앙정부와 지역 간의 갈등 해결 필요.\n정치적 안정성 확보 가능성.\n정치적 갈등 해결을 위한 논의가 활발해질 것으로 예상됨.\n정치적 안정성이 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.\n정치적 안정성을 위한 헌법적 방안의 필요성이 강조됨.",
-      "source": "الوكالة الوطنية العراقية للأنباء| نينا",
-      "publishedAt": "2026-11-26T16:28:50.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41YmUtQ3RGcC10SktodTNLNmRBZVVoMGQzR3FLSkZnY0FpN1pWZTlodTFUZHY4SEpFbzFjdE1YMVhWZHVGMkc2LS1odFQ5aXBJcmtLY3N3SnJwSWtPSUpzUWd4MWYwYjdK?oc=5",
-      "query": "\"محمد الحلبوسي\"",
-      "category": "politicalActors",
-      "description": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لإيجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم الوكالة الوطنية العراقية للأنباء| نينا",
-      "relevanceScore": 84,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:수니 정치권",
-        "정치행위/의회/선거/부패 키워드"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "수니 정치권"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "하르부시 의장이 중앙정부와 지역 간의 문제 해결을 위한 헌법적 방안 지지.",
-        "정치적 안정성을 위한 노력으로 해석.",
-        "수니 정치권의 입장 반영."
-      ],
-      "reportBullet": "11.26, 하르부시, 헌법적 방안 지지.",
-      "reportSubBullets": [
-        "중앙정부와 지역 간의 갈등 해결 필요.",
-        "정치적 안정성 확보 가능성."
-      ],
-      "reportImplication": "정치적 안정성을 위한 헌법적 방안의 필요성이 강조됨.",
-      "weeklySignal": "정치적 갈등 해결을 위한 논의가 활발해질 것으로 예상됨.",
-      "possibleImpact": "정치적 안정성이 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-06T10:20:38.076Z",
-      "aiInputFingerprint": "3a409e85b103eeb4abdf67b970eb4c618113666938a7322ffeab144382e771dc",
-      "aiProcessedAt": "2026-12-06T10:20:38.076Z"
-    },
-    {
       "title": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لايجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم - الوكالة الوطنية العراقية للأنباء| نينا",
       "titleKo": "수니 정치권, 중앙정부와 지역 간 문제 해결을 위한 헌법적 방안 지지",
       "summaryKo": "수니 정치권의 지도자인 무하마드 할부시는 중앙정부와 지역 간의 문제를 해결하기 위한 헌법적 방안에 대한 지지를 표명하였다.\n이번 주 정치적 갈등 해소를 위한 논의가 활발해질 것으로 예상.\n중앙정부와 지역 간의 갈등 해소를 위한 정치적 노력이 강화될 가능성.",
@@ -7484,6 +7439,51 @@
       "firstSeenAt": "2026-12-01T09:23:54.684Z",
       "aiInputFingerprint": "2c7c85305cc813cacb2bcc592a6c9c7aec8ff69cc8af3f6ce3e569bff8e4bbc7",
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
+    },
+    {
+      "title": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لإيجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم - الوكالة الوطنية العراقية للأنباء| نينا",
+      "titleKo": "하르부시, 중앙정부와 지역 간 문제 해결을 위한 헌법적 방안 지지",
+      "summaryKo": "하르부시 의장이 중앙정부와 지역 간의 갈등 해결을 위한 헌법적 방안을 지지한다고 발표.\n이는 정치적 안정성을 높이는 데 기여할 것으로 기대됨.\n하르부시 의장이 중앙정부와 지역 간의 문제 해결을 위한 헌법적 방안 지지.\n정치적 안정성을 위한 노력으로 해석.\n수니 정치권의 입장 반영.\n중앙정부와 지역 간의 갈등 해결 필요.\n정치적 안정성 확보 가능성.\n정치적 갈등 해결을 위한 논의가 활발해질 것으로 예상됨.\n정치적 안정성이 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.\n정치적 안정성을 위한 헌법적 방안의 필요성이 강조됨.",
+      "source": "الوكالة الوطنية العراقية للأنباء| نينا",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41YmUtQ3RGcC10SktodTNLNmRBZVVoMGQzR3FLSkZnY0FpN1pWZTlodTFUZHY4SEpFbzFjdE1YMVhWZHVGMkc2LS1odFQ5aXBJcmtLY3N3SnJwSWtPSUpzUWd4MWYwYjdK?oc=5",
+      "query": "\"محمد الحلبوسي\"",
+      "category": "politicalActors",
+      "description": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لإيجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم الوكالة الوطنية العراقية للأنباء| نينا",
+      "relevanceScore": 84,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:수니 정치권",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "수니 정치권"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "하르부시 의장이 중앙정부와 지역 간의 문제 해결을 위한 헌법적 방안 지지.",
+        "정치적 안정성을 위한 노력으로 해석.",
+        "수니 정치권의 입장 반영."
+      ],
+      "reportBullet": "11.26, 하르부시, 헌법적 방안 지지.",
+      "reportSubBullets": [
+        "중앙정부와 지역 간의 갈등 해결 필요.",
+        "정치적 안정성 확보 가능성."
+      ],
+      "reportImplication": "정치적 안정성을 위한 헌법적 방안의 필요성이 강조됨.",
+      "weeklySignal": "정치적 갈등 해결을 위한 논의가 활발해질 것으로 예상됨.",
+      "possibleImpact": "정치적 안정성이 건설 및 투자 환경에 긍정적 영향을 미칠 가능성.",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-06T10:20:38.076Z",
+      "aiInputFingerprint": "3a409e85b103eeb4abdf67b970eb4c618113666938a7322ffeab144382e771dc",
+      "aiProcessedAt": "2026-12-06T10:20:38.076Z"
     },
     {
       "title": "الحكومة العراقية تعلن الاتفاق مع إقليم كردستان على تسوية ثلاث قضايا خلافية وبقاء قضية عالقة - BBC",
@@ -15813,45 +15813,6 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
-      "title": "رئيس إنفيديا أمام الكونغرس واستجواب يبدأ من علاقاته الشخصية ولا ينتهي بالرقائق الصينية - مونت كارلو الدولية",
-      "titleKo": "엔비디아 CEO, 의회 청문회 출석",
-      "summaryKo": "엔비디아 CEO가 의회에서 청문회에 출석하여 개인적 관계와 중국 반도체 문제에 대해 질문을 받음.",
-      "source": "مونت كارلو الدولية",
-      "publishedAt": "2026-12-03T14:01:04.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxOaDlxM2FVM3N4cGFMQjRnbTJSS0VJNjE0cnhpTVpRRVJ0LXFvTEVkQ2E3N1dhc0xiallTYmM1Nmw1WHNDb0hCT21MY202ZmxKZ202UkRZRGRveGxUV0l0OXBGek1yNzdmdUVBYW5QSVJ3NEZmWWtTVTBVN1I4LWpsQ3lRaWhqMnl0MmRHQ2tORFc0LWxySFN3Yk5SWFd4WnU2elNtc0pDRzMybEk2djdkREh1MTktOGJ6SjZCR0ZpSDZiaVNpRWJzU2ZYNVNyNGw4NTlwUDAzcC1GdG5IeF9PUDNjSG4wMHNvRVlXSDRudXlGXzAtaVEwSkxLNzVxTndrUGRyWVRmOVlyd0pZeGt5dFBiLXpVMWdBSG5sWmthSVpEYXc3eG1rblpwUnpmWC1TcmZpa0J4OTRMdk44VERHcjdVdlhBSWJxeTBfb3BvUEI3a25VSFhEMXRYbHgydnBMY1gta0x6ak9wOFc1cFBJak1NTXlVQzR4eFB0dmtScjZoMWtnRFUycEFmV0ltenFOX2pxX25YNFo4d3BXd2dzc3E3OXNnMFhYd21fd0hmZWprdDZnODdhdzBoMUJjcjRESGlVU0lndkc4VjhXbG9KLURhX3RUclF5OThhNTBCQkQ2QWxjeGQ0Tm8yeW9sVFZFSVNpVkg5QUF5TVczMzN2d0EyREJad0t0Z2JubVhvenhkWHBUcmpvc0x0TWs4ZWVSakhYUXhhVndkclNHR2Z1RHpCa1JqNlFpT2ZzOHJkQmNscW1mY1VFZE1qdTB6X053N1NWOXNLTkdnVVU1Ulc4ckk0V0JvdXBhNFNZWXhLVkpMMWtycHY5T3o1ek5IWmsxZ1pkMmQxX1AtRkxrbGhlUE1WelR2ZlNaVXNicXAwWTZvYkJOMWZRR05rM25kTE5pWXBXaTgwYWstcjIyRmdsUDY3ZWxGc1pma3g1WDFJWjZEN2tVM0h4U3d2NEM3ODg?oc=5",
-      "query": "\"مجلس النواب\" \"استجواب\"",
-      "category": "politicalActors",
-      "description": "رئيس إنفيديا أمام الكونغرس واستجواب يبدأ من علاقاته الشخصية ولا ينتهي بالرقائق الصينية مونت كارلو الدولية",
-      "relevanceScore": 76,
-      "priority": "normal",
-      "matchedRules": [
-        "정치세력:의회/감사",
-        "정치행위/의회/선거/부패 키워드"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "의회",
-        "감사"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [],
-      "reportBullet": "12.3, 엔비디아 CEO, 의회 청문회 출석.",
-      "reportSubBullets": [],
-      "reportImplication": "반도체 산업에 대한 정치적 관심이 증가하고 있음.",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 60,
-      "importance_score": 60,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-03T20:33:11.355Z",
-      "aiInputFingerprint": "9601cf93dc3c54bde0c092a0842740c7b898a8d1e93ec061418376f9d1d0c908",
-      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
-    },
-    {
       "title": "جنسن هوانغ يمثل أمام مجلس الشيوخ وسط اتهامات بتهريب الرقائق إلى الصين - ihata",
       "titleKo": "젠슨 황, 상원 앞에서 반도체 밀수 혐의로 출석",
       "summaryKo": "젠슨 황이 반도체 밀수 혐의로 미국 상원에 출석하였다.\n이 사건은 반도체 산업에 대한 규제와 관련된 중요한 논의로 이어질 가능성이 있다.\n젠슨 황, 반도체 밀수 혐의로 상원 출석.\n상원에서 반도체 산업 규제 논의 가능성.\n정치적 압박이 반도체 산업에 미치는 영향.\n반도체 산업에 대한 규제 강화 필요.\n정치적 압박이 산업에 미치는 영향 확대 전망.\n이번 주 반도체 산업에 대한 규제 논의가 활발해질 것으로 보임.\n반도체 산업의 규제 강화가 건설 및 투자 사업에 간접적인 영향을 미칠 수 있음.\n반도체 산업의 규제 강화가 예상됨.",
@@ -15972,6 +15933,45 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-03T20:33:11.355Z",
       "aiInputFingerprint": "92330e081a499811c221f6e802afcb605bcf38227b6b073797f54fe3268137e4",
+      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
+    },
+    {
+      "title": "رئيس إنفيديا أمام الكونغرس واستجواب يبدأ من علاقاته الشخصية ولا ينتهي بالرقائق الصينية - مونت كارلو الدولية",
+      "titleKo": "엔비디아 CEO, 의회 청문회 출석",
+      "summaryKo": "엔비디아 CEO가 의회에서 청문회에 출석하여 개인적 관계와 중국 반도체 문제에 대해 질문을 받음.",
+      "source": "مونت كارلو الدولية",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxOaDlxM2FVM3N4cGFMQjRnbTJSS0VJNjE0cnhpTVpRRVJ0LXFvTEVkQ2E3N1dhc0xiallTYmM1Nmw1WHNDb0hCT21MY202ZmxKZ202UkRZRGRveGxUV0l0OXBGek1yNzdmdUVBYW5QSVJ3NEZmWWtTVTBVN1I4LWpsQ3lRaWhqMnl0MmRHQ2tORFc0LWxySFN3Yk5SWFd4WnU2elNtc0pDRzMybEk2djdkREh1MTktOGJ6SjZCR0ZpSDZiaVNpRWJzU2ZYNVNyNGw4NTlwUDAzcC1GdG5IeF9PUDNjSG4wMHNvRVlXSDRudXlGXzAtaVEwSkxLNzVxTndrUGRyWVRmOVlyd0pZeGt5dFBiLXpVMWdBSG5sWmthSVpEYXc3eG1rblpwUnpmWC1TcmZpa0J4OTRMdk44VERHcjdVdlhBSWJxeTBfb3BvUEI3a25VSFhEMXRYbHgydnBMY1gta0x6ak9wOFc1cFBJak1NTXlVQzR4eFB0dmtScjZoMWtnRFUycEFmV0ltenFOX2pxX25YNFo4d3BXd2dzc3E3OXNnMFhYd21fd0hmZWprdDZnODdhdzBoMUJjcjRESGlVU0lndkc4VjhXbG9KLURhX3RUclF5OThhNTBCQkQ2QWxjeGQ0Tm8yeW9sVFZFSVNpVkg5QUF5TVczMzN2d0EyREJad0t0Z2JubVhvenhkWHBUcmpvc0x0TWs4ZWVSakhYUXhhVndkclNHR2Z1RHpCa1JqNlFpT2ZzOHJkQmNscW1mY1VFZE1qdTB6X053N1NWOXNLTkdnVVU1Ulc4ckk0V0JvdXBhNFNZWXhLVkpMMWtycHY5T3o1ek5IWmsxZ1pkMmQxX1AtRkxrbGhlUE1WelR2ZlNaVXNicXAwWTZvYkJOMWZRR05rM25kTE5pWXBXaTgwYWstcjIyRmdsUDY3ZWxGc1pma3g1WDFJWjZEN2tVM0h4U3d2NEM3ODg?oc=5",
+      "query": "\"مجلس النواب\" \"استجواب\"",
+      "category": "politicalActors",
+      "description": "رئيس إنفيديا أمام الكونغرس واستجواب يبدأ من علاقاته الشخصية ولا ينتهي بالرقائق الصينية مونت كارلو الدولية",
+      "relevanceScore": 76,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "의회",
+        "감사"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [],
+      "reportBullet": "12.3, 엔비디아 CEO, 의회 청문회 출석.",
+      "reportSubBullets": [],
+      "reportImplication": "반도체 산업에 대한 정치적 관심이 증가하고 있음.",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-03T20:33:11.355Z",
+      "aiInputFingerprint": "9601cf93dc3c54bde0c092a0842740c7b898a8d1e93ec061418376f9d1d0c908",
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
@@ -28756,7 +28756,7 @@
       "titleKo": "이라크 석유 공격, 주권 침해로 간주",
       "summaryKo": "이라크 의회 의원 알자이디는 이라크 석유에 대한 공격이 모든 금지선을 넘는 행위이며, 국가 주권에 대한 직접적인 침해라고 주장했다.",
       "source": "وكالة بغداد اليوم الاخبارية",
-      "publishedAt": "2026-12-26T09:36:45.000Z",
+      "publishedAt": "2026-12-26T09:30:00.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YUXd0UDdON2wza0lncEM2TTRMRmliTkZ0Qm1Oa3pFcnRhTFZaTzFtV3dWSTVScUtNR1dnZ0RMa0R6Qk5IQWMyZzMyTkpWTEU?oc=5",
       "query": "\"لجنة النزاهة\" \"العراق\"",
@@ -31705,53 +31705,6 @@
       "aiProcessedAt": "2026-12-21T21:40:25.886Z"
     },
     {
-      "title": "«كتائب حزب الله» العراقية: عقود الأميركيين في البلاد لن ترى النور - الشرق الأوسط",
-      "titleKo": "이라크, 미국 계약 불발 가능성 언급",
-      "summaryKo": "이라크의 친이란 무장단체인 카타이브 헤즈볼라가 미국 기업과의 계약이 이행되지 않을 것이라고 경고함.\n이들은 이라크 내 미국의 군사적 존재와 관련된 계약이 실현되지 않을 것이라고 주장함.\n이란의 영향력이 강한 이 단체는 미국의 개입에 반대하는 입장을 고수하고 있음.",
-      "source": "الشرق الأوسط",
-      "publishedAt": "2026-12-21T18:26:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxOWlVlVHBkLUROVkJqTmxfanNpbEJBd19mRUpHeWdqVHdNeUo3OHk0WFVFVllOMlVvNGlrVS1pVG9pWDZHN0Q2Q0NsVl91WGlWRGJxcEFVSkxpX1NCcFYyWjdBR1hnMHNMbkNNMW1OZXltUVZ4aURQZ2lYWE83MmVldnhsSGg1ZzVjNkdDTkxKVkl0SWVncGRma0pvcnIyc01KUVRneUNsOVlfa3V5bndMTWZoUGVuVnI5VGFDYU5UQV9CZUFDNUw3bWNNV3pGWG1ZMW8xQ0ZBd3dtQ0ZoMjAtWDZPVENTRHp3YVpEWTB6bGN4TThQVS1MQ0haMHp6bDJGVWZkSkQtc2J1ZE5naFVHUEZaMXBDUnZlQWhmNG1LdlcyMmdaQ2phNHlzMmpiVmItUnRhZ09uUmJiV1ZBeE1lbHc2MGtXM1k0QXp3VDJiTm56QkdMVFZBa1lqZklGVzd5OHhNVVNkMGtaMDhVWUxXRjZ4M01EaWN4QkV3QkxTTHdIdU94Z0lMSmpLOFdJa3ViRHpNNG03YUdyZXVCTGRtQjNJdnBXUUJlRTR0NVRvSDdJZ3k5QjlqYlBkeGp2MGg2WmpHUEItTGtSLUpnQ1NEN243MFl6ZTVnUjJEdC1jd2R0Z3FKZFdhbWdPZXIzbjZoWFlUT3h6UzFGaHZuNEEtS3ZWS3dtb3loMFNIMG1JelN0Sm51dUNxVHhNRnBFZlA0c01OelNmWExLZEVZVW1rd0ZHdXEtSXVsSW1RVmV4SnNRQzVZeTQ0SGhzZXpFVS1JOTBvTFFsMUFkeXliSkYyeWlzTDlfUVUzT3hjR0gyWTNnUldCQWw0NldvVnM5SktTTUp3N1ZPRlBYUFNQSlBKN0RBLU1NVjFZOGlnRE1MT3l4WlVuYm5QeVB2N1hzdnhIa0xB?oc=5",
-      "query": "\"كتائب حزب الله\" \"العراق\"",
-      "category": "politicalActors",
-      "description": "«كتائب حزب الله» العراقية: عقود الأميركيين في البلاد لن ترى النور الشرق الأوسط",
-      "relevanceScore": 66,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:친이란/PMF"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "친이란",
-        "PMF"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "카타이브 헤즈볼라, 미국 기업 계약 불발 경고.",
-        "이라크 내 미국의 군사적 존재와 관련된 계약 언급.",
-        "친이란 무장단체의 입장 표명.",
-        "미국의 개입에 대한 반대 입장 유지.",
-        "이라크 내 정치적 긴장 상황 반영."
-      ],
-      "reportBullet": "2026-12-21, 카타이브 헤즈볼라, 미국 계약 불발 경고.",
-      "reportSubBullets": [
-        "이란의 영향력이 강한 무장단체의 입장.",
-        "미국의 군사적 존재에 대한 반대 입장."
-      ],
-      "reportImplication": "",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-22T02:08:25.547Z",
-      "aiInputFingerprint": "0a314554374d4660890b0866400a620bf4436cf23fcedc0062fa6f5c6554e530",
-      "aiProcessedAt": "2026-12-22T02:08:25.547Z"
-    },
-    {
       "title": "مقتل قيادي في \"كتائب حزب الله\" وثلاثة إيرانيين في ضربة جنوبي العراق وأنباء عن مسؤولية واشنطن - القدس العربي",
       "titleKo": "이라크 남부에서 '하즈볼라' 지도자와 세 명의 이란인 사망",
       "summaryKo": "이라크 남부에서 하즈볼라의 한 지도자가 사망하고 세 명의 이란인도 함께 사망한 사건이 발생.\n이 사건에 대한 책임이 미국에 있다는 보도가 있음.",
@@ -31968,6 +31921,53 @@
       "firstSeenAt": "2026-12-23T00:28:18.321Z",
       "aiInputFingerprint": "4fc5a1df6b0e2edf2722ee55b40b090a2561863eea6e0256a9f6150fbd7bb2fd",
       "aiProcessedAt": "2026-12-23T00:28:18.321Z"
+    },
+    {
+      "title": "«كتائب حزب الله» العراقية: عقود الأميركيين في البلاد لن ترى النور - الشرق الأوسط",
+      "titleKo": "이라크, 미국 계약 불발 가능성 언급",
+      "summaryKo": "이라크의 친이란 무장단체인 카타이브 헤즈볼라가 미국 기업과의 계약이 이행되지 않을 것이라고 경고함.\n이들은 이라크 내 미국의 군사적 존재와 관련된 계약이 실현되지 않을 것이라고 주장함.\n이란의 영향력이 강한 이 단체는 미국의 개입에 반대하는 입장을 고수하고 있음.",
+      "source": "الشرق الأوسط",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxOWlVlVHBkLUROVkJqTmxfanNpbEJBd19mRUpHeWdqVHdNeUo3OHk0WFVFVllOMlVvNGlrVS1pVG9pWDZHN0Q2Q0NsVl91WGlWRGJxcEFVSkxpX1NCcFYyWjdBR1hnMHNMbkNNMW1OZXltUVZ4aURQZ2lYWE83MmVldnhsSGg1ZzVjNkdDTkxKVkl0SWVncGRma0pvcnIyc01KUVRneUNsOVlfa3V5bndMTWZoUGVuVnI5VGFDYU5UQV9CZUFDNUw3bWNNV3pGWG1ZMW8xQ0ZBd3dtQ0ZoMjAtWDZPVENTRHp3YVpEWTB6bGN4TThQVS1MQ0haMHp6bDJGVWZkSkQtc2J1ZE5naFVHUEZaMXBDUnZlQWhmNG1LdlcyMmdaQ2phNHlzMmpiVmItUnRhZ09uUmJiV1ZBeE1lbHc2MGtXM1k0QXp3VDJiTm56QkdMVFZBa1lqZklGVzd5OHhNVVNkMGtaMDhVWUxXRjZ4M01EaWN4QkV3QkxTTHdIdU94Z0lMSmpLOFdJa3ViRHpNNG03YUdyZXVCTGRtQjNJdnBXUUJlRTR0NVRvSDdJZ3k5QjlqYlBkeGp2MGg2WmpHUEItTGtSLUpnQ1NEN243MFl6ZTVnUjJEdC1jd2R0Z3FKZFdhbWdPZXIzbjZoWFlUT3h6UzFGaHZuNEEtS3ZWS3dtb3loMFNIMG1JelN0Sm51dUNxVHhNRnBFZlA0c01OelNmWExLZEVZVW1rd0ZHdXEtSXVsSW1RVmV4SnNRQzVZeTQ0SGhzZXpFVS1JOTBvTFFsMUFkeXliSkYyeWlzTDlfUVUzT3hjR0gyWTNnUldCQWw0NldvVnM5SktTTUp3N1ZPRlBYUFNQSlBKN0RBLU1NVjFZOGlnRE1MT3l4WlVuYm5QeVB2N1hzdnhIa0xB?oc=5",
+      "query": "\"كتائب حزب الله\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "«كتائب حزب الله» العراقية: عقود الأميركيين في البلاد لن ترى النور الشرق الأوسط",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란",
+        "PMF"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "카타이브 헤즈볼라, 미국 기업 계약 불발 경고.",
+        "이라크 내 미국의 군사적 존재와 관련된 계약 언급.",
+        "친이란 무장단체의 입장 표명.",
+        "미국의 개입에 대한 반대 입장 유지.",
+        "이라크 내 정치적 긴장 상황 반영."
+      ],
+      "reportBullet": "2026-12-21, 카타이브 헤즈볼라, 미국 계약 불발 경고.",
+      "reportSubBullets": [
+        "이란의 영향력이 강한 무장단체의 입장.",
+        "미국의 군사적 존재에 대한 반대 입장."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T02:08:25.547Z",
+      "aiInputFingerprint": "0a314554374d4660890b0866400a620bf4436cf23fcedc0062fa6f5c6554e530",
+      "aiProcessedAt": "2026-12-22T02:08:25.547Z"
     },
     {
       "title": "ارتبط اسمه بالتيار الصدري في العراق... من هو كاظم الحائري؟ - annahar.com",
@@ -39746,44 +39746,6 @@
       "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
-      "title": "الديمقراطي الكردستاني والاتحاد الوطني يقرران العمل كفريق واحد في بغداد » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "쿠르드 민주당과 국민연합, 바그다드에서 협력하기로 결정",
-      "summaryKo": "쿠르드 민주당과 국민연합이 바그다드에서 공동으로 작업하기로 결정하였다.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-10T18:35:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxNDRPeVQtSEY1WDlUV3g2bUtWSl90SnR4NUlyek5GTEFIOUU3ZTlJX3llTmc4Y1JvSXVDNl9hZGw1UVF5UTJ0UWVYdmR0N3VoYUE?oc=5",
-      "query": "\"الحزب الديمقراطي الكردستاني\"",
-      "category": "politicalActors",
-      "description": "الديمقراطي الكردستاني والاتحاد الوطني يقرران العمل كفريق واحد في بغداد » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 66,
-      "priority": "watch",
-      "matchedRules": [
-        "정치세력:쿠르드 정치권"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "쿠르드 민주당",
-        "국민연합"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [],
-      "reportBullet": "2026-12-17, 쿠르드 민주당과 국민연합, 협력 결정.",
-      "reportSubBullets": [],
-      "reportImplication": "",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 30,
-      "importance_score": 30,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-17T20:39:59.055Z",
-      "aiInputFingerprint": "17e76b420da7b2ab13ea383d9e681ae6a3f9e89efb52c6b0aa22576beeab5737",
-      "aiProcessedAt": "2026-12-17T20:39:59.055Z"
-    },
-    {
       "title": "الرئيس مسعود بارزاني وأمير قطر يبحثان هاتفياً تطورات المنطقة وحل الخلافات بين أربيل وبغداد - rudawarabia.net",
       "titleKo": "바르자니 대통령과 카타르 국왕, 지역 발전 및 에르빌-바그다드 갈등 해결 논의",
       "summaryKo": "바르자니 대통령과 카타르 국왕이 전화 통화를 통해 지역의 발전 상황과 에르빌과 바그다드 간의 갈등 해결 방안을 논의하였다.\n이번 주 에르빌과 바그다드 간의 외교적 대화가 활발히 진행되고 있음.\n에르빌과 바그다드 간의 갈등 해결을 위한 외교적 노력 강화 전망.",
@@ -41244,6 +41206,44 @@
       "firstSeenAt": "2026-12-25T21:37:06.984Z",
       "aiInputFingerprint": "04f0624b78464058ba5afc6edc61d8c85e49aa6a7e56bf77f9615ad9401638d0",
       "aiProcessedAt": "2026-12-25T21:37:06.984Z"
+    },
+    {
+      "title": "الديمقراطي الكردستاني والاتحاد الوطني يقرران العمل كفريق واحد في بغداد » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "쿠르드 민주당과 국민연합, 바그다드에서 협력하기로 결정",
+      "summaryKo": "쿠르드 민주당과 국민연합이 바그다드에서 공동으로 작업하기로 결정하였다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-07T18:35:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxNDRPeVQtSEY1WDlUV3g2bUtWSl90SnR4NUlyek5GTEFIOUU3ZTlJX3llTmc4Y1JvSXVDNl9hZGw1UVF5UTJ0UWVYdmR0N3VoYUE?oc=5",
+      "query": "\"الحزب الديمقراطي الكردستاني\"",
+      "category": "politicalActors",
+      "description": "الديمقراطي الكردستاني والاتحاد الوطني يقرران العمل كفريق واحد في بغداد » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 66,
+      "priority": "watch",
+      "matchedRules": [
+        "정치세력:쿠르드 정치권"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "쿠르드 민주당",
+        "국민연합"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [],
+      "reportBullet": "2026-12-17, 쿠르드 민주당과 국민연합, 협력 결정.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T20:39:59.055Z",
+      "aiInputFingerprint": "17e76b420da7b2ab13ea383d9e681ae6a3f9e89efb52c6b0aa22576beeab5737",
+      "aiProcessedAt": "2026-12-17T20:39:59.055Z"
     },
     {
       "title": "الجزائري: تدوينة صالح العراقي تعكس عزلة التيار الصدري - الترا العراق",
@@ -44449,49 +44449,6 @@
       "aiProcessedAt": "2026-12-05T02:26:12.121Z"
     },
     {
-      "title": "شكرًا للصدر ولا سلاح.. الزيدي يظهر في ساحة التحرير \"فجأة\" عشية الصلاة الموحّدة - الترا العراق",
-      "titleKo": "사드르계, 타흐리르 광장에서의 갑작스러운 등장",
-      "summaryKo": "사드르계의 지도자인 지디가 타흐리르 광장에서 갑작스럽게 모습을 드러냈다.\n이는 통합 기도를 앞둔 시점에서 발생한 일이다.\n지디의 등장으로 인해 사드르계의 정치적 입지가 강화될 가능성.\n타흐리르 광장에서의 집회가 정치적 긴장을 고조시킬 수 있음.\n지디의 등장은 사드르계의 지지 기반을 재확인하는 조치로 해석.\n정치적 긴장 상황에서의 집회 가능성.\n정치적 긴장이 고조되는 신호.\n정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.\n사드르계의 정치적 영향력이 강화될 가능성이 있음.",
-      "source": "الترا العراق",
-      "publishedAt": "2026-12-03T20:11:39.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPSmVkelJwM2FZdkI0LTF2Q09fUThkYkhFS2JoMFdvdEt3X1ZHRURFY2RYZHBlT0hyaGNOVlhoNHlJbjJ0UjdsT2hGSWUyNGRuSzRYbjBHN0J3UElWaHVMWmJ5dE9ULTJzZHFBSldySjdRVThVc0xYQWpFZUp2WnEyTXlaSmloLVdXd1RyTUh1OE9uMGhOZ0lPeFhLWkh2NFBfQzhFbTNSdkVFWkNRNkJHeDRNWkM0aDdjSWlpWUcwQlJjNDBIaFpzZk5oUUZkMjE2bWZ4aTFGeElwa0hUcDg1OHNKZGJETjlJc1dUREVBNlFCMHVaRkRXYk8wd0JYTGxnZWF6SWNMOUZxWGo0X1QxTFRnR2E1S01EUGZSdUtQbWV1b1QzVURHMlNQS1htOWZUS1d0dmRyVDBvbFJsQnNPVTdCdFF1U0FaVExfd1gxQmdHNktEcF9zakM0ZlE1YUt2a3R6d0Fud28ydS1sOVRaSjcxeElDaGdYRng3RUU3ZlF3MzE3NjhCZHl1ZW8ycUQ1aVlGZHBPb2dOZmV2M29MX05OWlNscUU4WDdRMXBxTW9UOTZCMlVtR1E0VXlqTnFqWWVSbnplTU9YWm1XZGtpWFVzRVFYMDRNRm0xa3Z1bzREUnJ4ODVGaXpMaGNUSEFkWTc0ZFdGVUw5c0pWV095OTBQbTIwbTVCeHRmRWpDU1RLWTIyUWZLSXZjTTN1U2U1SWNLOFNSSE05Q2lZRXducFF4eEpCNENRejZheTJRZ2QtQzVNODlFQ09qcS0yTndINTZENlZVWGdGeVBNNWFjVGNmamFEUXM5SmItaW1IYnh4ek15UGR5SUYxZnJLX1g2UGZHekQ4a1BKTmQ1bDU4Q0pXclkzdFJuLTJnNlBlN0ZETlB3aWg4WFlUTTJqN1VqQkR6WGxLczRTd25lRUVzeXl5Nl83eFVjVWFj?oc=5",
-      "query": "\"التيار الصدري\"",
-      "category": "politicalActors",
-      "description": "شكرًا للصدر ولا سلاح.. الزيدي يظهر في ساحة التحرير \"فجأة\" عشية الصلاة الموحّدة الترا العراق",
-      "relevanceScore": 66,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:사드르계"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "사드르계"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "지디의 등장으로 인해 사드르계의 정치적 입지가 강화될 가능성.",
-        "타흐리르 광장에서의 집회가 정치적 긴장을 고조시킬 수 있음."
-      ],
-      "reportBullet": "12.3, 사드르계, 타흐리르 광장에서 지디 등장.",
-      "reportSubBullets": [
-        "지디의 등장은 사드르계의 지지 기반을 재확인하는 조치로 해석.",
-        "정치적 긴장 상황에서의 집회 가능성."
-      ],
-      "reportImplication": "사드르계의 정치적 영향력이 강화될 가능성이 있음.",
-      "weeklySignal": "정치적 긴장이 고조되는 신호.",
-      "possibleImpact": "정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-03T20:33:11.355Z",
-      "aiInputFingerprint": "77b0b4b47fcf448531d2a6bd486c2d6df552896fd4cfed1eb32a7c6e7322f750",
-      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
-    },
-    {
       "title": "دولة القانون يطالب بارزاني بالاعتذار لجميع العراقيين - هذا اليوم",
       "titleKo": "법치국가연합, 바르자니에게 모든 이라크인에게 사과할 것을 요구",
       "summaryKo": "법치국가연합이 바르자니에게 모든 이라크인에게 사과할 것을 요구함.\n이 사건은 이라크 정치 상황에 영향을 미칠 가능성이 있음.\n법치국가연합의 요구는 이라크 내 정치적 긴장을 반영.\n바르자니의 반응이 향후 정치적 상황에 중요한 영향을 미칠 것으로 예상.\n정치적 긴장 완화 필요.\n바르자니의 입장 변화 가능성.\n정치적 긴장이 고조되고 있는 상황.\n정치적 불안정성이 건설 및 투자 환경에 부정적 영향을 미칠 수 있음.\n이라크 정치적 불안정성이 지속될 가능성.",
@@ -45317,6 +45274,49 @@
       "firstSeenAt": "2026-12-22T21:40:27.333Z",
       "aiInputFingerprint": "d4fc6b31077214cb5c3b252cc40e088cc711bb5ee755c46210bab64c549f097b",
       "aiProcessedAt": "2026-12-22T21:40:27.333Z"
+    },
+    {
+      "title": "شكرًا للصدر ولا سلاح.. الزيدي يظهر في ساحة التحرير \"فجأة\" عشية الصلاة الموحّدة - الترا العراق",
+      "titleKo": "사드르계, 타흐리르 광장에서의 갑작스러운 등장",
+      "summaryKo": "사드르계의 지도자인 지디가 타흐리르 광장에서 갑작스럽게 모습을 드러냈다.\n이는 통합 기도를 앞둔 시점에서 발생한 일이다.\n지디의 등장으로 인해 사드르계의 정치적 입지가 강화될 가능성.\n타흐리르 광장에서의 집회가 정치적 긴장을 고조시킬 수 있음.\n지디의 등장은 사드르계의 지지 기반을 재확인하는 조치로 해석.\n정치적 긴장 상황에서의 집회 가능성.\n정치적 긴장이 고조되는 신호.\n정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.\n사드르계의 정치적 영향력이 강화될 가능성이 있음.",
+      "source": "الترا العراق",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPSmVkelJwM2FZdkI0LTF2Q09fUThkYkhFS2JoMFdvdEt3X1ZHRURFY2RYZHBlT0hyaGNOVlhoNHlJbjJ0UjdsT2hGSWUyNGRuSzRYbjBHN0J3UElWaHVMWmJ5dE9ULTJzZHFBSldySjdRVThVc0xYQWpFZUp2WnEyTXlaSmloLVdXd1RyTUh1OE9uMGhOZ0lPeFhLWkh2NFBfQzhFbTNSdkVFWkNRNkJHeDRNWkM0aDdjSWlpWUcwQlJjNDBIaFpzZk5oUUZkMjE2bWZ4aTFGeElwa0hUcDg1OHNKZGJETjlJc1dUREVBNlFCMHVaRkRXYk8wd0JYTGxnZWF6SWNMOUZxWGo0X1QxTFRnR2E1S01EUGZSdUtQbWV1b1QzVURHMlNQS1htOWZUS1d0dmRyVDBvbFJsQnNPVTdCdFF1U0FaVExfd1gxQmdHNktEcF9zakM0ZlE1YUt2a3R6d0Fud28ydS1sOVRaSjcxeElDaGdYRng3RUU3ZlF3MzE3NjhCZHl1ZW8ycUQ1aVlGZHBPb2dOZmV2M29MX05OWlNscUU4WDdRMXBxTW9UOTZCMlVtR1E0VXlqTnFqWWVSbnplTU9YWm1XZGtpWFVzRVFYMDRNRm0xa3Z1bzREUnJ4ODVGaXpMaGNUSEFkWTc0ZFdGVUw5c0pWV095OTBQbTIwbTVCeHRmRWpDU1RLWTIyUWZLSXZjTTN1U2U1SWNLOFNSSE05Q2lZRXducFF4eEpCNENRejZheTJRZ2QtQzVNODlFQ09qcS0yTndINTZENlZVWGdGeVBNNWFjVGNmamFEUXM5SmItaW1IYnh4ek15UGR5SUYxZnJLX1g2UGZHekQ4a1BKTmQ1bDU4Q0pXclkzdFJuLTJnNlBlN0ZETlB3aWg4WFlUTTJqN1VqQkR6WGxLczRTd25lRUVzeXl5Nl83eFVjVWFj?oc=5",
+      "query": "\"التيار الصدري\"",
+      "category": "politicalActors",
+      "description": "شكرًا للصدر ولا سلاح.. الزيدي يظهر في ساحة التحرير \"فجأة\" عشية الصلاة الموحّدة الترا العراق",
+      "relevanceScore": 66,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:사드르계"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "사드르계"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "지디의 등장으로 인해 사드르계의 정치적 입지가 강화될 가능성.",
+        "타흐리르 광장에서의 집회가 정치적 긴장을 고조시킬 수 있음."
+      ],
+      "reportBullet": "12.3, 사드르계, 타흐리르 광장에서 지디 등장.",
+      "reportSubBullets": [
+        "지디의 등장은 사드르계의 지지 기반을 재확인하는 조치로 해석.",
+        "정치적 긴장 상황에서의 집회 가능성."
+      ],
+      "reportImplication": "사드르계의 정치적 영향력이 강화될 가능성이 있음.",
+      "weeklySignal": "정치적 긴장이 고조되는 신호.",
+      "possibleImpact": "정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-03T20:33:11.355Z",
+      "aiInputFingerprint": "77b0b4b47fcf448531d2a6bd486c2d6df552896fd4cfed1eb32a7c6e7322f750",
+      "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
       "title": "العراق: تصعيد بين بارزاني والإطار التنسيقي يهدد التفاهمات بين بغداد وأربيل - مونت كارلو الدولية",
@@ -67761,50 +67761,6 @@
       "aiProcessedAt": "2026-12-20T20:35:51.887Z"
     },
     {
-      "title": "وفاة المرجع الشيعي كاظم الحائري.. ما علاقته باعتزال مقتدى الصدر؟ - عربي21",
-      "titleKo": "시아 참조자 카짐 알하이리 사망.. 무크타다 사드르 은퇴와의 관계는?",
-      "summaryKo": "시아 참조자 카짐 알하이리가 사망하였다.\n그의 사망은 무크타다 사드르의 정치적 은퇴와 관련이 있다는 분석이 제기되고 있다.",
-      "source": "عربي21",
-      "publishedAt": "2026-12-20T17:18:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNcUNscWNVRjVHSlY4MlBwaXVuWUNyNHNrSHlXMW9pcHRfRmhpRUZfejVHVW9aeXpjWV9WenE5S0FTSFo2VUZJRWxGaklHWk9LZVV0SjZFOHBrTVJyYzRoLW5UU1Zma1VubTdmZ1NKWGxsWlBOVlNpOEJVYjV2NDdqaXZtT05QSnFCSnJnVjRmWDVQSEh3M2ctWmFpczVYVzEzdEl4U0dUNjBZVExVQXZFMEtIY3o1S29heTVueVJwaDRtX05nakV6cHIxa0dZZDVEQUNrdHhFeUVKeXloRXlrM0tFM3lrb09Jc0R2TGNCS2VsQUtUSmhsM2s1OGN4R010Zk9kUUd6MXlqRjZTZGtUZDhWYjBQQWZnaDhXVnRJZmdCS0RfMG9VblNDYmhLV19pWWxNLVZITW5uLVVNX2c5bWxPUjlMWXB5TURPSExhc1VMQzlIUW5FQXlHMXIwZXlLZ1BzVlFnNmZ6cnNVQjRLTXh4eUVJa1VvcUR5N2JRcXZ6OEZwdnFZeWVaX2lvNGFtUGxWOFQtX1pKUnE2MnZFSDRYOWE3aHFScEh1S2VjUGRhUFAwVWdrZTN4eURnX0R5Rm8wd1daTDRXX2h4bGdLT1JNLUxuejRHSVN3VUIyd01aMzFJajJCalMyLVhFZWt6V1RwaW9B?oc=5",
-      "query": "\"مقتدى الصدر\"",
-      "category": "politicalActors",
-      "description": "وفاة المرجع الشيعي كاظم الحائري.. ما علاقته باعتزال مقتدى الصدر؟ عربي21",
-      "relevanceScore": 58,
-      "priority": "normal",
-      "matchedRules": [
-        "정치세력:사드르계"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "사드르계"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "시아 참조자 카짐 알하이리 사망",
-        "무크타다 사드르의 정치적 은퇴와의 관계 분석",
-        "사드르계 정치세력의 반응 예상"
-      ],
-      "reportBullet": "2026-12-20, 사드르계, 카짐 알하이리 사망 관련 분석.",
-      "reportSubBullets": [
-        "카짐 알하이리의 사망이 무크타다 사드르의 정치적 결정에 미치는 영향 분석 필요.",
-        "사드르계의 향후 정치적 행보에 대한 주목."
-      ],
-      "reportImplication": "",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 60,
-      "importance_score": 60,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-20T23:32:04.866Z",
-      "aiInputFingerprint": "0c15e26e62ed7d91f88699b6f51dda1617d57634ae9417a38dbe7e6b61680bd7",
-      "aiProcessedAt": "2026-12-20T23:32:04.866Z"
-    },
-    {
       "title": "إسرائيل بعد نتنياهو.. ما الذي سيتغير؟ - سكاي نيوز عربية",
       "titleKo": "이스라엘, 넷냐후 이후 변화는?",
       "summaryKo": "이스라엘의 정치적 변화와 관련된 논의가 진행 중이다.\n넷냐후 총리의 퇴진 이후 이스라엘 내 정치적 역학이 어떻게 변화할지에 대한 관심이 집중되고 있다.",
@@ -68059,6 +68015,50 @@
       "firstSeenAt": "2026-12-20T20:35:51.887Z",
       "aiInputFingerprint": "3fe9c11a8a6319ca9ebb9cddfd0e318900ab3d468c15a71d05892f88ed980d79",
       "aiProcessedAt": "2026-12-20T20:35:51.887Z"
+    },
+    {
+      "title": "وفاة المرجع الشيعي كاظم الحائري.. ما علاقته باعتزال مقتدى الصدر؟ - عربي21",
+      "titleKo": "시아 참조자 카짐 알하이리 사망.. 무크타다 사드르 은퇴와의 관계는?",
+      "summaryKo": "시아 참조자 카짐 알하이리가 사망하였다.\n그의 사망은 무크타다 사드르의 정치적 은퇴와 관련이 있다는 분석이 제기되고 있다.",
+      "source": "عربي21",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNcUNscWNVRjVHSlY4MlBwaXVuWUNyNHNrSHlXMW9pcHRfRmhpRUZfejVHVW9aeXpjWV9WenE5S0FTSFo2VUZJRWxGaklHWk9LZVV0SjZFOHBrTVJyYzRoLW5UU1Zma1VubTdmZ1NKWGxsWlBOVlNpOEJVYjV2NDdqaXZtT05QSnFCSnJnVjRmWDVQSEh3M2ctWmFpczVYVzEzdEl4U0dUNjBZVExVQXZFMEtIY3o1S29heTVueVJwaDRtX05nakV6cHIxa0dZZDVEQUNrdHhFeUVKeXloRXlrM0tFM3lrb09Jc0R2TGNCS2VsQUtUSmhsM2s1OGN4R010Zk9kUUd6MXlqRjZTZGtUZDhWYjBQQWZnaDhXVnRJZmdCS0RfMG9VblNDYmhLV19pWWxNLVZITW5uLVVNX2c5bWxPUjlMWXB5TURPSExhc1VMQzlIUW5FQXlHMXIwZXlLZ1BzVlFnNmZ6cnNVQjRLTXh4eUVJa1VvcUR5N2JRcXZ6OEZwdnFZeWVaX2lvNGFtUGxWOFQtX1pKUnE2MnZFSDRYOWE3aHFScEh1S2VjUGRhUFAwVWdrZTN4eURnX0R5Rm8wd1daTDRXX2h4bGdLT1JNLUxuejRHSVN3VUIyd01aMzFJajJCalMyLVhFZWt6V1RwaW9B?oc=5",
+      "query": "\"مقتدى الصدر\"",
+      "category": "politicalActors",
+      "description": "وفاة المرجع الشيعي كاظم الحائري.. ما علاقته باعتزال مقتدى الصدر؟ عربي21",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:사드르계"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "사드르계"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "시아 참조자 카짐 알하이리 사망",
+        "무크타다 사드르의 정치적 은퇴와의 관계 분석",
+        "사드르계 정치세력의 반응 예상"
+      ],
+      "reportBullet": "2026-12-20, 사드르계, 카짐 알하이리 사망 관련 분석.",
+      "reportSubBullets": [
+        "카짐 알하이리의 사망이 무크타다 사드르의 정치적 결정에 미치는 영향 분석 필요.",
+        "사드르계의 향후 정치적 행보에 대한 주목."
+      ],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-20T23:32:04.866Z",
+      "aiInputFingerprint": "0c15e26e62ed7d91f88699b6f51dda1617d57634ae9417a38dbe7e6b61680bd7",
+      "aiProcessedAt": "2026-12-20T23:32:04.866Z"
     },
     {
       "title": "حقيقة هروب الحلبوسي إلى الأردن - Howl.link",
@@ -70374,43 +70374,6 @@
       "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
-      "title": "نيجيرفان بارزاني يستقبل خميس الخنجر - Kurdistan TV",
-      "titleKo": "니제르반 바르자니, 카미스 알카흔제르 접견",
-      "summaryKo": "니제르반 바르자니가 카미스 알카흔제를 접견하였다.",
-      "source": "Kurdistan TV",
-      "publishedAt": "2026-12-16T13:29:51.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwRGJ2ODRQVmxyMzRuWm05dFVjQjR0eTAxSUlwNkhQMUhZMUh5Vm0zak9vSU1aTk4xY0JNWElHeVc3QXI3NExFR1ROU3NWWUtETkxsTTRqbDRRT2pOTkE?oc=5",
-      "query": "\"خميس الخنجر\"",
-      "category": "politicalActors",
-      "description": "نيجيرفان بارزاني يستقبل خميس الخنجر Kurdistan TV",
-      "relevanceScore": 58,
-      "priority": "watch",
-      "matchedRules": [
-        "정치세력:수니 정치권"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "수니 정치권"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [],
-      "reportBullet": "2026-12-16, 니제르반 바르자니, 카미스 알카흔제르 접견.",
-      "reportSubBullets": [],
-      "reportImplication": "",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 30,
-      "importance_score": 30,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "exclude",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-16T21:41:33.424Z",
-      "aiInputFingerprint": "b0c56c5e1aac22f40b89918e431d6dbb717263e079ebbb79098f611a49b0b896",
-      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
-    },
-    {
       "title": "سعد معن: إلغاء ألوية في الحشد الشعبي يأتي ضمن تطبيق القانون وفك الارتباطات الحزبية - شبكة الساعة",
       "titleKo": "사드 마인: 하샤드 샤비의 여단 해체는 법 적용 및 정당 연계 해소의 일환",
       "summaryKo": "사드 마인은 하샤드 샤비의 여단 해체가 법 적용과 정당 연계 해소의 일환으로 이루어졌다고 밝혔다.\n이는 이라크 내 정치적 정당성과 법적 절차를 강화하기 위한 조치로 해석된다.",
@@ -70614,6 +70577,43 @@
       "aiSummaryVersion": "source-facts-only-v3",
       "firstSeenAt": "2026-12-16T21:41:33.424Z",
       "aiInputFingerprint": "c4d4bc6b3214b480536b34ce5ea7b37b87bb1046c8e5bde3103b601bf85975c5",
+      "aiProcessedAt": "2026-12-16T21:41:33.424Z"
+    },
+    {
+      "title": "نيجيرفان بارزاني يستقبل خميس الخنجر - Kurdistan TV",
+      "titleKo": "니제르반 바르자니, 카미스 알카흔제르 접견",
+      "summaryKo": "니제르반 바르자니가 카미스 알카흔제를 접견하였다.",
+      "source": "Kurdistan TV",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwRGJ2ODRQVmxyMzRuWm05dFVjQjR0eTAxSUlwNkhQMUhZMUh5Vm0zak9vSU1aTk4xY0JNWElHeVc3QXI3NExFR1ROU3NWWUtETkxsTTRqbDRRT2pOTkE?oc=5",
+      "query": "\"خميس الخنجر\"",
+      "category": "politicalActors",
+      "description": "نيجيرفان بارزاني يستقبل خميس الخنجر Kurdistan TV",
+      "relevanceScore": 58,
+      "priority": "watch",
+      "matchedRules": [
+        "정치세력:수니 정치권"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "수니 정치권"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [],
+      "reportBullet": "2026-12-16, 니제르반 바르자니, 카미스 알카흔제르 접견.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "exclude",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T21:41:33.424Z",
+      "aiInputFingerprint": "b0c56c5e1aac22f40b89918e431d6dbb717263e079ebbb79098f611a49b0b896",
       "aiProcessedAt": "2026-12-16T21:41:33.424Z"
     },
     {
@@ -71950,50 +71950,6 @@
       "aiProcessedAt": "2026-12-16T09:11:56.415Z"
     },
     {
-      "title": "العامري والمالكي يعترضان على تحركات الزيدي ويفتحان جبهة خلاف داخل الإطار - شبكة الساعة",
-      "titleKo": "알아미리와 말키, 자이디의 움직임에 반대하며 갈등의 전선 열어",
-      "summaryKo": "알아미리와 말키가 자이디의 정치적 움직임에 반대하며 내부 갈등을 촉발함.\n이로 인해 조정프레임워크 내에서의 긴장이 고조되고 있음.\n알아미리와 말키의 반대 움직임이 조정프레임워크 내에서의 갈등을 심화시킴.\n자이디의 정치적 행보가 내부 분열을 초래할 가능성.\n조정프레임워크의 통합성에 대한 도전.\n알아미리와 말키의 반대가 자이디의 정치적 입지를 약화시킬 가능성.\n조정프레임워크의 통합성 유지 필요.\n이번 주 조정프레임워크 내 갈등이 심화되고 있는 신호.\n정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.\n조정프레임워크 내 갈등이 정치적 안정성에 부정적 영향을 미칠 수 있음.",
-      "source": "شبكة الساعة",
-      "publishedAt": "2026-12-14T15:31:02.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxQZVgtUnZUOF9acFZvU0pZRkFkRXpvUTd4ZFQ4THFEOEFIYWw2NFRmUlZmbFROZEF5SmhIaW1hUTFHV0FyMlpJN1dycEwyTlc5TEwyV1VvalFDRzJvcnVXQUhCMVotaXNrSnpJZlJnWkpET2dmYzBFS1FOUHozQnk0MG4zSHRXeEt4N3FWVXJpTDRtZVBsanlWUDA5UDlLVFM3Nko2VDFHc21UcHpfa2UtSTVaSUF1N0FhS3U4RTRjeVE3MXNxQWprRFItbWFZLWd4TEswNWtQUVBncmlSbXZycnhFeC1tLS0tV2M5UzlKcmVCMjlRalhVVGJDSVVMTzNqZExkMWlRTmlUVGlaOGJjQUV3MHFvUV9QU09DMmZhRzNZa0stTmd6emZPNW5RREN5ZlA3enExbm14XzgwcThjWDFwUEN2a2JJRTBiRUg1V1NXVUlpcURGNkVuUzBHTTR3emdnM25rUGR1Y2R5Yk45QnlvdlJ5TEdEWHRhYUpudFVuMU9aTVR6QjJfSlhDVzB5dEp6dkRkWWJNSkt6em9LbWQ2YmRaRjFrc1FOdHBXd0hvSEZvU3d6ZzhlN3QyM2dZTlRPVXEwQ2djWmZxQzc3RjdZZ0l1THpfcHEyUzg0cTdpNXJQdy1MbnZqUEgyTndpckszVm5XUUdzQk1XVzlSdVFkRkFmQTFKVWx2cEExX2kxcG9FRWdMOHlSNFhzVUM0NGVIMXhHa283akZWTnBjU2pqZ3VucHNPOE50bi00bDQ3Nm9JZ2ZwTg?oc=5",
-      "query": "\"تحالف الإطار التنسيقي\"",
-      "category": "politicalActors",
-      "description": "العامري والمالكي يعترضان على تحركات الزيدي ويفتحان جبهة خلاف داخل الإطار شبكة الساعة",
-      "relevanceScore": 58,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:조정프레임워크"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "조정프레임워크"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [
-        "알아미리와 말키의 반대 움직임이 조정프레임워크 내에서의 갈등을 심화시킴.",
-        "자이디의 정치적 행보가 내부 분열을 초래할 가능성.",
-        "조정프레임워크의 통합성에 대한 도전."
-      ],
-      "reportBullet": "12.14, 조정프레임워크, 내부 갈등 심화.",
-      "reportSubBullets": [
-        "알아미리와 말키의 반대가 자이디의 정치적 입지를 약화시킬 가능성.",
-        "조정프레임워크의 통합성 유지 필요."
-      ],
-      "reportImplication": "조정프레임워크 내 갈등이 정치적 안정성에 부정적 영향을 미칠 수 있음.",
-      "weeklySignal": "이번 주 조정프레임워크 내 갈등이 심화되고 있는 신호.",
-      "possibleImpact": "정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-15T14:58:51.465Z",
-      "aiInputFingerprint": "92d498d70b0b28d9bca6132256ed87c1755900db7140d895c359be48bdaacf0b",
-      "aiProcessedAt": "2026-12-15T14:58:51.465Z"
-    },
-    {
       "title": "السوداني يوجه كتلته النيابية لتبني مطالب العاملين في مطار النجف ضمن موازنة 2027 - هذا اليوم",
       "titleKo": "알수다니, 나즈프 공항 근로자 요구 수용 지시",
       "summaryKo": "알수다니가 2027년 예산에 나즈프 공항 근로자들의 요구를 반영하도록 자신의 의회 블록에 지시함.\n알수다니가 의회 블록에 나즈프 공항 근로자 요구 수용 지시.\n2027년 예산에 관련 사항 반영 예정.\n나즈프 공항 근로자들의 요구 사항이 예산에 포함될 가능성.\n의회 블록의 지지 확보 필요.\n이번 주 정치적 지원이 특정 사업에 집중되는 흐름.\n나즈프 공항 관련 건설 및 운영 사업에 긍정적 영향.\n나즈프 공항 관련 사업에 대한 정치적 지원 확대 전망.",
@@ -72242,6 +72198,50 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-15T14:58:51.465Z",
       "aiInputFingerprint": "fb4ceeeb59d4b6527f85b75fab720f5e9d52fe76a8cae10c08d51c2844c49a9b",
+      "aiProcessedAt": "2026-12-15T14:58:51.465Z"
+    },
+    {
+      "title": "العامري والمالكي يعترضان على تحركات الزيدي ويفتحان جبهة خلاف داخل الإطار - شبكة الساعة",
+      "titleKo": "알아미리와 말키, 자이디의 움직임에 반대하며 갈등의 전선 열어",
+      "summaryKo": "알아미리와 말키가 자이디의 정치적 움직임에 반대하며 내부 갈등을 촉발함.\n이로 인해 조정프레임워크 내에서의 긴장이 고조되고 있음.\n알아미리와 말키의 반대 움직임이 조정프레임워크 내에서의 갈등을 심화시킴.\n자이디의 정치적 행보가 내부 분열을 초래할 가능성.\n조정프레임워크의 통합성에 대한 도전.\n알아미리와 말키의 반대가 자이디의 정치적 입지를 약화시킬 가능성.\n조정프레임워크의 통합성 유지 필요.\n이번 주 조정프레임워크 내 갈등이 심화되고 있는 신호.\n정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.\n조정프레임워크 내 갈등이 정치적 안정성에 부정적 영향을 미칠 수 있음.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxQZVgtUnZUOF9acFZvU0pZRkFkRXpvUTd4ZFQ4THFEOEFIYWw2NFRmUlZmbFROZEF5SmhIaW1hUTFHV0FyMlpJN1dycEwyTlc5TEwyV1VvalFDRzJvcnVXQUhCMVotaXNrSnpJZlJnWkpET2dmYzBFS1FOUHozQnk0MG4zSHRXeEt4N3FWVXJpTDRtZVBsanlWUDA5UDlLVFM3Nko2VDFHc21UcHpfa2UtSTVaSUF1N0FhS3U4RTRjeVE3MXNxQWprRFItbWFZLWd4TEswNWtQUVBncmlSbXZycnhFeC1tLS0tV2M5UzlKcmVCMjlRalhVVGJDSVVMTzNqZExkMWlRTmlUVGlaOGJjQUV3MHFvUV9QU09DMmZhRzNZa0stTmd6emZPNW5RREN5ZlA3enExbm14XzgwcThjWDFwUEN2a2JJRTBiRUg1V1NXVUlpcURGNkVuUzBHTTR3emdnM25rUGR1Y2R5Yk45QnlvdlJ5TEdEWHRhYUpudFVuMU9aTVR6QjJfSlhDVzB5dEp6dkRkWWJNSkt6em9LbWQ2YmRaRjFrc1FOdHBXd0hvSEZvU3d6ZzhlN3QyM2dZTlRPVXEwQ2djWmZxQzc3RjdZZ0l1THpfcHEyUzg0cTdpNXJQdy1MbnZqUEgyTndpckszVm5XUUdzQk1XVzlSdVFkRkFmQTFKVWx2cEExX2kxcG9FRWdMOHlSNFhzVUM0NGVIMXhHa283akZWTnBjU2pqZ3VucHNPOE50bi00bDQ3Nm9JZ2ZwTg?oc=5",
+      "query": "\"تحالف الإطار التنسيقي\"",
+      "category": "politicalActors",
+      "description": "العامري والمالكي يعترضان على تحركات الزيدي ويفتحان جبهة خلاف داخل الإطار شبكة الساعة",
+      "relevanceScore": 58,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:조정프레임워크"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "조정프레임워크"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [
+        "알아미리와 말키의 반대 움직임이 조정프레임워크 내에서의 갈등을 심화시킴.",
+        "자이디의 정치적 행보가 내부 분열을 초래할 가능성.",
+        "조정프레임워크의 통합성에 대한 도전."
+      ],
+      "reportBullet": "12.14, 조정프레임워크, 내부 갈등 심화.",
+      "reportSubBullets": [
+        "알아미리와 말키의 반대가 자이디의 정치적 입지를 약화시킬 가능성.",
+        "조정프레임워크의 통합성 유지 필요."
+      ],
+      "reportImplication": "조정프레임워크 내 갈등이 정치적 안정성에 부정적 영향을 미칠 수 있음.",
+      "weeklySignal": "이번 주 조정프레임워크 내 갈등이 심화되고 있는 신호.",
+      "possibleImpact": "정치적 불안정성이 건설 및 투자 사업에 부정적 영향을 미칠 수 있음.",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-15T14:58:51.465Z",
+      "aiInputFingerprint": "92d498d70b0b28d9bca6132256ed87c1755900db7140d895c359be48bdaacf0b",
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
     },
     {
@@ -77146,43 +77146,6 @@
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
     },
     {
-      "title": "\"وزير الصدر\" يرد على تساؤلات بشأن دعم التيار الوطني الشيعي لـ \"علي الزيدي\" - موقع كلمة الإخباري",
-      "titleKo": "조정프레임워크, 알리 자이디 지원에 대한 질문에 답변",
-      "summaryKo": "조정프레임워크의 장관이 알리 자이디에 대한 지원 여부에 대한 질문에 응답함.\n이와 관련된 정치적 논의가 진행 중임.\n정치적 지지 기반의 변화 가능성을 시사.",
-      "source": "موقع كلمة الإخباري",
-      "publishedAt": "2026-12-06T20:47:37.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aeVRpc1JsRFlYUDVrX2VPUHlsSHBxVzhyd09MUW1VVWdUOHR3SG95dERJVWI1bUxPRFNSOGxHbmFSbDhVdFdLQnoxY0NtNmJL?oc=5",
-      "query": "\"تحالف الإطار التنسيقي\"",
-      "category": "politicalActors",
-      "description": "\"وزير الصدر\" يرد على تساؤلات بشأن دعم التيار الوطني الشيعي لـ \"علي الزيدي\" موقع كلمة الإخباري",
-      "relevanceScore": 58,
-      "priority": "high",
-      "matchedRules": [
-        "정치세력:조정프레임워크"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "조정프레임워크"
-      ],
-      "reportCategory": "politics",
-      "detailsKo": [],
-      "reportBullet": "2026.12.06, 조정프레임워크, 알리 자이디 지원 질문에 답변.",
-      "reportSubBullets": [],
-      "reportImplication": "정치적 지지 기반의 변화 가능성을 시사.",
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "importanceScore": 75,
-      "importance_score": 75,
-      "bismayahRelevance": "none",
-      "constructionImpact": "none",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-07T01:52:00.270Z",
-      "aiInputFingerprint": "12099282a7920721719dd29da8075b3afc0dd3e87d6be1af5ef25e0d1b066101",
-      "aiProcessedAt": "2026-12-07T01:52:00.270Z"
-    },
-    {
       "title": "نائب: بعض قوى الإطار لا يرضيها تقارب الزيدي مع التيار الصدري - شبكة الساعة",
       "titleKo": "사드르계와의 관계에 대한 우려 표명",
       "summaryKo": "이라크 정치에서 사드르계와의 관계가 일부 정치 세력에 의해 우려되고 있다.\n특히, 특정 세력은 지디와 사드르계의 접근에 불만을 나타내고 있다.\n사드르계와의 관계가 정치적 긴장을 초래할 가능성.\n일부 정치 세력이 지디의 접근을 반대하는 이유.\n정치적 갈등이 이라크 내에서의 협력에 미치는 영향.\n정치적 긴장 조성으로 해석.\n협력 가능성 저하 우려.\n정치적 긴장이 고조되고 있는 상황.\n건설 및 투자 사업의 불확실성이 증가할 가능성.\n정치적 갈등이 지속될 경우, 이라크 내 건설 및 투자 환경에 부정적 영향 가능성.",
@@ -77394,6 +77357,43 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-07T01:52:00.270Z",
       "aiInputFingerprint": "5746c4461d5978e28c1e2ca2a6fdfb0852b72cff67b449d07477c6cea728c8e8",
+      "aiProcessedAt": "2026-12-07T01:52:00.270Z"
+    },
+    {
+      "title": "\"وزير الصدر\" يرد على تساؤلات بشأن دعم التيار الوطني الشيعي لـ \"علي الزيدي\" - موقع كلمة الإخباري",
+      "titleKo": "조정프레임워크, 알리 자이디 지원에 대한 질문에 답변",
+      "summaryKo": "조정프레임워크의 장관이 알리 자이디에 대한 지원 여부에 대한 질문에 응답함.\n이와 관련된 정치적 논의가 진행 중임.\n정치적 지지 기반의 변화 가능성을 시사.",
+      "source": "موقع كلمة الإخباري",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aeVRpc1JsRFlYUDVrX2VPUHlsSHBxVzhyd09MUW1VVWdUOHR3SG95dERJVWI1bUxPRFNSOGxHbmFSbDhVdFdLQnoxY0NtNmJL?oc=5",
+      "query": "\"تحالف الإطار التنسيقي\"",
+      "category": "politicalActors",
+      "description": "\"وزير الصدر\" يرد على تساؤلات بشأن دعم التيار الوطني الشيعي لـ \"علي الزيدي\" موقع كلمة الإخباري",
+      "relevanceScore": 58,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:조정프레임워크"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "조정프레임워크"
+      ],
+      "reportCategory": "politics",
+      "detailsKo": [],
+      "reportBullet": "2026.12.06, 조정프레임워크, 알리 자이디 지원 질문에 답변.",
+      "reportSubBullets": [],
+      "reportImplication": "정치적 지지 기반의 변화 가능성을 시사.",
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-07T01:52:00.270Z",
+      "aiInputFingerprint": "12099282a7920721719dd29da8075b3afc0dd3e87d6be1af5ef25e0d1b066101",
       "aiProcessedAt": "2026-12-07T01:52:00.270Z"
     },
     {
@@ -101682,20 +101682,20 @@
     }
   ],
   "incremental": {
-    "reused": 619,
-    "aiProcessed": 18,
+    "reused": 600,
+    "aiProcessed": 42,
     "added": 0,
     "changed": 0,
     "excluded": 0,
-    "failed": 18,
-    "retained": 1761,
-    "pending": 18,
+    "failed": 42,
+    "retained": 1781,
+    "pending": 42,
     "deferred": 0
   },
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 4,
     "sourceFailed": 0
   },
   "pendingArticles": [
@@ -101721,29 +101721,6 @@
       ],
       "reportCategory": "politics",
       "firstSeenAt": "2026-12-18T08:12:23.941Z"
-    },
-    {
-      "title": "\"إخوة الوطن ونظراء الخلق\".. مقتدى الصدر يوجه رسالة للمسيحيين في العراق | CNN Arabic | CNN - CNN Arabic",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "CNN Arabic",
-      "publishedAt": "2026-12-26T10:27:48.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzFRRVM2OTJvaHBXbXp1dWhxdzJTQUt4am9ocm04TTVxd0JlR3BDcUVQNy1jdWwzd2ZEQU1zSHlRbkhxaUxMYkU4X1d3QlI2RVQyZmxYWlRlVmMtTmMydDFUWnEtcC1MSlpiLXNCR3BrcU50U2VFX2dESnIta3pBQURMTkl1R184eGlsd3ZiZTdtVkFjVVRjRHR6M2tBYk9UYlFlc3lxbWl5N29UeUhDMndB?oc=5",
-      "query": "\"مقتدى الصدر\"",
-      "category": "politicalActors",
-      "description": "\"إخوة الوطن ونظراء الخلق\".. مقتدى الصدر يوجه رسالة للمسيحيين في العراق | CNN Arabic | CNN CNN Arabic",
-      "relevanceScore": 66,
-      "priority": "normal",
-      "matchedRules": [
-        "정치세력:사드르계"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "사드르계"
-      ],
-      "reportCategory": "politics",
-      "firstSeenAt": "2026-12-26T20:40:41.303Z"
     },
     {
       "title": "الحزب الديمقراطي الكردستاني الإيراني: إيران هاجمتنا بمسيّرة صامتة لأول مرة - صحيفة سبق الإلكترونية",
@@ -101773,7 +101750,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "جريدة المدى",
-      "publishedAt": "2026-12-28T21:33:45.000Z",
+      "publishedAt": "2026-12-28T21:34:26.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBMZ25ZQThZakg1TUdYZzBRTC1nZDBDeS1oQ2xzWHczaS1oNzVTRGFxNEV0WDFTVEx6Q2syMmdNWGxrU2Fvdmc?oc=5",
       "query": "\"مجلس النواب\" \"استجواب\"",
@@ -102052,29 +102029,6 @@
       "firstSeenAt": "2026-12-28T22:42:38.795Z"
     },
     {
-      "title": "مقتدى الصدر يعلق على هجمات إيران على ناقلات نفط عراقية ودول الجوار.. ماذا قال؟ | CNN Arabic | CNN - CNN Arabic",
-      "titleKo": "",
-      "summaryKo": "",
-      "source": "CNN Arabic",
-      "publishedAt": "2026-12-24T19:38:44.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGdlVFJNQ1RoNW5uaUhXbDFwZ1pzUmtiZEJ4R1k5RGZ5cnM5NDJLcl9meDlDVmY0NVNfZmppRldVSG1aaDdFSEF5RWhFQk1XaXdWQmVINTZRMXFCdU9NLVRYZ1k0YTk1MG1BYkc4cVozYl9NQmVZU3o3WVczQTFyNmw5X2tpZGxZVHBNT0tIQ1pzcUVrc2xYSE9kLTM1SE5Tb1pJLWV1Nmdvb0dIem1ZTmprUHZudw?oc=5",
-      "query": "\"مقتدى الصدر\"",
-      "category": "politicalActors",
-      "description": "مقتدى الصدر يعلق على هجمات إيران على ناقلات نفط عراقية ودول الجوار.. ماذا قال؟ | CNN Arabic | CNN CNN Arabic",
-      "relevanceScore": 58,
-      "priority": "normal",
-      "matchedRules": [
-        "정치세력:사드르계"
-      ],
-      "excludedRules": [],
-      "politicalActors": [
-        "사드르계"
-      ],
-      "reportCategory": "politics",
-      "firstSeenAt": "2026-12-24T21:35:01.124Z"
-    },
-    {
       "title": "الإطار التنسيقي يبحث ملف الانتخابات وتنويع منافذ تصدير النفط - rudawarabia.net",
       "titleKo": "",
       "summaryKo": "",
@@ -102120,6 +102074,616 @@
       ],
       "reportCategory": "politics",
       "firstSeenAt": "2026-12-29T02:57:10.988Z"
+    },
+    {
+      "title": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لايجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم - الوكالة الوطنية العراقية للأنباء| نينا",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الوكالة الوطنية العراقية للأنباء| نينا",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41YmUtQ3RGcC10SktodTNLNmRBZVVoMGQzR3FLSkZnY0FpN1pWZTlodTFUZHY4SEpFbzFjdE1YMVhWZHVGMkc2LS1odFQ5aXBJcmtLY3N3SnJwSWtPSUpzUWd4MWYwYjdK?oc=5",
+      "query": "\"محمد الحلبوسي\"",
+      "category": "politicalActors",
+      "description": "محمد الحلبوسي : نؤيد مبادرة رئيس مجلس القضاء الأعلى لايجاد صيغة دستورية لحل المشاكل العالقة بين الحكومة المركزية والاقليم الوكالة الوطنية العراقية للأنباء| نينا",
+      "relevanceScore": 84,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:수니 정치권",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "수니 정치권"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-06T10:20:38.076Z"
+    },
+    {
+      "title": "الإطار التنسيقي يتجاهل التصعيد الأمني بين الحكومة وكتائب حزب الله · شمس - Shams TV",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Shams TV",
+      "publishedAt": "2026-12-29T13:02:49.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hbnB5Q0R3RERKdC12cWJsV0V4QXJnOVpScGlOdHVKT3E1Njd4MEx4UFQ5RUZNdG5KdUhEdlJhSm1ZeDJzcXRfMk93RzVkRFZO?oc=5",
+      "query": "\"الإطار التنسيقي\"",
+      "category": "politicalActors",
+      "description": "الإطار التنسيقي يتجاهل التصعيد الأمني بين الحكومة وكتائب حزب الله · شمس Shams TV",
+      "relevanceScore": 76,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:조정프레임워크",
+        "정치세력:친이란/PMF",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "조정프레임워크",
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "مطالبات بمساءلة النائب حسن الجبوري بسبب تصريحات عن اليمن - وكالة فيديو الإخبارية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "وكالة فيديو الإخبارية",
+      "publishedAt": "2026-12-29T12:47:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4eFZJeGFFT3pLNmU4TXh1c1c2UlYxSldaRm90dDZIS2xXTS13ckN0R294MjVCcFZFQVNaNDczMTFxNU9jM0dQSTZackZNMkJL?oc=5",
+      "query": "\"تحالف السيادة\"",
+      "category": "politicalActors",
+      "description": "مطالبات بمساءلة النائب حسن الجبوري بسبب تصريحات عن اليمن وكالة فيديو الإخبارية",
+      "relevanceScore": 76,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:수니 정치권",
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "수니 정치권",
+        "의회/감사"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "المطلبي: التحقيقات والأدلة والقرائن هي التي تحدد الفاسد، لا الانتماء السياسي - المسلة الحدث كما حدث",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "المسلة الحدث كما حدث",
+      "publishedAt": "2026-12-29T12:20:46.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMamRGSjFoZzNjUDZPZkprMmlWQVBzNkJ1R1phbDVNM1NpRFdYODNEN3QtNGhZampwX1UxZnNaRlItc0dqRE9mYkNBQ21xZw?oc=5",
+      "query": "\"ائتلاف الإعمار والتنمية\"",
+      "category": "politicalActors",
+      "description": "المطلبي: التحقيقات والأدلة والقرائن هي التي تحدد الفاسد، لا الانتماء السياسي المسلة الحدث كما حدث",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:알수다니/재건발전"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "알수다니/재건발전"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "بعد كتائب حزب الله.. قرارات الزيدي تطال \"النجباء\" - سكاي نيوز عربية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "سكاي نيوز عربية",
+      "publishedAt": "2026-12-29T10:46:55.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPTm8yaVZ5bUE2OGZYd2laN2wwcFlUWHdQVFdua0VxbGhIUDdGemU4LUgyYlN4UFRNbHF0V05HQ3NUVUQ0OS1ERV9LVjN3bUFKM2xZSFJFMnF1NDN2c2lUU0wybnUzLThIRWpBaC1NNTlOZUNKU3paMUpXS01WMnd1cjNfWlhMSENBLTVYSzZFSG1EcVdmX3ZiVzV1NUMxbUhZbFlSbnJHNjVPaTFwaHpFTFpkQkFWUnZmZTFZaHk5MW9iR2hJc1ZHTFM0NnFNUXI5QmgtbllZTnp4a3lWSXc4ZkQ3QzMwOGdYZElBeVUwQ1IzU3czTXlPQVVyQnpZWTB1VEVZXzNFOFYtS0JYT185ZUd2UmowTWlyT0pHdFNnWEV0R1pfSEZfSk5TbHhsc05ZS0NMWllpMzFXMVlhVFNfWEVWS0xnMXp3cHpUN19rTmRKMTJnNFNvbkhDVlFabjJwVnphSjJEYWtxWncxQnJiU2N5ckRFb0XSAfwCQVVfeXFMTlM1S0tWZV9DdFNUQ3FKRkpuMEVJVHpsUldXWUFhaDJqMUp2RXlSMVhYMV9uV1ZTZkdjTFZySGNDSi05UER3R2V1eHFTaWtKdFhBRkpIdGVGNWQxa3hLRWc5ZkdXNG42NVY2aFRvNGtITkpETjhpUmhxdExqNUlXSzE3ZkJ6Vkw4aS0zVGZzd1U2NWVvREo4NDZidnZOM28xR3p6MXk3eTNpa2plWjBGa2hjTEh0ZFR4R05seV9GRHNjZWRveU5NaUtkU3BuNmxIWUs2ZW9QRUNXYlJDWUdSam5uR3hKVlpId2h4MEs3d0c4dVo3czlVOHZ2TURMWHpfelhNaDNwUE1WVlRGTTgzbzJobU8xTzU1RS1aaGwzZkpMWTN0RUZwTzFTOHFoQlNHd21BdEZYNUJZTExiMlFqVWJFWXM1dWNXem1QVTktQlFsLXIycWZOUlNtMWl3aUs1ZzhTSXVMREtDc0dwemIwZ3JnbWJZMHV5UFlEbnE?oc=5",
+      "query": "\"كتائب حزب الله\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "بعد كتائب حزب الله.. قرارات الزيدي تطال \"النجباء\" سكاي نيوز عربية",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "تقرير: 4 من فيلق القدس وإعلامي لبناني بين معتقلي قضية كتائب حزب الله في العراق - العربية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "العربية",
+      "publishedAt": "2026-12-29T08:49:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQNWZ2Z3VkZWNRUS1tQWxldUtmTmYwbzZBOXkxZFhGYnlFQjF0ZHBKZWdIcWtLbU0wUnBxWDlZSVJPZ2Ryak9VX1h6eTNmdjlPUDNZS3Y5RkpEdUp6Z2JaM1R5TWYwcGlXa1Y5bms2dHpKeGRob3g5ZEtXbTYtNGVLTld6VDNkSWRfM2hGcldwUjhaSkdJR1pNaExiNWc1eHh6OHh1bW1CbmVDQzMxM2w0UHI1eGtnT0lreGNrMk5HNG1STzNtMGwzZlRWT2s3VjVSTkU2azZoNzFfLTJqTmZkSFF6VGdZSXZFY0VhYmp5cFV1Z0Y1dzlJMmFBMXMyZlVwOXNhUnd1TVpucllSSlRqQVN0YVYwRWtrMUNDMExLX0pWYlhKTGM1X1pYLUFVOG5IenY2QlAtOGgzWmFmT3RWVWVJWGJWajJnY1VEdkpFTmV2Nkp5QjVQVTJXUUtxVC03VEp4cnNBVGpCdFdFVXZ4Skk2Y2tvSlh2ZU9lVVFkR2VOM3d5RWRxaDRoUjhHYk1SNzNIa0VFWE5OV1FManktZDlTWmFkaklONTQ5UlV0ZVZFWklkMEZCbEN2YjZNbzFEZ1owRWIwN2hab1RLdG5jRHhkb2xfR1Q5Q2JMV2FkZ1dXSWtLSTBac3NZZlluVUxVU1V2U0J5d2JpVEhVSUZOd3R6cFZnUzU5MXlETU9ZVFNXLUlhQzlQRzZDM09VaHF0LTNWU0ZGUnp1anhRNWtGREVfUnlJbG1pT1NKY0pxbTNJRmhwTUw0T0xmOTVoaGduMjZqYnNyakpRUHdZb0h5cnhqUThTNHhGS29xUtIB8gRBVV95cUxNR3hXcC1TVEFaMlN3T2h0NldCampCVzdLUnQzYzljLS1SVUxqT2JKemxCNHlBUzlweFBfazlRd3E4SFI5b3JhUV9FYW5Od2szckVfa0paQkt3TkxxV1dOQnZTOUxFR2pseTR3WmdrbnZmREU4M19DMk9KQTVaODFYd2RTWjdmWGlvNk9XZGpZOG1uUG9CNlZnaGRHbW81TWk4RlRMS3R3aUloYmwwUWI0TDNmN0FsNnk4Y0RGRWdjXy12ZWNhX3ZwQjVpWmlxNWdtZll2VC1NcFhoWTRqRWY1VUE3eTR3enNBN3UyZk93VTBaXzIzRFkwMUFoX0R2T2NXMWxFaG1VeW43bjVId2tGVTJfUktvLXhaeDlteEFsQ3J6ZXdrNWJqWnBXbW5vTDVTMEhHb3F5REtLam1oYTR1Rm80NnJaa3ZrY0RvaEVUdGxpdUIweERuaXI5WjZ2NlJ3ZHFVbldwUUlQWWpiMmJQZVBXcmVoaUpfaGZvamxjV2U2MTExR0M3WXZWcWFDaFRXTW16ZWgtQVhBQ1h6NmY3blNYczFLY0xDVlZkemtyc3lrWEtJLXFhZmZxdjAxZ2oxSnR3TG1MX2RZM2VKWmVrZlJXTmIxRV9aQmNpUWNvd01YNVo4RnJJVi1JZC1XcHFEMlp5QlMyNDBUaGk1SUNNSXNaNjFrOXRtU0JxSGJEbUtUNXk5YmNXV0RYMmczczV3bDNWX0k1ZlhTdTBaYzFabk8tVGVTWUxUajBvajhIVVpaTUV0WGc0UnhjZzhkTkJNd3pNLVZ3U0dwVjVGc3ZZLU8yWWRNMG1oWWNsbWpEZGRjQQ?oc=5",
+      "query": "\"كتائب حزب الله\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "تقرير: 4 من فيلق القدس وإعلامي لبناني بين معتقلي قضية كتائب حزب الله في العراق العربية",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "مظلوم عبدي: شددنا مع نيجيرفان بارزاني وبافل طالباني على تعزيز التنسيق والتعاون المشترك - rudawarabia.net",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "rudawarabia.net",
+      "publishedAt": "2026-12-29T06:05:41.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwwVBVV95cUxOZXBMMXlrcUFjb056cmZRbmlieWZrNktSRERCWXNvdFZ1SkExMVY2UFlqSmpaQVFUQ2NvWTR4YUxPdmZrTXJvai1NSHJ6dF8xcUFuZHotWjlqLU9SN3QtWHlGa055ZkNoOXJfMTc5MEpfWlJoeERMZVFTTThxa2t6S0kwY2hETV9rU2Z5UVY0aU5TRENzSVBmblNRb25uSGcxcURKdkd1OWRHLWd3TWl2WUV0aDRrY1I3Z01ITGFRMUdxOEY3ODM3QTgycVpNUFhDVnk0WUdFLUtSRkdaSThzRlpkbDV0ZllJMEpuYjh5WVpDYXo4UmtSUUJ2dmlZbl9hZ1NFUUo5V0dJajBudzlyNEZzal83YmJzbjlQbEVWTWZyUng0ZTh4b0xUdjFIMFgtTVBpdEdmR1lfQ3lqT3N1Sk9VQUVNVFFhd3l2Wi1qTUNwSThZLUVNOUU4ZlRUallFRzk2TGJrNWcxWTJFb3ozWnl4SEdHXzRtbV9NcW01VWdRUHR1RXlsZHp6aTVFbUkyWHBnSVNIMzZOZDJXb2RLV0JSZHlSMVNpVzF2d2Utdk52Qi0yR0J1Ti1pazJpNk9Yck9sdHc4RDRyLVNvQWhZOVRaSTkySFEyd19MeXNDLXNPSi1ZbXhaNWNFS2cyMXFqQ3RVNVp0WmJ3UmxJaDJkUTdVODloR0VFclh3elVIV3puNnVKT01DS0FMdDByWGxyU1hILUpFTGdvZnpPX1dLN1RlbzRpSWZVLVhINzBFVzhpZjhJcml4VHl2S0EtdVJ6anBJeEhBdDVCMUoyNkNEei0tSktHZ1d6dHZ1bmp5Um4xYlhybHoxZ094T1NkWDNVMi1jdWNHeC00NUdXMWVwZEtVQkN0dzZuOEZ1V25GUHJPUDlnUG1jUHJTTnduWTlNRFVVSTFESUVRUTNqZW9PZ2tpdw?oc=5",
+      "query": "\"بافل طالباني\"",
+      "category": "politicalActors",
+      "description": "مظلوم عبدي: شددنا مع نيجيرفان بارزاني وبافل طالباني على تعزيز التنسيق والتعاون المشترك rudawarabia.net",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:쿠르드 정치권"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "쿠르드 정치권"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "ما دلالات تراجع كامل الوزير عن إهانة برلماني مصري والاعتذار لمجلس النواب؟ - عربي21",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "عربي21",
+      "publishedAt": "2026-12-29T03:23:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNU0FwYzlNX3lSSldlRS1RdzJ1MkV2LTA2c1RVc29xLWlXX0szUHhlY3pyVy1YRUl6LXRQcDkxNjNPTTRyNDhNUmpfaHpLUy1weEhQaXdyZUY4VVZ2dGdqNzBLbnV6QTRkS3k2QjNvUksyd3U1MUI3MjQyb2VKTktuWVBVWFVUZ0NDc0JDZG96Yk1qdkpJdksxSm1xSFpiUElrVXQ3eXpjQTU1TkdiMzY5djRuN0Z4YlZROVFjc0dYem5Hbng1SEdmTHF5NUx2UmFSdmZGc0l0a2xVNUFRbUh2UUpCRmx6RXUzbGl1Y2Y3dmxVN2xqbGkydUg5YUJJbFpTRC1RTzFxVjhvdElrVE80Vm9NaVFjcnQ5SFVGUW53WGdNd3ZnaUk3T3FIdV91S2IyemVBLWV4S2VyWnZTalhBQmR6SmcyQVpVdDNobDdVNkJqbVI4dE9Pbk04T2E5ZFlUUVdXVGdhTTJEaUVJY29FMGVsUV96a2g2azVWOS1jXzV3QWxDbmNJT0RfUnN4RDktbkJqUnZaUUpJU1Y0MGhnT2E5dXg0MnI5RGY0NS1NcW96OVRvbnhvd0U2eHh6RWtFVHRxMzBjdmc5UFVKbTZyZWFqNDNTOVZVSkxYQ1JrY2dpU01KbVNLbGNVZ2tvdlJuYlphUnlGcU5DUlVVWmkwR3YtVDR6RG80SzJYandFNmZFemszcnZOSTRIeVRZOW5nVlJlZXNFUGEwZmw1NERiZEhEeWpyWmhoaE1wU05fYzI?oc=5",
+      "query": "\"مجلس النواب\" \"استجواب\"",
+      "category": "politicalActors",
+      "description": "ما دلالات تراجع كامل الوزير عن إهانة برلماني مصري والاعتذار لمجلس النواب؟ عربي21",
+      "relevanceScore": 76,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "의회/감사"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "المالكي: قطر شجعت الاٍرهاب واستخدمت سنة العراق حطباً في مشروعها الطائفي - أمد للإعلام",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "أمد للإعلام",
+      "publishedAt": "2026-12-29T02:35:32.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOZUsyS0NxbURHaXRRZFZjWU5VRUZIVS0yNHdpLUg3TGtGdkdwbXFKZjFaMUdzcUxjWmVNZlRodm85dk5HLXpfaTFONHVnMTd0NDJGQ0ktLWhuQWtfSzBScld2WU05S2NSRXpXd1BwY0NHWE94a1pTVGdNRXJnZlpmYVljRmNZVnZkOHE0UkgxOVRUUnh6NFhSN003T3poWlBKTF9PNzNUekFYSjBGS1JkNUlsX3BpV2ZnM2FxSm82TFlNR0RHLWdDbzAzcmdQX0l1WTJZTmlBN0FOUHljWktxMU9NdmN3bnlXdFVlM3d2OE5aemVqSHU4aGdIRDFjX1FOenNsU2hYTnNfSWlabWFIS1VCd3hGWmlqeUtPOHNrUFRlT2ZsS2RaVWo5cE9vcnkxN1I4Qno3czRMYVN3Q0xfdTVNNWR3UFdlWDc0UFlNbDJmWG5ISVJnOUxkN18xQlhTRDhSeS0yZ2YxZ1FCVURVTzFSdVE0eG9RNEtKOFpXMHVjNngzenJ0ZGswUVRsYldoSUhGbk9QNldPbFVjanFwVGZlQXliUlFMV1dianNSUXBmYk15QzZpekZNX002eVVhLVVwc2VNWHU5QzYyVEQ0bVFkTW5OMVRTcmhVUjlmVnY2MzdJaHpkSU8xZGNDcldVR1hETlhMUTRKUVAxMzZneDk2MkFxa1pQcE1XdWk1aklwbEtSTlpNYTdR?oc=5",
+      "query": "\"ائتلاف دولة القانون\"",
+      "category": "politicalActors",
+      "description": "المالكي: قطر شجعت الاٍرهاب واستخدمت سنة العراق حطباً في مشروعها الطائفي أمد للإعلام",
+      "relevanceScore": 74,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:법치국가연합/말리키"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "법치국가연합/말리키"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "عائلة بارزاني.. بين إرث النضال وتوريث السلطة كأغلبية نظم الحكم في الشرق الأوسط - DW.com",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "DW.com",
+      "publishedAt": "2026-12-28T23:10:27.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNTGdyZkFuY0EzcU9zV1BQbUtYZkpUSkktaVBOWmgtUE11NkNpZ1JQVXV2ajRTcjlmU01TSUNwN0ZRRHFoNjEyN1hKbmwzWkllYUxENGJvQTU4RHpra0FjUndsNFl4bm1KTE16S3lXZk9mNnpiMUE1SzFIdXd5WHR5NTZ1bFdzYmtfdDRtUk1IS3p3a2UwS0xVQ2pRSEZfclBFVEg1SXExSWljSkNpZ2dxSlUyREswQ2VFbTZVNWxmVEItNkpVMl83anNxenJfQ2M1dk9VSUxISFhBRy1OVTlBY3h0Z25ucVp2LU1ZUzEyVkZSMFJ1Ml9Zcko4M29ycTJkcW0yTVJfSFdJR01NQXpoT25nNWZrbUlMZHhJdjlsaXk4QmlZYTVWSDVSWWphR0t1aG9pSWY4aGZzWHJ4TlBkU3BkV0ZPNHIzeHBfVk51SkhJbEVjeUdXM1pQVm40WDJ3T2o4bGVYSWVyemM4VDd2btIB8AJBVV95cUxQNlA0U19Sekhrb3dGT1VQMXM5Q2F0X2djc1Z4ZVEwYVNCMlhmMXFKVC1MaUhHNmZVVG15YXhucTJXbVdlNmgtLTJhWGR6U3VHU2ZyRWVKN045TGxUWFBaZnoweWNLZXhFU2lZb1RaMUVkdmJtek1DSDZhN25fRUhXd1pvMjNXbXVSRXI3dE9BVV9RRG9HWnVBZFh1bHFZTnBjWGhJUEFWc0xiajN6NUdXb1loTGUwQ1Y2ZWRRQ2RJQlJkakRUWjczSmNTMEJqMzd6ZlNkVWoyN25kaEtZelNIbnQtalEwS0ZNcTlwaVJlRVM1aUZMUzRoemFGWnhybURLRVgxM2dEanN1cVFnRDBtbF8wT1pwTmltbG9iZUkxVHh6NmtsXzJyUnlZN3RmSXc0UlBFVmgwZ0Iyc18xNjJRQ2llWnhGLTJCa1k5RXIwQkhadzY3TkV6RXRkS3UxZnZab3NXa0FoUThsRlEzYXJSdQ?oc=5",
+      "query": "\"مسعود بارزاني\"",
+      "category": "politicalActors",
+      "description": "عائلة بارزاني.. بين إرث النضال وتوريث السلطة كأغلبية نظم الحكم في الشرق الأوسط DW.com",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:쿠르드 정치권"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "쿠르드 정치권"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "كتائب حزب الله تتبنى الهجوم على الكويت وتهدد بغداد.. - dw.com",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "dw.com",
+      "publishedAt": "2026-12-28T14:05:31.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOel9US1NWY0plUk5WMTFQVmIycFVfdHZCdUVXOTNxeS02UDNPa1hjRHJXSmtDaWpFYkhzT0hOMWEyc0ZMcWh6QktlNXVyNjFxTVJMTXhhU1k3dWNxeTNIMUZ3R3RxY2h2S0NrSGtTTlFMc3FTTFhHVlRtSk9lc0VDcEx2bS10Ujh3d0N1ay1MTHUzM0RIZk0yZGsyUXAweGdxYm9kX1hFM0hBRUI4eFF4c3BYVmJRdmJKanZELWtFWUpVYkE1bHN3aFVGMXE0UWFPTEFEODZXR1VkZ3FxdGdyZVFaOTZnVmZZQTJZMlllN1JwSjI0WEIxVDVsZFF6SUstQ3MzQmJYMFE1OFFMWTFkVHBsaE9RbkwzRlJrUmNxcjNzb29iYXBZQW4zZWt2TDlSUGlWWlRIWjJmVzg2ZTdEZG5sSWRwd2VKazk0R0QzV2k1ck1VRFdUbElHV3YtWGJKNVFjVmN5WUkzQm9jOU1FLU9pZzhQZjZjdTJac2ZDUTVieGRWSWZ2dG0weHNMVlJ5VFJhOXdmejI3MGtWUGk3d0lnV2h5MGh6?oc=5",
+      "query": "\"كتائب حزب الله\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "كتائب حزب الله تتبنى الهجوم على الكويت وتهدد بغداد.. dw.com",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "قيادي في منظمة بدر: ماكرون وفيدان يطرحان مبادرة لحل الخلافات بين أربيل وبغداد - Rudaw",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Rudaw",
+      "publishedAt": "2026-12-27T14:23:36.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxOeU0td1pkRkE3SVZ2RjVlYmFsYnRZdTRxcDNSQlhHZ2ZuNjM2cjhsTDdXYjZTOU1VRGVWRzhWczFrU3V3ZTJUQUdlNkZROUFycl92cTJycVZ3THd3VVEwY0tydlk3WXRPSnkzaXdwN0RtdzRZeURGR24td1RxcUl4T3JweURHclRrZ0ZFUkVCN1hZblRYVFFyZ1MweWx1UXJaWWd3LUliN3ZGOGxKTjhzVER3NW4zQU9GQ0V6VDJIN3RKV1VHSVJIN0FMNlY1d0NxNlVySzVqbHZJSnFpSUJ6RjRvQURSWkZTaUMxZlBGZlJIdTl4akoxOVNzb2lqQzJabzZnUDBuUUY0eUFjYkdLTmxiS2plTlRqdUQ2SkdBS0pRSDFkbDl1X0RNcF81SWxSX21lQm9TQkI3eVhOalVmVjNOcFVPeFV1cDJ2S2JEZEdhdlNyV09yenB0M2xWekxPTVpSMENESGh2TkR3anBLTE4yZmRuWHhzNmJGYm05ZHBoQWhzeGZ2elJLZEljd2ZVejUwby1xN0JqSElMQzBSeHZSbnNVTjVrR0F1anlTNkxVMlg5X3FTZGdtWUdKZWVBSGxZWGR4Z0dHSTROYzc4VFV1XzVhRVhyOWtDUlZ3NDlCSjBLdnhYLVlBdkdJYlIxc2xBdUREcEpYNkxyc2otRlNocXFROXBmbEtNTnE3QlJoNzJLUmZTbDdkalJzSURQQjlVd1dBamZ3cjhyU25pNWdaUmM5SWdlazFJdzY2YUxDbW1DR3hlM0VaV2t2bXk0Z0dRZ0ZXOHZFRGx2aGlxMGJWdEdDUHExRlY3R3ZmaDE3bnM?oc=5",
+      "query": "\"منظمة بدر\"",
+      "category": "politicalActors",
+      "description": "قيادي في منظمة بدر: ماكرون وفيدان يطرحان مبادرة لحل الخلافات بين أربيل وبغداد Rudaw",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "وفد أمني عراقي رفيع المستوى يعود لبغداد بعد مباحثات مع كبار مسؤولي إيران - قناة العالم",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "قناة العالم",
+      "publishedAt": "2026-12-27T09:28:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPRnFUcGxRLVR3UWdrQmR6Nmk0R1NsY21lVGx1TW8zRE9ESU02SThqQm1DZjlJM3N1YURJUFlQVzVNVmZ2dkoxUEFFdC1iMXRra2lYVm8yeFh3ZldxOXpOQjd6Wi1DbUNoZ3dBaEJIclVOSXh5ZkJveWxUdndLaTQzU3h2ZFJ2dTRmX1ZoZWhYWE16RXNreW52cUwwZ2lkOUJKc2lVRFV3X09oaWFaTnV1NlhiaElVdURIaWFvd2xOWUVLWHJBdzFVdC1NM1A4d3pyOE5RZXV4d3c2dGRDcW1zekdLZHlmN0RObDNEaFk4X00yVDB3dzRLNWtDVGx3TGI1VXI3OHEzODA5X1oyX2ZmUjBuRndWQ2tEM0xYYXB2U2Q1NWlVR2hCbkNhU1RTR1g5ZVYzTXQ3emdtWmlZYVFNSkZoTzNOeC0zNU5JQXAwOGdDSnA0bXpEQUtCMzQzME9ZRzljWTN5cEgxclZ3Ym5JNjBfNnlXckpoLTh4SGtKdFFTa2FzcTFjOWZMZlBvaEJGS0h2RXl0MTEzWEhob25aRF9zN1VBa0dVT0NnbnFQV3VoanFSbVZLd1h5eGdqSDJObGhYM1JTUjdMLXpmMFJEZTdGTFBiNHRQSkZsUWxHUWJvTUhHa2hvVEM2M1hTWmlzV1NTSzFEMldmc3BLMFdCbDVaU19TWUlSVHc?oc=5",
+      "query": "\"منظمة بدر\"",
+      "category": "politicalActors",
+      "description": "وفد أمني عراقي رفيع المستوى يعود لبغداد بعد مباحثات مع كبار مسؤولي إيران قناة العالم",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "وفد عراقي سياسي وأمني رفيع في طهران لبحث التطورات الإقليمية - Anadolu Ajansı",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-27T00:25:33.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxNd3hkTm9EQnlLN1FzdUZBd3FJRXA3VDNqdXpRbFFXUjdDTDdscEZGa1pLT0tudmtyMVI5aVdjWkZZZ2Z6U3ltdE9qSjZoMFFYdTBsbFZld21Wa2RiOXYyUzB2QWZTNVRsU1R2WUVRYjJGMnQ1d3FaUUhxeHpENVlwaUEySjBoMUFHZ3lrZDlnYXRzTUxVQW0zVDlyeVdCZkFxWkhFUldtR215VHQzNFBzM1JacVYzTDBzc3ZCdG9veGpMNnBEMldaN2VoaTNuWllSQjI0TElmRGdZQk5wMnN6UHBrV0hGTzFzVnhFSVdULVBkSW1sM0Y4c0dENmZ3cC1SRllhWlBLZm1LWWpDOU1RSW4wWFJZSUQ5Sk0yV056UlowMV9ZQjFLREp0NjZleTZ5MmlTNmM2bmxhLVdLYUY5NEtMYzFPS3NVYUxoOFBQeVpBZ1lIZ3FPMDFZVDh4ZUgzZmpIdWhTUWdSVk1rWm5pLXp5ejZWUjVkSjBUOHJoUTkwNmVvaHBvRXdud2ZyZFFycE9ZcExyNnY4RnExLVdLaHNyR01BUzJCRDFaNFNSMUN0QmRwcEdId3FvcUhWRmt0a3lCYmxSc2pzeWZxb0NPS3ptYkhkeDJXTmZTeHQtRWg3V1ktZXh4eElYbl9DN29VZnU3RnZpbkMtbGI2UlZLV05DYTJZTldlWEJUM1p6VzR4MWg3ZU1jQ2k0c2VGQ2lqX2pYb0dmSEJQcTlGTW9HOVBneHp0UkFseE56aE1hM0tBZw?oc=5",
+      "query": "\"منظمة بدر\"",
+      "category": "politicalActors",
+      "description": "وفد عراقي سياسي وأمني رفيع في طهران لبحث التطورات الإقليمية Anadolu Ajansı",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "ما حقيقة قطع هادي العامري زيارته إلى طهران وعودته إلى بغداد؟ - شبكة الساعة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-26T14:21:29.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNUlRVNGVhZXFwdXI4OGFOZU5sUWgwb1E3ME9reGVYYmd5OXNMXy1UZzRVX1YtVWx2SHNNT0tJODU0UV9zanlwVUhtZ3NXMmN1X1NzWFF5aENkdlY1dlQ4MFUxNWVVbTEyMm1uQU1jYmZkdkFZQ2pjQmN2RmFuTm4tNG91aHhXS0tCX2xRMjk0a0p0aWM5ZW1EVGVfR1pZRktkY1g0eWpITzdIakVzREpDVmRqRy0xZkNRQXhVY3JuRzYxTGlJZ2c1VG5fMGxOdFFPSFVGdHltN1JiZVVXN0xwTTNIdFhwbFUyZ3preEQtNHhJNmllb2F0bGYyMTdsSm9HYmU0Y3UzelV3V2c4N29VNWEwQ3ZYdjV4RWJIcHBNTUJDVXoxWVlVbjN4RmhxRnVVN3lTYzZaa1JiVmVzVHpzTU5KMzJDUy1ldENCcU1DakhJUnFvdUxEMlJIZnN1R1JuRUNmQVFPbkNUMi1qenFMZmcxaGZyMWM0MWlUbW9wMFJEc2pjRkpMd3JoN09oWHdxaHlWS25iRldXVWZyVHllOFNDQS01VzhxeGh6bGh0bXBQVzBsSWdyTnVIT1NnaHpCRnJCN2xwS3lMS0dPUFdEeHMxSkxaT1ZiaERuS18xR0s?oc=5",
+      "query": "\"هادي العامري\"",
+      "category": "politicalActors",
+      "description": "ما حقيقة قطع هادي العامري زيارته إلى طهران وعودته إلى بغداد؟ شبكة الساعة",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "تدقيق أمني لأكثر من 4 آلاف عائلة نازحة في جرف الصخر - rudawarabia.net",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "rudawarabia.net",
+      "publishedAt": "2026-12-24T17:10:44.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPZzdyNE5xbndROXZSdHRoVEVIbXFLQk5RYUxaMGRBSGRBMEJMa19YekVXT1pZdjdCTVJzLUZJY0lWUDRPTENhYUJJd3A4bzFlVi1ieExESTZVUFdLVXdvelMwU3pNcGlWWkJwU3MwbHRwa3lZOUZtVldkbHQtNUd4YTR2SzdyRFVmU2k5clZVRlVLMFdyM2YwLXhwWVJSem9VSmVjM08tbkZFOHNmTm90NmVkSkpZZFFfSi11T0ZJeXFKcG4yVk9pV3pQdG9uZ3o5STBxT2cwaF9Vb2U5SzNIQXJua1k4clVCWEFqR2xKaXNxSDZvQ3k1RF9FU1NTN1V6ekJDN2EtSk5IcjRyYzFxUmZJaXR6SE1rUW15QWp0Z1BQRXBKM1dhbGc2VmVha2VHQ3RxVVgtSGtvN212d3JJNlQyZmQtNFB4WWwxN2VreTV4c3dTZDAwVnRpMEFsdkR0OTJCRFRKMFI1NFJVLTBPdUFpVVM1UGhpcVEtNnA4RU5QZ1ZTTWVSd2F3SW4xV29WdVlmQmxrWFNwZGRQcVZrc1dQMjl1MUtucGFkWjJmZ0M0OEdjazB5MQ?oc=5",
+      "query": "\"لجنة النزاهة\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "تدقيق أمني لأكثر من 4 آلاف عائلة نازحة في جرف الصخر rudawarabia.net",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:의회/감사"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "의회/감사"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "ما حقيقة هروب الحلبوسي من العراق إلى الأردن؟ - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+      "publishedAt": "2026-12-20T08:04:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNUG5wM0piZmhNR3lsc2RVN3Q1TmhiU0EtOEtXWkZnNk9aMWJsaUJfRy1pNjA2UkNERGRMRGFjaC1UOS1pUmJJczZJLTBOSDBrSXdYZmdNTGo2a3BmcFYtcHM1eHhwUDFTRFZpWVU2bFJIN2xydTdLRnhVSEYySEswSGp0OFl0a3VhNm0tN2h2UTc0RnN0V1IxQmhzblBNSm1rM0JWYXZCX1JFQzV0Y29yV2JCTmhDSkt0UTFKWmNQOWlhdFUtY3dMUTI1M0hqOTZSRmZFbGdVbUVhR0lobTlhc2dabjQ3X1BITkhqZy1fZjRfV3lWelFlLWNYX253WUhfMXpPRm93SmJ6Q21PQ3FwMFBhc1ZDcW9KSVBKSk5MNmVaRnRfTl9QaVNoYVFxV0p6RDg4YlVmN0p6S2tQQlFINVRGYnQ3Q3NwNjlVUEI0Q1paRC1uUUFxenhneDJFZ1ZZVEtIdDZLY0huQy10NGE0RGZZbVgzLVZ2TTB3OHFUQ1FzNlQtUFVz?oc=5",
+      "query": "\"حزب تقدم\" \"العراق\"",
+      "category": "politicalActors",
+      "description": "ما حقيقة هروب الحلبوسي من العراق إلى الأردن؟ وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+      "relevanceScore": 66,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:수니 정치권"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "수니 정치권"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل السياسي الشيخ خميس الخنجر. - Facebook",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Facebook",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxNVWJyLTZCNHI2UEFiRGRWWTMtV1V1Ql9lV0F5RnFadnJtVHVtWHFaQm9EMzNrLWxBLXROMTF2aWhYSlFEWnBYZDZvSWNVVWJmN3poS2xuWDljZDFLYWxlZ3pZa0RNbkpFdDRpcXM3cUxQUm9RVEpWZ2NnaEhfcU1LbXhxZnBfaFRIQkJpcVRBN3luZUF5ajVkaE52Z05yYngtMW4tVnFjWWVMZTZ5Tnoybi10UmNJbDE5bUk3c3REem1KenJxSU9uMFFDaW1VUC0zRDExZlBjZG0zVVM4ZzBBSFM5Z3luN2pWaF9EUWk1ME8xemdmS2dQV2V0Sjk5TS1HeEd1ZjdTMmNibS1fYmVLdGFCcGp1MnQzNER2UFlyQTZSblBDYWNBc2E2ZkdPMkVYU3JyR0xTaEgtN0cwY3BaenBtVndzTDJ5Tkl1NGJuUzEtVDJqRVh3MHZuMUc3OFJrS2gtTTNiVG9sYzR0NHRXdk5QaGNkUU1PemEzb0N3TTZDeFJBZWE3Yl9VOU90RmZoREtZaDM5TDBUTTZ2THllRUpvT2R3UlFHVTJIUXhxUHMzT1JzdURLWXNBZC1jMmo4cmFSZUloSDZzN1BmTElyM0k0VDBfU1JFUEk5bUZQWE1xenpaYWtrRE5LZlhWSEVtV1VQLTNYSXdvdWN4b242SUF0RG1rc0tyVkRrbFRwUlZwV2Jtd3lUOFprZVlfRXkwTGNtOTVndTJsb21xcTloS3VSczFESWJxSkg5RmlNNklpRjlmeU9XTkxRMlZhT1RvdkZTdFlwN1M0VjF3Tm5WQkhfUWdQQWlQYVhicllNOWpVSDRaUDJWOUpLTFB6eVJuYmgtYlNMTGRpZlBrVDJvMXo5aTNMWndWTkE?oc=5",
+      "query": "\"خميس الخنجر\"",
+      "category": "politicalActors",
+      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل السياسي الشيخ خميس الخنجر. Facebook",
+      "relevanceScore": 76,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:수니 정치권",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "수니 정치권"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "محافظ البصرة والهيئة يفصحان عن الاستثمار في رئة العراق .. واللجنة البرلمانية تتحدث عن رسائل إيجابية - الواجهة - المربد",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الواجهة - المربد",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hNGhrQkxrblpRWmR6ako4MGhfMjMwVUNGSnVUb1hpcFpiXzdaeUtvby1kbDY4UGdaaDVINFNvNDRLVWVpN29SVGNxQkkwT3Ux?oc=5",
+      "query": "\"لجنة الاستثمار\" \"مجلس النواب\"",
+      "category": "politicalActors",
+      "description": "محافظ البصرة والهيئة يفصحان عن الاستثمار في رئة العراق .. واللجنة البرلمانية تتحدث عن رسائل إيجابية الواجهة - المربد",
+      "relevanceScore": 92,
+      "priority": "top",
+      "matchedRules": [
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "의회/감사"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "وزير التخطيط والتنمية الاقتصادية يعقد اجتماعين مع لجنتي الأصول والاستثمار لبنك الاستثمار القومي - الهيئة العامة للاستعلامات",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الهيئة العامة للاستعلامات",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi2AdBVV95cUxPMlEzVmRNMlBxWHkzbWVmcHB5dDMyVjFtLUd3X213QndVaENjbnltZmsyamYzUHlnT2lqYXRGR3ZiV2RtRnZ2RDdqeG5uZ0dmdWN0V04zamtibDNvMjdRNmk2YXBwX2ptMlNFVE95MF9Ic1YzQ3dDclR4TVo0UkNzQ3F2YmtDWWxTbWZVVHJRenVyWVB3YW5ybzNuUWxXdUxCNktiOTROTGtid3h4dngta0E5MkdIaXZTM0lLSG5lbkVGcmtBblU1aWFmcnZvUjBmTGw1d0U1WlFTMjNvdFRVTkV4NWZrNi1QbFZLa05JNER5ODd2b200Uy1yLXdFeDhFVlFsbUVzd3BrNHhNcW5MZkQ2c29TamJaZU9HLS1SLW9JMzZEVFM1TG8zNmtMZjlJUnZMUEstdEIyYVNCLTd3UlJILWt2NGtfVWoyd0xRRU9vakRwVVJMMjB5V0JTSy1UemNKQVlFam9ZaEtacEJsbVhRc2EtVmQycEotdnI3T3hrUlIyMWJlMEZFd184UmJTaFFJeDVKYnkxekZxc1llQzdPc2VqakRWeDVfOGVnR1FCNmRWUkpFTERUQTJyemRORzJ2bFNkeVdnNTJJSFJsOUxVQWtnQl9HWmtJZzZwS29SeXpWdnBETHo4UnlMaUNGRjVkdFp5bmR0RVZFdE0wX3hRXzVnbFpwMVoxZ3NDNDd6MVU4NTRfNzZMaEI3T0p1UjdOOWMtM2FZbzJGV1ZMb2R2cGE0cXp6bFZkbHhUNkF1MzVYdFVCR2hobHVTdUtFdzJ4ZGtiaDRGeHc2b1Z1eDBQcTNmUXRGOEJoWncwUjYtUnFMQ2NrOS1kcFVEMy1qX3NjeGd3eEtpM0tMRG5BQnpTZ3VjMDRFVUtYWFBHTWV4elpET0RjbkxtMmhSUkZYcUFBU3RzbnIxSjVBSTdKQjVvelFEQjNJRzVFcVpOejd4TjdLTFYyUDdUNGJ4QlNONGhCb1hzalR0MjhGRXRNWGRsaGFlT0UwTDdiUTJrT2k2eUx6VGtaVmJYdkZCVVVjeHdQTE10ZWpZbFNfQnFFdVpHMm02a1l0TXV3dFo4NTJjU3QtUGpVRUtxdUE2Z3VXeGRKX0JsMGNmY3p2TWZxM3hacVZFQnRUY3lEeUFMcEtmMHhGNXIwdTVhNU42bzM5X0dVdXhQeUhGUjF5ZXp0UXBnZlJnVmtUMTdDMkVVeU9NdEpZWEtIelNrTVdtVzlWMDdiOUlIaFdDaWZkc19YelNVR2dTV1Btd3N4M2NCU1FBb0ZraEIzNEdEUldXbTlhcGNvUGxBLVY?oc=5",
+      "query": "\"لجنة الاستثمار\" \"مجلس النواب\"",
+      "category": "politicalActors",
+      "description": "وزير التخطيط والتنمية الاقتصادية يعقد اجتماعين مع لجنتي الأصول والاستثمار لبنك الاستثمار القومي الهيئة العامة للاستعلامات",
+      "relevanceScore": 84,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:의회/감사",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "의회/감사"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "وصف بوتين بأنه \"أحد عمالقة السياسة\".. استياء أوروبي من \"انحياز\" كوشنر لروسيا - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPT2NQMFozVVYwUDU4WDJFbUVKMUtzWFQ3S1dNVVZOQlRhRXd0cTlPU1htWDA5WVJfTnI2RnRuQThJd0cwUGhMdEJzclllNWhXdjZSRkYyNGdrTFJyaDktVnBWaTd2WU9vUllqb3JXNTUxYXczTnc1OEw1TmhWYmpHd3NBLVpUQ0VUZmN3aE80eVV5Mk1tR1RaZWFvSTNkQmE5bS1kbHJjTHZ4R09TYkJmQkhHZlNGODF2Z0tzX3EzQUZhZUV5ZzRlY0JKRlBzc3ZOM0Y2NlctVWdXMUFfNU9ocmM5X18zNXhmYUtuV0wtR09ZYm9SM1E2czMxYWRvblR3WUxydTZZQ2t2NUZ1S09VX1dNamZYSV9NRG1ha2YyV2NRZDhaUlJGN1RiclVpTVJ5MC1xOUQ4Y0pqdw?oc=5",
+      "query": "\"الحشد الشعبي\" \"السياسة\"",
+      "category": "politicalActors",
+      "description": "وصف بوتين بأنه \"أحد عمالقة السياسة\".. استياء أوروبي من \"انحياز\" كوشنر لروسيا الجزيرة نت",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "إليك أفضل الكتب لعام 2026.. أبرز اختيارات مجلة فورين أفيرز - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRFkxdW5yMFBHR0llaUNJamtqRGtXWlZRdGxoWF9pZllFZFlKVDFTNTAwTHRJV0pWaUYxTVZ2c3AwcTB0bnlrRmo5RXFOcjg1bVMtZFFRZWZLam5xaXR6d0ppZi1JV3hYeC1oSHpsellYdDNFS0FmXzBzY1BCajRaeDRybl95RS15WUpGQWZlN0FmXzllanplcU1XOEV5WDdIVURNSTVRaklEajZpNHhkcEpvZDg2V014Y3ZZTVFZSF9QVTE4bm9LVmJ2VUxaR1FGMnk4VE90emNzT0QyVmtOLVlCcDU3TFpadERRT1ZXNm5ndmhKcU55eHJJamZWaEE0a1RqWXNTVWJ5ZnRXOGZDTkZwZEZ4aWlZUXh6TzMtVnJfZUd1eXRJSjVzMGlUMlpUNkdjMmJGNmpKODlvYm5ablgzMkRHOHI5ZnFEQWQ0bmhyM19IaVRRaQ?oc=5",
+      "query": "\"الحشد الشعبي\" \"السياسة\"",
+      "category": "politicalActors",
+      "description": "إليك أفضل الكتب لعام 2026.. أبرز اختيارات مجلة فورين أفيرز الجزيرة نت",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "إسرائيل وفوز اليمين الإسباني في الانتخابات.. احتفاء ظاهر وأهداف كامنة - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOS05Nb0h3by1RMTlRTUZXMktqNEpaT2xKUzM4cEFyTDY5NW1keW5kaXJEMlM5ck5LQlR5LTVoa1B5b0wyYjJpa3QxejNYdHgwVDRvQ19IdTZDYXBmYll5OTVSQkZMMnV2a0ZYeUZ1Ums5MHI4TFhTaVdYMUNnM1U0Q1ZkdmE2ZVRsMXlBMEdlS196NW9SVW85NFMxcFZMWnRJQmVZem1GdHlndEZ1UGJreHNXUXRDN2JlLXVNa3JvUllTaUpfUS0wRVNLV2VaeDdKdTNfNFpNUXc5b21tc2VnSm1TRmxCMkl3S1RldFA2XzFYLU1OUVZzOTZsTTctS29jZ3lPRmptSTQxZUc2UkluSWdDNThRQndJdlpza2FBNnBMdlRlNlUydmwtWl9TaF9uY3c?oc=5",
+      "query": "\"الحشد الشعبي\" \"السياسة\"",
+      "category": "politicalActors",
+      "description": "إسرائيل وفوز اليمين الإسباني في الانتخابات.. احتفاء ظاهر وأهداف كامنة الجزيرة نت",
+      "relevanceScore": 76,
+      "priority": "high",
+      "matchedRules": [
+        "정치세력:친이란/PMF",
+        "정치행위/의회/선거/부패 키워드"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "إنفيديا بين ترمب والصين.. كيف تؤثر السياسة في قرارات عمالقة التكنولوجيا؟ - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQaW0yUTk0VlZOYzFDNUo3NXZ6NHJPTEMzSVRqM2hwUGk5QjEyT0VSWjZuNEdEU1R3LXZZd09EbFc4a2JDYWhNNVJOa3hLMmF3MmdvMmFKeDZ1LWtybktBNU9URTBCY0NvSVdvNDJJdTZmNWRZWVM0QXU1ekdmRU9Fd2xXbjV2QXl6b3Nkbmd2YnJLVm1WMEtXelRhZnItV2lldVR1dGw1eDcxb3BoaXRPREd2MHlwTnliQWJUcmk2MkxaTnh3VlQtR19xMHdQc3RoMGlmRlB3ZVN0cmNzN3RVVV9aWGJ3Q0piTUQwVTdfY3RpOW9aWGctS2x4bUd5MzhpS3I5RHdTMUk3TzdGcVVDbnNvTkplMWpxMnNNYTNYREtKOVBDZU9mcVA1RjBCT2VOR0p3SDJlSVY0bllpUllWcV9DdmpZd0dLc3puNQ?oc=5",
+      "query": "\"الحشد الشعبي\" \"السياسة\"",
+      "category": "politicalActors",
+      "description": "إنفيديا بين ترمب والصين.. كيف تؤثر السياسة في قرارات عمالقة التكنولوجيا؟ الجزيرة نت",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "ديلي بيست: هذه هي الفضيحة التي ستؤدي إلى عزل ترمب - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNRzNyVmF4akI5SXBKWHliczVUVV9oZ3o2dklaSjgtNUZfWmpZMUVnT0FHdjBsQWlNcUlISTNSVzdWQ0JiYTYzMi1fRWNfUmx6ZmxpNHNMOXJfaXBmUkxKUldXeF84Y0U5X3RHSnNqNU9vM05OVkdsTGdaS1d4bDF1YlcxUUJ1ejM5Sm9kOGE3alEwYWg2a3UwMUpQMnVUZ1RSUnVGRy05aVM0SV8wU2xSRDVzMXZLX1ZIUnBGVjJMbWNaOVdLV0o5c2lzRFF2bGgtSG81LXM3T3psREY2dHhoUzlyNk1LeDZ2RkZ3ajVXU2dDOUh4RFQ3V0R5VHBrNmdzbGpGckxCTGhxbm5TM2RkUmg2TTNrWV9CWXViajhqdElTb3Z3WlF3bEF3eGFYMlBtaDNnMVBTdjA5UzVVOXdmMkxEdkNfRE5zMGtfWHc2SnU3b193ZE5QVlpJMDZaYmhpeXpZ?oc=5",
+      "query": "\"الحشد الشعبي\" \"السياسة\"",
+      "category": "politicalActors",
+      "description": "ديلي بيست: هذه هي الفضيحة التي ستؤدي إلى عزل ترمب الجزيرة نت",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "\"حبيبي\".. كلمة تسخر من فانس وتفتح نقاشا عن العرب في أمريكا - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNY2ZUTDdjS3ZINkxhNnNuZzZ6eTV3VkJsR0c4Y1RSaHVHS19nNkF3bHNhLWpOTXJ3ZFRBY0pvWjlGcVNJQTVOOFVvVjhRSVdZR0dVRkoxbmRMaHZxaUdmOFByS3F5Nzc0R3dxRWNFTkRHQXk4djItOXFKTEV6Vm5OSGZsNjhpNUlyZ21tSUNsTVBHNkl4enpuRWlOSGpmb19KYnRKc2dUby12dU5TN0VEU0FFS29jYU5PUmVOS29qNnVrUWVZR3ltbGxhdEpwdDNLYU1GQWgzWGZKYzhVRVZnS2VEVklPTHVSNEEtT1RSSElIZ25NMVlZSVRXQWlHZ2l5dmJWTG14WHRXLXNzdWhJcjNiUkVzdXdDSGR0WTBHaFljLXhXX0pVV1RLTXNsZV80X3FEOEJTd2JId1Q2b3l1Y1NmVGFfWlNDbWFhYUpvZmdRQQ?oc=5",
+      "query": "\"الحشد الشعبي\" \"السياسة\"",
+      "category": "politicalActors",
+      "description": "\"حبيبي\".. كلمة تسخر من فانس وتفتح نقاشا عن العرب في أمريكا الجزيرة نت",
+      "relevanceScore": 58,
+      "priority": "normal",
+      "matchedRules": [
+        "정치세력:친이란/PMF"
+      ],
+      "excludedRules": [],
+      "politicalActors": [
+        "친이란/PMF"
+      ],
+      "reportCategory": "politics",
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T09:47:16.894Z",

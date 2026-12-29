@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-29T14:40:05.591Z",
+  "generatedAt": "2026-12-29T15:40:17.891Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
       "count": 960,
-      "generatedAt": "2026-12-29T14:40:05.591Z",
+      "generatedAt": "2026-12-29T15:40:17.891Z",
       "status": "ok",
       "incremental": {
-        "reused": 345,
+        "reused": 343,
         "aiProcessed": 0,
-        "added": 1,
+        "added": 0,
         "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 614,
+        "retained": 617,
         "pending": 0,
         "deferred": 0
       },
@@ -25,85 +25,85 @@
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 1,
+        "rssRecovered": 2,
         "sourceFailed": 0
       }
     },
     "overseas": {
       "file": "data/overseas-news.json",
       "count": 1451,
-      "generatedAt": "2026-12-29T14:40:05.591Z",
+      "generatedAt": "2026-12-29T15:40:17.891Z",
       "status": "partial",
       "incremental": {
-        "reused": 164,
-        "aiProcessed": 52,
+        "reused": 158,
+        "aiProcessed": 55,
         "added": 0,
         "changed": 0,
         "excluded": 1,
-        "failed": 52,
-        "retained": 1287,
-        "pending": 52,
+        "failed": 55,
+        "retained": 1293,
+        "pending": 55,
         "deferred": 0
       },
-      "pending": 52,
+      "pending": 55,
       "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
       "apiError": "expired_secret_key",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 3,
+        "rssRecovered": 0,
         "sourceFailed": 0
       }
     },
     "weeklyContext": {
       "file": "data/weekly-context-news.json",
       "count": 1761,
-      "generatedAt": "2026-12-29T02:57:10.988Z",
+      "generatedAt": "2026-12-29T15:40:17.891Z",
       "status": "partial",
       "incremental": {
-        "reused": 385,
-        "aiProcessed": 22,
+        "reused": 375,
+        "aiProcessed": 47,
         "added": 0,
         "changed": 0,
         "excluded": 0,
-        "failed": 22,
-        "retained": 1375,
-        "pending": 22,
+        "failed": 47,
+        "retained": 1385,
+        "pending": 47,
         "deferred": 0
       },
-      "pending": 22,
-      "lastNewArticleAt": "2026-12-28T09:47:16.894Z",
-      "apiError": "expired_secret_key",
-      "sourceHealth": {
-        "rssFailed": 0,
-        "rssRateLimited": 0,
-        "rssRecovered": 2,
-        "sourceFailed": 0
-      }
-    },
-    "politicalActors": {
-      "file": "data/iraq-political-actors.json",
-      "count": 2383,
-      "generatedAt": "2026-12-29T02:57:10.988Z",
-      "status": "partial",
-      "incremental": {
-        "reused": 619,
-        "aiProcessed": 18,
-        "added": 0,
-        "changed": 0,
-        "excluded": 0,
-        "failed": 18,
-        "retained": 1761,
-        "pending": 18,
-        "deferred": 0
-      },
-      "pending": 18,
+      "pending": 47,
       "lastNewArticleAt": "2026-12-28T09:47:16.894Z",
       "apiError": "expired_secret_key",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
         "rssRecovered": 0,
+        "sourceFailed": 0
+      }
+    },
+    "politicalActors": {
+      "file": "data/iraq-political-actors.json",
+      "count": 2383,
+      "generatedAt": "2026-12-29T15:40:17.891Z",
+      "status": "partial",
+      "incremental": {
+        "reused": 600,
+        "aiProcessed": 42,
+        "added": 0,
+        "changed": 0,
+        "excluded": 0,
+        "failed": 42,
+        "retained": 1781,
+        "pending": 42,
+        "deferred": 0
+      },
+      "pending": 42,
+      "lastNewArticleAt": "2026-12-28T09:47:16.894Z",
+      "apiError": "expired_secret_key",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 4,
         "sourceFailed": 0
       }
     },

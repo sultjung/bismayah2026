@@ -1,7 +1,7 @@
 {
   "category": "weeklyContext",
   "label": "이라크 주간 보고서 참고자료",
-  "generatedAt": "2026-12-29T02:57:10.988Z",
+  "generatedAt": "2026-12-29T15:40:17.891Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 80,
@@ -45,6 +45,15 @@
       "afterFilter": 30
     },
     {
+      "query": "\"العراق\" \"السوداني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 28
+    },
+    {
       "query": "\"العراق\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
@@ -54,15 +63,6 @@
       "afterFilter": 30
     },
     {
-      "query": "\"العراق\" \"السوداني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 29
-    },
-    {
       "query": "\"العراق\" \"الانتخابات\"",
       "lookbackDays": 60,
       "ok": true,
@@ -70,6 +70,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 29
+    },
+    {
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"العراق\" \"داعش\"",
@@ -90,15 +99,6 @@
       "afterFilter": 30
     },
     {
-      "query": "\"العراق\" \"الحشد الشعبي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 30,
-      "afterFilter": 30
-    },
-    {
       "query": "\"العراق\" \"الوضع الأمني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -114,7 +114,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 7
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"النفط\" \"أوبك\"",
@@ -158,8 +158,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 20
+      "beforeFilter": 30,
+      "afterFilter": 30
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -167,8 +167,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 21
+      "beforeFilter": 19,
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"Council of Ministers\"",
@@ -176,7 +176,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 6
     },
     {
@@ -185,7 +185,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -14902,47 +14902,6 @@
       "aiProcessedAt": "2026-12-01T09:23:54.684Z"
     },
     {
-      "title": "رئيس الوزراء يؤكد مضي العراق في سياسات الإصلاح الاقتصادي والانفتاح على مختلف الشراكات الخارجية - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크, 경제 개혁 및 외부 파트너십 확대 추진",
-      "summaryKo": "이라크 총리가 경제 개혁과 다양한 외부 파트너십 확대를 지속적으로 추진하겠다고 밝혔다.\n이는 이라크의 경제 회복과 발전을 위한 중요한 단계로 평가된다.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-11-28T14:08:13.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xdkt0UTgyNzVXbEtPNDJUbGpHMUM3ZEFIbU9BcmJOSW9vc1p6N2xpc0ZKSXlqUXFaZTc0WlpRellwMTVFR3QyRXl1QUtVS1ROYnc?oc=5",
-      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
-      "category": "weeklyContext",
-      "description": "رئيس الوزراء يؤكد مضي العراق في سياسات الإصلاح الاقتصادي والانفتاح على مختلف الشراكات الخارجية وكالة الانباء العراقية (واع)",
-      "relevanceScore": 70,
-      "priority": "high",
-      "matchedRules": [
-        "이라크 정국/정부",
-        "이라크 경제/유가/예산",
-        "검색어 보조:이라크 건설/주택/인프라"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "이라크 총리가 경제 개혁을 강조함.",
-        "외부 파트너십 확대를 위한 정책을 추진 중.",
-        "경제 회복을 위한 다양한 전략을 모색하고 있음."
-      ],
-      "reportBullet": "11.28, 이라크 총리, 경제 개혁 및 외부 파트너십 확대 추진.",
-      "reportSubBullets": [],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "economy",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "low",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-19T23:00:04.787Z",
-      "aiInputFingerprint": "9b8854085199a3c8d2f9d8ee7ae6065ffc6c7e3b5925974cad1f801bc35ff5f3",
-      "aiProcessedAt": "2026-12-19T23:00:04.787Z"
-    },
-    {
       "title": "مفوضية الانتخابات العراقية: انتخابات مجالس المحافظات ستُجرى في موعدها - rudawarabia.net",
       "titleKo": "이라크 선거관리위원회: 지방의회 선거 예정대로 진행",
       "summaryKo": "이라크 선거관리위원회는 지방의회 선거가 예정대로 실시될 것이라고 발표하였다.\n지방의회 선거 일정이 확정됨에 따라 정치적 안정성이 유지될 가능성.",
@@ -15046,6 +15005,47 @@
       "firstSeenAt": "2026-12-17T01:24:55.193Z",
       "aiInputFingerprint": "a9854ec9b3c8ceeaaf68e0c18df65eaa86b3899ef388bed0817d8f75c6e99628",
       "aiProcessedAt": "2026-12-17T01:24:55.193Z"
+    },
+    {
+      "title": "رئيس الوزراء يؤكد مضي العراق في سياسات الإصلاح الاقتصادي والانفتاح على مختلف الشراكات الخارجية - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 경제 개혁 및 외부 파트너십 확대 추진",
+      "summaryKo": "이라크 총리가 경제 개혁과 다양한 외부 파트너십 확대를 지속적으로 추진하겠다고 밝혔다.\n이는 이라크의 경제 회복과 발전을 위한 중요한 단계로 평가된다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xdkt0UTgyNzVXbEtPNDJUbGpHMUM3ZEFIbU9BcmJOSW9vc1p6N2xpc0ZKSXlqUXFaZTc0WlpRellwMTVFR3QyRXl1QUtVS1ROYnc?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "رئيس الوزراء يؤكد مضي العراق في سياسات الإصلاح الاقتصادي والانفتاح على مختلف الشراكات الخارجية وكالة الانباء العراقية (واع)",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산",
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "이라크 총리가 경제 개혁을 강조함.",
+        "외부 파트너십 확대를 위한 정책을 추진 중.",
+        "경제 회복을 위한 다양한 전략을 모색하고 있음."
+      ],
+      "reportBullet": "11.28, 이라크 총리, 경제 개혁 및 외부 파트너십 확대 추진.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-19T23:00:04.787Z",
+      "aiInputFingerprint": "9b8854085199a3c8d2f9d8ee7ae6065ffc6c7e3b5925974cad1f801bc35ff5f3",
+      "aiProcessedAt": "2026-12-19T23:00:04.787Z"
     },
     {
       "title": "رئيس الوزراء يؤكد مضي العراق في سياسات الإصلاح الاقتصادي والانفتاح على مختلف الشراكات الخارجية - وكالة موازين نيوز",
@@ -69111,20 +69111,20 @@
     }
   ],
   "incremental": {
-    "reused": 385,
-    "aiProcessed": 22,
+    "reused": 375,
+    "aiProcessed": 47,
     "added": 0,
     "changed": 0,
     "excluded": 0,
-    "failed": 22,
-    "retained": 1375,
-    "pending": 22,
+    "failed": 47,
+    "retained": 1385,
+    "pending": 47,
     "deferred": 0
   },
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   },
   "pendingArticles": [
@@ -69554,6 +69554,490 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-29T02:57:10.988Z"
+    },
+    {
+      "title": "إيران تتحدث عن \"سوء تفاهم\" مع العراق وبغداد تواصل مساعيها لحصر السلاح بيد الدولة - مونت كارلو الدولية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "مونت كارلو الدولية",
+      "publishedAt": "2026-12-29T14:37:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxQd3c3UnlkUHhLZHc3ZU84UU5mXzY5LW5yN1FhSnNlczdoUlZkUEdXVzJ3NlVkbjVYcFNySzhzb1V4UklmaFV3SGZoU1Vra2xGU1JVSVZXbUdiV2M0X3BPQk9QeFRiNDJ3Z3FhbnZpUGp0Xy1pWGVhb21GSVlKU180QllEMHVuVjRNSnl4MDhjelRYLXZkRVRDRm9YNEwwMUc5ZXh1SVpPblR5WTJLekR2bVQxVU5rclFVaFdZcEozMDFRaXVVRE84WXRGQWlycmN2TVYwTnFxRWMyazZTdTJFeXZMSmNRbzRPZ3hNMTR4bE44UkQyaFl4SGo0VDBuQlMtYmVmY08xQk9qbWhfUFg3WlJONFBZZ1pWaFpvQ0pMU0stVnBZQlV2Z2ZMcnRUSzN2N3I4dlJvYWI4dUpPMmRGcmlyZmlQcHBqQ3hybUt2T3VFQ3pWYmQ3cC16VmdGdU9WMnhJQ01USU5kT2R4NWczQkg1WWJRWnNBelJXc3JaMGU5NDVOc05PZTVnZXlLZG8zbW92X2VQRjZyWE1mMmtzbXA4TF9KQVVBalFLVXFoeDljb0RPbnVpUkJlU2stRnhoOXB6aUNzci1GZnVZU05XNTdJNTFFQ2Z2OGxJaGxyYlhkSndyN2E1cVJsOFNCN19VbVJaRnNUNzJfdFlPSE4xSWNib0xOazNBaGxvWkZlNjNUTkQ0VkhZaGNPczlYbWZRa2NHVld0OXExcGhlY2xGbjl4OUpGeURCd0twNl81WlNybFgwSVJTd2FMN1dKWTVvSWswTDcwTDgxMlRSMzVMSkdFX3k3Y3ltTnVJT2ZhYkY3ZkwySHRLQ1dRVThseTFWb2ZjZl9iaktFUVFvX0ZMRUZjSnZtRnI4LUlhSEtVbTg3bTFIZ3QxdU5YaHZoUEFjWmVBRmIxdWZCOWJhRUt5VFN3?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "إيران تتحدث عن \"سوء تفاهم\" مع العراق وبغداد تواصل مساعيها لحصر السلاح بيد الدولة مونت كارلو الدولية",
+      "relevanceScore": 55,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 안보/테러",
+        "중동 정세와 이라크 영향"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "ما هي حركة \"النجباء\" العراقية المسلحة التي أمر الزيدي بفك ارتباط أحد ألوية الحشد الشعبي بها؟ - BBC",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "BBC",
+      "publishedAt": "2026-12-29T14:14:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EamtBclhmN3JiSkJDWnpyampMY2ZMSWtuV0hqZVl3cHcyZ083WnRENGdYX3J0RWs2OFIwM3RaYktaZWpUeWNFdGsyQUUzVTd1ME9NdHk2dkMwbFRQQ2fSAWNBVV95cUxNcERTUnNqS2Iwc2ZrRWN6cDRsODVzejZHamJySThoYllBUU9vdm8wMkdYdFhuRDhlVURMamJSNWNLUXZERXFFRExMM2FwTWljMGVRVVhJOEx6NnVwQ2ZXR2hnSDQ?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "ما هي حركة \"النجباء\" العراقية المسلحة التي أمر الزيدي بفك ارتباط أحد ألوية الحشد الشعبي بها؟ BBC",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "العراق.. دمج \"عمليات حزام بغداد\" و\"اللواء 12\" في الحشد الشعبي - بوابة الأهرام",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "بوابة الأهرام",
+      "publishedAt": "2026-12-29T13:58:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyUGdwVVBqNDE5TnJoOWNUNTNRaXJQQzhLakZFcml3cWJValdJSWVCYlVGZV9GTjZYWDhiZFZjMTJnUzhEQ0JidzVBajQ2NlJlbXFOcGln?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "العراق.. دمج \"عمليات حزام بغداد\" و\"اللواء 12\" في الحشد الشعبي بوابة الأهرام",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "السجن المؤبد في العراق لـ15 أجنبيًا لانتمائهم لداعش - أخبار الغد",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "أخبار الغد",
+      "publishedAt": "2026-12-29T13:33:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOOXNNenVJblpYOHd6allYLUk3YzkycWlsMzFWWS03aDNUS2VUVml1dktzcUVUdTEtRTNEZUJmQ2lDa1pZOF82R251TlRVU2Q2ejB5SVpVUmFJREtxakc2Y1h1cGVXMEZhNWxvR3dELU12ZFRwTWdMblZoM1ZIWHFPQTJNaGh1N0daRjlwZTUxS1QyMTJvSEZGZ1BTVzl0aFVHOTVybkJZdzZ4aHBWRG43LVlWT0R0RVFYXzlZdFFuT0xWM2hfUjM4OWcyZGdjdGR4bk56SVhDdlJFNF84R1k5OHlHYWhmRjkxMjNhblJpdk9xa0ZTLUpfWkZPc2h5Rmxvd2hiMkFKUmdzM0Nkd0NMY0RPNzMyVDNFendMU1RFV3V0YjlVM2FSYXBtWQ?oc=5",
+      "query": "\"بغداد\" \"داعش\"",
+      "category": "weeklyContext",
+      "description": "السجن المؤبد في العراق لـ15 أجنبيًا لانتمائهم لداعش أخبار الغد",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "العراق: السجن المؤبد بحق 15 أجنبياً بتهمة الانتماء إلى «داعش» - الشرق الأوسط",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الشرق الأوسط",
+      "publishedAt": "2026-12-29T13:10:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOUmlIOEdYQXBteUhKdGIzUEQ0anhLaHpjZUhkVW9nWFRfSDBnT0FhSWwxQVZhZmF5c1U1VlUwc21EYzdhT2FZZFM4bG1HbVpKMUVOYTdzQmpSTmpLd2plMDFXamxXVjEweFpHOFRYQS1lclFUZzhJVHBBZGJNYlVJN3FSc3RoSnpqU1BMcUFZeU1ZYjdNQW04OHdrbHVvLWFBYUFFTU5nRlY5MlZiZ3Vrc1NJUjJOc3FlaE80Q1lZZW9iZUpSZzRhUDg5aEZVVzU5SzBHdW9DM2ZRRC0tTEpfNV9wSnBZZThMZlVveEM3QVJBS3R0N09LemFMLWp5Z083UFNBVFhtel8tTWVWUmtDX3lRd1ZxWTNIOVliZEpCTENucXc2Q3o1ZDJpbEJoc0xMN29HemdwRHp6TlZIT25iVFhWek42VFQzZDhNWk9iY1h5TlRxWlpJMXNOZWpydmVrZk9PQXd0ME1mMXFSam5FS2xEREdUNkMzXzJTU0daaGRISnFFSDcxa0k0SnJNak1QYjkxeVZNNWhSM0p2T3NodzhidVlnbGFxZjhhcmtSZ0VWSkNlTWhNNS1ncGM5UGVTd0gyVEpjc3NodUpRN3l2blVKSHMwZEtha0Y4eEtDUFpDRkJ5aU94LUlOZko3SVY4NVdSUWZKQkhSSXg5N211Z0M4MVFqZ3lpQUd4VXp4VDJvd0g1SmtEVFh3S3h4QlJxdVNScmNuQlM0dw?oc=5",
+      "query": "\"العراق\" \"داعش\"",
+      "category": "weeklyContext",
+      "description": "العراق: السجن المؤبد بحق 15 أجنبياً بتهمة الانتماء إلى «داعش» الشرق الأوسط",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "العراق.. الزيدي يدمج تشكيلين بهيئة الحشد الشعبي | التلفزيون العربي - التلفزيون العربي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "التلفزيون العربي",
+      "publishedAt": "2026-12-29T12:38:28.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPN0xJUWJzNEFrVEZxZGxJRFdNWmUyWTJIcFhkZGNiS3dmckhvNXN4YzlTN2xNM1hVajdRMDNtcmo1N0g0MUpKc2ZhM3hOLVZRVWJqc29qUV83d3RUU21CbXREbEUtRFBONXk4TGNMQWw0QjM1cGdnMU5hY0ZrYWdXYnJpd3hxbUVIdm5fT25JN0lVYUN4TXhBNlNVNHNJSFZGNWdKNm9wM1BScEFMTzA1bjRxOFEzRmZ6VjBKVlJzZ0p6SG1mbDJCQXRrTm92Y0hMMkdpZXBiV0dhek9vZmdNSzNyQmo2R19kV2RmYjVfYVhsNVdIdF9lNm1VZ2k3OW9VN2JISHZXdGEyclJQOG85Y0tVVElfSlByaHEwV2RSWE9fMGdCcElWUWp6R1JCeTJYeWVQUFpoeHVtbEtrcEJJdlJXY3phbGdoRERhUDJiRzlLdlprOU9PYk93Qko3RFVNNW1qdzF4RmpHbGpWX3JQclRsLUVBS002YVUzd0hUd3hXYWfSAYgDQVVfeXFMTm9zeFNLbXl2OGxXbWFIWXh2b0FpVENoZWM3OXQ3X0xOVWEyZE5oZDdYTWpvQjd2M1h3QVdmdldETFhXdU5NWHh1TWtNcHk5bk4wRUdmYmxnU2c0cWdjbUU4azkzNjRCb1JrUkpzM0lqTERKRkdldXF4c2trdFN2S0JsNmptdXhtVHJIMVhBQ1BtVGZRNWtUOFFHTHo0S24wMWJwbWJBeXV2SG1BSjA0eWZodksyVmxpTk1JZUkwMHV2MUpwNXd2SEFrd21IanJtU0VQbFZXZTRQN0wxUW9walluNEZvWlQ0R0FQMlNjR1B2SW1QckptWjZOWmNsdGZJVkp3Y2RPblFUbEswLVpSbVNCdW1mOUgxT3c5aC1iQTdrX3NFRjVMZDNKeWRRakxKT0RXeG5uVklONUl5M21Yd3d1WnE0T1Zpc0oxdmNSZmZwZmY4QWpiVTBXS2hZbE5sVHFKbkdGcnF4Zmt4OU55VnBoNHZBakdqUy0xXzVVel9EeUVOTkRocWc?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "العراق.. الزيدي يدمج تشكيلين بهيئة الحشد الشعبي | التلفزيون العربي التلفزيون العربي",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "القضاء العراقي: السجن المؤبد بحق 15 أجنبياً بتهمة الانتماء إلى داعش - العربية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "العربية",
+      "publishedAt": "2026-12-29T12:19:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxPOGtIczJxemYyVVRuLUJ6cm5VM05IRW5URVR2Z3VrMUJpaTl3TU5pbndaWVZaUFg5U296X0NUWV9EckpfRGNYOTlKWmpGY3Y4TEFVa0VDS2dEVzhCM3ZMSjliUy1acXpoQTBEVXdhRVVnckltWllLR0MxMlo2SGl6X0RlbEN5czQxamVCejBzQzdqVGdWa2lQTmpHQ2dFak9hOTRwSk4wSTZyb3R0a1prUENDSV9vRGVKYmZ2NFZKMWo1YXpNU0hjdklzcVRmWDVDZDFKSGNkRjBtN3NYbmVTWFA1dEV5ZDNsdkNNTmc3OFlaSEpfSzlsbmIwS044SG9LRExJWTlnVlhyZVJzQUdjLWxVcGVGNkc3OUdoVEpuRXhuUXJPOW5Ta0pHWXBkakktN0ZORTYzcFN2VE81WnNPRGZXaWNibzlfVHBPb1RCMkFweUZfZGt1WXpaNUVyYmY0RE9EXzFjem5tV1JYNW1LeHAxVjNsbFB5UElORmhOeVk2N0xPV3BzY1F0blZUd0ZWRnVyczVScnB0VWhLWURIZjJCdGlwYU5qUkhibFdUb1ZQN3YwaC1TZS1rVU9ublVfdUdfd0E3QkpHYWIxbzRHcVhuMW5qVFFyaVBSRERJUWhrakRkMjNqa1E3UUZCRHIzQmpUNURLOFFVLW5YVXo3ajhOTzdKdEt2amlzVGRqSW4xM2cyOHdOa0dIcmd3Mldo0gGmBEFVX3lxTE50QXdBYkM4RUVUWE1takZkdVRJSC1YLS1Ydko2THJmdk53WEZfQjBDdHJJeTJZRi02c0FBd1pCUENGNzR6NXZxRDUza3dvekdKUWl3UkEyMk1TUWx1M3pfRHNFQWpUVHM2MmprN1cxdzdYaDJkT0Z3U1I3OFI4c2s3UEJxQTNFdFJETW51TEpJbi03UHY1NVZ3OWlhSmMwcGRLOU9SbTZ4c2dTeW5NYjI1U1NLUDJiLVFDSjgyTVZXTzhRdkpxdWtuTFk0X29JSXJublQ4Um9tMUM1YkxLSDlDdGt0clVyVkZma0Z1Z1ZWWHJIaGprenE1TG9WaXkxc0JCMVZnUk41dVFyTGYwdS1UVWlEUm9Bakl5U21mVW10TzZsNll5dUMtNlVXVXBBVmRhWWpvUjhnSHRHY2JwNlZnTHVYQVROclgxVE95ck1UYlR5VmN3U19scDl0VnNPcGxhY3FHZmZQcVdidHFHcnJOTHE4SGhzVUJBVDRqQ3NIeDRCWVpLSk91SHVhMi1HaENiaG9xY19oaWpCUDMyVEZYWlZhWS0zU254RFlrSy1vc3NnNFpVM2tVY1NiWTM0cTgxVFFGVUVjZFdWaUIxZFpEbXFzSzJUYnM5ekpXMnJWNmxTLWQ0QzFQSGY0QjZjR19TU2NPc2Y5WHNEVkVuc0gzQlpkckdTM2stUkFndDNnWTZoUnFZamhlUWd4Sl9tTjBzSjJWR1E?oc=5",
+      "query": "\"العراق\" \"داعش\"",
+      "category": "weeklyContext",
+      "description": "القضاء العراقي: السجن المؤبد بحق 15 أجنبياً بتهمة الانتماء إلى داعش العربية",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "العراق يستهدف إضافة 3 آلاف ميغاواط لشبكة الكهرباء قبل الصيف - العربية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "العربية",
+      "publishedAt": "2026-12-29T11:55:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRWN3OTZNSEU4WE9OUHVNUVpJNDE3NXdXcEpkZWlqb3E5a1ZWQ2xPRUF5N0ZyUUJiSWZpblJTZVpxOUJkMzYzN3dTOUE1ejNONUtfSFVnSjFkdFJvb2djSzR1UzZEVWZCdHJ3d3VZWjdJbkFxUU5OeE01U0lQeE0ydzUyajVXVlBQNWdEemp0YlB2ZmJSU3llcjAxT0FBRmxBbmttTXZaRTdCUjhzQjRzaUU2eElhakEyUW5ZakxtZVMtWEpOa0F0bXAydkJ6dFM2VkxhNW5IaHhCWHYwRmo2dVRxS3NDUmp2bC1neHZjbFNwQTFFRkl5UFdhdUJIRnl4S08xYTlmcHRtNGlXcmJ5V1Nnak56ZXQ0R3RxcF9ndi0teUM5RWU0TkJLdkp0b1FuVWNtSUVrTnl6TVBtc2dMT3JjQmNPZ3dRU2RCU1MycGRFTDlVdlFZNFNhZ0pXVC1JVjJ4TnpvY3BKZmF5ZVBfUzBQeHd5N2tiLW51RUFZMEt4RktJVGw0NGM3eVZ0bXJYVlJMSDdWMDhBNDNCWHI5bnppeVRGVlJpYUstTXJHX2VNU25aT2U0dnU3ME45T004QnF2WXZBUEltdGY2Q2pCbHdxWlM1OGxOY3hoTGh2MkVfM2NWZm1sbXFBek1PMU04bXVqVHRXdXV2ejlf0gGCBEFVX3lxTE9DS0FUVlVzbDB4d3dNeGVtUTFTdlJlbTBldE9wMWRqb1BGd0F2RjZHem1OZFZ2Qk9ON1dIZ1c5Wl9kN0szb3BhcnhDemZVUXljaTQ5enlHSG95cExwbjNzSXY0MG1QdjB4STZramMtcGxQcnJKaVZTcTFWTElKbXp5VEY0YVVIS01BVmN5anpoZTNRVnY0OEZ3MUxrUVFTeWt0b0xjZWxlQTBqT0paaHpXX245TjRDWHpjMzlXYTJTeGhPNndIME9SQ3RTV1FqSjFIalQwZTFLWWRWZ2JSWlBXaGZaQ25tT1RreDFtbTZkanB4cXBDWlZ5cXZvUkdvZ3JfSng4QXkxeHJVQ2ZRcGxhQ3RmNW8zY3o4QXhqMXZ2OXlvb3pLY0NjUVJvVE1pTUNtVS1oeWdOYkRuUmtjeDhBY1VqcXlvbm1pdVZ2d21tT1QwR0tZM25weWhpdi00Z2xDUU9sdjlyVVZZdkJUTHRSeENzdkdiQm5DRkE3bHI1SkJZV21fQmQzOG5wYUFsT2tzbGNGRENqa2JBdkdTQmxiOVA0TnlzZmJFb3o2LW5PQUFoVHdfdG5CR0lPNWlRaEJDM2xsTXJ1MGZJSFRUNHB0WXQzSDBfc2J4dUs0WjE0WkhlU1RJN2ctMTRHZ3ZsY2tOZm5meU5hVGNwRUhPSEdnbHc?oc=5",
+      "query": "\"العراق\" \"الكهرباء\"",
+      "category": "weeklyContext",
+      "description": "العراق يستهدف إضافة 3 آلاف ميغاواط لشبكة الكهرباء قبل الصيف العربية",
+      "relevanceScore": 62,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "الزيدي يوجّه بفكّ ارتباط لواء حركة النجباء ودمج عناصره بالحشد الشعبي - العربية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "العربية",
+      "publishedAt": "2026-12-29T11:38:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQdmdGYjc4SVNWWFVlMk1Ca3NFNHE4UGM5V2NtMjhmeUJjLWxNeE5vR3BHNTZpcjV5NUFWMGZzMTh0NDBnT1JaZndIRHNJcVBsc0tZU0VDS3dMOGpzekdnQlFlWnctREpDcV9DcHBBaXRDR3NRSzVJb2NneDRWd25ZcU4ybEhGYnR0cmxPVVd2U1dsVVY2Ql96RzJfSXU3NFRUdGMxUXhuM04yTW9ZVmVnTEdMZkI1LWpVR080US1MSzZSOTcxOG5PTzAycWlndjAyWDBZY3ppTXJCc05GRWVrSTZiRjN4cGlONmZabTB3TTNTbDd2bUtYcWJjYnNnb3JZUlhpc096Sl9kUnVyUDVsN0FUODVmcWMzdTg2dmZpa3RaVG5IRjhYbGhOWGswS2RiZFpJTHZ0bFpMaWppQlcwemtLdnB1ZVUzR0ZYbnJ6cmVZTjRtMFRORlNJU0E3cy1EbmRXWHo3YlVLcVZXeEhJT0N0NTk4ejRuSHEtMDZNVXJTemREaXV4SF9fWmVLLXVOS2FvMDhwT2FMSXZLZ0ZOUTB1TVNmUV94aEZJNlRBRHpVb2hqYXV2WWkwcm9VbUdjcjgxaUtXUzZBUzcwamR1cm8xNnJ2NE9VRkIwWm9SWmVkM3A4bHFNRTRqR0Q4eUpjWjg3dGtCRU83c0d1N0ZYbEtVS044Q0ZkTmpUeVB4WjZjTEIya3J1T01zdzZmbTcxQ0dqaHh5Wk1tUmxaVnVMRnhFMXpSLUHSAbwEQVVfeXFMTXg2OVBfOVRzbGpramNZMjdMZnBPM3dnS0pMMnJrNlBabWJqUWd1QUJfT196bVpTbkQ2V1BVckNma1BVZUVOeFdETVZvWm9adTlsOE50M245OWprM1JoWlVGVE9OZ19peHdyOHdMRHU5Q0E1by1NazRnMDBlTUl6ZEtqdGhBUGhNdHMxbnpKVTRXbWZYc1Y0aklGS0ZjQjFrZDg4MEl4R1JVRnoxdnVxcDlpYnAxaVFVLXU4WTJrd3pmX011eWVWeXU5N0pzZmpHZEFxU2xVSlRGdmZpUVRGNWd0Qktha1prT09NaVVoem5wRktJZ19nSFZhUzRhYUx6cUpUZlpkVHhtY0F4Y0h1aEViTG1OWHdRa3E5azQtYVM3dU1QdEs0d0pjcGhuSDBCb1pZR2QwZHZScURlZ1F1MmI0Y3QtcnFHV09jUnJvakNxMEtjcHhqc3E1dE5jWEtrU2pfdlJjUGo1UER1cXV5RU12aW5RMmpTbWo4TzFtWC1DY051eENDTTktVHVKMjlkV2ZBMVRpcXNIa2hEUkVhQ0FmeTF3NmZZZVcxYTlOc0pVZm5SUTJRUmtjSUVuN1h5UnhjeHFEQU1ydkkwdXI4RldwWnJCdi1kbXVhQWlSeVJGRE5BY1JPUmo1Wkx3Y2x3TGJuck1ialc2ZTJKYjM3U1h4Z2tDM0dvQ3E2QktUVzAxRXctdVJJTHpNdTRLUFU3eTlWWi1FUXJGS1FOUVE3OENaRzQ1OHZHaFJUeWU?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "الزيدي يوجّه بفكّ ارتباط لواء حركة النجباء ودمج عناصره بالحشد الشعبي العربية",
+      "relevanceScore": 54,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 안보/테러"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "مجلس الوزراء العراقي يقرر تعطيل الدوام الرسمي ليومي الأحد والاثنين المقبلين - مباشر",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "مباشر",
+      "publishedAt": "2026-12-29T11:37:12.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQdmhrRWtNb0NvaXB4anp2Ym1SZWtScDNZMnRQVEhRUjRWMG5kNEFzanE3eDJFdEYwZHctMTUxMnRRLWlMZjFPV3hval85SEduWkpLemJMMVNKTFJJWUhfdzkxOG1WRzZQbXpJdmxUdzYtb2I5RDhXNEdHUGZYNDNxWVg2emtJcW5JUWEyYThRT1JwaU9SdzByRTd2ZXlLbXJlYnZvNzhOcjNYS1piTTBwSnhab3U2bktLV05uYmJDMlQzcktCdmNteUN6OUhoczJCU1BxSVdqX2Y0MG9FdWtqbEZBanJBVEFOZGc3R1UzQ2NnbWM3YkF2RWN6X1RNbWxqam1YNEktTkJDeDJTUWI0OWJ6Z001MDRYS3RMb01Ea25nQWFXXzJwVE45UXFxOUhTNlN2ek8zZ1NEWGJGVjM5MVMyamFlTmNPMU4xYXJuU0hlZ01DMW1TbzJPOUp6eU8yc2FOZFhiNjh1THBFdUh2c05BX094SkFreGZ2UHF3RjctNFZJUjdfc0tJcWg5TnM4MG1xLXRHYlBaaUtFZlhrWkE1aEl4UlR2ZXlEVjJzd2NPM1lmdnF1VzVwd2pTTnJFU00tZmN6VEZGR2RBaGRXMEVfZ2RhZGZmVzBvdGJTQkhoUnFteXRSUWk2eGZkX1REWlRlTW1YaTB0dXZZaVQyLUN6RmlOcU1uSUV4d3B0UFhidEdLN19WbWo4bmd0bHlrV1B6cUtPcW91SU9uUkF1Z0huODBqNE5ZWUhZMEw2TW5DTXVqS0tjRU1HUnZnZmM2clJFQkZGMzhFUUIxU2RTaFUyS3E1aG8?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "مجلس الوزراء العراقي يقرر تعطيل الدوام الرسمي ليومي الأحد والاثنين المقبلين مباشر",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "مطار كربلاء.. رهان على واحد من أبرز مشاريع البنى التحتية الاستراتيجية - شفقنا العربي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "شفقنا العربي",
+      "publishedAt": "2026-12-29T08:33:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfa3NHWmZ4MmRwZFBrZXRQYWRHYlZRS1N5MjMzZ3J0c0JVZ0M0OEIxZWZGa3dwNmt3ckhydWQ4N3psa3EtbzNFLWZR?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "مطار كربلاء.. رهان على واحد من أبرز مشاريع البنى التحتية الاستراتيجية شفقنا العربي",
+      "relevanceScore": 49,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "العراق: اتفاق تهدئة بين الحكومة وحزب الله وتحركات لإعادة المستشارين الإيرانيين إلى طهران - مونت كارلو الدولية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "مونت كارلو الدولية",
+      "publishedAt": "2026-12-29T08:17:35.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi5wVBVV95cUxPRUhQanZwY2JSRUhGM2VheFNuY1ZYRG5KbmExWmJJeVRXa3d5djhMZm1aLTBneDJpS24zUV9NX19XN0UxU3RkYWtDR1lRZ3JHckltdE81b1VycTAzVWNKbU1NVGpMYWxVeVZ1dGhxYWdlLVNBdjVZcHlKcFIwWGIzT29DMHN6SldPQmV5X0dWWU5nRWhoeGhMYlM5enY5eFgyckdmM2N5Vk40MzVNLUxDVm9fVVFWVE5UdTZkTmdjWURkdm9yaTltU09mbXRwekZXSUJVOUd2dmN5WnpFWG1ocGNuVnU3NFZRaUp1TXhGSWhZZzdyVUJWR0xTQlNVeUU2R3R1QkliSzJ4dlNyVWhtemoyN0docWdZeWxFUWNOTVVVcFo4dGI3YWtpY2lOa1hHRFBGUjcxamx2cV92cTZyUl9vMndfY0dwTm1hOUxEOVRPRTVfcVZzU0tVQWRMdEczYzJuZ2ZGMG12bHZhbHFPbnNtTjJLNDJjRUR6Y0tXN09VVENfRXJGOUxBQlRiQmFYcnduQUY5aXp1VjJ3V2pCSVliMFlXQ1YtM2tTeUhUS1pObFdydnNQV2Z5eWdpOFVmLXc5ME91TlZReTRFMEJHcTdtaVRGeTQyaW84QjVRU0oxWmRjYXg5RDlTazdqYVJ6U3FydFdOWFhUUWVpVHYwMERscmVGdGlkMGpTd1dsMFJQT0ZFekdpYWluZFcxTlN5Vm81cUF0OWYyNENNcnFROHl0RHNRZk1zQjd1STRhb256ZUxWUEd1Z0JCdGtPelhiVXVUSVlub2F4TWdaSm14dFN4ZlQzeVpLdVVJLURuNmp5THI2OUtVYml4SUVKUlJSVm5FaDd6aXNwbFJjZnhOMmFIbVdtb3c3c3RZTnVOaUkyU3BfcExwWVpoRC1nZWxUZEotcTVTV0dPYnZLcWdwbUw4UENJaW5JSU5nZ3Rob2M1czBSR2lqbFp0VVZyR2lhYld5b2Q4UQ?oc=5",
+      "query": "\"العراق\" \"الحشد الشعبي\"",
+      "category": "weeklyContext",
+      "description": "العراق: اتفاق تهدئة بين الحكومة وحزب الله وتحركات لإعادة المستشارين الإيرانيين إلى طهران مونت كارلو الدولية",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "검색어 보조:이라크 안보/테러",
+        "중동 정세와 이라크 영향"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "بالانفوغراف.. أزمة السكن في العراق - المعلومة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "المعلومة",
+      "publishedAt": "2026-12-29T07:30:20.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNTVBXdmc4ejgzRzlUanhTOFFabXZIMjJNN1RPRHhKTzhVRHFJZVBaaGxnREd4cGtuR0FEWkkzR2dMUnhfeXhPMmVUcDhWMjVXWDF3eGZRRlBYOEllcU5IdHAzWkJ5b2NPT2d4S01lUW5WZTlRTDlWNnJadlVnTVNqb2dqT1Y0dkJjYmxHWUd3bF9QajNpV3Bob3FHaDFoaFkyMHF1cldWRVAzaFZPT2tHZkRaNkJoSWhMY2Mzc0lsRldHMl92MHhHSUV3TmFVTllrVHFHZkdJM3pTakg1YUY1cXIyQk05ekF0ckNpQ0RLeDFIU0hyQXRvaThaSEM5SFJRM1Ftd2x2LXlkdHJRUGY0N19CTEhlQnZDZGxwYVE4LUlNSEREdGZyLTd4QzJWc3JpZGN2bTNFbG1Zdw?oc=5",
+      "query": "\"العراق\" \"أزمة السكن\"",
+      "category": "weeklyContext",
+      "description": "بالانفوغراف.. أزمة السكن في العراق المعلومة",
+      "relevanceScore": 68,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "ما مصير مجلس المفوضين في مفوضية الانتخابات مع اقتراب نهاية ولايتهم؟ - الترا العراق",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الترا العراق",
+      "publishedAt": "2026-12-29T06:58:32.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxNTFM5T29RTVUtV2FhRTNkMjk1U3NrdVNxbEdxUEtlczdIaHhJd25EZHkydTg3X1RaNk16Y3NlTW1PZ3dEaDN6TC1PMVZSRlIyb0JrUDB4NFN1UV9UUHp4Sjl3MThQLXhQcHJfWE5jTHp3TEt5Qk9pUFdKbUxURkdaV0MzM0dxLUdjSlNBM3NYN0RLbUdtMmZyY0E0S3R0Y0RYYldQN241RmRRUW1yUThleWZ4VjhEQ3l5NzFnenRoMzBlVndoelNuUmZCdlJoSEZSRnpJQ1BqMGp4cWlnd2ZtTDhVOW5ISm4xcURIUEdDRTZ4TDhMSHBTRGlsLVNnd3hpUVF5ZkVyQURFSW84NEFYRVJkc2lDTzNDSU9iSTliSVhIcXRnQkZ4S1otdUFIRVZUR1RkZ1ZDczhXRzdzdk5ybVlGYjdLcXlEbzNRT0dGd3ZyTzZ1aUtnSXBnYWNaQWZmY3NVWHpKZC1EVzFhd2s3VGtuMlY2QjRaYjlIQ2ZPejNzWG1HMWN4emVyRVBWLTRYbTdMc204VXd3Uk85LVNtX1NNSHptQmJueTdPTGJFbkttS28tQWJiU21vQi1kRlNPU2ZkVjd2X2o1NmxlVEZHS1A5R1Rqbjd1QjU3RjQ0d2lWMUl6V2ZSRl9SVjRkQmsxTTFNNkRBX1ZhYWdmMHFyclBRSC1CVG9fcVZuYThodW1fMVVsNjVmY0RoSjN3dGUzTW1QUGZzelh5NGhWR3BUbUtBNG1MQ05DZjFpV1JpWGxhSXdjNFpHUHJpd2FOWlZnSlZkeU5TRkhsbVNwamRSNjVKcWRYcllGSllweGFsRWRCRDl4c1A0MnBlMEtQUWpzMm9FVV9kMjNYRG1XWUY1Z19vV2Y4R0I5UEg1ejJ6alA?oc=5",
+      "query": "\"العراق\" \"الانتخابات\"",
+      "category": "weeklyContext",
+      "description": "ما مصير مجلس المفوضين في مفوضية الانتخابات مع اقتراب نهاية ولايتهم؟ الترا العراق",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "الإطار التنسيقي يبحث تنويع صادرات النفط وملف الانتخابات وسبل الارتقاء بمستوى الخدمات - وكالة الانباء العراقية (واع)",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-29T01:33:08.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96Qkllc2NOTl9jTGk3ZllHbWp2UnVkaW9MNzlpYkZQSkp6NmtyellmeV9lS3JFS0ZJNTNEM0JPSE4tQXpLNXBWQ0dXWDZlaF9lcVE?oc=5",
+      "query": "\"العراق\" \"الانتخابات\"",
+      "category": "weeklyContext",
+      "description": "الإطار التنسيقي يبحث تنويع صادرات النفط وملف الانتخابات وسبل الارتقاء بمستوى الخدمات وكالة الانباء العراقية (واع)",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부",
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / ‏رئيس مجلس الوزراء السيد علي الزيدي يلتقي شيوخ عشائر ووجهاء سامراء وبلد والدجيل بمحافظة صلاح الدين. - Facebook",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Facebook",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxQc0xyaWtmbTNsdjFzTlI3cmJFQl83RU1mY21YQ3ZMVk05SEZtMFZQZjl0U3oyVGZEQUlSd0dUbzJUUWRaNnJaRjMtSEwwcmZRbG56LUMyMGQxRm56UVNKTENaYkUwZmFuNnp1NTlOUGY0VVYtbGZRM3RrV29IaC1KVEkxdXA1UGJvZHdYTnFrNDdFSWRlRGFlcUFHTXF3U0wtNlZLR2N2QmxVZGZEZTBMcXVMUG1xRnpBV25pZ2QtMWNPRWZpOXQwakFUeF94bzB4eDZDb19lMF93T1l6Wm5IR053YllodmNYVXpfTDY3eHpaQzRrUEp2eUhOeVRsanlEb3ptWEFqaG9yWjF1MWMzTFZOMW9yelNXTjdOSHkzZ2U1T1lPSkVzY3dHOV9tbHRONHZiNFltcGc1VWF4T0FYbDB6bEhzZHJkUlhLanV6TUp5VWt5UTE0dnF2QXl3Q19XUG9SYlE5eExOU3RCeGpBSDVqa0dOdHFEbnNDVDVnRzVRbFBSQ0h4aFlmY2dGdFQ1NG9BZUFkSHlicmVqQnVTbWI3Z1B3dmhRM2FKWFRaUTFoeXFBczdZQzNDSGZpNzBZaS0xdGlUN1d3dWQtcmRYbi1hV1FBNFRmVVd4bzFhQm92bkZVakM2Z0RBdFpOYVkycktCT2xyTkVrNjhkazJ4MUdkd2I3WmVvYkNQdGdHRmFSbXhfblV3WG5rYjg1dl9PVG0tQXlJaEdwZnhuVjdlbHZuRjcwZHhldUFzUHhzaEVIRE1ZbVFVck1XenFkWGh2QXEycmV6T0tFcFZzcTVKOTU3WHFYaWhOMGt4WkpaSnM5dnpSemlfemItZXJnQ0JrSlZBdFBSZmNQYzR5dlZTNFowNA?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . بالفيديو / ‏رئيس مجلس الوزراء السيد علي الزيدي يلتقي شيوخ عشائر ووجهاء سامراء وبلد والدجيل بمحافظة صلاح الدين. Facebook",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل محافظ الانبار. - Facebook",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Facebook",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNcWxHTURJY3A0U0lMRUJ6RUk1ZzdMWld6V3BReWJobjRBRm9lSE13YmRNNW5reGRuU3pvQmZQTks4V3hUWG1pYkpYOGdVWFlhSUVTdjhlaVhlWWs4ZjFCZUZXeXFONUl3QzhRM19YQ2w5SUVyLXZ1XzZMOTdsblkyeGJXS3E1MzNqSGJKNEVZcmZYeDEwaGxuVlhfaTVrTE84R1FKWVpzeS1Cb2NjVmZ0LVRtNV91NTJidWFQMlk4T3RwN3gyQnZZWFF3M1I3VjVIZmtqYjdKVFJBMG16NWx6ODdTUXZHeFpKWTlpLUNjUzNUZzIzbDU1X3MxSkE5VHh5SEgtaHpUQ2cyQVYxcjBSUmtSTnFpMHF0SWZyOWYxNmdCWFNwcWVSUVlaekUybmdkS2F2d2Z1Y1lEYXhOZmJMR21mVEFvdTRiN3NJWUtVNUZqUmc0bGhTZXpVLUM1RXB4Z0lSWnlfR2ZnOVRramtZT2JIWmw1OWJBVTh0ckpONjc3ZUFUZG4yWW5iT1BIUV8wVk5iX1c3RFZWdG9lSkpxMUFTbHBhNlp4Q1k2d1d0UmRnU0UwbnNaN3hXRldHRklyTjRjdXF1bkRKQnF2MkZwYUR0OUstNXZzaWltV2V0QWVkczRTNnNnNm1hMllZZkhGVUpSNnljUDhZMElieXhsWHg3dm9fOVpVcVE5cDhac1M3SUZ1cHd1SFRqU0JNLWlYT253REFkMXpNRTA1QWdNWk1aZHktd3BHLTRvMFExekxHNTZEaC1HaEhDWG1mOU0?oc=5",
+      "query": "\"العراق\" \"مجلس الوزراء\"",
+      "category": "weeklyContext",
+      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل محافظ الانبار. Facebook",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "طريق التنمية بين وعود الانطلاق ومعوقات التنفيذ.. من يدير الممر الاقتصادي؟ - جريدة المدى",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "جريدة المدى",
+      "publishedAt": "2026-12-08T21:15:46.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zMkRhMVFIVUdaZHFsMXdxckw4bllaRmVfMmVaeHk1WDBUU3U3VkJFYXNDSnlCWmdELXd5N01WUUgtY0lPa1E?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "طريق التنمية بين وعود الانطلاق ومعوقات التنفيذ.. من يدير الممر الاقتصادي؟ جريدة المدى",
+      "relevanceScore": 49,
+      "priority": "watch",
+      "matchedRules": [
+        "검색어 보조:이라크 경제/유가/예산",
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "المكتب الاعلامي لرئيس الوزراء العراقي. . فيديوغرافيك: مقررات جلسة مجلس الوزراء الاعتيادية الثلاثين، والتي عقدت برئاسة رئيس مجلس الوزراء السيد علي فالح الزيدي في محافظة البصرة. ••••• المكتب الإعلامي لرئيس مجلس الوزراء 2- كانون الأول-2026 - Facebook",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Facebook",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxOUlViX2F2QVJJLTRXVjRtYmQzMHpYbElKMGdtNmZCRTh5Z1dSMVhMYU9PbXdKNmY4a1hXX3RncjRTSHM0NnpaUHpndzdXRlUtbG9jWnE2bnNMQURYdFVVb0wyZ2dTMVIxcF9RdUl4ZWlRZllyTjF2Rmg1Y3Ytb21EeFFWUnpicWJubEtzSzhxR0hVM2l1ZjhodHppNnA5X2lIOTlDbkxpWWtGbHNLc05xRXhiQ0JwRlJBdnBFMjZoTHBaOEQ0LVRSWW44ZjgwVHJpV010YUd5dHVCZEU3bGpULTdsMHZ2RklZY1RSdnNzWTA4MUFjMmVjYVBZbllDQldGYThUcXAyLWlxQ0x5WURKbFpsa05YLUdzWjBIa0ZGWFJ1cW1PY2hmYml5YUcwMzljV1lad3R6amo1RW9kYVZOSVV0d1VLWm9vcVlXYzV0ZTRUZzlhaVlxU0s5U3NBWlMxanBkYkVSQ3lRdF9Qc09vczRkSTAtbGhvbWprMHY3cE1kMWJXQ3NINFRWM0hBd293c0ZlVEQyYURaYnJQRWc4Y25VSUhqdVJYTi1QOVlTM1VqZWdoUzFuRUFnNFdLZVQzZ2ZyZ0FoTkMyN1RXTDlES0RkaUFmeUR3dEJZTlpRQmQwZFp4aFA0Uk9Wd09nMnRfdkREZUtQb2FLNzFsQU5MOW9MLWFldll2TjVqT3A2ejVVSmNnNkt2a2doSlF6OUNsMmVFNkZIaS1UVlBSaEU5ZFd0SC1UTnNCNU5NZzdDaXhvZ0MzM09wVlhCcUtRakNJNHVwTUpIcGhnUFFBbWtONnEyd3BqTnVFT1p4RFlYbUVhaW5MMXppd2RBOG5HaFJwcHpCMWtIYThsM0NacTJUb19rbTh4cHF0czNSX0U3NHQ?oc=5",
+      "query": "\"Iraq\" \"Council of Ministers\"",
+      "category": "weeklyContext",
+      "description": "المكتب الاعلامي لرئيس الوزراء العراقي. . فيديوغرافيك: مقررات جلسة مجلس الوزراء الاعتيادية الثلاثين، والتي عقدت برئاسة رئيس مجلس الوزراء السيد علي فالح الزيدي في محافظة البصرة. ••••• المكتب الإعلامي لرئيس مجلس الوزراء 2- كانون الأول-2026 Facebook",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يطلق العمل في مشروع محطة تحلية مياه المركز في البصرة. - Facebook",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Facebook",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxPemtpUVdXZTI1a1duNVJKWW1RLVpWcnRKd2swUXM3UkNWelcxRmdYM0gzMG5SQnpZME5QVTZBTGVBWGtEelhpM3dwYWdiQmEwaWFXdHRzNm4tNXREQWpqLWdYNnNLWktDVjhuVjd6X2tyMGRMRDA1Q0ktYlZMemNKd0oyazE2dndJUVlPWXE2cHY1ODRHQmRFNkg5SWNLcjdXLTFGNGN0ZXIxVWhQc0xhbV9HRFFjaXY0ZkxXQ3hsOFR0RV9kSUhOM1QyVmVibHljWHRtU3lUNGpJOTUxUnhLSWhobjNuWmlRVm5oTEozUUZoNVM1RkZFZlkyMTVUU20walBxWWhhNnZIMFpVdXZiY3VPUjlHNm1rNTZQdVlOS1pVZWxrRkJncmNWb1hMVjA5WHJMaFpOREdTWGl5OEVfSkZEU25RUXVWUHVuU05uSExFdURMVm42Q1BQYWhJRldYSDdRWGpjWkV0eGRjYUoxaWJCR2hkUlNCazZMeWRXdGJGTjhNeW1GX19LUU9RVkYtQ2VhUHVJYjRjZG15SEsxSTVOaE5mNEJQNWVjcHJWUFZVTVEtQVJRNW15bVREN3ljdG5URlI0SVVXRXBGcmtDakRUdHJPaHlfdFNsOFhBb1NUbGJETUlOTDFBdGxWN0kxZGUxanJsTUcwcVlnR3NSM1lWcmExU2tITU5hLW5kckdFc09FaGN1ZS1ZclE2MzVJLU5rcWpNWTZwby15bl84SU5TWFlkNHZNY1p3MlRPeG5aYlVLSnM5UW5CQkkyQkNROW5DMGpSYnFhTkNmc1Z4RElucVRRYTRzczMyczhrN2RBblRIR2RSQklUajYwVnpwWUR3eGJ0MFdFWU1v?oc=5",
+      "query": "\"العراق\" \"الوضع الأمني\"",
+      "category": "weeklyContext",
+      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يطلق العمل في مشروع محطة تحلية مياه المركز في البصرة. Facebook",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부",
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "الهلال السوداني يفتتح مشواره في دوري الأبطال بتعادل سلبي - www.ajnet.me",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "www.ajnet.me",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPcGkxZDEzVnd2WmNvWV9Nd3UwMmlhci1XajZTd3lvSHlEdWJRaUlqRHRjTndUY2R1SnZVQnRlZHBrREVxM0JNTFNwU1gxUmU1aVhRbC1XNHU0c1NESE54UmM2cHZ1UG1DR2JhZXhrLTA2MnpiYWpQSS0xSVVIT3Q2ZW9XRlktUXNIbFF3dDhaRU1CWW12dUJPTHdnNXVOWTF2djFmeVQwSlozd2JnZ3YtZlJuUHRTanQ1Z0dIcE5iOHVCZEpiTVk4ZjJrWDM4ZVFtREtjSXM4VHlVNVBBX0pVYnBSOEZxSnBuQ1B1TFM1U1ZpMGpBRVhEM3FYaGhxaklmNGltN19FM3lkM240aWlueGxrMXRSOFNLRHN0VWtiMEhYeWk3c3Z5X0tYZkktalF4aVlERlJESlJCQ0k1U2NyYnZydV84Y2swVEU5VmtB?oc=5",
+      "query": "\"العراق\" \"السوداني\"",
+      "category": "weeklyContext",
+      "description": "الهلال السوداني يفتتح مشواره في دوري الأبطال بتعادل سلبي www.ajnet.me",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "من هرمز إلى الانتخابات.. كيف تحوّل إيران ضغوط الحرب إلى أوراق تفاوضية؟ - الجزيرة نت",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الجزيرة نت",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNRVJydE0wOG5jbXNXeWNZM01iSl9UY21IR0xWYlVkRERjYU1zU1IyTlFKUHdGWU91czBMM2txZUN4VjhXZHVCWHZjemJqNTFXcTNMQ3drd2kxcHpTWGNEdktrR0ZfM0l3SFJuWmxLUkI5SkN4enl2M05UcnJseUtzejRHaXJsUFJQRDZZM2l6UmRLUVdxMzBNcXpEQUxPbE84eEZSQmh3XzlNSUVMRVZ3TnVPbmE0bkROc0Z5TEhNNk1jYzZFWUduZEIxSnZ2SFhwR25mYWxEUHVPbkNFWTJRQWF0aGRvcDJOOWlRNEtXcHpTa2hvRDVxUlJzZVZzYVpBQlJtb080ZmQ2UjBnYVBZOHBUX3dXWWl1ZEVySlB2LVJPRUdnZ0d4Y0lQZUhSNW5kd01nSHpIMHFoUnpxdl9MRWFXRVluV3Z3VWdybElXaTNwXzBm?oc=5",
+      "query": "\"العراق\" \"الانتخابات\"",
+      "category": "weeklyContext",
+      "description": "من هرمز إلى الانتخابات.. كيف تحوّل إيران ضغوط الحرب إلى أوراق تفاوضية؟ الجزيرة نت",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부",
+        "검색어 보조:중동 정세와 이라크 영향"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "نقل النفط العراقي إلى تركيا.. ماذا أعدّت بغداد لاتفاقية جيهان الجديدة؟ (مقال) - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPTjBRTEw3UmtQVEVMVS1RM2RkVUstbmFQVFBKaEROeDh3Zzl2NmlMcUQ1Z1hySVQwS01wR09waHZQc3l4dnVKQVhfWXJEZFAxcVE2a25OQzdsdHFiT2IwWENTZjFkWkM1Yy1UY0NhQnBCSzMtMWYzT3hmU2s0NUxMcEFPYjdoNVVVNjRSWF9XSWRHT0VDaXdEOUdiOS1wbVVkbFFENEhVUDFZLUdITVJ3R21QNUlyX0dETExrUFNwYi1PM1d1WmdtaG5wZTU1cm5ZTE9hVnh6T0p1LXpVSEx0RTB2YkpER3FpVWF3YlRBQ2hUckUyXzAxYU0wc3dubEJNZjdnYXE2RXhEVndId0pjdXdYenBMOXR1YTNWMVZEa21tM3pZTU1aQ3BMSzJSUnBSbXJ3LV9fSkhJb1huSWJiLUFQWk81WFRwX3JCR0tR?oc=5",
+      "query": "\"العراق\" \"مشاريع البنى التحتية\"",
+      "category": "weeklyContext",
+      "description": "نقل النفط العراقي إلى تركيا.. ماذا أعدّت بغداد لاتفاقية جيهان الجديدة؟ (مقال) الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+      "relevanceScore": 62,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 경제/유가/예산",
+        "검색어 보조:이라크 건설/주택/인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "العراق.. عجز الموازنة يتجاوز 36 تريليون دينار خلال 9 أشهر - rudaw.net",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "rudaw.net",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxOdE5KOVoyZXY1U3dLSW5rdk9IMWdydHJZZm5VdjBUajhtdE5oalY3bGZrSGk4bFAzZmwxZmQ3WHJfWHRpODN1My03MURLOWpLWGg1V3o1VFQwdTBDNVNMMVcyeS1zUDVZejRNR29Fdmp1d3V6QWlBeU5wTDVfc3VWaGdnNzJlMHdvTGdfWW9UcW92X3Z0SUZla0E3Y2w1M01mMG9QUC04em5vUFgzWFJWQjZfZ0JDT2hCclRwbVcxaGFHMUJVcU5xS2g1Sm5iTXV0MFVkUkpGUWZUODBqZ3lhWTJrVm5lSXlDRURMamRsZGJoczFmc25ONlJuOUxhREZwWElfYThiVU9Pb0piMnFtRkZua1RpUGJlZmFxTXZPdFlDX2lpV3NFZE1KdUU3MHduVXNaNFVURVNCM0VSY0F3V0tuZzJCblNwY1F1ejZ2WU9PdGtFd0o3SmJydWh6ZmlvVDlBUzhEQXhjMGt5Z2hLWUtJZ1hVOXFWUGFjVGQxTkd6NjA1VGh0VVBaOENfd1U4LUliOHpmSFpZTmRkeUNrSEI4LUhHV0NGSFE5eWZHM1VtdmR5VjNacG5CT0JiS2I1Sm9MTGFlTi1ZTHF1eFIzeA?oc=5",
+      "query": "\"العراق\" \"الموازنة\"",
+      "category": "weeklyContext",
+      "description": "العراق.. عجز الموازنة يتجاوز 36 تريليون دينار خلال 9 أشهر rudaw.net",
+      "relevanceScore": 62,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
+    },
+    {
+      "title": "بالفديو / وزير التجارة يستقبل وفداً من مجلس العموم البريطاني لبحث تعزيز العلاقات التجارية والاقتصادية بين البلدين - Facebook",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Facebook",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPZzJVdmNOSzhpZGhneFllcEtaYjEzaThMQUo5Y0RLT2dEQmktSFBxZU5XWDczQ2FORi11NWd1ejhySXVWY0tRck95NERfZ201UHljbHpNbmRYZnFveU15X0NhdlBZUDluQjlzRnAzdkx4YVlsMGl6Z1JYMUV1RlNTaXVLdWpPRVVSbGxGWUtwTGh4bTZVTGdnS0JZd2xHTHhyNmljZld5RXpod3FSLVg5Q2k5VzJzSFZFLWpweVE5NmR5UVFLY25BaElROXQ0aTBhVW5vUmt0SkRNZjVMbXhpQlp2Unk4Z0Vab0w1eVpGRHZGb0lESEhlaV9QMzFPRHlmN1FCVmJxenJPZ3d4YTRNeEhfSlNNUWVCTXJCZDJ4Y3p6QXFvWFVSMm0tbjNLUllaaHByZzR2WU9mWUFvamxnNmdfZFVXUEdGOVd1NG8tdlFWNms2RWVlaFBYWE5BbWozb1JiMlMtYnM1Q3VUTGdrcnFkU1Fqem9UQ1VSVDB0X3htTXNZbDByakVDTW1hbjZ3UWZDZW1VTGFUeG56VTNhQVdxT2NJbUh5ajQyUGdEbHBhd0NUZDN2UXN2Z0dWUjlPa2pKYzJnU09yejJodFFJT2VpUW1lakphVVN5eldxSFlwYzNBdzVsMGJUVUlpQ21hQjV5dTZ5VjNCOXhkbHpadVlhZWRLNkdiRzRXZEZuMWxuT3lCMlFScVUtcXd0aTNUTmI0MGxLMHFKQ3lxejZsaEhaZFozZFM4VGRyV0JubzhFSGJBWnVoTmVfQ1RNZlp6SmFaSTd1MFI5VHIweVN4SXhuTHFKSUZTbmhqTmozQTFvUVZwTzdVLUJ0Yy1SeHRUVVU2Y3lhLUJBLUtNQzc1c2Y5dE5uZVZMbXN1MEZtWHZZQ19u?oc=5",
+      "query": "\"العراق\" \"السوداني\"",
+      "category": "weeklyContext",
+      "description": "بالفديو / وزير التجارة يستقبل وفداً من مجلس العموم البريطاني لبحث تعزيز العلاقات التجارية والاقتصادية بين البلدين Facebook",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "검색어 보조:이라크 정국/정부",
+        "검색어 보조:이라크 경제/유가/예산"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T15:40:17.891Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T09:47:16.894Z",
