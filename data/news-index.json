@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-29T07:38:11.039Z",
+  "generatedAt": "2026-12-29T08:42:56.707Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
-      "count": 954,
-      "generatedAt": "2026-12-29T07:38:11.039Z",
+      "count": 957,
+      "generatedAt": "2026-12-29T08:42:56.707Z",
       "status": "ok",
       "incremental": {
-        "reused": 348,
+        "reused": 341,
         "aiProcessed": 0,
-        "added": 0,
+        "added": 3,
         "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 606,
+        "retained": 613,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-12-29T06:36:44.358Z",
+      "lastNewArticleAt": "2026-12-29T08:42:56.707Z",
       "apiError": "",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 0,
+        "rssRecovered": 1,
         "sourceFailed": 0
       }
     },
     "overseas": {
       "file": "data/overseas-news.json",
       "count": 1451,
-      "generatedAt": "2026-12-29T07:38:11.039Z",
+      "generatedAt": "2026-12-29T08:42:56.707Z",
       "status": "partial",
       "incremental": {
-        "reused": 176,
-        "aiProcessed": 10,
+        "reused": 175,
+        "aiProcessed": 15,
         "added": 0,
         "changed": 0,
         "excluded": 1,
-        "failed": 10,
-        "retained": 1275,
-        "pending": 10,
+        "failed": 15,
+        "retained": 1276,
+        "pending": 15,
         "deferred": 0
       },
-      "pending": 10,
+      "pending": 15,
       "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
       "apiError": "expired_secret_key",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 3,
+        "rssRecovered": 0,
         "sourceFailed": 0
       }
     },
