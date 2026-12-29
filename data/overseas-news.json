@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T10:38:33.425Z",
+  "generatedAt": "2026-12-29T11:42:49.282Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -86,8 +86,8 @@
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -95,8 +95,8 @@
       "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -209,6 +209,15 @@
       "afterFilter": 3
     },
     {
+      "query": "\"شركة هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 7,
+      "afterFilter": 3
+    },
+    {
       "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
@@ -216,15 +225,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"شركة هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 7,
-      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Bismayah\"",
@@ -245,15 +245,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 10
-    },
-    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -263,12 +254,21 @@
       "afterFilter": 10
     },
     {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 17,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"مجمع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 4
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 6
+      "beforeFilter": 12,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 4
     },
     {
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 19,
       "afterFilter": 6
     },
     {
@@ -421,24 +421,24 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 12,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
     },
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -479,15 +479,6 @@
       "afterFilter": 11
     },
     {
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
-    },
-    {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -497,16 +488,34 @@
       "afterFilter": 18
     },
     {
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 13
+    },
+    {
       "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"Iraq\" \"residential project\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -518,17 +527,8 @@
       "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Iraq\" \"infrastructure project\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"حيدر مكية\"",
@@ -596,21 +596,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 2
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 2
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
       "afterFilter": 2
     },
     {
@@ -636,7 +636,7 @@
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 318,
-      "afterFilter": 22,
+      "afterFilter": 24,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 1
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 8
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 10,
-          "matchedCount": 3
+          "matchedCount": 4
         },
         {
           "id": "hathalyoum",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 4
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 167,
-    "aiProcessed": 26,
+    "reused": 161,
+    "aiProcessed": 33,
     "added": 0,
     "changed": 0,
     "excluded": 0,
-    "failed": 26,
-    "retained": 1284,
-    "pending": 26,
+    "failed": 33,
+    "retained": 1290,
+    "pending": 33,
     "deferred": 0
   },
   "pendingArticles": [
@@ -69544,6 +69544,197 @@
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
       "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "وزير العدل يوجه بتدوير مديري التسجيل العقاري في بغداد ويحدد معايير لتقييم أدائهم",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T11:47:14.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333966",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / وجه وزير العدل خالد شواني، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية في التقييم، إلى جانب مؤشرات تنفيذ برنامج الدائرة\". وأشارت الوزارة إلى أن الوزير وجه أيضاً بتحسين بيئة العمل وتطوير البنى التحتية للمديريات، وتوفير الأبنية الملائمة، ولاسيما المديريات التي تعاني من تهالك بناها التحتية. وأكد شواني، بحسب البيان، أن \"وزارة العدل ماضية في تنفيذ البرنامج الحكومي ومشروع التحول الرقمي، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين مستوى الخدمات المقدمة للمواطنين\"./انتهى8",
+      "cleanText": "بغداد/ نينا / وجه وزير العدل خالد شواني، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية في التقييم، إلى جانب مؤشرات تنفيذ برنامج الدائرة\". وأشارت الوزارة إلى أن الوزير وجه أيضاً بتحسين بيئة العمل وتطوير البنى التحتية للمديريات، وتوفير الأبنية الملائمة، ولاسيما المديريات التي تعاني من تهالك بناها التحتية. وأكد شواني، بحسب البيان، أن \"وزارة العدل ماضية في تنفيذ البرنامج الحكومي ومشروع التحول الرقمي، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين مستوى الخدمات المقدمة للمواطنين\"./انتهى8",
+      "articleLead": "بغداد/ نينا / وجه وزير العدل خالد شواني، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية ",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / وجه وزير العدل خالد شواني، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية في التقييم، إلى جانب مؤشرات تنفيذ برنامج الدائرة\". وأشارت الوزارة إلى أن الوزير وجه أيضاً بتحسين بيئة العمل وتطوير البنى التحتية للمديريات، وتوفير الأبنية الملائمة، ولاسيما المديريات التي تعاني من تهالك بناها التحتية. وأكد شواني، بحسب البيان، أن \"وزارة العدل ماضية في تنفيذ البرنامج الحكومي ومشروع التحول الرقمي، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين مستوى الخدمات المقدمة للمواطنين\"./انتهى8",
+      "originalTextLength": 1211,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "مجلس الوزراء يعقد جلسته الاعتيادية برئاسة الزيدي | هذا اليوم",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T11:18:59.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://hathalyoum.net/articles/4291767",
+      "query": "iraq-media-site:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع عقد مجلس الوزراء اليوم الثلاثاء جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي. وقال المكتب الإعلامي لرئيس مجلس الوزراء في بيان تلقته و.. بغداد – واع عقد مجلس الوزراء، اليوم الثلاثاء، جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي. وقال المكتب الإعلامي لرئيس مجلس الوزراء في بيان تلقته وكالة الأنباء العراقية (واع): إن \"مجلس الوزراء عقد جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي \".",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "بغداد – واع عقد مجلس الوزراء، اليوم الثلاثاء، جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي. وقال المكتب الإعلامي لرئيس مجلس الوزراء في بيان تلقته وكالة الأنباء العراقية (واع): إن \"مجلس الوزراء عقد جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي \".",
+      "articleLead": "بغداد – واع عقد مجلس الوزراء، اليوم الثلاثاء، جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي. وقال المكتب الإعلامي لرئيس مجلس الوزراء في بيان تلقته وكالة الأنباء العراقية (واع): إن \"مجلس الوزراء عقد جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي \".",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد – واع عقد مجلس الوزراء، اليوم الثلاثاء، جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي. وقال المكتب الإعلامي لرئيس مجلس الوزراء في بيان تلقته وكالة الأنباء العراقية (واع): إن \"مجلس الوزراء عقد جلسته الاعتيادية برئاسة رئيس مجلس الوزراء علي فالح الزيدي \".",
+      "originalTextLength": 270,
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "شيوخ وسادات ووجهاء ومثقفو محافظة ‏كربلاء المقدسة،يصدرون بيانا يدعو الى دعم حصر السلاح بيد الدولة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T11:01:43.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333956",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية كربلاء/ نينا / نظم شيوخ وسادات ووجهاء ومثقفو محافظة ‏كربلاء المقدسة،وقفة في مقر مكتب مجلس النواب في المحافظة اليوم ألقوا خلالها بياناً يدعو الى دعم حصر السلاح بيد الدولة، ألقاه بالنيابة ‏عنهم الشيخ الدكتور عباس ناصر حساني.‏ وجاء في البيان: \"نتابع باهتمام بالغ، ما آلت إليه الأحداث على خلفية ما يُطرح تحت ‏عنوان حصر السلاح بيد الدولة، وإننا إذ نعرب عن خشيتنا من تدحرج هذه الأزمة ‏نحو منحدر خطير، ندعو الحكومة العراقية، بوصفها المظلة القانونية والشرعية ‏للدولة، إلى التعاطي معها بروح الأبوة والاحتواء والحكمة، وتجنّب الانجرار إلى ‏مواجهة بين أبناء البلد الواحد، في نزاع لا رابح فيه ولا منتصر، والخاسر الأكبر هو ‏العراق\".‏ وأضاف البيان: \"نطالب بأن يكون الحوار، والحوار وحده، هو الأساس في حل هذا ‏النزاع، فالطرفان من أبناء الشعب العراقي وأبناء هذا البلد وترابه، وكل أطراف ‏النزاع قدّمت، ولا تزال تقدّم، دوراً في الدفاع عن العراق في مراحل زمنية متعددة، ‏في مقدمتها مواجهة الإرهاب، وتحرير الأرض والعرض\".‏ كما دعا البيان مجلس النواب إلى الاضطلاع بدوره الدستوري المرسوم له، بوصفه ‏المظلة الشعبية والسلطة المنتخبة العليا في البلاد، في التدخل العاجل لمنع تفاقم الأزمة ‏وانزلاقها إلى ما لا تُحمد عقباه، مطالباً رئيس الوزراء بأن يبقى القرار عراقياً ‏خالصاً يحفظ مصالح العباد والبلاد، وأن لا يكون العراق طرفاً في الصراع الإقليمي ‏الدائر.‏ وجرى تسليم نسخة من البيان إلى مدير مكتب كربلاء المقدسة عباس فاضل الگمبر، حيث طالب الشيوخ والسادات والوجهاء ‏والمثقفون بإيصال نسخة منه إلى ممثلي كربلاء تحت قبة البرلمان، وإلى مجلس ‏النواب العراقي والجهات ذات العلاقة.‏/انتهى",
+      "cleanText": "كربلاء/ نينا / نظم شيوخ وسادات ووجهاء ومثقفو محافظة ‏كربلاء المقدسة،وقفة في مقر مكتب مجلس النواب في المحافظة اليوم ألقوا خلالها بياناً يدعو الى دعم حصر السلاح بيد الدولة، ألقاه بالنيابة ‏عنهم الشيخ الدكتور عباس ناصر حساني.‏ وجاء في البيان: \"نتابع باهتمام بالغ، ما آلت إليه الأحداث على خلفية ما يُطرح تحت ‏عنوان حصر السلاح بيد الدولة، وإننا إذ نعرب عن خشيتنا من تدحرج هذه الأزمة ‏نحو منحدر خطير، ندعو الحكومة العراقية، بوصفها المظلة القانونية والشرعية ‏للدولة، إلى التعاطي معها بروح الأبوة والاحتواء والحكمة، وتجنّب الانجرار إلى ‏مواجهة بين أبناء البلد الواحد، في نزاع لا رابح فيه ولا منتصر، والخاسر الأكبر هو ‏العراق\".‏ وأضاف البيان: \"نطالب بأن يكون الحوار، والحوار وحده، هو الأساس في حل هذا ‏النزاع، فالطرفان من أبناء الشعب العراقي وأبناء هذا البلد وترابه، وكل أطراف ‏النزاع قدّمت، ولا تزال تقدّم، دوراً في الدفاع عن العراق في مراحل زمنية متعددة، ‏في مقدمتها مواجهة الإرهاب، وتحرير الأرض والعرض\".‏ كما دعا البيان مجلس النواب إلى الاضطلاع بدوره الدستوري المرسوم له، بوصفه ‏المظلة الشعبية والسلطة المنتخبة العليا في البلاد، في التدخل العاجل لمنع تفاقم الأزمة ‏وانزلاقها إلى ما لا تُحمد عقباه، مطالباً رئيس الوزراء بأن يبقى القرار عراقياً ‏خالصاً يحفظ مصالح العباد والبلاد، وأن لا يكون العراق طرفاً في الصراع الإقليمي ‏الدائر.‏ وجرى تسليم نسخة من البيان إلى مدير مكتب كربلاء المقدسة عباس فاضل الگمبر، حيث طالب الشيوخ والسادات والوجهاء ‏والمثقفون بإيصال نسخة منه إلى ممثلي كربلاء تحت قبة البرلمان، وإلى مجلس ‏النواب العراقي والجهات ذات العلاقة.‏/انتهى",
+      "articleLead": "كربلاء/ نينا / نظم شيوخ وسادات ووجهاء ومثقفو محافظة ‏كربلاء المقدسة،وقفة في مقر مكتب مجلس النواب في المحافظة اليوم ألقوا خلالها بياناً يدعو الى دعم حصر السلاح بيد الدولة، ألقاه بالنيابة ‏عنهم الشيخ الدكتور عباس ناصر حساني.‏ وجاء في البيان: \"نتابع باهتمام بالغ، ما آلت إليه الأحداث على خلفية ما يُطرح تحت ‏عنوان حصر السلاح بيد الدولة، وإننا إذ نعرب عن خشيتنا من تدحرج هذه الأزمة ‏نحو منحدر خطير، ندعو الحكومة العراقية، بوصفها المظلة القانونية والشرعية ‏للدولة، إلى التعاطي معها بروح الأبوة والاحتواء والحكمة، وتجنّب الانجرار إلى ‏مواجهة بين أبناء البلد الواحد، في نزاع لا رابح فيه ولا منتصر، والخاسر الأكبر هو ‏العراق\".‏ وأضاف البيان: \"نطالب بأن يكون الحوار، والحوار وحده، هو الأساس في حل هذا ‏النزاع، فالطرفان من أبناء الشعب العراقي وأبناء هذا البلد وترابه، وكل أطراف ‏النزاع قدّمت، ولا تزال تقدّم، د",
+      "sourceContentLevel": "body",
+      "fullText": "كربلاء/ نينا / نظم شيوخ وسادات ووجهاء ومثقفو محافظة ‏كربلاء المقدسة،وقفة في مقر مكتب مجلس النواب في المحافظة اليوم ألقوا خلالها بياناً يدعو الى دعم حصر السلاح بيد الدولة، ألقاه بالنيابة ‏عنهم الشيخ الدكتور عباس ناصر حساني.‏ وجاء في البيان: \"نتابع باهتمام بالغ، ما آلت إليه الأحداث على خلفية ما يُطرح تحت ‏عنوان حصر السلاح بيد الدولة، وإننا إذ نعرب عن خشيتنا من تدحرج هذه الأزمة ‏نحو منحدر خطير، ندعو الحكومة العراقية، بوصفها المظلة القانونية والشرعية ‏للدولة، إلى التعاطي معها بروح الأبوة والاحتواء والحكمة، وتجنّب الانجرار إلى ‏مواجهة بين أبناء البلد الواحد، في نزاع لا رابح فيه ولا منتصر، والخاسر الأكبر هو ‏العراق\".‏ وأضاف البيان: \"نطالب بأن يكون الحوار، والحوار وحده، هو الأساس في حل هذا ‏النزاع، فالطرفان من أبناء الشعب العراقي وأبناء هذا البلد وترابه، وكل أطراف ‏النزاع قدّمت، ولا تزال تقدّم، دوراً في الدفاع عن العراق في مراحل زمنية متعددة، ‏في مقدمتها مواجهة الإرهاب، وتحرير الأرض والعرض\".‏ كما دعا البيان مجلس النواب إلى الاضطلاع بدوره الدستوري المرسوم له، بوصفه ‏المظلة الشعبية والسلطة المنتخبة العليا في البلاد، في التدخل العاجل لمنع تفاقم الأزمة ‏وانزلاقها إلى ما لا تُحمد عقباه، مطالباً رئيس الوزراء بأن يبقى القرار عراقياً ‏خالصاً يحفظ مصالح العباد والبلاد، وأن لا يكون العراق طرفاً في الصراع الإقليمي ‏الدائر.‏ وجرى تسليم نسخة من البيان إلى مدير مكتب كربلاء المقدسة عباس فاضل الگمبر، حيث طالب الشيوخ والسادات والوجهاء ‏والمثقفون بإيصال نسخة منه إلى ممثلي كربلاء تحت قبة البرلمان، وإلى مجلس ‏النواب العراقي والجهات ذات العلاقة.‏/انتهى",
+      "originalTextLength": 1448,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "مجلس الديوانية يناقش عمل سير المشاريع والخدمات المقدمة للمواطنين",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T10:55:09.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333955",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة الديوانية / نينا / عقد مجلس محافظة الديوانية جلسته الاعتيادية المرقمة (111) بحضور غالبية أعضاء المجلس إلى جانب عدد من مدراء الدوائر الخدمية والتنفيذية في المحافظة. وقال مدير اعلام مجلس المحافظة يوسف الغرابي للوكالة الوطنية العراقية للانباء/ نينا / ان \" الجلسة ناقشت عدداً من الملفات المدرجة على جدول أعمالها بالإضافة إلى استعراض سير المشاريع والخدمات المقدمة للمواطنين بحضور المدراء المعنيين لمتابعة الأداء وتذليل المعوقات\"./ انتهى",
+      "cleanText": "الديوانية / نينا / عقد مجلس محافظة الديوانية جلسته الاعتيادية المرقمة (111) بحضور غالبية أعضاء المجلس إلى جانب عدد من مدراء الدوائر الخدمية والتنفيذية في المحافظة. وقال مدير اعلام مجلس المحافظة يوسف الغرابي للوكالة الوطنية العراقية للانباء/ نينا / ان \" الجلسة ناقشت عدداً من الملفات المدرجة على جدول أعمالها بالإضافة إلى استعراض سير المشاريع والخدمات المقدمة للمواطنين بحضور المدراء المعنيين لمتابعة الأداء وتذليل المعوقات\"./ انتهى",
+      "articleLead": "الديوانية / نينا / عقد مجلس محافظة الديوانية جلسته الاعتيادية المرقمة (111) بحضور غالبية أعضاء المجلس إلى جانب عدد من مدراء الدوائر الخدمية والتنفيذية في المحافظة. وقال مدير اعلام مجلس المحافظة يوسف الغرابي للوكالة الوطنية العراقية للانباء/ نينا / ان \" الجلسة ناقشت عدداً من الملفات المدرجة على جدول أعمالها بالإضافة إلى استعراض سير المشاريع والخدمات المقدمة للمواطنين بحضور المدراء المعنيين لمتابعة الأداء وتذليل المعوقات\"./ انتهى",
+      "sourceContentLevel": "body",
+      "fullText": "الديوانية / نينا / عقد مجلس محافظة الديوانية جلسته الاعتيادية المرقمة (111) بحضور غالبية أعضاء المجلس إلى جانب عدد من مدراء الدوائر الخدمية والتنفيذية في المحافظة. وقال مدير اعلام مجلس المحافظة يوسف الغرابي للوكالة الوطنية العراقية للانباء/ نينا / ان \" الجلسة ناقشت عدداً من الملفات المدرجة على جدول أعمالها بالإضافة إلى استعراض سير المشاريع والخدمات المقدمة للمواطنين بحضور المدراء المعنيين لمتابعة الأداء وتذليل المعوقات\"./ انتهى",
+      "originalTextLength": 431,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "رابطة المصارف الخاصة تبدأ بتأهيل شارع تراثي في قلب النجف",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T11:31:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291773",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أعلنت رابطة المصارف الخاصة العراقية، إطلاق أعمال إعادة تأهيل شارع زين العابدين في المدينة القديمة لمحافظة النجف الأشرف، برعاية دولة رئيس مجلس الوزراء، وبالتعاون مع البنك المركزي العراقي وبإشراف حكومة النجف المحلية، ضمن مشروع التجديد الحضري لمركز مدينة النجف الأشرف، الذي يهدف إلى إحياء الهوية المعمار...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "قائد عمليات بغداد يصدر توجيها يخص الزيارة الرجبية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-29T09:01:56.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/security/585033/%D9%82%D8%A7%D8%A6%D8%AF-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%AA%D9%88%D8%AC%D9%8A%D9%87%D8%A7-%D9%8A%D8%AE%D8%B5-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A8%D9%8A%D8%A9",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – أمن أوعز قائد عمليات بغداد اللواء الركن هادي الكناني، اليوم الثلاثاء، بفتح المقرات المسيطرة في جانبي الكرخ والرصافة، للإشراف الميداني على تنفيذ الخطة الخاصة بتأمين الزيارة الرجبية. السومرية نيوز – أمن أوعز قائد عمليات بغداد اللواء الركن هادي الكناني، اليوم الثلاثاء، بفتح المقرات المسيطرة في جانبي الكرخ والرصافة ، للإشراف الميداني على تنفيذ الخطة الخاصة بتأمين الزيارة الرجبية. وذكرت قيادة العمليات في بيان ورد لـ السومرية نيوز ، أن \" قائد عمليات بغداد اللواء الركن هادي الكناني أوعز بفتح المقرات المسيطرة في عموم قواطع المسؤولية، وذلك لتعزيز الإشراف والتنسيق الميداني المباشر على سير تنفيذ الخطة التنظيمية والتنسيقية الخاصة بتأمين زيارة ذكرى استشهاد الإمام موسى بن جعفر الكاظم (عليه السلام)\". وأضافت أن \"هذه الإجراءات تأتي ضمن الاستعدادات الجارية لتأمين الزيارة الرجبية\".",
+      "cleanText": "السومرية نيوز – أمن أوعز قائد عمليات بغداد اللواء الركن هادي الكناني، اليوم الثلاثاء، بفتح المقرات المسيطرة في جانبي الكرخ والرصافة ، للإشراف الميداني على تنفيذ الخطة الخاصة بتأمين الزيارة الرجبية. وذكرت قيادة العمليات في بيان ورد لـ السومرية نيوز ، أن \" قائد عمليات بغداد اللواء الركن هادي الكناني أوعز بفتح المقرات المسيطرة في عموم قواطع المسؤولية، وذلك لتعزيز الإشراف والتنسيق الميداني المباشر على سير تنفيذ الخطة التنظيمية والتنسيقية الخاصة بتأمين زيارة ذكرى استشهاد الإمام موسى بن جعفر الكاظم (عليه السلام)\". وأضافت أن \"هذه الإجراءات تأتي ضمن الاستعدادات الجارية لتأمين الزيارة الرجبية\".",
+      "articleLead": "السومرية نيوز – أمن أوعز قائد عمليات بغداد اللواء الركن هادي الكناني، اليوم الثلاثاء، بفتح المقرات المسيطرة في جانبي الكرخ والرصافة ، للإشراف الميداني على تنفيذ الخطة الخاصة بتأمين الزيارة الرجبية. وذكرت قيادة العمليات في بيان ورد لـ السومرية نيوز ، أن \" قائد عمليات بغداد اللواء الركن هادي الكناني أوعز بفتح المقرات المسيطرة في عموم قواطع المسؤولية، وذلك لتعزيز الإشراف والتنسيق الميداني المباشر على سير تنفيذ الخطة التنظيمية والتنسيقية الخاصة بتأمين زيارة ذكرى استشهاد الإمام موسى بن جعفر الكاظم (عليه السلام)\". وأضافت أن \"هذه الإجراءات تأتي ضمن الاستعدادات الجارية لتأمين الزيارة الرجبية\".",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – أمن أوعز قائد عمليات بغداد اللواء الركن هادي الكناني، اليوم الثلاثاء، بفتح المقرات المسيطرة في جانبي الكرخ والرصافة ، للإشراف الميداني على تنفيذ الخطة الخاصة بتأمين الزيارة الرجبية. وذكرت قيادة العمليات في بيان ورد لـ السومرية نيوز ، أن \" قائد عمليات بغداد اللواء الركن هادي الكناني أوعز بفتح المقرات المسيطرة في عموم قواطع المسؤولية، وذلك لتعزيز الإشراف والتنسيق الميداني المباشر على سير تنفيذ الخطة التنظيمية والتنسيقية الخاصة بتأمين زيارة ذكرى استشهاد الإمام موسى بن جعفر الكاظم (عليه السلام)\". وأضافت أن \"هذه الإجراءات تأتي ضمن الاستعدادات الجارية لتأمين الزيارة الرجبية\".",
+      "originalTextLength": 592,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "Iraq invests $14 million in Northrop Grumman aircraft support contract - Iraqi News",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-29T11:27:44.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-invests-14-million-in-northrop-grumman-aircraft-support-contract/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – US aerospace and defense company Northrop Grumman has been awarded a $14.15 million contract to provide maintenance and logistical support for the Iraqi Air Force’s Cessna C-172 [&hellip;] The B-21 Raider is unveiled during a ceremony at Northrop Grumman’s facility in Palmdale, California on December 2, 2022 Baghdad (IraqiNews.com) – US aerospace and defense company Northrop Grumman has been awarded a $14.15 million contract to provide maintenance and logistical support for the Iraqi Air Force’s Cessna C-172 and C-208 aircraft fleets. The contract, which was granted on December 23 and formally revealed by the Pentagon on Monday, includes aircraft maintenance and logistics services until December 31, 2027, with the option to extend assistance until the end of 2031. The Iraqi government has completely financed the arrangement via the United States’ Foreign Military Sales (FMS) program, with the total contract amount given at the moment of award. The contract was awarded under a sole-source procurement mechanism by the US Air Force Life Cycle Management Center. The Cessna C-172 is generally used for pilot instruction, whereas variations of the C-208 Caravan serve surveillance, reconnaissance, and other military aviation missions. In April 2024, the US State Department authorized a $140 million package for Iraq’s C-172 and AC/RC-208 aircraft fleets, with Northrop Grumman serving as the primary contractor. The current arrangement shows Baghdad and Washington’s ongoing defense and aviation collaboration, with Iraq investing in maintaining its military aircraft and keeping them operational. Northrop Grumman is one of the world’s leading aerospace and military businesses, offering aircraft, engineering, advanced technology, and logistical support to governments worldwide. Tags: America Baghdad iraq",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "The B-21 Raider is unveiled during a ceremony at Northrop Grumman’s facility in Palmdale, California on December 2, 2022 Baghdad (IraqiNews.com) – US aerospace and defense company Northrop Grumman has been awarded a $14.15 million contract to provide maintenance and logistical support for the Iraqi Air Force’s Cessna C-172 and C-208 aircraft fleets. The contract, which was granted on December 23 and formally revealed by the Pentagon on Monday, includes aircraft maintenance and logistics services until December 31, 2027, with the option to extend assistance until the end of 2031. The Iraqi government has completely financed the arrangement via the United States’ Foreign Military Sales (FMS) program, with the total contract amount given at the moment of award. The contract was awarded under a sole-source procurement mechanism by the US Air Force Life Cycle Management Center. The Cessna C-172 is generally used for pilot instruction, whereas variations of the C-208 Caravan serve surveillance, reconnaissance, and other military aviation missions. In April 2024, the US State Department authorized a $140 million package for Iraq’s C-172 and AC/RC-208 aircraft fleets, with Northrop Grumman serving as the primary contractor. The current arrangement shows Baghdad and Washington’s ongoing defense and aviation collaboration, with Iraq investing in maintaining its military aircraft and keeping them operational. Northrop Grumman is one of the world’s leading aerospace and military businesses, offering aircraft, engineering, advanced technology, and logistical support to governments worldwide. Tags: America Baghdad iraq",
+      "articleLead": "The B-21 Raider is unveiled during a ceremony at Northrop Grumman’s facility in Palmdale, California on December 2, 2022 Baghdad (IraqiNews.com) – US aerospace and defense company Northrop Grumman has been awarded a $14.15 million contract to provide maintenance and logistical support for the Iraqi Air Force’s Cessna C-172 and C-208 aircraft fleets. The contract, which was granted on December 23 and formally revealed by the Pentagon on Monday, includes aircraft maintenance and logistics services until December 31, 2027, with the option to extend assistance until the end of 2031. The Iraqi government has completely financed the arrangement via the United States’ Foreign Military Sales (FMS) program, with the total contract amount given at the moment of award. The contract was awarded under ",
+      "sourceContentLevel": "body",
+      "fullText": "The B-21 Raider is unveiled during a ceremony at Northrop Grumman’s facility in Palmdale, California on December 2, 2022 Baghdad (IraqiNews.com) – US aerospace and defense company Northrop Grumman has been awarded a $14.15 million contract to provide maintenance and logistical support for the Iraqi Air Force’s Cessna C-172 and C-208 aircraft fleets. The contract, which was granted on December 23 and formally revealed by the Pentagon on Monday, includes aircraft maintenance and logistics services until December 31, 2027, with the option to extend assistance until the end of 2031. The Iraqi government has completely financed the arrangement via the United States’ Foreign Military Sales (FMS) program, with the total contract amount given at the moment of award. The contract was awarded under a sole-source procurement mechanism by the US Air Force Life Cycle Management Center. The Cessna C-172 is generally used for pilot instruction, whereas variations of the C-208 Caravan serve surveillance, reconnaissance, and other military aviation missions. In April 2024, the US State Department authorized a $140 million package for Iraq’s C-172 and AC/RC-208 aircraft fleets, with Northrop Grumman serving as the primary contractor. The current arrangement shows Baghdad and Washington’s ongoing defense and aviation collaboration, with Iraq investing in maintaining its military aircraft and keeping them operational. Northrop Grumman is one of the world’s leading aerospace and military businesses, offering aircraft, engineering, advanced technology, and logistical support to governments worldwide. Tags: America Baghdad iraq",
+      "originalTextLength": 1632,
+      "firstSeenAt": "2026-12-29T11:42:49.282Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -69552,7 +69743,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 4,
+    "rssRecovered": 7,
     "sourceFailed": 0
   }
 }
