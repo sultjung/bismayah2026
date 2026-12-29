@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T03:35:49.117Z",
+  "generatedAt": "2026-12-29T04:39:42.146Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 23
+      "beforeFilter": 26,
+      "afterFilter": 24
     },
     {
       "query": "\"بسمايه\"",
@@ -101,6 +101,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 6
+    },
+    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -110,22 +119,13 @@
       "afterFilter": 2
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 6
-    },
-    {
       "query": "\"مجمع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 6
+      "beforeFilter": 10,
+      "afterFilter": 7
     },
     {
       "query": "\"شقق بسماية\"",
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 3
-    },
-    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 25,
       "afterFilter": 5
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
-      "afterFilter": 7
+      "beforeFilter": 13,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 8
     },
     {
@@ -308,7 +308,7 @@
       "afterFilter": 8
     },
     {
-      "query": "\"العراق\" \"حل أزمة السكن\"",
+      "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -317,11 +317,11 @@
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"حل ازمة السكن\"",
+      "query": "\"العراق\" \"حل أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 7,
       "afterFilter": 3
     },
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 9
+      "beforeFilter": 30,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -349,8 +349,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 10
+      "beforeFilter": 20,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -358,7 +358,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 11
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 15,
       "afterFilter": 4
     },
     {
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -542,15 +542,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"رئيس هيئة الاستثمار\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 0
-    },
-    {
       "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
       "lookbackDays": 60,
       "ok": true,
@@ -560,7 +551,16 @@
       "afterFilter": 20
     },
     {
-      "query": "\"حيدر مكيه\"",
+      "query": "\"رئيس هيئة الاستثمار\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"حيدر مكية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -569,11 +569,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكية\"",
+      "query": "\"حيدر مكيه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
-      "afterFilter": 26,
+      "beforeFilter": 321,
+      "afterFilter": 27,
       "details": [
         {
           "id": "alrabiaa",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 5
+              "count": 6
             }
           ],
-          "candidateCount": 5,
-          "parsedCount": 5,
+          "candidateCount": 6,
+          "parsedCount": 6,
           "matchedCount": 2
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 13,
-          "parsedCount": 12,
+          "parsedCount": 13,
           "matchedCount": 3
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 32,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 182,
-    "aiProcessed": 3,
+    "reused": 180,
+    "aiProcessed": 4,
     "added": 0,
     "changed": 0,
     "excluded": 4,
-    "failed": 3,
-    "retained": 1269,
-    "pending": 3,
+    "failed": 4,
+    "retained": 1271,
+    "pending": 4,
     "deferred": 0
   },
   "pendingArticles": [
@@ -68966,6 +68966,29 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "firstSeenAt": "2026-12-29T02:57:10.988Z"
+    },
+    {
+      "title": "حقل شرق بغداد يستهدف إنتاج 200 ألف برميل نفط يومياً بحلول 2030",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T04:28:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291602",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "يستهدف حقل شرق بغداد زيادة إنتاجه من النفط إلى 200 ألف برميل يومياً بحلول عام 2030، وذلك من خلال مشاريع تطوير وتحديث البنية التحتية. يأتي هذا الاستهداف ضمن خطط العراق لزيادة طاقته الإنتاجية النفطية خلال السنوات القادمة....",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T04:39:42.146Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -68974,7 +68997,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
