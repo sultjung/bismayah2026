@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T12:36:47.043Z",
+  "generatedAt": "2026-12-29T13:36:09.878Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 10
     },
     {
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 4
+      "beforeFilter": 26,
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -340,7 +340,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 29,
+      "beforeFilter": 30,
       "afterFilter": 10
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 14,
+      "beforeFilter": 15,
       "afterFilter": 4
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -482,8 +482,8 @@
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 13
     },
@@ -491,8 +491,8 @@
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 18
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 25,
+      "beforeFilter": 317,
+      "afterFilter": 30,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 11
+          "matchedCount": 12
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 6
+              "count": 5
             }
           ],
-          "candidateCount": 6,
-          "parsedCount": 6,
+          "candidateCount": 5,
+          "parsedCount": 5,
           "matchedCount": 2
         },
         {
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 10,
-          "matchedCount": 4
+          "matchedCount": 5
         },
         {
           "id": "hathalyoum",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 32,
-          "matchedCount": 3
+          "matchedCount": 6
         },
         {
           "id": "dijlah",
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 164,
-    "aiProcessed": 36,
+    "reused": 159,
+    "aiProcessed": 43,
     "added": 0,
     "changed": 0,
-    "excluded": 0,
-    "failed": 36,
-    "retained": 1287,
-    "pending": 36,
+    "excluded": 1,
+    "failed": 43,
+    "retained": 1292,
+    "pending": 43,
     "deferred": 0
   },
   "pendingArticles": [
@@ -69816,6 +69816,184 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "firstSeenAt": "2026-12-29T12:36:47.043Z"
+    },
+    {
+      "title": "الفیاض: آمال عراقية كبيرة بقيادة السيد مجتبى الخامنئي (حفظه الله)",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T13:36:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291852",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "طهران/ 29 کانون الأول/ دیسمبر/ إرنا- قال رئيس هيئة الحشد الشعبي \"فالح الفياض\"، أن الشعب العراقي يعقد آمالاً كبيرة على قيادة آية الله السيد مجتبى الخامنئي(حفظه الله)، معتبراً اياه الوارث الحقيقي لمسيرة قائد الثورة الإسلامية الشهيد، معرباً عن ثقته بحكمته وقدرته على مواصلة النهج ذاته....",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
+    },
+    {
+      "title": "يارالله يتابع ميدانياً ممارسة القطعات استعداداً لاستعراض عيد الجيش",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T13:28:21.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333976",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد/ نينا / تابع رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء، ميدانياً ممارسة القطعات استعداداً لاستعراض عيد الجيش. وذكرت وزارة الدفاع في بيان ، إنه \"في إطار متابعة الاستعدادات والتحضيرات الجارية لإحياء الذكرى السادسة بعد المئة لتأسيس الجيش العراقي الباسل، أشرف رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء الموافق 29 كانون الأول 2026، على ممارسة ميدانية للقطعات العسكرية والكراديس المشاركة في الاستعراض العسكري العام، المقرر إقامته في السادس من كانون الثاني المقبل، في ساحة الاحتفالات الكبرى\". وأضافت أن \"الممارسة شهدت تنفيذ فعاليات ميدانية من قبل القطعات المشاركة من مختلف الأجهزة الأمنية والصنوف، تضمنت استعراض المدرعات والعجلات العسكرية والكراديس الراجلة، فضلاً عن مسير التشكيلات المشاركة، في مشهد جسّد مستوى الانضباط والتنظيم والجاهزية لدى القوات المشاركة\". ووجّه يار الله، وفقاً للبيان \"بضرورة استكمال جميع المتطلبات، والالتزام بأعلى معايير الانضباط والدقة في الأداء، فضلاً عن معالجة المعوقات خلال الممارسات، بما يضمن إظهار الاستعراض بالمستوى الذي يليق بهذه المناسبة الوطنية العزيزة على قلوب العراقيين جميعاً\"./انتهى8",
+      "cleanText": "بغداد/ نينا / تابع رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء، ميدانياً ممارسة القطعات استعداداً لاستعراض عيد الجيش. وذكرت وزارة الدفاع في بيان ، إنه \"في إطار متابعة الاستعدادات والتحضيرات الجارية لإحياء الذكرى السادسة بعد المئة لتأسيس الجيش العراقي الباسل، أشرف رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء الموافق 29 كانون الأول 2026، على ممارسة ميدانية للقطعات العسكرية والكراديس المشاركة في الاستعراض العسكري العام، المقرر إقامته في السادس من كانون الثاني المقبل، في ساحة الاحتفالات الكبرى\". وأضافت أن \"الممارسة شهدت تنفيذ فعاليات ميدانية من قبل القطعات المشاركة من مختلف الأجهزة الأمنية والصنوف، تضمنت استعراض المدرعات والعجلات العسكرية والكراديس الراجلة، فضلاً عن مسير التشكيلات المشاركة، في مشهد جسّد مستوى الانضباط والتنظيم والجاهزية لدى القوات المشاركة\". ووجّه يار الله، وفقاً للبيان \"بضرورة استكمال جميع المتطلبات، والالتزام بأعلى معايير الانضباط والدقة في الأداء، فضلاً عن معالجة المعوقات خلال الممارسات، بما يضمن إظهار الاستعراض بالمستوى الذي يليق بهذه المناسبة الوطنية العزيزة على قلوب العراقيين جميعاً\"./انتهى8",
+      "articleLead": "بغداد/ نينا / تابع رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء، ميدانياً ممارسة القطعات استعداداً لاستعراض عيد الجيش. وذكرت وزارة الدفاع في بيان ، إنه \"في إطار متابعة الاستعدادات والتحضيرات الجارية لإحياء الذكرى السادسة بعد المئة لتأسيس الجيش العراقي الباسل، أشرف رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء الموافق 29 كانون الأول 2026، على ممارسة ميدانية للقطعات العسكرية والكراديس المشاركة في الاستعراض العسكري العام، المقرر إقامته في السادس من كانون الثاني المقبل، في ساحة الاحتفالات الكبرى\". وأضافت أن \"الممارسة شهدت تنفيذ فعاليات ميدانية من قبل القطعات المشاركة من مختلف الأجهزة الأمنية والصنوف، تضمنت استعراض المدرعات والعجلات العسكرية والكراديس الراجلة، فضلاً عن مسير التشكيلات المشاركة، في مشهد جسّد مستوى ال",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / تابع رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء، ميدانياً ممارسة القطعات استعداداً لاستعراض عيد الجيش. وذكرت وزارة الدفاع في بيان ، إنه \"في إطار متابعة الاستعدادات والتحضيرات الجارية لإحياء الذكرى السادسة بعد المئة لتأسيس الجيش العراقي الباسل، أشرف رئيس أركان الجيش، الفريق أول قوات خاصة الركن عبد الأمير رشيد يار الله، اليوم الثلاثاء الموافق 29 كانون الأول 2026، على ممارسة ميدانية للقطعات العسكرية والكراديس المشاركة في الاستعراض العسكري العام، المقرر إقامته في السادس من كانون الثاني المقبل، في ساحة الاحتفالات الكبرى\". وأضافت أن \"الممارسة شهدت تنفيذ فعاليات ميدانية من قبل القطعات المشاركة من مختلف الأجهزة الأمنية والصنوف، تضمنت استعراض المدرعات والعجلات العسكرية والكراديس الراجلة، فضلاً عن مسير التشكيلات المشاركة، في مشهد جسّد مستوى الانضباط والتنظيم والجاهزية لدى القوات المشاركة\". ووجّه يار الله، وفقاً للبيان \"بضرورة استكمال جميع المتطلبات، والالتزام بأعلى معايير الانضباط والدقة في الأداء، فضلاً عن معالجة المعوقات خلال الممارسات، بما يضمن إظهار الاستعراض بالمستوى الذي يليق بهذه المناسبة الوطنية العزيزة على قلوب العراقيين جميعاً\"./انتهى8",
+      "originalTextLength": 1108,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
+    },
+    {
+      "title": "إنتاج الكهرباء في العراق ينخفض 8 آلاف ميغاواط",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T13:36:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291853",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أظهرت البيانات المتاحة لدى منصة الطاقة المتخصصة (مقرّها واشنطن) انخفاض إنتاج الكهرباء في العراق بأكثر من 8 آلاف ميغاواط، مقارنة بأعلى مستوياته المسجلة خلال صيف 2025، مع استمرار التحديات التي تواجه محطات التوليد، وفي مقدمتها نقص إمدادات الغاز اللازم لتشغيل عدد من الوحدات. ويأتي التراجع في وقت يسعى في...",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
+    },
+    {
+      "title": "Iraq advances plans to establish national space agency and launch satellite - Iraqi News",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-29T13:04:17.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-advances-plans-to-establish-national-space-agency-and-launch-satellite/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq is moving forward with plans to form a national space agency and construct its own satellite as part of efforts to boost the country’s scientific research [&hellip;] Baghdad (IraqiNews.com) – Iraq is moving forward with plans to form a national space agency and construct its own satellite as part of efforts to boost the country’s scientific research and technology capabilities. Iraqi Minister of Higher Education and Scientific Research Haider Bahaa Al-Hassani presided over a meeting of the Higher Committee for Iraqi Space on Tuesday to examine progress on the country’s projected space programs. According to a ministry statement, the committee examined technical proposals from the Space Research Center on draft legislation to create the Iraqi Space Agency. The panel also discussed the remaining legal and administrative prerequisites for forming the agency, as well as the potential choices for carrying out Iraq’s national satellite project. The Higher Committee for Iraqi Space was founded in 2024 to monitor progress toward the country’s space objectives. The University of Technology in Baghdad has also contributed to the proposed law by sending academic and technical experts to help establish the agency’s legal and regulatory framework. Establishing a national space agency might enable Iraq to gain experience in satellite communications, remote sensing, environmental monitoring, agricultural planning, and scientific research. The project comes as Iraq looks to enhance its technical infrastructure, improve local research skills, and minimize its dependency on foreign technology. Tags: Baghdad iraq",
+      "relevanceScore": 60,
+      "priority": "normal",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq is moving forward with plans to form a national space agency and construct its own satellite as part of efforts to boost the country’s scientific research and technology capabilities. Iraqi Minister of Higher Education and Scientific Research Haider Bahaa Al-Hassani presided over a meeting of the Higher Committee for Iraqi Space on Tuesday to examine progress on the country’s projected space programs. According to a ministry statement, the committee examined technical proposals from the Space Research Center on draft legislation to create the Iraqi Space Agency. The panel also discussed the remaining legal and administrative prerequisites for forming the agency, as well as the potential choices for carrying out Iraq’s national satellite project. The Higher Committee for Iraqi Space was founded in 2024 to monitor progress toward the country’s space objectives. The University of Technology in Baghdad has also contributed to the proposed law by sending academic and technical experts to help establish the agency’s legal and regulatory framework. Establishing a national space agency might enable Iraq to gain experience in satellite communications, remote sensing, environmental monitoring, agricultural planning, and scientific research. The project comes as Iraq looks to enhance its technical infrastructure, improve local research skills, and minimize its dependency on foreign technology. Tags: Baghdad iraq",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq is moving forward with plans to form a national space agency and construct its own satellite as part of efforts to boost the country’s scientific research and technology capabilities. Iraqi Minister of Higher Education and Scientific Research Haider Bahaa Al-Hassani presided over a meeting of the Higher Committee for Iraqi Space on Tuesday to examine progress on the country’s projected space programs. According to a ministry statement, the committee examined technical proposals from the Space Research Center on draft legislation to create the Iraqi Space Agency. The panel also discussed the remaining legal and administrative prerequisites for forming the agency, as well as the potential choices for carrying out Iraq’s national satellite project. The Higher Co",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq is moving forward with plans to form a national space agency and construct its own satellite as part of efforts to boost the country’s scientific research and technology capabilities. Iraqi Minister of Higher Education and Scientific Research Haider Bahaa Al-Hassani presided over a meeting of the Higher Committee for Iraqi Space on Tuesday to examine progress on the country’s projected space programs. According to a ministry statement, the committee examined technical proposals from the Space Research Center on draft legislation to create the Iraqi Space Agency. The panel also discussed the remaining legal and administrative prerequisites for forming the agency, as well as the potential choices for carrying out Iraq’s national satellite project. The Higher Committee for Iraqi Space was founded in 2024 to monitor progress toward the country’s space objectives. The University of Technology in Baghdad has also contributed to the proposed law by sending academic and technical experts to help establish the agency’s legal and regulatory framework. Establishing a national space agency might enable Iraq to gain experience in satellite communications, remote sensing, environmental monitoring, agricultural planning, and scientific research. The project comes as Iraq looks to enhance its technical infrastructure, improve local research skills, and minimize its dependency on foreign technology. Tags: Baghdad iraq",
+      "originalTextLength": 1455,
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
+    },
+    {
+      "title": "وزير التجارة يبحث مع رئيس إتحاد المقاولين العراقيين والعرب آفاق التعاون المُشترك ودعمِ قطاع المقاولات",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T13:29:48.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333977",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / التقى وزير التجارة، مصطفى نزار العاني، في مكتبهِ اليوم، رئيس إتحاد المقاولين العراقيين والعرب، علي فاخر السنافي، في إطارِ توجهات الوزارة، لتعزيزِ التعاون مع الإتحاداتِ المهنية والقطاعِ الخاص، بما يُسهم بدعمِ الاقتصاد الوطني، وتطويرِ بيئة الأعمال في العراق. وجرى خلال اللقاء، بحث واقع قطاع المقاولات في العراق، وأبرز التحديات التي تواجه الشركات العاملة بهذا المجال، فضلاً عن مُناقشةِ سُبل تعزيز دور المقاولين العراقيين، في تنفيذِ المشاريع التنموية والخدمية، وتوفيرِ فُرص أوسع أمام الشركات الوطنية، للمُساهمةِ بمشاريعِ الإعمارِ والبناء. كما تناول اللقاء، أهمية توسيع آفاق التعاون والتنسيقِ المُشترك، بين وزارة التجارة والإتحاد، والعملِ على تهيئةِ الظروف المُناسبة، لدعمِ القطاع الخاص، وتطويرِ الشراكات الاقتصادية، بما ينسجم مع توجهاتِ الحُكومة في تنشيطِ الحركة الاقتصادية، وتعزيزِ مُساهمة الشركات العراقية بمسيرةِ التنمية والإعمار./انتهى ت",
+      "cleanText": "بغداد/ نينا / التقى وزير التجارة، مصطفى نزار العاني، في مكتبهِ اليوم، رئيس إتحاد المقاولين العراقيين والعرب، علي فاخر السنافي، في إطارِ توجهات الوزارة، لتعزيزِ التعاون مع الإتحاداتِ المهنية والقطاعِ الخاص، بما يُسهم بدعمِ الاقتصاد الوطني، وتطويرِ بيئة الأعمال في العراق. وجرى خلال اللقاء، بحث واقع قطاع المقاولات في العراق، وأبرز التحديات التي تواجه الشركات العاملة بهذا المجال، فضلاً عن مُناقشةِ سُبل تعزيز دور المقاولين العراقيين، في تنفيذِ المشاريع التنموية والخدمية، وتوفيرِ فُرص أوسع أمام الشركات الوطنية، للمُساهمةِ بمشاريعِ الإعمارِ والبناء. كما تناول اللقاء، أهمية توسيع آفاق التعاون والتنسيقِ المُشترك، بين وزارة التجارة والإتحاد، والعملِ على تهيئةِ الظروف المُناسبة، لدعمِ القطاع الخاص، وتطويرِ الشراكات الاقتصادية، بما ينسجم مع توجهاتِ الحُكومة في تنشيطِ الحركة الاقتصادية، وتعزيزِ مُساهمة الشركات العراقية بمسيرةِ التنمية والإعمار./انتهى ت",
+      "articleLead": "بغداد/ نينا / التقى وزير التجارة، مصطفى نزار العاني، في مكتبهِ اليوم، رئيس إتحاد المقاولين العراقيين والعرب، علي فاخر السنافي، في إطارِ توجهات الوزارة، لتعزيزِ التعاون مع الإتحاداتِ المهنية والقطاعِ الخاص، بما يُسهم بدعمِ الاقتصاد الوطني، وتطويرِ بيئة الأعمال في العراق. وجرى خلال اللقاء، بحث واقع قطاع المقاولات في العراق، وأبرز التحديات التي تواجه الشركات العاملة بهذا المجال، فضلاً عن مُناقشةِ سُبل تعزيز دور المقاولين العراقيين، في تنفيذِ المشاريع التنموية والخدمية، وتوفيرِ فُرص أوسع أمام الشركات الوطنية، للمُساهمةِ بمشاريعِ الإعمارِ والبناء. كما تناول اللقاء، أهمية توسيع آفاق التعاون والتنسيقِ المُشترك، بين وزارة التجارة والإتحاد، والعملِ على تهيئةِ الظروف المُناسبة، لدعمِ القطاع الخاص، وتطويرِ الشراكات الاقتصادية، بما ينسجم مع توجهاتِ الحُكومة في تنشيطِ الحركة الاقتصادية، وتعزيزِ مُساهمة",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / التقى وزير التجارة، مصطفى نزار العاني، في مكتبهِ اليوم، رئيس إتحاد المقاولين العراقيين والعرب، علي فاخر السنافي، في إطارِ توجهات الوزارة، لتعزيزِ التعاون مع الإتحاداتِ المهنية والقطاعِ الخاص، بما يُسهم بدعمِ الاقتصاد الوطني، وتطويرِ بيئة الأعمال في العراق. وجرى خلال اللقاء، بحث واقع قطاع المقاولات في العراق، وأبرز التحديات التي تواجه الشركات العاملة بهذا المجال، فضلاً عن مُناقشةِ سُبل تعزيز دور المقاولين العراقيين، في تنفيذِ المشاريع التنموية والخدمية، وتوفيرِ فُرص أوسع أمام الشركات الوطنية، للمُساهمةِ بمشاريعِ الإعمارِ والبناء. كما تناول اللقاء، أهمية توسيع آفاق التعاون والتنسيقِ المُشترك، بين وزارة التجارة والإتحاد، والعملِ على تهيئةِ الظروف المُناسبة، لدعمِ القطاع الخاص، وتطويرِ الشراكات الاقتصادية، بما ينسجم مع توجهاتِ الحُكومة في تنشيطِ الحركة الاقتصادية، وتعزيزِ مُساهمة الشركات العراقية بمسيرةِ التنمية والإعمار./انتهى ت",
+      "originalTextLength": 851,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
+    },
+    {
+      "title": "أحكام في العراق بالسجن المؤبد على 15 أجنبيا بتهمة الانتماء إلى تنظيم الدولة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T13:27:58.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291844",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أصدر القضاء العراقي، اليوم الثلاثاء، أحكاما بالسجن المؤبد بحق 15 أجنبيا بتهمة الانتماء إلى تنظيم الدولة الإسلامية....",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
+    },
+    {
+      "title": "فيديو | نشرة إخبارية | عراقجي يعترف بخلافات مع بغداد.. وحزب الله يعيد بناء ترسانته بأسلحة الأسد",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T13:00:56.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291828",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | نشرة إخبارية | عراقجي يعترف بخلافات مع بغداد.. وحزب الله يعيد بناء ترسانته بأسلحة الأسد",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T13:36:09.878Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -69824,7 +70002,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
