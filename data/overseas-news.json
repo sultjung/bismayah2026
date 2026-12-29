@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T21:35:22.457Z",
+  "generatedAt": "2026-12-29T22:33:03.335Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 23
+      "beforeFilter": 26,
+      "afterFilter": 24
     },
     {
       "query": "\"بسمايه\"",
@@ -124,8 +124,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 7
+      "beforeFilter": 9,
+      "afterFilter": 6
     },
     {
       "query": "\"شقق بسماية\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 26,
       "afterFilter": 10
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 5
     },
     {
@@ -278,7 +278,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 12,
-      "afterFilter": 7
+      "afterFilter": 6
+    },
+    {
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -287,16 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 8
-    },
-    {
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 8
     },
     {
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 19,
       "afterFilter": 6
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -439,7 +439,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -452,6 +452,15 @@
       "afterFilter": 4
     },
     {
+      "query": "\"العراق\" \"استثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 20
+    },
+    {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -459,15 +468,6 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 13
-    },
-    {
-      "query": "\"العراق\" \"استثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -605,15 +605,6 @@
       "afterFilter": 2
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 2
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -621,6 +612,15 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 332,
-      "afterFilter": 31,
+      "beforeFilter": 322,
+      "afterFilter": 28,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 12
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 4
+          "parsedCount": 35,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 157,
-    "aiProcessed": 84,
+    "reused": 158,
+    "aiProcessed": 85,
     "added": 0,
     "changed": 0,
     "excluded": 1,
-    "failed": 84,
-    "retained": 1294,
-    "pending": 84,
+    "failed": 85,
+    "retained": 1293,
+    "pending": 85,
     "deferred": 0
   },
   "pendingArticles": [
@@ -71052,6 +71052,29 @@
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
       "firstSeenAt": "2026-12-29T21:35:22.457Z"
+    },
+    {
+      "title": "اجتماع بين كتائب حزب الله والزيدي... و\"النجباء\" تستجيب لقراره",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T22:30:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292189",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أعلنت كتائب حزب الله في العراق، مساء الثلاثاء، عن اجتماع عُقد بين أمينها العام ورئيس الوزراء علي الزيدي، قالت إنه أسفر عن مخرجات إيجابية....",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T22:33:03.335Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -71060,7 +71083,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
