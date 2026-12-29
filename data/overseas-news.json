@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T09:39:13.252Z",
+  "generatedAt": "2026-12-29T10:38:33.425Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 8
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -209,15 +209,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"شركة هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 3
-    },
-    {
       "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
@@ -225,6 +216,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"شركة هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 7,
+      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Bismayah\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 11
+      "beforeFilter": 18,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 26,
       "afterFilter": 4
     },
     {
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 4
     },
     {
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 18,
       "afterFilter": 6
     },
     {
@@ -421,25 +421,25 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 14,
       "afterFilter": 4
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 0
     },
     {
@@ -596,21 +596,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 2
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
+      "afterFilter": 2
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 328,
-      "afterFilter": 19,
+      "beforeFilter": 318,
+      "afterFilter": 22,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 8
         },
         {
           "id": "alawla",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 3
+              "count": 2
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,9 +1027,9 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 12,
-          "parsedCount": 11,
-          "matchedCount": 2
+          "candidateCount": 11,
+          "parsedCount": 10,
+          "matchedCount": 3
         },
         {
           "id": "hathalyoum",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 40,
-          "matchedCount": 1
+          "parsedCount": 31,
+          "matchedCount": 4
         },
         {
           "id": "dijlah",
@@ -68881,13 +68881,13 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 167,
-    "aiProcessed": 19,
+    "aiProcessed": 26,
     "added": 0,
     "changed": 0,
-    "excluded": 1,
-    "failed": 19,
+    "excluded": 0,
+    "failed": 26,
     "retained": 1284,
-    "pending": 19,
+    "pending": 26,
     "deferred": 0
   },
   "pendingArticles": [
@@ -69361,6 +69361,189 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-29T09:39:13.252Z"
+    },
+    {
+      "title": "رسالة من نجل السيستاني وطلب للزيدي.. كواليس \"اجتماع التهدئة\" بمنزل العبادي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T10:30:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291740",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- بغداد كشف مصدر مطلع، يوم الثلاثاء، عنقراءة رسالة من محمد رضا السيستاني، نجل المرجع الديني الأعلى، خلال اجتماع الإطارالتنسيقي الذي عقد أمس الاثنين في مكتب رئيس الوزراء الأسبق حيدر العبادي، بعدماطلب رئيس الوزراء علي الزيدي عقد الاجتماع في القصر الحكومي لعرض ملفات تتعلقبكتائب حزب الله والمعت...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "شركة الحفر العراقية تنجز استصلاح بئرين نفطيين في حقل غرب القرنة/1",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T10:23:50.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333951",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "اقتصادية البصرة / نينا / أنجزت الملاكات الفنية والهندسية في شركة الحفر العراقية أعمال استصلاح بئرين نفطيين في حقل غرب القرنة/1 بمحافظة البصرة، لصالح شركة بتروتشاينا الصينية، باستخدام جهازي الاستصلاح (IDC-30) و(IDC-32). وذكر اعلام الشركة ، شملت الأعمال استصلاح البئر (WQ1-246)، البالغ عمقه 2298 متراً ، واستصلاح البئر (WQ1-26)، البالغ عمقه 2151 متراً. واضاف ، يأتي هذا الإنجاز في إطار التزامات الشركة بتنفيذ مشاريع استصلاح الآبار النفطية، بما يسهم في تعزيز كفاءتها التشغيلية ودعم استدامة الإنتاج النفطي./ انتهى",
+      "cleanText": "البصرة / نينا / أنجزت الملاكات الفنية والهندسية في شركة الحفر العراقية أعمال استصلاح بئرين نفطيين في حقل غرب القرنة/1 بمحافظة البصرة، لصالح شركة بتروتشاينا الصينية، باستخدام جهازي الاستصلاح (IDC-30) و(IDC-32). وذكر اعلام الشركة ، شملت الأعمال استصلاح البئر (WQ1-246)، البالغ عمقه 2298 متراً ، واستصلاح البئر (WQ1-26)، البالغ عمقه 2151 متراً. واضاف ، يأتي هذا الإنجاز في إطار التزامات الشركة بتنفيذ مشاريع استصلاح الآبار النفطية، بما يسهم في تعزيز كفاءتها التشغيلية ودعم استدامة الإنتاج النفطي./ انتهى",
+      "articleLead": "البصرة / نينا / أنجزت الملاكات الفنية والهندسية في شركة الحفر العراقية أعمال استصلاح بئرين نفطيين في حقل غرب القرنة/1 بمحافظة البصرة، لصالح شركة بتروتشاينا الصينية، باستخدام جهازي الاستصلاح (IDC-30) و(IDC-32). وذكر اعلام الشركة ، شملت الأعمال استصلاح البئر (WQ1-246)، البالغ عمقه 2298 متراً ، واستصلاح البئر (WQ1-26)، البالغ عمقه 2151 متراً. واضاف ، يأتي هذا الإنجاز في إطار التزامات الشركة بتنفيذ مشاريع استصلاح الآبار النفطية، بما يسهم في تعزيز كفاءتها التشغيلية ودعم استدامة الإنتاج النفطي./ انتهى",
+      "sourceContentLevel": "body",
+      "fullText": "البصرة / نينا / أنجزت الملاكات الفنية والهندسية في شركة الحفر العراقية أعمال استصلاح بئرين نفطيين في حقل غرب القرنة/1 بمحافظة البصرة، لصالح شركة بتروتشاينا الصينية، باستخدام جهازي الاستصلاح (IDC-30) و(IDC-32). وذكر اعلام الشركة ، شملت الأعمال استصلاح البئر (WQ1-246)، البالغ عمقه 2298 متراً ، واستصلاح البئر (WQ1-26)، البالغ عمقه 2151 متراً. واضاف ، يأتي هذا الإنجاز في إطار التزامات الشركة بتنفيذ مشاريع استصلاح الآبار النفطية، بما يسهم في تعزيز كفاءتها التشغيلية ودعم استدامة الإنتاج النفطي./ انتهى",
+      "originalTextLength": 500,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "رئيس هيئة المنافذ الحدودية يتفقد الموانئ العراقية وساحة الترحيب الكبرى ويفتتح المبنى الجديد لمنفذ ميناء أم قصر الشمالي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T10:14:48.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333947",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "اقتصادية البصرة / نينا / أجرى رئيس هيئة المنافذ الحدودية، الفريق حسن كاظم العبودي، زيارة تفقدية شملت الموانئ العراقية وساحة الترحيب الكبرى، للاطلاع ميدانياً على واقع العمل ومستوى الأداء والإجراءات المتبعة في تنظيم حركة البضائع والحاويات والشاحنات. وذكر اعلام الهيئة ، ان الجولة تضمنت متابعة سير العمل في ساحة الترحيب الكبرى، وزيارة منفذ خور الزبير، حيث تم الاطلاع على إجراءات الكشف والتدقيق الكمركي للبضائع والحاويات، فضلاً عن متابعة آليات دخول وخروج الشاحنات في ساحة الترحيب الكبرى، والتأكيد على انسيابية الحركة التجارية، وتبسيط الإجراءات وتسريع إنجاز المعاملات، بما يمنع حالات التكدس والزخم ويضمن عدم تعطيل حركة التجارة. واضاف ، انه في إطار الاهتمام بتطوير البنى التحتية، افتتح رئيس الهيئة المبنى الجديد لمديرية منفذ ميناء أم قصر الشمالي، مؤكداً أن هذه الخطوة تأتي ضمن توجهات الهيئة الرامية إلى الارتقاء بالواقع الخدمي والإداري للمنافذ الحدودية، وتوفير بيئة عمل ملائمة للموظفين، بما ينعكس إيجاباً على مستوى الأداء وجودة الخدمات المقدمة. وشدد العبودي خلال جولته على ضرورة إحكام الإجراءات الرقابية، والتصدي لمحاولات التهريب والتلاعب بالمعاملات الكمركية، ومنع أي حالات هدر بالمال العام، مع تعزيز التنسيق والتعاون المشترك بين جميع الدوائر والمؤسسات العاملة، وتطبيق القوانين والتعليمات بكل حزم، وبما يضمن فرض سلطة القانون وحماية المال العام./ انتهى",
+      "cleanText": "البصرة / نينا / أجرى رئيس هيئة المنافذ الحدودية، الفريق حسن كاظم العبودي، زيارة تفقدية شملت الموانئ العراقية وساحة الترحيب الكبرى، للاطلاع ميدانياً على واقع العمل ومستوى الأداء والإجراءات المتبعة في تنظيم حركة البضائع والحاويات والشاحنات. وذكر اعلام الهيئة ، ان الجولة تضمنت متابعة سير العمل في ساحة الترحيب الكبرى، وزيارة منفذ خور الزبير، حيث تم الاطلاع على إجراءات الكشف والتدقيق الكمركي للبضائع والحاويات، فضلاً عن متابعة آليات دخول وخروج الشاحنات في ساحة الترحيب الكبرى، والتأكيد على انسيابية الحركة التجارية، وتبسيط الإجراءات وتسريع إنجاز المعاملات، بما يمنع حالات التكدس والزخم ويضمن عدم تعطيل حركة التجارة. واضاف ، انه في إطار الاهتمام بتطوير البنى التحتية، افتتح رئيس الهيئة المبنى الجديد لمديرية منفذ ميناء أم قصر الشمالي، مؤكداً أن هذه الخطوة تأتي ضمن توجهات الهيئة الرامية إلى الارتقاء بالواقع الخدمي والإداري للمنافذ الحدودية، وتوفير بيئة عمل ملائمة للموظفين، بما ينعكس إيجاباً على مستوى الأداء وجودة الخدمات المقدمة. وشدد العبودي خلال جولته على ضرورة إحكام الإجراءات الرقابية، والتصدي لمحاولات التهريب والتلاعب بالمعاملات الكمركية، ومنع أي حالات هدر بالمال العام، مع تعزيز التنسيق والتعاون المشترك بين جميع الدوائر والمؤسسات العاملة، وتطبيق القوانين والتعليمات بكل حزم، وبما يضمن فرض سلطة القانون وحماية المال العام./ انتهى",
+      "articleLead": "البصرة / نينا / أجرى رئيس هيئة المنافذ الحدودية، الفريق حسن كاظم العبودي، زيارة تفقدية شملت الموانئ العراقية وساحة الترحيب الكبرى، للاطلاع ميدانياً على واقع العمل ومستوى الأداء والإجراءات المتبعة في تنظيم حركة البضائع والحاويات والشاحنات. وذكر اعلام الهيئة ، ان الجولة تضمنت متابعة سير العمل في ساحة الترحيب الكبرى، وزيارة منفذ خور الزبير، حيث تم الاطلاع على إجراءات الكشف والتدقيق الكمركي للبضائع والحاويات، فضلاً عن متابعة آليات دخول وخروج الشاحنات في ساحة الترحيب الكبرى، والتأكيد على انسيابية الحركة التجارية، وتبسيط الإجراءات وتسريع إنجاز المعاملات، بما يمنع حالات التكدس والزخم ويضمن عدم تعطيل حركة التجارة. واضاف ، انه في إطار الاهتمام بتطوير البنى التحتية، افتتح رئيس الهيئة المبنى الجديد لمديرية منفذ ميناء أم قصر الشمالي، مؤكداً أن هذه الخطوة تأتي ضمن توجهات الهيئة الرامية إلى الارتقاء بال",
+      "sourceContentLevel": "body",
+      "fullText": "البصرة / نينا / أجرى رئيس هيئة المنافذ الحدودية، الفريق حسن كاظم العبودي، زيارة تفقدية شملت الموانئ العراقية وساحة الترحيب الكبرى، للاطلاع ميدانياً على واقع العمل ومستوى الأداء والإجراءات المتبعة في تنظيم حركة البضائع والحاويات والشاحنات. وذكر اعلام الهيئة ، ان الجولة تضمنت متابعة سير العمل في ساحة الترحيب الكبرى، وزيارة منفذ خور الزبير، حيث تم الاطلاع على إجراءات الكشف والتدقيق الكمركي للبضائع والحاويات، فضلاً عن متابعة آليات دخول وخروج الشاحنات في ساحة الترحيب الكبرى، والتأكيد على انسيابية الحركة التجارية، وتبسيط الإجراءات وتسريع إنجاز المعاملات، بما يمنع حالات التكدس والزخم ويضمن عدم تعطيل حركة التجارة. واضاف ، انه في إطار الاهتمام بتطوير البنى التحتية، افتتح رئيس الهيئة المبنى الجديد لمديرية منفذ ميناء أم قصر الشمالي، مؤكداً أن هذه الخطوة تأتي ضمن توجهات الهيئة الرامية إلى الارتقاء بالواقع الخدمي والإداري للمنافذ الحدودية، وتوفير بيئة عمل ملائمة للموظفين، بما ينعكس إيجاباً على مستوى الأداء وجودة الخدمات المقدمة. وشدد العبودي خلال جولته على ضرورة إحكام الإجراءات الرقابية، والتصدي لمحاولات التهريب والتلاعب بالمعاملات الكمركية، ومنع أي حالات هدر بالمال العام، مع تعزيز التنسيق والتعاون المشترك بين جميع الدوائر والمؤسسات العاملة، وتطبيق القوانين والتعليمات بكل حزم، وبما يضمن فرض سلطة القانون وحماية المال العام./ انتهى",
+      "originalTextLength": 1236,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "وزارة العمل: هيئة رعاية الطفولة تنظّم ورشةً تدريبية لتعزيزِ دور الإرشاد التربوي في الوقايةِ من العُنف",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T10:12:42.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333948",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / نظّمت هيئة رعاية الطفولة، في وزارةِ العمل والشؤون الاجتماعية، بالتعاونِ مع مركز أبحاث الطفولة والأمومة بجامعةِ ديالى، وبدعمٍ من جمعيةِ الأمل العراقية، ورشةً تدريبية مُتخصصة للمُرشدين التربويين، عن دورِ المرشد التربوي، في تطويرِ وسائل الضبط الإيجابي، للحدِ من العُنف. وأكدت مُديرة مكتب الهيئة، فتوح عبد الكريم، خلال الورشة التي شارك فيها، عددٍ من المُرشدين التربويين، وبحُضورِ مُديرة قسم الإرشاد التربوي، في وزارةِ التربية، منى محمد أحمد، أهمية تطوير قُدرات المُرشدين التربويين، وتعزيزِ دورهم برصدِ حالات العُنف والكشفِ المُبكر عنها، وتقديمِ الإسناد النفسي والتربوي للطلبةِ، فضلاً عن ترسيخِ أساليب التعامل الإيجابي، بعيداً عن العقابِ والإيذاء. وتضّمنت الورشة، مُحاضراتٍ علمية وتطبيقية، قدمتها أسماء عبد الجبار سلمان، تناولت مسؤوليات المُرشد التربوي، ومبادئ التربية الإيجابية، ومظاهرِ العُنف والسلوك العدواني، لدى الأطفال وأسبابهما، وآلياتِ الكشف المُبكر، والتدخلِ الوقائي./انتهى ت",
+      "cleanText": "بغداد/ نينا / نظّمت هيئة رعاية الطفولة، في وزارةِ العمل والشؤون الاجتماعية، بالتعاونِ مع مركز أبحاث الطفولة والأمومة بجامعةِ ديالى، وبدعمٍ من جمعيةِ الأمل العراقية، ورشةً تدريبية مُتخصصة للمُرشدين التربويين، عن دورِ المرشد التربوي، في تطويرِ وسائل الضبط الإيجابي، للحدِ من العُنف. وأكدت مُديرة مكتب الهيئة، فتوح عبد الكريم، خلال الورشة التي شارك فيها، عددٍ من المُرشدين التربويين، وبحُضورِ مُديرة قسم الإرشاد التربوي، في وزارةِ التربية، منى محمد أحمد، أهمية تطوير قُدرات المُرشدين التربويين، وتعزيزِ دورهم برصدِ حالات العُنف والكشفِ المُبكر عنها، وتقديمِ الإسناد النفسي والتربوي للطلبةِ، فضلاً عن ترسيخِ أساليب التعامل الإيجابي، بعيداً عن العقابِ والإيذاء. وتضّمنت الورشة، مُحاضراتٍ علمية وتطبيقية، قدمتها أسماء عبد الجبار سلمان، تناولت مسؤوليات المُرشد التربوي، ومبادئ التربية الإيجابية، ومظاهرِ العُنف والسلوك العدواني، لدى الأطفال وأسبابهما، وآلياتِ الكشف المُبكر، والتدخلِ الوقائي./انتهى ت",
+      "articleLead": "بغداد/ نينا / نظّمت هيئة رعاية الطفولة، في وزارةِ العمل والشؤون الاجتماعية، بالتعاونِ مع مركز أبحاث الطفولة والأمومة بجامعةِ ديالى، وبدعمٍ من جمعيةِ الأمل العراقية، ورشةً تدريبية مُتخصصة للمُرشدين التربويين، عن دورِ المرشد التربوي، في تطويرِ وسائل الضبط الإيجابي، للحدِ من العُنف. وأكدت مُديرة مكتب الهيئة، فتوح عبد الكريم، خلال الورشة التي شارك فيها، عددٍ من المُرشدين التربويين، وبحُضورِ مُديرة قسم الإرشاد التربوي، في وزارةِ التربية، منى محمد أحمد، أهمية تطوير قُدرات المُرشدين التربويين، وتعزيزِ دورهم برصدِ حالات العُنف والكشفِ المُبكر عنها، وتقديمِ الإسناد النفسي والتربوي للطلبةِ، فضلاً عن ترسيخِ أساليب التعامل الإيجابي، بعيداً عن العقابِ والإيذاء. وتضّمنت الورشة، مُحاضراتٍ علمية وتطبيقية، قدمتها أسماء عبد الجبار سلمان، تناولت مسؤوليات المُرشد التربوي، ومبادئ التربية الإيجابية، ومظاهرِ الع",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / نظّمت هيئة رعاية الطفولة، في وزارةِ العمل والشؤون الاجتماعية، بالتعاونِ مع مركز أبحاث الطفولة والأمومة بجامعةِ ديالى، وبدعمٍ من جمعيةِ الأمل العراقية، ورشةً تدريبية مُتخصصة للمُرشدين التربويين، عن دورِ المرشد التربوي، في تطويرِ وسائل الضبط الإيجابي، للحدِ من العُنف. وأكدت مُديرة مكتب الهيئة، فتوح عبد الكريم، خلال الورشة التي شارك فيها، عددٍ من المُرشدين التربويين، وبحُضورِ مُديرة قسم الإرشاد التربوي، في وزارةِ التربية، منى محمد أحمد، أهمية تطوير قُدرات المُرشدين التربويين، وتعزيزِ دورهم برصدِ حالات العُنف والكشفِ المُبكر عنها، وتقديمِ الإسناد النفسي والتربوي للطلبةِ، فضلاً عن ترسيخِ أساليب التعامل الإيجابي، بعيداً عن العقابِ والإيذاء. وتضّمنت الورشة، مُحاضراتٍ علمية وتطبيقية، قدمتها أسماء عبد الجبار سلمان، تناولت مسؤوليات المُرشد التربوي، ومبادئ التربية الإيجابية، ومظاهرِ العُنف والسلوك العدواني، لدى الأطفال وأسبابهما، وآلياتِ الكشف المُبكر، والتدخلِ الوقائي./انتهى ت",
+      "originalTextLength": 893,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "Iraq advances plans for million-ton iron production plant in Basra - Iraqi News",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-29T09:49:25.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-advances-plans-for-million-ton-iron-production-plant-in-basra/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Industry and Minerals is pressing ahead with plans to build a mega sponge iron manufacturing facility in the southern governorate of Basra, with an [&hellip;] Baghdad (IraqiNews.com) – Iraq’s Ministry of Industry and Minerals is pressing ahead with plans to build a mega sponge iron manufacturing facility in the southern governorate of Basra, with an annual capacity of one million metric tons. Ahmed Abdul-Jabbar Al-Karim, the ministry’s undersecretary for planning, said that talks have centered on overcoming hurdles to the project’s realization and completing the technical and administrative preparations needed to start construction. The plant, which is associated with Iraq’s state-owned General Company for Iron and Steel, is planned to provide local producers with a critical raw material used in steel manufacturing. Officials have decided to expedite the project site transfer and create implementation deadlines in collaboration with the participating firms. Sponge iron, also known as direct reduced iron (DRI), is often used in steelmaking and may be coupled with scrap metal to produce steel products. In March 2025, Iraq announced a $2 billion agreement with China’s Shang Chen Steel Company to develop an industrial city in Basra, which included plans for a sponge iron production plant with a similar annual capacity. The most recent improvements reflect Iraq’s continued attempts to revitalize its heavy industries, boost local manufacturing capabilities, attract industrial investment, and lessen its reliance on imported industrial inputs. The project might reinforce Basra’s status as a key industrial center while also contributing to Iraq’s larger goal of diversifying its oil-dependent economy. Tags: Basra iraq Oil",
+      "relevanceScore": 60,
+      "priority": "normal",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Industry and Minerals is pressing ahead with plans to build a mega sponge iron manufacturing facility in the southern governorate of Basra, with an annual capacity of one million metric tons. Ahmed Abdul-Jabbar Al-Karim, the ministry’s undersecretary for planning, said that talks have centered on overcoming hurdles to the project’s realization and completing the technical and administrative preparations needed to start construction. The plant, which is associated with Iraq’s state-owned General Company for Iron and Steel, is planned to provide local producers with a critical raw material used in steel manufacturing. Officials have decided to expedite the project site transfer and create implementation deadlines in collaboration with the participating firms. Sponge iron, also known as direct reduced iron (DRI), is often used in steelmaking and may be coupled with scrap metal to produce steel products. In March 2025, Iraq announced a $2 billion agreement with China’s Shang Chen Steel Company to develop an industrial city in Basra, which included plans for a sponge iron production plant with a similar annual capacity. The most recent improvements reflect Iraq’s continued attempts to revitalize its heavy industries, boost local manufacturing capabilities, attract industrial investment, and lessen its reliance on imported industrial inputs. The project might reinforce Basra’s status as a key industrial center while also contributing to Iraq’s larger goal of diversifying its oil-dependent economy. Tags: Basra iraq Oil",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Industry and Minerals is pressing ahead with plans to build a mega sponge iron manufacturing facility in the southern governorate of Basra, with an annual capacity of one million metric tons. Ahmed Abdul-Jabbar Al-Karim, the ministry’s undersecretary for planning, said that talks have centered on overcoming hurdles to the project’s realization and completing the technical and administrative preparations needed to start construction. The plant, which is associated with Iraq’s state-owned General Company for Iron and Steel, is planned to provide local producers with a critical raw material used in steel manufacturing. Officials have decided to expedite the project site transfer and create implementation deadlines in collaboration with the particip",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq’s Ministry of Industry and Minerals is pressing ahead with plans to build a mega sponge iron manufacturing facility in the southern governorate of Basra, with an annual capacity of one million metric tons. Ahmed Abdul-Jabbar Al-Karim, the ministry’s undersecretary for planning, said that talks have centered on overcoming hurdles to the project’s realization and completing the technical and administrative preparations needed to start construction. The plant, which is associated with Iraq’s state-owned General Company for Iron and Steel, is planned to provide local producers with a critical raw material used in steel manufacturing. Officials have decided to expedite the project site transfer and create implementation deadlines in collaboration with the participating firms. Sponge iron, also known as direct reduced iron (DRI), is often used in steelmaking and may be coupled with scrap metal to produce steel products. In March 2025, Iraq announced a $2 billion agreement with China’s Shang Chen Steel Company to develop an industrial city in Basra, which included plans for a sponge iron production plant with a similar annual capacity. The most recent improvements reflect Iraq’s continued attempts to revitalize its heavy industries, boost local manufacturing capabilities, attract industrial investment, and lessen its reliance on imported industrial inputs. The project might reinforce Basra’s status as a key industrial center while also contributing to Iraq’s larger goal of diversifying its oil-dependent economy. Tags: Basra iraq Oil",
+      "originalTextLength": 1582,
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "قائد عمليات بغداد يصدر توجيها يخص الزيارة الرجبية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T10:30:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291745",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أوعز قائد عمليات بغداد اللواء الركن هادي الكناني، اليوم الثلاثاء، بفتح المقرات المسيطرة في جانبي الكرخ والرصافة، للإشراف الميداني على تنفيذ الخطة الخاصة بتأمين الزيارة الرجبية. وذكرت قيادة العمليات في بيان تلقت “العالم الجديد” نسخة منه، أن “قائد عمليات بغداد اللواء الركن هادي الكناني أوعز بفتح المقر...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
+    },
+    {
+      "title": "وزير التعليم يترأس اجتماعاً لمناقشة مشروع قانون الوكالة والقمر الصناعي العراقي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T10:25:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291732",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "وزير التعليم يترأس اجتماعاً لمناقشة مشروع قانون الوكالة والقمر الصناعي العراقي...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T10:38:33.425Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -69369,7 +69552,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 4,
     "sourceFailed": 0
   }
 }
