@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T19:43:12.011Z",
+  "generatedAt": "2026-12-29T20:41:16.815Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 22
+      "beforeFilter": 26,
+      "afterFilter": 24
     },
     {
       "query": "\"بسمايه\"",
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 8
     },
     {
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 18,
       "afterFilter": 6
     },
     {
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -605,6 +605,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 10,
+      "afterFilter": 2
+    },
+    {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
       "lookbackDays": 60,
       "ok": true,
@@ -612,15 +621,6 @@
       "rateLimits": 0,
       "beforeFilter": 1,
       "afterFilter": 0
-    },
-    {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 10,
-      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"استجواب\"",
@@ -636,7 +636,7 @@
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 318,
-      "afterFilter": 29,
+      "afterFilter": 28,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 5
+          "matchedCount": 6
         },
         {
           "id": "iraq-parliament",
@@ -778,7 +778,7 @@
             {
               "url": "https://today-agency.net/",
               "ok": true,
-              "count": 43
+              "count": 44
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 10
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -991,7 +991,7 @@
           ],
           "candidateCount": 6,
           "parsedCount": 6,
-          "matchedCount": 2
+          "matchedCount": 1
         },
         {
           "id": "iraqinews",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 5
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 4
+          "parsedCount": 32,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -12544,49 +12544,6 @@
       "aiProcessedAt": "2026-12-02T21:29:45.647Z"
     },
     {
-      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. - Facebook",
-      "titleKo": "이라크 총리, 바스라에서 백만 주택 프로젝트 착공식 개최",
-      "summaryKo": "이라크 총리 알리 파흘 알자이디가 바스라에서 백만 개 주택 부지 프로젝트의 기초를 놓았다.\n이 프로젝트는 이라크의 주택 문제 해결을 위한 중요한 이니셔티브로 평가된다.\n바스라에서 백만 개 주택 부지 프로젝트 착공.\n주택 문제 해결을 위한 정부의 주요 정책으로 해석.\n이 프로젝트는 이라크의 주택 부족 문제 해결을 목표로 함.\n정부의 주택 정책 확대 가능성을 시사.\n주택 프로젝트가 이라크 건설 시장에 긍정적인 영향을 미칠 가능성.\n주택 문제 해결을 위한 정부의 의지가 강화됨.",
-      "source": "Facebook",
-      "publishedAt": "2026-12-02T15:34:38.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPd2FpenYtaXFycGtSNzdOT21ycTRNRTdPQVhVdTczWGNLOEQ2N3BMS2p6ejRVcld6T2R3Rm9oV1J3MDh6WENLTUVIUHR5MW16YkgyejZyam11cUNwSGlKTy1DM0U4QkFkOXpZSUp0YnZPVDBCOHhOaUt0SWR6UUtXdjQwQXJMZ1Z5T0U4Uy1Xb1NEOXlwOE9pM0NTRDJWN1YzaEtld3FxNDdDaExsWkJkejNXa1g5TnBYaVNrbDloUHVpU2xtUk9QbmRhdExsbUVsYXc4aUJxVFA0X2FOVXhuWWJpS3hRbnFfaFhleGlnZF85eXNKV1Azc0t5REdmeW9maTFLM09UMW5QbW5BbjVrNVJuM3paRDRkbnYydWhQeHpmUU1SSEVCQkFBaHBVN2ZabExBMGM0blh1THpfazhSTnl6ek8zTlVyMFlTdXk4MXYzMnBkeGk4Wk5MMTFVQ0QzUklMcE1MbTNsaHd5T1UwdmVRTC1hVmlxWl9HRzhXa2NuSGt2Y0VBOHpQMUVDdmw0Q25BY0ZQSm9GclZzYnhCajdPSlZROFhvYlBhaFJzSUVISlhJSVFZWjV5VFhkTUhKQ2pKM3ZNVF9VSGxYZkd5VjN6U0NWbDNZUnR3QnQxNUMxNWptaDc2d3VtRmJ4OHpRUlMyUk1xSmNsNjZkR0hUWEVKQkxuMmFkS3FtWG5aWTBDbkgtQktaMFM0VzNkZ0U5bmVjQ191RUZJN0ZMYjliNWRZWEtOc3dMWTc1VWxWaHlSakx6WUxkUWxaZ3UydmQxamdPWmFWUXF4Wl9CQnJiN2RYSTZUb0wyWWRuOHQwNEN6NmtCeC1hWnBFRlJaWXhKeWM1T195TWtBV19rQUpkalcySQ?oc=5",
-      "query": "\"العراق\" \"مشروع سكني\"",
-      "category": "overseas",
-      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. Facebook",
-      "relevanceScore": 65,
-      "priority": "top",
-      "matchedRules": [
-        "주택 주제 직접 언급"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "바스라에서 백만 개 주택 부지 프로젝트 착공.",
-        "주택 문제 해결을 위한 정부의 주요 정책으로 해석."
-      ],
-      "reportBullet": "2026-12-02, 이라크 총리, 백만 주택 프로젝트 착공.",
-      "reportSubBullets": [
-        "이 프로젝트는 이라크의 주택 부족 문제 해결을 목표로 함.",
-        "정부의 주택 정책 확대 가능성을 시사."
-      ],
-      "reportImplication": "주택 문제 해결을 위한 정부의 의지가 강화됨.",
-      "politicalActors": [
-        "알리 파흘 알자이디"
-      ],
-      "weeklySignal": "",
-      "possibleImpact": "주택 프로젝트가 이라크 건설 시장에 긍정적인 영향을 미칠 가능성.",
-      "reportCategory": "bismayah",
-      "importanceScore": 85,
-      "importance_score": 85,
-      "bismayahRelevance": "direct",
-      "constructionImpact": "high",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
-      "firstSeenAt": "2026-12-02T16:06:40.326Z",
-      "aiInputFingerprint": "2228d751d996fb4e07c861e5ff8bb9be776305cc13f8a931b1257cb8d69112c4",
-      "aiProcessedAt": "2026-12-02T16:06:40.326Z"
-    },
-    {
       "title": "واسط تعطل الدوام في جميع الدوائر والمؤسسات بسبب سوء الطقس | هذا اليوم",
       "titleKo": "와스트, 악천후로 모든 기관 업무 중단 결정",
       "summaryKo": "이라크 와스트 주 정부가 악천후로 인해 모든 기관의 업무를 중단하기로 결정하였다.\n내일인 목요일에 적용되며, 단 서비스 및 안전 관련 기관은 제외된다.",
@@ -13248,6 +13205,49 @@
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "firstSeenAt": "2026-12-02T16:06:40.326Z",
       "aiInputFingerprint": "65f7e8c088317cd03fc06b98d98c0bdad5cf6cc735ec3eaf119a7859c94a528f",
+      "aiProcessedAt": "2026-12-02T16:06:40.326Z"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. - Facebook",
+      "titleKo": "이라크 총리, 바스라에서 백만 주택 프로젝트 착공식 개최",
+      "summaryKo": "이라크 총리 알리 파흘 알자이디가 바스라에서 백만 개 주택 부지 프로젝트의 기초를 놓았다.\n이 프로젝트는 이라크의 주택 문제 해결을 위한 중요한 이니셔티브로 평가된다.\n바스라에서 백만 개 주택 부지 프로젝트 착공.\n주택 문제 해결을 위한 정부의 주요 정책으로 해석.\n이 프로젝트는 이라크의 주택 부족 문제 해결을 목표로 함.\n정부의 주택 정책 확대 가능성을 시사.\n주택 프로젝트가 이라크 건설 시장에 긍정적인 영향을 미칠 가능성.\n주택 문제 해결을 위한 정부의 의지가 강화됨.",
+      "source": "Facebook",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPd2FpenYtaXFycGtSNzdOT21ycTRNRTdPQVhVdTczWGNLOEQ2N3BMS2p6ejRVcld6T2R3Rm9oV1J3MDh6WENLTUVIUHR5MW16YkgyejZyam11cUNwSGlKTy1DM0U4QkFkOXpZSUp0YnZPVDBCOHhOaUt0SWR6UUtXdjQwQXJMZ1Z5T0U4Uy1Xb1NEOXlwOE9pM0NTRDJWN1YzaEtld3FxNDdDaExsWkJkejNXa1g5TnBYaVNrbDloUHVpU2xtUk9QbmRhdExsbUVsYXc4aUJxVFA0X2FOVXhuWWJpS3hRbnFfaFhleGlnZF85eXNKV1Azc0t5REdmeW9maTFLM09UMW5QbW5BbjVrNVJuM3paRDRkbnYydWhQeHpmUU1SSEVCQkFBaHBVN2ZabExBMGM0blh1THpfazhSTnl6ek8zTlVyMFlTdXk4MXYzMnBkeGk4Wk5MMTFVQ0QzUklMcE1MbTNsaHd5T1UwdmVRTC1hVmlxWl9HRzhXa2NuSGt2Y0VBOHpQMUVDdmw0Q25BY0ZQSm9GclZzYnhCajdPSlZROFhvYlBhaFJzSUVISlhJSVFZWjV5VFhkTUhKQ2pKM3ZNVF9VSGxYZkd5VjN6U0NWbDNZUnR3QnQxNUMxNWptaDc2d3VtRmJ4OHpRUlMyUk1xSmNsNjZkR0hUWEVKQkxuMmFkS3FtWG5aWTBDbkgtQktaMFM0VzNkZ0U5bmVjQ191RUZJN0ZMYjliNWRZWEtOc3dMWTc1VWxWaHlSakx6WUxkUWxaZ3UydmQxamdPWmFWUXF4Wl9CQnJiN2RYSTZUb0wyWWRuOHQwNEN6NmtCeC1hWnBFRlJaWXhKeWM1T195TWtBV19rQUpkalcySQ?oc=5",
+      "query": "\"العراق\" \"مشروع سكني\"",
+      "category": "overseas",
+      "description": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يضع حجر الأساس لمشروع مليون قطعة أرض سكنية في البصرة. Facebook",
+      "relevanceScore": 65,
+      "priority": "top",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "바스라에서 백만 개 주택 부지 프로젝트 착공.",
+        "주택 문제 해결을 위한 정부의 주요 정책으로 해석."
+      ],
+      "reportBullet": "2026-12-02, 이라크 총리, 백만 주택 프로젝트 착공.",
+      "reportSubBullets": [
+        "이 프로젝트는 이라크의 주택 부족 문제 해결을 목표로 함.",
+        "정부의 주택 정책 확대 가능성을 시사."
+      ],
+      "reportImplication": "주택 문제 해결을 위한 정부의 의지가 강화됨.",
+      "politicalActors": [
+        "알리 파흘 알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "주택 프로젝트가 이라크 건설 시장에 긍정적인 영향을 미칠 가능성.",
+      "reportCategory": "bismayah",
+      "importanceScore": 85,
+      "importance_score": 85,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "report-structured-v2-fulltext-politics",
+      "firstSeenAt": "2026-12-02T16:06:40.326Z",
+      "aiInputFingerprint": "2228d751d996fb4e07c861e5ff8bb9be776305cc13f8a931b1257cb8d69112c4",
       "aiProcessedAt": "2026-12-02T16:06:40.326Z"
     },
     {
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 158,
-    "aiProcessed": 77,
+    "reused": 162,
+    "aiProcessed": 80,
     "added": 0,
     "changed": 0,
     "excluded": 1,
-    "failed": 77,
-    "retained": 1293,
-    "pending": 77,
+    "failed": 80,
+    "retained": 1289,
+    "pending": 80,
     "deferred": 0
   },
   "pendingArticles": [
@@ -70866,6 +70866,85 @@
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
       "firstSeenAt": "2026-12-29T19:43:12.011Z"
+    },
+    {
+      "title": "كتائب حزب الله تؤكد عقد اجتماع جمع الحميداوي بالزيدي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-29T20:15:18.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/politics/585087/%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D8%A8%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "أكدت كتائب حزب الله في العراق، الثلاثاء، عقد اجتماع جمع أمينها العام أبو حسين الحميداوي برئيس الوزراء علي الزيدي. أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع جمع أمينها العام أبو حسين الحميداوي برئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع جمع رئيس الوزراء علي الزيدي بالأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "cleanText": "أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع جمع أمينها العام أبو حسين الحميداوي برئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع جمع رئيس الوزراء علي الزيدي بالأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "articleLead": "أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع جمع أمينها العام أبو حسين الحميداوي برئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع جمع رئيس الوزراء علي الزيدي بالأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "sourceContentLevel": "body",
+      "fullText": "أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع جمع أمينها العام أبو حسين الحميداوي برئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع جمع رئيس الوزراء علي الزيدي بالأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "originalTextLength": 642,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T20:41:16.815Z"
+    },
+    {
+      "title": "مكتب العامري : اجتماع ايجابي بين الزيدي والحميداوي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T20:11:17.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334073",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد / نينا / اعلن مكتب امين عام منظمة بدر هادي العامري ، عن عقد اجتماع ايجابي بين رئيس الوزراء علي الزيدي وامين عام كتائب حزب الله ابو حسين الحميداوي . وقال محمد رعد مدير المكتب الاعلامي لهادي العامري في بيان :\" برعاية الحاج هادي العامري، عقد اجتماع جمع الامين العام الحاج ابو حسين الحميداوي ، برئيس الوزراء علي الزيدي، وقد اسفر ذلك عن مخرجات ايجابية عكست حرص الاطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". واوضح انه ، خلال الساعات المقبلة سيصدر بيان رسمي عن الاخوة في كتائب حزب الله بخصوص هذا الشأن./انتهى9",
+      "cleanText": "بغداد / نينا / اعلن مكتب امين عام منظمة بدر هادي العامري ، عن عقد اجتماع ايجابي بين رئيس الوزراء علي الزيدي وامين عام كتائب حزب الله ابو حسين الحميداوي . وقال محمد رعد مدير المكتب الاعلامي لهادي العامري في بيان :\" برعاية الحاج هادي العامري، عقد اجتماع جمع الامين العام الحاج ابو حسين الحميداوي ، برئيس الوزراء علي الزيدي، وقد اسفر ذلك عن مخرجات ايجابية عكست حرص الاطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". واوضح انه ، خلال الساعات المقبلة سيصدر بيان رسمي عن الاخوة في كتائب حزب الله بخصوص هذا الشأن./انتهى9",
+      "articleLead": "بغداد / نينا / اعلن مكتب امين عام منظمة بدر هادي العامري ، عن عقد اجتماع ايجابي بين رئيس الوزراء علي الزيدي وامين عام كتائب حزب الله ابو حسين الحميداوي . وقال محمد رعد مدير المكتب الاعلامي لهادي العامري في بيان :\" برعاية الحاج هادي العامري، عقد اجتماع جمع الامين العام الحاج ابو حسين الحميداوي ، برئيس الوزراء علي الزيدي، وقد اسفر ذلك عن مخرجات ايجابية عكست حرص الاطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". واوضح انه ، خلال الساعات المقبلة سيصدر بيان رسمي عن الاخوة في كتائب حزب الله بخصوص هذا الشأن./انتهى9",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / اعلن مكتب امين عام منظمة بدر هادي العامري ، عن عقد اجتماع ايجابي بين رئيس الوزراء علي الزيدي وامين عام كتائب حزب الله ابو حسين الحميداوي . وقال محمد رعد مدير المكتب الاعلامي لهادي العامري في بيان :\" برعاية الحاج هادي العامري، عقد اجتماع جمع الامين العام الحاج ابو حسين الحميداوي ، برئيس الوزراء علي الزيدي، وقد اسفر ذلك عن مخرجات ايجابية عكست حرص الاطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". واوضح انه ، خلال الساعات المقبلة سيصدر بيان رسمي عن الاخوة في كتائب حزب الله بخصوص هذا الشأن./انتهى9",
+      "originalTextLength": 516,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T20:41:16.815Z"
+    },
+    {
+      "title": "قائد عمليات بغداد يتفقد سير تنفيذ الخطة التنظيمية التنسيقية الخاصة بالزيارة الرجبية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T20:24:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292109",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع تفقد قائد عمليات بغداد اللواء الركن هادي الكناني، سير تنفيذ الخطة التنظيمية التنسيقية الخاصة بالزيارة الرجبية. وذكرت قيادة عمليات بغداد في بيان تلقته وكالة الأنباء العراقية (واع)، أن \"قائد عمليات بغداد تفقد المقرات المسيطرة لقيادة العمليات التي تم افتتاحها صباح اليوم للإشراف ومتابعة ...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T20:41:16.815Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -70874,7 +70953,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
