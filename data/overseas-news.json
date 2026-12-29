@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T11:42:49.282Z",
+  "generatedAt": "2026-12-29T12:36:47.043Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,15 +79,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 24
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -95,8 +95,8 @@
       "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -245,22 +245,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 16,
+      "afterFilter": 11
+    },
+    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 26,
       "afterFilter": 10
-    },
-    {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 17,
-      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
-      "afterFilter": 8
+      "beforeFilter": 27,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -439,7 +439,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 14,
       "afterFilter": 4
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -479,6 +479,15 @@
       "afterFilter": 11
     },
     {
+      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 13
+    },
+    {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -488,34 +497,16 @@
       "afterFilter": 18
     },
     {
-      "query": "\"العراق\" \"إعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 13
-    },
-    {
       "query": "\"Iraq\" \"housing project\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
     {
       "query": "\"Iraq\" \"residential project\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"Iraq\" \"infrastructure project\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -527,8 +518,17 @@
       "query": "\"Iraq\" \"new city\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"Iraq\" \"infrastructure project\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -636,7 +636,7 @@
       "ok": true,
       "sourceCount": 14,
       "beforeFilter": 318,
-      "afterFilter": 24,
+      "afterFilter": 25,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 1
+          "matchedCount": 2
         },
         {
           "id": "iraq-parliament",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 7
+              "count": 6
             }
           ],
-          "candidateCount": 7,
-          "parsedCount": 7,
+          "candidateCount": 6,
+          "parsedCount": 6,
           "matchedCount": 2
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 32,
           "matchedCount": 3
         },
         {
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 161,
-    "aiProcessed": 33,
+    "reused": 164,
+    "aiProcessed": 36,
     "added": 0,
     "changed": 0,
     "excluded": 0,
-    "failed": 33,
-    "retained": 1290,
-    "pending": 33,
+    "failed": 36,
+    "retained": 1287,
+    "pending": 36,
     "deferred": 0
   },
   "pendingArticles": [
@@ -69735,6 +69735,87 @@
       "fullText": "The B-21 Raider is unveiled during a ceremony at Northrop Grumman’s facility in Palmdale, California on December 2, 2022 Baghdad (IraqiNews.com) – US aerospace and defense company Northrop Grumman has been awarded a $14.15 million contract to provide maintenance and logistical support for the Iraqi Air Force’s Cessna C-172 and C-208 aircraft fleets. The contract, which was granted on December 23 and formally revealed by the Pentagon on Monday, includes aircraft maintenance and logistics services until December 31, 2027, with the option to extend assistance until the end of 2031. The Iraqi government has completely financed the arrangement via the United States’ Foreign Military Sales (FMS) program, with the total contract amount given at the moment of award. The contract was awarded under a sole-source procurement mechanism by the US Air Force Life Cycle Management Center. The Cessna C-172 is generally used for pilot instruction, whereas variations of the C-208 Caravan serve surveillance, reconnaissance, and other military aviation missions. In April 2024, the US State Department authorized a $140 million package for Iraq’s C-172 and AC/RC-208 aircraft fleets, with Northrop Grumman serving as the primary contractor. The current arrangement shows Baghdad and Washington’s ongoing defense and aviation collaboration, with Iraq investing in maintaining its military aircraft and keeping them operational. Northrop Grumman is one of the world’s leading aerospace and military businesses, offering aircraft, engineering, advanced technology, and logistical support to governments worldwide. Tags: America Baghdad iraq",
       "originalTextLength": 1632,
       "firstSeenAt": "2026-12-29T11:42:49.282Z"
+    },
+    {
+      "title": "بسلاح الأسد وفصائل العراق.. تحقيق استقصائي يتعقب \"شريان الحياة\" لحزب الله",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T12:06:43.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291795",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- ترجمة خاصة سقوط نظام الرئيس السوري السابق بشار الأسد لم يشكل ضربةقاضية لحزب الله اللبناني، بل تحول إلى ما وصفته صحيفة \"نيويورك تايمز\"الأميركية بـ\"شريان حياة\" للحزب الذي تمكن - بحسب تحقيق استقصائي - مناستغلال فوضى انهيار النظام لإعادة بناء ترسانته العسكرية واستقطاب عناصر سابقة فيقوات الأمن...",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T12:36:47.043Z"
+    },
+    {
+      "title": "وزير العدل يوجه بتدوير مديري التسجيل العقاري في بغداد ويحدد معايير لتقييم أدائهم",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-29T11:06:00.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/localnews/585041/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D8%AA%D8%AF%D9%88%D9%8A%D8%B1-%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D9%8A%D8%AD%D8%AF%D8%AF-%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1-%D9%84%D8%AA%D9%82",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – محلي وجه وزير العدل خالد شواني، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. السومرية نيوز – محلي وجه وزير العدل خالد شواني ، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ورد لـ السومرية نيوز ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد ، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية في التقييم، إلى جانب مؤشرات تنفيذ برنامج الدائرة\". وأشارت الوزارة إلى أن الوزير وجه أيضاً بتحسين بيئة العمل وتطوير البنى التحتية للمديريات، وتوفير الأبنية الملائمة، ولاسيما المديريات التي تعاني من تهالك بناها التحتية. وأكد شواني، بحسب البيان، أن \"وزارة العدل ماضية في تنفيذ البرنامج الحكومي ومشروع التحول الرقمي، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين مستوى الخدمات المقدمة للمواطنين\".",
+      "cleanText": "السومرية نيوز – محلي وجه وزير العدل خالد شواني ، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ورد لـ السومرية نيوز ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد ، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية في التقييم، إلى جانب مؤشرات تنفيذ برنامج الدائرة\". وأشارت الوزارة إلى أن الوزير وجه أيضاً بتحسين بيئة العمل وتطوير البنى التحتية للمديريات، وتوفير الأبنية الملائمة، ولاسيما المديريات التي تعاني من تهالك بناها التحتية. وأكد شواني، بحسب البيان، أن \"وزارة العدل ماضية في تنفيذ البرنامج الحكومي ومشروع التحول الرقمي، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين مستوى الخدمات المقدمة للمواطنين\".",
+      "articleLead": "السومرية نيوز – محلي وجه وزير العدل خالد شواني ، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ورد لـ السومرية نيوز ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد ، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين و",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – محلي وجه وزير العدل خالد شواني ، اليوم الثلاثاء، بإعداد خطة لإجراء تدوير شامل لمديري مديريات التسجيل العقاري في بغداد ومسؤولي الشعب الفنية، فيما أكد المضي بتنفيذ مشروع التحول الرقمي لتبسيط الإجراءات وتسريع إنجاز معاملات المواطنين. وذكرت الوزارة في بيان ورد لـ السومرية نيوز ، أن \"شواني ترأس اجتماعاً ضم مديري مديريات التسجيل العقاري في بغداد ، لمناقشة واقع العمل وأبرز الإجراءات المتخذة لتنظيم الأداء، والاستماع إلى المعوقات والمشكلات التي تواجه عمل المديريات\". وأضافت أن \"الوزير وجه بإعداد خطة لإجراء تدوير شامل لمديري المديريات، فضلاً عن مسؤولي الشعب الفنية، ضمن التدابير الوقائية الرامية إلى تعزيز النزاهة والحد من حالات الفساد وضمان كفاءة الأداء الإداري والفني\". وتابعت أن \"شواني أكد اعتماد تقييم دوري لأداء مديري المديريات، على أن تكون مكافحة الفساد والاستجابة لطلبات المواطنين ومعالجتها من المعايير الأساسية في التقييم، إلى جانب مؤشرات تنفيذ برنامج الدائرة\". وأشارت الوزارة إلى أن الوزير وجه أيضاً بتحسين بيئة العمل وتطوير البنى التحتية للمديريات، وتوفير الأبنية الملائمة، ولاسيما المديريات التي تعاني من تهالك بناها التحتية. وأكد شواني، بحسب البيان، أن \"وزارة العدل ماضية في تنفيذ البرنامج الحكومي ومشروع التحول الرقمي، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين مستوى الخدمات المقدمة للمواطنين\".",
+      "originalTextLength": 1234,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T12:36:47.043Z"
+    },
+    {
+      "title": "الدخيل... استكمال إجراءات مبادرة وطن لتجهيز 50 ألف قطعة أرض سكنية في الموصل",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T12:34:35.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1333972",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة الموصل / نينا /أعلن محافظ نينوى عبد القادر الدخيل استكمال الاجراءات والمتطلبات الخاصة بمبادرة (وطن) والمدينة العصرية\" مؤكدا جاهزية المحافظة للمضي بتنفيذ المشروع وتجهيز الوجبة الأولى البالغة 50 ألف قطعة أرض سكنية داخل مدينة الموصل\" . وقال الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"مديرية التخطيط العمراني والدوائر المعنية أكملت المتطلبات الأساسية وحصر صور القيود الخاصة بالأراضي فيما يجري العمل على تهيئة مشروع المدينة العصرية في منطقة منيرة على مساحة تقارب 17 ألف دونم تمهيدا لاحالته إلى إحدى الشركات العالمية المتخصصة وفق آلية المطور العقاري بما يوفر بيئة سكنية متكاملة ويعزز فرص حصول المواطنين على الأراضي السكنية\"/انتهى",
+      "cleanText": "الموصل / نينا /أعلن محافظ نينوى عبد القادر الدخيل استكمال الاجراءات والمتطلبات الخاصة بمبادرة (وطن) والمدينة العصرية\" مؤكدا جاهزية المحافظة للمضي بتنفيذ المشروع وتجهيز الوجبة الأولى البالغة 50 ألف قطعة أرض سكنية داخل مدينة الموصل\" . وقال الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"مديرية التخطيط العمراني والدوائر المعنية أكملت المتطلبات الأساسية وحصر صور القيود الخاصة بالأراضي فيما يجري العمل على تهيئة مشروع المدينة العصرية في منطقة منيرة على مساحة تقارب 17 ألف دونم تمهيدا لاحالته إلى إحدى الشركات العالمية المتخصصة وفق آلية المطور العقاري بما يوفر بيئة سكنية متكاملة ويعزز فرص حصول المواطنين على الأراضي السكنية\"/انتهى",
+      "articleLead": "الموصل / نينا /أعلن محافظ نينوى عبد القادر الدخيل استكمال الاجراءات والمتطلبات الخاصة بمبادرة (وطن) والمدينة العصرية\" مؤكدا جاهزية المحافظة للمضي بتنفيذ المشروع وتجهيز الوجبة الأولى البالغة 50 ألف قطعة أرض سكنية داخل مدينة الموصل\" . وقال الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"مديرية التخطيط العمراني والدوائر المعنية أكملت المتطلبات الأساسية وحصر صور القيود الخاصة بالأراضي فيما يجري العمل على تهيئة مشروع المدينة العصرية في منطقة منيرة على مساحة تقارب 17 ألف دونم تمهيدا لاحالته إلى إحدى الشركات العالمية المتخصصة وفق آلية المطور العقاري بما يوفر بيئة سكنية متكاملة ويعزز فرص حصول المواطنين على الأراضي السكنية\"/انتهى",
+      "sourceContentLevel": "body",
+      "fullText": "الموصل / نينا /أعلن محافظ نينوى عبد القادر الدخيل استكمال الاجراءات والمتطلبات الخاصة بمبادرة (وطن) والمدينة العصرية\" مؤكدا جاهزية المحافظة للمضي بتنفيذ المشروع وتجهيز الوجبة الأولى البالغة 50 ألف قطعة أرض سكنية داخل مدينة الموصل\" . وقال الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"مديرية التخطيط العمراني والدوائر المعنية أكملت المتطلبات الأساسية وحصر صور القيود الخاصة بالأراضي فيما يجري العمل على تهيئة مشروع المدينة العصرية في منطقة منيرة على مساحة تقارب 17 ألف دونم تمهيدا لاحالته إلى إحدى الشركات العالمية المتخصصة وفق آلية المطور العقاري بما يوفر بيئة سكنية متكاملة ويعزز فرص حصول المواطنين على الأراضي السكنية\"/انتهى",
+      "originalTextLength": 641,
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T12:36:47.043Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -69743,7 +69824,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 7,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
