@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T17:35:08.298Z",
+  "generatedAt": "2026-12-29T18:41:58.748Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 24
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 11
+      "beforeFilter": 17,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 8
     },
     {
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 9
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -439,7 +439,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 15
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -485,7 +485,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
+    },
+    {
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -495,15 +504,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 18
     },
     {
       "query": "\"Iraq\" \"residential project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 330,
+      "beforeFilter": 316,
       "afterFilter": 28,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 9
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 4
+              "count": 5
             }
           ],
-          "candidateCount": 4,
-          "parsedCount": 4,
+          "candidateCount": 5,
+          "parsedCount": 5,
           "matchedCount": 2
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 5
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 4
+          "parsedCount": 31,
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 163,
-    "aiProcessed": 64,
+    "reused": 159,
+    "aiProcessed": 68,
     "added": 0,
     "changed": 0,
     "excluded": 1,
-    "failed": 64,
-    "retained": 1288,
-    "pending": 64,
+    "failed": 68,
+    "retained": 1292,
+    "pending": 68,
     "deferred": 0
   },
   "pendingArticles": [
@@ -70536,6 +70536,103 @@
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
       "firstSeenAt": "2026-12-29T17:35:08.298Z"
+    },
+    {
+      "title": "فيديو | الأمين العام للمشروع الوطني العراقي جمال الضاري: لو كنت مكان الأحزاب لصنعت تمثالاً من ذهب للزيدي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T18:40:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292029",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | الأمين العام للمشروع الوطني العراقي جمال الضاري: لو كنت مكان الأحزاب لصنعت تمثالاً من ذهب للزيدي",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T18:41:58.748Z"
+    },
+    {
+      "title": "العبودي والخطيب يؤكدان اهمية تعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-29T17:49:25.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334048",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / اكد رئيس مجلس امناء بيت الحكمة نعيم العبودي، ووزير الكهرباء الاسبق لؤي حميد الخطيب، تعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية. وذكر بيت الحكمة في بيان:\" ان الخطيب اجرى زيارةٍ الى بيت الحكمة، وجرت ، خلال الزيارة، مناقشة عدد من الموضوعات الفكرية والثقافية والعلمية، واهمية الدور الذي يضطلع به بيت الحكمة في مواكبة التحولات المعاصرة، وتعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية، ودوره في توظيف المعرفة والخبرات الوطنية في معالجة التحديات التي تواجه المجتمع العراقي\". كما تناول اللقاء، اهمية الانفتاح على التجارب الوطنية في مختلف الاختصاصات، والاستفادة منها في الدراسات والبحوث التي تتبناها المؤسسات العلمية./انتهى7",
+      "cleanText": "بغداد/ نينا / اكد رئيس مجلس امناء بيت الحكمة نعيم العبودي، ووزير الكهرباء الاسبق لؤي حميد الخطيب، تعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية. وذكر بيت الحكمة في بيان:\" ان الخطيب اجرى زيارةٍ الى بيت الحكمة، وجرت ، خلال الزيارة، مناقشة عدد من الموضوعات الفكرية والثقافية والعلمية، واهمية الدور الذي يضطلع به بيت الحكمة في مواكبة التحولات المعاصرة، وتعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية، ودوره في توظيف المعرفة والخبرات الوطنية في معالجة التحديات التي تواجه المجتمع العراقي\". كما تناول اللقاء، اهمية الانفتاح على التجارب الوطنية في مختلف الاختصاصات، والاستفادة منها في الدراسات والبحوث التي تتبناها المؤسسات العلمية./انتهى7",
+      "articleLead": "بغداد/ نينا / اكد رئيس مجلس امناء بيت الحكمة نعيم العبودي، ووزير الكهرباء الاسبق لؤي حميد الخطيب، تعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية. وذكر بيت الحكمة في بيان:\" ان الخطيب اجرى زيارةٍ الى بيت الحكمة، وجرت ، خلال الزيارة، مناقشة عدد من الموضوعات الفكرية والثقافية والعلمية، واهمية الدور الذي يضطلع به بيت الحكمة في مواكبة التحولات المعاصرة، وتعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية، ودوره في توظيف المعرفة والخبرات الوطنية في معالجة التحديات التي تواجه المجتمع العراقي\". كما تناول اللقاء، اهمية الانفتاح على التجارب الوطنية في مختلف الاختصاصات، والاستفادة منها في الدراسات والبحوث التي تتبناها المؤسسات العلمية./انتهى7",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / اكد رئيس مجلس امناء بيت الحكمة نعيم العبودي، ووزير الكهرباء الاسبق لؤي حميد الخطيب، تعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية. وذكر بيت الحكمة في بيان:\" ان الخطيب اجرى زيارةٍ الى بيت الحكمة، وجرت ، خلال الزيارة، مناقشة عدد من الموضوعات الفكرية والثقافية والعلمية، واهمية الدور الذي يضطلع به بيت الحكمة في مواكبة التحولات المعاصرة، وتعزيز الحوار البنّاء بين النخب الاكاديمية والفكرية، ودوره في توظيف المعرفة والخبرات الوطنية في معالجة التحديات التي تواجه المجتمع العراقي\". كما تناول اللقاء، اهمية الانفتاح على التجارب الوطنية في مختلف الاختصاصات، والاستفادة منها في الدراسات والبحوث التي تتبناها المؤسسات العلمية./انتهى7",
+      "originalTextLength": 642,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-29T18:41:58.748Z"
+    },
+    {
+      "title": "فيديو | الأمين العام للمشروع الوطني العراقي جمال الضاري: قيادة وطنية موحدة تدير #العراق في المرحلة الراهنة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T18:40:01.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292031",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | الأمين العام للمشروع الوطني العراقي جمال الضاري: قيادة وطنية موحدة تدير #العراق في المرحلة الراهنة",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T18:41:58.748Z"
+    },
+    {
+      "title": "العراق ضمن أسواق إطلاق \"شيري تيجو V\" العائلية.. والبداية من الدوحة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-29T18:00:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292012",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم - بغداد تستعد شركة شيري الصينية لإطلاق سيارتها العائلية الجديدة TIGGO V (تيجو V) في العاصمة القطرية الدوحة خلال كانون الثاني 2027، في أولى محطات إطلاق منسق يشمل العراق ودول الخليج. وإلى جانب العراق، تضم القائمة كلاً من السعودية والإمارات وقطر والكويت وعُمان والبحرين. وتقول الشركة إن ...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T18:41:58.748Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -70544,7 +70641,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
