@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-28T23:36:59.121Z",
+  "generatedAt": "2026-12-29T00:34:28.272Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,11 +79,20 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 22
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -99,15 +108,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 5
-    },
-    {
-      "query": "\"بسمایه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -176,18 +176,18 @@
       "query": "\"العراق\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
       "afterFilter": 8
     },
     {
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 26,
       "afterFilter": 11
     },
     {
@@ -268,8 +268,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 26,
       "afterFilter": 6
+    },
+    {
+      "query": "\"العراق\" \"مجمعات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 12,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -278,16 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
-    },
-    {
-      "query": "\"العراق\" \"مجمعات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 13,
-      "afterFilter": 8
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 16,
       "afterFilter": 4
     },
     {
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 0
     },
     {
@@ -610,8 +610,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 3
+      "beforeFilter": 9,
+      "afterFilter": 2
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
+      "beforeFilter": 324,
       "afterFilter": 26,
       "details": [
         {
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 2
         },
         {
           "id": "iraq-parliament",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 1
+          "parsedCount": 37,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -68880,19 +68880,66 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 184,
-    "aiProcessed": 0,
+    "reused": 183,
+    "aiProcessed": 2,
     "added": 0,
     "changed": 0,
-    "excluded": 6,
-    "failed": 0,
-    "retained": 1267,
-    "pending": 0,
+    "excluded": 5,
+    "failed": 2,
+    "retained": 1268,
+    "pending": 2,
     "deferred": 0
   },
-  "pendingArticles": [],
+  "pendingArticles": [
+    {
+      "title": "فيديو | المتحدث باسم وزارة الإعمار والإسكان نبيل الصفار يحدد مناطق أراضي مبادرة وطن في بغداد - هذا اليوم",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "هذا اليوم",
+      "publishedAt": "2026-12-28T23:48:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRDg5M1VmbjMyUm1uTlpaUnA2ZDB1dl9kdGFncG5oYmxMakdwQlgxcWJSaloxdHRDVUV3RTFZbHMzYUxnZl9RT2F2V3FERVBU0gFKQVVfeXFMT2J0Q284dk9WbkE1akRKVG1pUkV6Nnd2MzR5bHJpWVAweGRUUjVCaEtiYk9DSE0wdm9SY0RJMTdkQlg5OUEwOWRvbkE?oc=5",
+      "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
+      "category": "overseas",
+      "description": "فيديو | المتحدث باسم وزارة الإعمار والإسكان نبيل الصفار يحدد مناطق أراضي مبادرة وطن في بغداد هذا اليوم",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-29T00:34:28.272Z"
+    },
+    {
+      "title": "فيديو | المتحدث باسم وزارة الإعمار والإسكان نبيل الصفار يحدد مناطق أراضي مبادرة وطن في بغداد",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-28T23:48:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4291563",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | المتحدث باسم وزارة الإعمار والإسكان نبيل الصفار يحدد مناطق أراضي مبادرة وطن في بغداد",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-29T00:34:28.272Z"
+    }
+  ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
-  "collectionStatus": "ok",
+  "collectionStatus": "partial",
   "apiError": "token_invalidated",
   "sourceHealth": {
     "rssFailed": 0,
