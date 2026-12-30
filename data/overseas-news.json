@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T00:34:31.209Z",
+  "generatedAt": "2026-12-30T01:20:25.749Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -296,7 +296,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -305,7 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 21,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -416,6 +416,15 @@
       "afterFilter": 6
     },
     {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 26,
+      "afterFilter": 13
+    },
+    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -423,15 +432,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 27,
-      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -461,15 +461,6 @@
       "afterFilter": 21
     },
     {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 13
-    },
-    {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -477,6 +468,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 11
+    },
+    {
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 28,
+      "beforeFilter": 317,
+      "afterFilter": 26,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 10,
+          "parsedCount": 11,
           "matchedCount": 5
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 2
+          "parsedCount": 30,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 159,
+    "reused": 158,
     "aiProcessed": 85,
     "added": 0,
     "changed": 0,
     "excluded": 3,
     "failed": 85,
-    "retained": 1292,
+    "retained": 1293,
     "pending": 85,
     "deferred": 0
   },
