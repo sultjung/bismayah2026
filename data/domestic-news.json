@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-30T12:40:46.394Z",
+  "generatedAt": "2026-12-30T13:40:05.228Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1056,
+  "count": 1059,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 0
+      "beforeFilter": 4,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
-      "afterFilter": 0
+      "beforeFilter": 2,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 82,
-      "afterFilter": 70
+      "beforeFilter": 85,
+      "afterFilter": 72
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,17 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 80,
-      "afterFilter": 69
-    },
-    {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 47,
-      "afterFilter": 41
+      "beforeFilter": 82,
+      "afterFilter": 71
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -120,6 +111,15 @@
       "rateLimits": 0,
       "beforeFilter": 6,
       "afterFilter": 0
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 47,
+      "afterFilter": 41
     },
     {
       "query": "비스마야",
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 24,
       "afterFilter": 9
     },
     {
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 94
+      "afterFilter": 95
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 56,
-      "afterFilter": 46
+      "beforeFilter": 54,
+      "afterFilter": 45
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 37,
+      "beforeFilter": 38,
       "afterFilter": 0
     },
     {
@@ -245,7 +245,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 60,
-      "afterFilter": 56
+      "afterFilter": 55
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -262,7 +262,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
+      "beforeFilter": 65,
       "afterFilter": 46
     },
     {
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 94
+      "afterFilter": 95
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -1463,6 +1463,27 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "㈜한화 건설부문, 이브이시스와 천장형 전기차 충전 인프라 맞손...11월 '전기차 충전' 관심도↑ - 빅데이터뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "빅데이터뉴스",
+      "publishedAt": "2026-12-30T12:55:09.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Mcmp3VW4taml5dzd5SEZyNmsyN0VVbURWSl93a003NzhnWmd3VUQ0VnRJX0FMbFBCVGVZTHpadHdsUVFJSURfSTJIZC1jT0ZURXRmcGVXZnhxNllMVDR5RVZzQS1Bc1ZNdnlwZUNaLVJ4UjdxZ044a2cyRks?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, 이브이시스와 천장형 전기차 충전 인프라 맞손...11월 '전기차 충전' 관심도↑ 빅데이터뉴스",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T13:40:05.228Z"
     },
     {
       "title": "한화 건설부문, 이브이시스와 전기차 충전 인프라 MOU 체결 - 위키리크스한국",
@@ -4441,6 +4462,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T08:41:48.236Z"
+    },
+    {
+      "title": "한화 건설부문, '천장형 전기차 충전' 시스템 보급 확대 - 화이트페이퍼",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "화이트페이퍼",
+      "publishedAt": "2026-12-30T07:15:28.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WM1RXWHI3aE4zWHltRWYtaGRTWlVqb2pTUUlNNHNGa1J1UHgzTXFHQ0hhbl9KN2dma2dfVUF1aUVqU0pFR0tyaXFpY2x4SDk4V2MtWGRsT3F1VUJkYmdSUnRtSlJTWUptdzVzVkVtTTbSAXNBVV95cUxNcUNha0ZYS3FzS0dvTFd2V1JFWlZOanZRZXA1MW9oRGUzQ2haSXFMRHV1c0twNEF3RVFFUlZYUm53UmNJNUNCbmJRRmlYbjlXZ1VkU1pNUW9wblcyd0RCNlBQbXlfaVdoOFhXVWFqZ1BpUk1n?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, '천장형 전기차 충전' 시스템 보급 확대 화이트페이퍼",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T13:40:05.228Z"
     },
     {
       "title": "[건설업계 소식]대우건설, 이랜드건설, 한화 건설부문 - 한국NGO신문",
@@ -17831,6 +17872,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "엑슨(XOM) 주가, 이라크 유전 계약 체결 후 공정가치보다 낮을 수 있어 - Simply Wall St",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-30T07:08:24.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHZJLVlXZS1ub0t1S3I0WjFWM1Q4eXQ5RUJWQ29EaFlvRV9ZYzJxRmhfVS1wYnFxVjZpLTdWN1dweHZyWHR1ZXBwTHFkdUYtd0dYN1dCaDZ0TXJrUC00WE95Vm1OOEFkdC1ldmU0VlJKRGdpWXVvOVIzOGZGY0x2UTBvUUY0emp4dXZHamViQklESUZZbE5V0gGcAUFVX3lxTE13YzU3enVnd3c0QmltRERxemxoM3ZZWWpkQ1hXczhIRXd4RlVNRlh5blg5MVdKMUk2VFN2SlNjSzNVTFU1UzJibXBqZmh3V24wbmx4cUF4WFNKaW5rSHNNMWVKVV9sM0N3ZUJPOFVlVkNPN3htVGVkeHRLdUtYTVZEbWx1VjQyMUxCSHhJTm1DMmx1QTZYcEt0c2lOVw?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "엑슨(XOM) 주가, 이라크 유전 계약 체결 후 공정가치보다 낮을 수 있어 Simply Wall St",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T13:40:05.228Z"
+    },
+    {
       "title": "이라크, 호르무즈 해협 우회 위해 시리아 통한 원유 수출 확대 - Traders Union",
       "titleKo": "",
       "summaryKo": "",
@@ -21027,24 +21087,24 @@
     }
   ],
   "incremental": {
-    "reused": 392,
+    "reused": 397,
     "aiProcessed": 0,
-    "added": 4,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 660,
+    "retained": 659,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-30T12:40:46.394Z",
+  "lastNewArticleAt": "2026-12-30T13:40:05.228Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
