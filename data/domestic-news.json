@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-30T16:41:33.535Z",
+  "generatedAt": "2026-12-30T17:41:55.160Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1066,
+  "count": 1068,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 1
+      "beforeFilter": 3,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 84,
-      "afterFilter": 72
+      "beforeFilter": 85,
+      "afterFilter": 73
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 82,
-      "afterFilter": 71
+      "beforeFilter": 84,
+      "afterFilter": 73
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 45,
-      "afterFilter": 40
+      "beforeFilter": 46,
+      "afterFilter": 42
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 95
+      "afterFilter": 96
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
-      "afterFilter": 49
+      "beforeFilter": 53,
+      "afterFilter": 47
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -235,8 +235,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
-      "afterFilter": 27
+      "beforeFilter": 54,
+      "afterFilter": 26
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -244,8 +244,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 58,
-      "afterFilter": 55
+      "beforeFilter": 60,
+      "afterFilter": 56
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 71,
+      "afterFilter": 60
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -253,17 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
-      "afterFilter": 49
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 71,
-      "afterFilter": 61
+      "beforeFilter": 65,
+      "afterFilter": 46
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 27
+      "beforeFilter": 29,
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 95
+      "afterFilter": 94
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
+      "beforeFilter": 63,
       "afterFilter": 16
     }
   ],
@@ -1610,6 +1610,27 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T10:36:32.467Z"
+    },
+    {
+      "title": "한화 건설부문-이브이시스, 전기차 충전 인프라 경쟁력 제고 업무협약 체결 - 뉴스드림",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스드림",
+      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CcW1ZUjV6bFEtS0FoamV6bmJnQ1BqWDY0WEJpUzAzVkkwZGtaZHFoa0NWV0VKXzhaMnluUEUtSGlaS0hfalBaOXlCMG9jRHZrRGhlbzhFU0ZzNERLVERsWnJ0ZzVNMWZseFHSAW5BVV95cUxNY1MtWlZzX1pJcl9kUTE5bHZWUXZ0SjFsM0tLWk1kWXZvai1QYjg3U21zTXRDS1NaNUx1RzVmODUxSXRicFZ0TEQwclhGX3J5TGpuLUtLajg4R0RLQ1hfcmlnMFo2eFNVa1RXbjB5UQ?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화 건설부문-이브이시스, 전기차 충전 인프라 경쟁력 제고 업무협약 체결 뉴스드림",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T17:41:55.160Z"
     },
     {
       "title": "한화 건설부문, 이브이시스와 전기차 충전 인프라 협력 MOU 체결 - 파이낸셜신문",
@@ -4604,6 +4625,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T06:34:21.326Z"
+    },
+    {
+      "title": "㈜한화 건설부문, 이브이시스와 천장형 전기차 충전기 보급 확대 - 데이터뉴스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "데이터뉴스",
+      "publishedAt": "2026-12-30T06:13:41.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16OFdpR1JzU085dGdiRVZiVFJZWU03OV9MVWQwQ1FHSEtBZlNoNGhieUNhNWtnbFJGWHpZRmtzMzhTLWNEWDR5N2NpaC1Mc1R1cWE0Z2MyU1R0RjVLd2x3WFZNTG8?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "㈜한화 건설부문, 이브이시스와 천장형 전기차 충전기 보급 확대 데이터뉴스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T17:41:55.160Z"
     },
     {
       "title": "한화 건설부문, 천장형 전기차 충전시스템 확대 - 아시아투데이",
@@ -21232,18 +21273,18 @@
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 659,
+    "retained": 661,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-30T16:41:33.535Z",
+  "lastNewArticleAt": "2026-12-30T17:41:55.160Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
