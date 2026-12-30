@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-29T23:38:25.561Z",
+  "generatedAt": "2026-12-30T00:34:31.209Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -218,7 +218,7 @@
       "afterFilter": 3
     },
     {
-      "query": "\"Hanwha\" \"Bismayah\"",
+      "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -227,11 +227,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Hanwha\" \"Iraq\"",
+      "query": "\"Hanwha\" \"Bismayah\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 15,
+      "beforeFilter": 16,
       "afterFilter": 10
     },
     {
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 5
+      "beforeFilter": 28,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -295,7 +295,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 8
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 21,
       "afterFilter": 8
     },
     {
@@ -416,11 +416,20 @@
       "afterFilter": 6
     },
     {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 27,
       "afterFilter": 13
     },
@@ -430,15 +439,6 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 5
         },
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 32,
           "matchedCount": 2
         },
         {
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 157,
+    "reused": 159,
     "aiProcessed": 85,
     "added": 0,
     "changed": 0,
-    "excluded": 2,
+    "excluded": 3,
     "failed": 85,
-    "retained": 1294,
+    "retained": 1292,
     "pending": 85,
     "deferred": 0
   },
@@ -71083,7 +71083,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
