@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T13:40:05.228Z",
+  "generatedAt": "2026-12-30T14:41:52.241Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -74,6 +74,15 @@
   ],
   "debug": [
     {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 27,
+      "afterFilter": 25
+    },
+    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -81,15 +90,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 24,
-      "afterFilter": 22
     },
     {
       "query": "\"بسمایه\"",
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"شقق بسماية\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 8
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -188,7 +188,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 11,
-      "afterFilter": 8
+      "afterFilter": 10
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 7,
       "afterFilter": 3
     },
     {
@@ -245,6 +245,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"مشاريع سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 17,
+      "afterFilter": 10
+    },
+    {
       "query": "\"العراق\" \"مشروع سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -254,21 +263,12 @@
       "afterFilter": 11
     },
     {
-      "query": "\"العراق\" \"مشاريع سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 17,
-      "afterFilter": 9
-    },
-    {
       "query": "\"العراق\" \"مجمع سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 5
     },
     {
@@ -277,17 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 13,
-      "afterFilter": 7
-    },
-    {
-      "query": "\"العراق\" \"وحدات سكنية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 16
+      "beforeFilter": 12,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -296,16 +287,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 20,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
-      "query": "\"العراق\" \"ازمة السكن\"",
+      "query": "\"العراق\" \"وحدات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 7
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -315,6 +306,15 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 2
+    },
+    {
+      "query": "\"العراق\" \"ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -332,7 +332,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 6
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -349,7 +349,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 11
     },
     {
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -434,6 +434,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -441,15 +450,6 @@
       "rateLimits": 0,
       "beforeFilter": 17,
       "afterFilter": 5
-    },
-    {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 322,
-      "afterFilter": 18,
+      "beforeFilter": 320,
+      "afterFilter": 17,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 6
+          "matchedCount": 5
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 6
+          "matchedCount": 5
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 10
+              "count": 9
             }
           ],
-          "candidateCount": 10,
-          "parsedCount": 10,
+          "candidateCount": 9,
+          "parsedCount": 9,
           "matchedCount": 1
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 12,
-          "parsedCount": 12,
+          "parsedCount": 11,
           "matchedCount": 1
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 1
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -68880,14 +68880,14 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 147,
-    "aiProcessed": 128,
+    "reused": 146,
+    "aiProcessed": 134,
     "added": 0,
     "changed": 0,
     "excluded": 3,
-    "failed": 128,
-    "retained": 1304,
-    "pending": 128,
+    "failed": 134,
+    "retained": 1305,
+    "pending": 134,
     "deferred": 0
   },
   "pendingArticles": [
@@ -71948,7 +71948,7 @@
       "publishedAt": "2026-12-30T12:34:34.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lV195STZzVVFKVW9vN1BFVnpyamlrVVFZd2x2VVVoRi15OC1wWmRrUng0TktKb2lpM3RnWVZncDJHQVd0SVhjMjRR?oc=5",
-      "query": "\"العراق\" \"توزيع الأراضي\"",
+      "query": "\"العراق\" \"أزمة السكن\"",
       "category": "overseas",
       "description": "العجز السكني في العراق يتجاوز 3 ملايين وحدة.. هل تكفي الأراضي الجديدة؟ شفقنا العربي",
       "relevanceScore": 65,
@@ -72109,7 +72109,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-30T13:33:20.000Z",
+      "publishedAt": "2026-12-30T13:36:54.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VZTYta1dIcFltdmI3SHdTM0tLNGl2cVZVWF9ONVRCcy1IMkkxNU83MGI2Zm9vOTJrWDlsN3REaEdHU3JzUFY2c2ZvLVE?oc=5",
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -72142,6 +72142,154 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T13:40:05.228Z"
+    },
+    {
+      "title": "شركة النقل البري تتجه لأتمتة وثائقها المعتمدة في المنافذ الحدودية واعتماد الدفع الالكتروني المُسبق",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-30T14:36:53.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334216",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا / وجّه مُدير عام الشركة العامة للنقل البري، في وزارةِ النقل، كريم كاظم حسين، باستحداثِ منصاتٍ الكترونية، لتحويلِ الوثائق الورقية المُعتمدة في المنافذِ الحدودية، إلى إلكترونيةٍ، واعتمادِ آلية الدفع المُسبق. وتهدف الخُطوة إلى اختصارِ الإجراءات، وتعزيزِ الشفافية المالية، وتعظيمِ الإيرادات، انسجاماً مع توجهاتِ البرنامج الحُكومي، للتحولِ الرقمي./انتهى ت",
+      "cleanText": "بغداد/ نينا / وجّه مُدير عام الشركة العامة للنقل البري، في وزارةِ النقل، كريم كاظم حسين، باستحداثِ منصاتٍ الكترونية، لتحويلِ الوثائق الورقية المُعتمدة في المنافذِ الحدودية، إلى إلكترونيةٍ، واعتمادِ آلية الدفع المُسبق. وتهدف الخُطوة إلى اختصارِ الإجراءات، وتعزيزِ الشفافية المالية، وتعظيمِ الإيرادات، انسجاماً مع توجهاتِ البرنامج الحُكومي، للتحولِ الرقمي./انتهى ت",
+      "articleLead": "بغداد/ نينا / وجّه مُدير عام الشركة العامة للنقل البري، في وزارةِ النقل، كريم كاظم حسين، باستحداثِ منصاتٍ الكترونية، لتحويلِ الوثائق الورقية المُعتمدة في المنافذِ الحدودية، إلى إلكترونيةٍ، واعتمادِ آلية الدفع المُسبق. وتهدف الخُطوة إلى اختصارِ الإجراءات، وتعزيزِ الشفافية المالية، وتعظيمِ الإيرادات، انسجاماً مع توجهاتِ البرنامج الحُكومي، للتحولِ الرقمي./انتهى ت",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا / وجّه مُدير عام الشركة العامة للنقل البري، في وزارةِ النقل، كريم كاظم حسين، باستحداثِ منصاتٍ الكترونية، لتحويلِ الوثائق الورقية المُعتمدة في المنافذِ الحدودية، إلى إلكترونيةٍ، واعتمادِ آلية الدفع المُسبق. وتهدف الخُطوة إلى اختصارِ الإجراءات، وتعزيزِ الشفافية المالية، وتعظيمِ الإيرادات، انسجاماً مع توجهاتِ البرنامج الحُكومي، للتحولِ الرقمي./انتهى ت",
+      "originalTextLength": 362,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
+    },
+    {
+      "title": "محافظ بغداد: توقيع العقد الثالث ضمن مبادرة \"وطن\" لتوفير الأراضي السكنية المخدومة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-30T13:54:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292571",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع أعلن محافظ بغداد عطوان العطواني، اليوم الأربعاء، توقيع العقد الثالث مع الشركات المساهمة في مبادرة وطن. وقال العطواني في بيان تلقته وكالة الأنباء العراقية (واع): إنه \"تم توقيع العقد الثالث مع الشركات المساهمة في مبادرة وطن، بالتعاون مع شركة الهوسر وبلدية اللطيفية، لاستثمار مساحة تبلغ ن...",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
+    },
+    {
+      "title": "بسماية تنتفض ضد جباية الكهرباء وترفض دخول الشركة.. شبهات فساد وتهديدات للموظفين (صور وفيديو) - شفق نيوز",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "شفق نيوز",
+      "publishedAt": "2026-12-30T13:51:55.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixAVBVV95cUxONjFxTzVoRlhBdjBxT0JaQ1RZQ1hob3QzMExZVXl0UDZKNnVUUXNreXBiNXZxMk5pSTA4TE9kQzY4ZW5SOERBcjlfNnhfckFMYjNqTnQ5b3d3V3p2WEFiSnZnVU5aMVBRRlYtZTd5cmxfcW5yVEFpb20xZEk4M0pKdkNCNG9WZ3RXX3pjNGVlNTMtYmFqWmtFRHJ5Z0otZW91TUFMQzlTQVFVLU56YlhGYW1paFZXblFlWjFrZUVweGoxQzZnQW92SWQtWU4yTE5LUDF2YnpXVjNkT1lxd051STNuemJLMnA4RXlLb1NqaGtndGZrVXdUSnVMWVlMdlFpU2pxQmFQWEdSZ0JzeWFrS1lnaFU3aUJFR0xqS2hyTVlQdlpZbWhmOUw0YWxYLWxndVZNRnVqbEdzN29nZVJ5Q2xJOHpITTZ1QzhLRE1Hbzd2bjNoT210QVZqN3dIeFBTa2hQTHpkUWI0OTNsUk5IbC1TdHVlcXl3U29xTHpNcDdQYnktRDRJdGNPVDF6LUZyRzZkMUt3cWxaT3NJTDVzazVnN0g3dlJZQzNySWdmVVNTcVVJME5Ud0RVenNZVjdBdFVzMG5mQnBVenktYUhiQ3JOdVBJejFIVy1KRjgzeEtLaVFaRWtUYXg0YktqVmsyMWw1dFE3alpJVEpTSlhsakc2X2JOSVVNZUlzOTNyUnA4RllEREhGWnNiTTRITXgybkxiWF9vN3pyZVc3Qm8wNUJHVjRjUFdKSEczR19uYzZfM2FkdjNGNHV6XzdHUkYtbUFMUlB1SkZJZ29PZ2V4MFV2bTl3ZGxBTXI5d09Qd3lOV0oxMDBzcWNVeDVhWEg1cmVFRUZxdTNMdXR1T1Vza3BKUnAzcHp4cHpWcGh6RU9Hbjkzb3E5TFVQVUcwTExkc2RNb3RQQ2lLeTJTSGM0dFNIcWo?oc=5",
+      "query": "\"بسماية\"",
+      "category": "overseas",
+      "description": "بسماية تنتفض ضد جباية الكهرباء وترفض دخول الشركة.. شبهات فساد وتهديدات للموظفين (صور وفيديو) شفق نيوز",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "비스마야 직접 언급",
+        "비스마야 직접 언급"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
+    },
+    {
+      "title": "احتجاجات في بسماية رفضاً لإسناد جباية الكهرباء إلى شركة استثمارية - شبكة الساعة",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-30T14:18:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPSWllbHZhYjgwSV94Wm81a0NHekxxQXQ4REJ4NXJRNzZWNXh1VmI5T21iYVByNTBKUWNyRVFuNzhZZk41MFJDN1pPV3JtSTlKV3BxRUZJd1A3VmVoN1prS0xQUFRSZ05WNzVjSHlaZ0xLV3Q3ajl5SGZJRnk4dFZWdTVMNXZNUHQzd1c3eHp4a0FoVkxXcnViY3FTeFZiX2ZKdU1VdHlIQmNSMW82YTNQNlh1TFJoaUxUUm5taHRLNnRsT01JQk43Z1lWdGp4alBDRGlCYTI0elFOVWRvcXlJVURmV3NiZjRVMXF5MWhEQTBhYzFrME9GMHlHYTVsY3AxekcydjFnb211SlFjVk03cThTNC1GMGNFTWRCUjNERHN6SFp4SFpqNE1KU0Jia0pvNGZNQmZMZXEyUlh4Ni1Id0ZacTEzTGU2YmFlQl9UbVBhc3QwUTV3ZjhGcHM5eW5XQ0g4Q3AxRHVoYW84amYtU0RsdlJjNWJIU0dPM1NUZ2FubExHSURjRktmdVptNDJNbVhKQ3Y5V0RMOVJQVjgwMkpiNDNCOTNEejFHRU4yVGw1Slo4b0V4MkdkSzNlSG5SUThjakJBR0pRWWgyU3VVajVqNDlreVdqamRYam5fY1J6NEhhTG8wVDZHQW8tWFpoUUdpQUd6WG1yTnltTkthSGtTMVZkQUlzWFQxUUp0Zw?oc=5",
+      "query": "\"بسماية\"",
+      "category": "overseas",
+      "description": "احتجاجات في بسماية رفضاً لإسناد جباية الكهرباء إلى شركة استثمارية شبكة الساعة",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "비스마야 직접 언급",
+        "비스마야 직접 언급"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
+    },
+    {
+      "title": "نائب: وحدة الصف وتغليب المصلحة الوطنية أساس قوة الدولة وصون مستقبل العراق",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-30T13:36:19.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/security/585123/%D9%86%D8%A7%D8%A6%D8%A8-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D9%88%D8%AA%D8%BA%D9%84%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D8%B5%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A7%D8%B3-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%B5%D9%88%D9%86-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B9%D8%B1",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "أكد عضو لجنة الأمن والدفاع النيابية، علي أنهير السراي، اليوم الأربعاء، أن وحدة الصف الوطني وتغليب المصلحة العليا للبلاد على جميع الاعتبارات يمثلان أساس قوة الدولة وصون مستقبل العراق، مشدداً على ضرورة الاحتكام إلى الدستور والقانون وتعزيز سلطة المؤسسات الدستورية. أكد عضو لجنة الأمن والدفاع النيابية، علي أنهير السراي ، اليوم الأربعاء، أن وحدة الصف الوطني وتغليب المصلحة العليا للبلاد على جميع الاعتبارات يمثلان أساس قوة الدولة وصون مستقبل العراق ، مشدداً على ضرورة الاحتكام إلى الدستور والقانون وتعزيز سلطة المؤسسات الدستورية. وقال السراي في بيان، إن \" العراق يمر بمرحلة دقيقة تتطلب ترسيخ وحدة الصف الوطني، وتغليب المصلحة العليا للبلاد، بما يضمن انضواء جميع أبناء الشعب العراقي تحت مظلة الدولة ومؤسساتها الدستورية\". وثمّن السراي النتائج الإيجابية التي أفضت إليها التفاهمات الأخيرة، معتبراً أنها تعكس إرادة مسؤولة في اعتماد لغة الحوار والتفاهم وتجاوز الخلافات بروح وطنية تضع مصلحة العراق فوق جميع الاعتبارات. وأضاف أن هذه الخطوات تمثل مساراً مهماً لتعزيز الثقة وتوحيد المواقف وترسيخ الشراكة الحقيقية بين الدولة وجميع أبنائها، ولا سيما الذين قدموا تضحيات في الدفاع عن العراق وحماية أرضه وسيادته. وأكد أن قوة العراق تكمن في وحدة أبنائه، وأن الدولة القوية هي التي تحتضن جميع مكوناتها وتصون حقوقهم وتحفظ تضحياتهم، وتفرض هيبة القانون على الجميع دون استثناء. وجدد السراي مساندته لجهود رئيس مجلس الوزراء علي الزيدي ، والجهود الوطنية الرامية إلى ترسيخ القرار الوطني المستقل وتعزيز سلطة الدولة وحماية مستقبل العراق ومكانته، مشدداً على أن \"دماء الشهداء وتضحيات الأبطال أمانة في أعناق الجميع، وأن وحدة العراق وسيادته وهيبة دولته خطوط وطنية لا تقبل المساومة\".",
+      "cleanText": "أكد عضو لجنة الأمن والدفاع النيابية، علي أنهير السراي ، اليوم الأربعاء، أن وحدة الصف الوطني وتغليب المصلحة العليا للبلاد على جميع الاعتبارات يمثلان أساس قوة الدولة وصون مستقبل العراق ، مشدداً على ضرورة الاحتكام إلى الدستور والقانون وتعزيز سلطة المؤسسات الدستورية. وقال السراي في بيان، إن \" العراق يمر بمرحلة دقيقة تتطلب ترسيخ وحدة الصف الوطني، وتغليب المصلحة العليا للبلاد، بما يضمن انضواء جميع أبناء الشعب العراقي تحت مظلة الدولة ومؤسساتها الدستورية\". وثمّن السراي النتائج الإيجابية التي أفضت إليها التفاهمات الأخيرة، معتبراً أنها تعكس إرادة مسؤولة في اعتماد لغة الحوار والتفاهم وتجاوز الخلافات بروح وطنية تضع مصلحة العراق فوق جميع الاعتبارات. وأضاف أن هذه الخطوات تمثل مساراً مهماً لتعزيز الثقة وتوحيد المواقف وترسيخ الشراكة الحقيقية بين الدولة وجميع أبنائها، ولا سيما الذين قدموا تضحيات في الدفاع عن العراق وحماية أرضه وسيادته. وأكد أن قوة العراق تكمن في وحدة أبنائه، وأن الدولة القوية هي التي تحتضن جميع مكوناتها وتصون حقوقهم وتحفظ تضحياتهم، وتفرض هيبة القانون على الجميع دون استثناء. وجدد السراي مساندته لجهود رئيس مجلس الوزراء علي الزيدي ، والجهود الوطنية الرامية إلى ترسيخ القرار الوطني المستقل وتعزيز سلطة الدولة وحماية مستقبل العراق ومكانته، مشدداً على أن \"دماء الشهداء وتضحيات الأبطال أمانة في أعناق الجميع، وأن وحدة العراق وسيادته وهيبة دولته خطوط وطنية لا تقبل المساومة\".",
+      "articleLead": "أكد عضو لجنة الأمن والدفاع النيابية، علي أنهير السراي ، اليوم الأربعاء، أن وحدة الصف الوطني وتغليب المصلحة العليا للبلاد على جميع الاعتبارات يمثلان أساس قوة الدولة وصون مستقبل العراق ، مشدداً على ضرورة الاحتكام إلى الدستور والقانون وتعزيز سلطة المؤسسات الدستورية. وقال السراي في بيان، إن \" العراق يمر بمرحلة دقيقة تتطلب ترسيخ وحدة الصف الوطني، وتغليب المصلحة العليا للبلاد، بما يضمن انضواء جميع أبناء الشعب العراقي تحت مظلة الدولة ومؤسساتها الدستورية\". وثمّن السراي النتائج الإيجابية التي أفضت إليها التفاهمات الأخيرة، معتبراً أنها تعكس إرادة مسؤولة في اعتماد لغة الحوار والتفاهم وتجاوز الخلافات بروح وطنية تضع مصلحة العراق فوق جميع الاعتبارات. وأضاف أن هذه الخطوات تمثل مساراً مهماً لتعزيز الثقة وتوحيد المواقف وترسيخ الشراكة الحقيقية بين الدولة وجميع أبنائها، ولا سيما الذين قدموا تضحيات في الدفاع ",
+      "sourceContentLevel": "body",
+      "fullText": "أكد عضو لجنة الأمن والدفاع النيابية، علي أنهير السراي ، اليوم الأربعاء، أن وحدة الصف الوطني وتغليب المصلحة العليا للبلاد على جميع الاعتبارات يمثلان أساس قوة الدولة وصون مستقبل العراق ، مشدداً على ضرورة الاحتكام إلى الدستور والقانون وتعزيز سلطة المؤسسات الدستورية. وقال السراي في بيان، إن \" العراق يمر بمرحلة دقيقة تتطلب ترسيخ وحدة الصف الوطني، وتغليب المصلحة العليا للبلاد، بما يضمن انضواء جميع أبناء الشعب العراقي تحت مظلة الدولة ومؤسساتها الدستورية\". وثمّن السراي النتائج الإيجابية التي أفضت إليها التفاهمات الأخيرة، معتبراً أنها تعكس إرادة مسؤولة في اعتماد لغة الحوار والتفاهم وتجاوز الخلافات بروح وطنية تضع مصلحة العراق فوق جميع الاعتبارات. وأضاف أن هذه الخطوات تمثل مساراً مهماً لتعزيز الثقة وتوحيد المواقف وترسيخ الشراكة الحقيقية بين الدولة وجميع أبنائها، ولا سيما الذين قدموا تضحيات في الدفاع عن العراق وحماية أرضه وسيادته. وأكد أن قوة العراق تكمن في وحدة أبنائه، وأن الدولة القوية هي التي تحتضن جميع مكوناتها وتصون حقوقهم وتحفظ تضحياتهم، وتفرض هيبة القانون على الجميع دون استثناء. وجدد السراي مساندته لجهود رئيس مجلس الوزراء علي الزيدي ، والجهود الوطنية الرامية إلى ترسيخ القرار الوطني المستقل وتعزيز سلطة الدولة وحماية مستقبل العراق ومكانته، مشدداً على أن \"دماء الشهداء وتضحيات الأبطال أمانة في أعناق الجميع، وأن وحدة العراق وسيادته وهيبة دولته خطوط وطنية لا تقبل المساومة\".",
+      "originalTextLength": 1283,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
+    },
+    {
+      "title": "بسماية تنتفض ضد جباية الكهرباء وترفض دخول الشركة.. شبهات فساد وتهديدات للموظفين (صور وفيديو)",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-30T13:55:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292572",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز- بغداد تظاهر العشرات من سكان مجمع بسماية السكني، جنوب شرقي بغداد، يوم الأربعاء، رفضاً لإسناد جباية أجور الكهرباء إلى شركة استثمارية، وسط اتهامات بوجود تضارب مصالح في العقد، وتحذيرات من السماح للشركة بدخول المجمع، فيما كشف موظفون في وزارة الكهرباء عن تعرضهم لتهديدات إدارية وقانونية بسبب اعت...",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "비스마야 직접 언급",
+        "비스마야 직접 언급",
+        "이라크+주택정책/주택난",
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -72150,7 +72298,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 3,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }

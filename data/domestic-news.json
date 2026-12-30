@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-30T13:40:05.228Z",
+  "generatedAt": "2026-12-30T14:41:52.241Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1059,
+  "count": 1061,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 85,
-      "afterFilter": 72
+      "beforeFilter": 84,
+      "afterFilter": 73
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 82,
-      "afterFilter": 71
+      "beforeFilter": 83,
+      "afterFilter": 72
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 1,
       "rateLimits": 1,
-      "beforeFilter": 47,
+      "beforeFilter": 46,
       "afterFilter": 41
     },
     {
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 16
+      "beforeFilter": 27,
+      "afterFilter": 15
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
-      "afterFilter": 45
+      "beforeFilter": 53,
+      "afterFilter": 46
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
+      "beforeFilter": 37,
       "afterFilter": 0
     },
     {
@@ -253,7 +253,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 70,
+      "beforeFilter": 71,
       "afterFilter": 61
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 65,
-      "afterFilter": 46
+      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -275,15 +275,6 @@
       "afterFilter": 27
     },
     {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
-    },
-    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 60,
       "ok": true,
@@ -291,6 +282,15 @@
       "rateLimits": 0,
       "beforeFilter": 100,
       "afterFilter": 100
+    },
+    {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화 건설부문\"",
@@ -1673,6 +1673,27 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T07:43:33.500Z"
+    },
+    {
+      "title": "한화 건설부문, 이브이시스와 전기차 충전 인프라 협력…내년 신축 단지 적용 - 메가경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "메가경제",
+      "publishedAt": "2026-12-30T06:36:57.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nQmEtZ3AxWkM0Ry1CMjNPbFBGMEpiUEV6NVpxU2FGejltaHhPVTNvQ0Y0eW92dEE0WjN3cENlX2hUbjNfWG5XVVpNV0pXLTVlUmlqeGJySTg1ak9GM2diRG9MU1Z4OXdLYVA5V0REQXZEZ9IBckFVX3lxTE9nQmEtZ3AxWkM0Ry1CMjNPbFBGMEpiUEV6NVpxU2FGejltaHhPVTNvQ0Y0eW92dEE0WjN3cENlX2hUbjNfWG5XVVpNV0pXLTVlUmlqeGJySTg1ak9GM2diRG9MU1Z4OXdLYVA5V0REQXZEZw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 이브이시스와 전기차 충전 인프라 협력…내년 신축 단지 적용 메가경제",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
     },
     {
       "title": "㈜한화 건설부문, 전기차 충전 인프라 확대 나서 - 뉴스케이프",
@@ -4402,6 +4423,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T08:41:48.236Z"
+    },
+    {
+      "title": "한화 건설부문, 롯데이노베이트 자회사와 천장형 전기차 충전기 보급 확대 - 뉴스포스트",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스포스트",
+      "publishedAt": "2026-12-30T08:33:16.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLN3ZBWWdHdUtMTWJCTlA4SEtLOUtSRzlqNENoMzl6Ukh5VkFJcFVlWXFSNEJzVjd0aDFRNWJOcjVGMVh2WlZlQzRBODBJVEkydlp6QS03ZUJMZmROeVlmbVJvemN2bFZWZGc?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 롯데이노베이트 자회사와 천장형 전기차 충전기 보급 확대 뉴스포스트",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T14:41:52.241Z"
     },
     {
       "title": "한화 건설부문, 이브이시스와 손잡고 천장형 전기차 충전기 확대 - 천지일보",
@@ -21087,24 +21128,24 @@
     }
   ],
   "incremental": {
-    "reused": 397,
+    "reused": 398,
     "aiProcessed": 0,
-    "added": 3,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 659,
+    "retained": 661,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-30T13:40:05.228Z",
+  "lastNewArticleAt": "2026-12-30T14:41:52.241Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
