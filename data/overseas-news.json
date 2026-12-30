@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T22:41:23.598Z",
+  "generatedAt": "2026-12-30T23:34:53.512Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 25
+      "beforeFilter": 28,
+      "afterFilter": 26
     },
     {
       "query": "\"بسمايه\"",
@@ -164,15 +164,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 8
-    },
-    {
       "query": "\"العراق\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -182,13 +173,22 @@
       "afterFilter": 10
     },
     {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 8
+    },
+    {
       "query": "\"بغداد\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 11,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 11
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 4
     },
     {
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 23,
       "afterFilter": 9
     },
     {
@@ -380,15 +380,6 @@
       "afterFilter": 11
     },
     {
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 3
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -396,6 +387,15 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 5
+    },
+    {
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 5,
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 6
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 6
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -578,21 +578,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 0
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 6,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 315,
-      "afterFilter": 13,
+      "beforeFilter": 323,
+      "afterFilter": 14,
       "details": [
         {
           "id": "alrabiaa",
@@ -1018,8 +1018,8 @@
           "list": [
             {
               "url": "https://www.iraqinews.com/iraq/",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 2
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,8 +1027,8 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 10,
-          "parsedCount": 10,
+          "candidateCount": 12,
+          "parsedCount": 12,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 0
+          "parsedCount": 36,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -68884,7 +68884,7 @@
     "aiProcessed": 157,
     "added": 0,
     "changed": 0,
-    "excluded": 1,
+    "excluded": 2,
     "failed": 157,
     "retained": 1306,
     "pending": 157,
@@ -72394,7 +72394,7 @@
       "publishedAt": "2026-12-30T15:55:24.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kRmVMOW80Z19yTHdEcnhNa29FRFF3VGxxellLMFpaUjZrb3YxcE5lMXE0ajJTNFN2RE1oZDNnMVNwWEpWSmxxSzZRby1NMzI4?oc=5",
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
       "category": "overseas",
       "description": "الاستثمار الوطنية تصدر إجازة لمشروع سكني في بغداد بكلفة 550 مليار دينار ضمن مبادرة «وطن» وكالة فيديو الإخبارية",
       "relevanceScore": 75,
@@ -72860,7 +72860,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
