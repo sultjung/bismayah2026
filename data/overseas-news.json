@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T03:34:42.490Z",
+  "generatedAt": "2026-12-30T04:36:53.541Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -74,6 +74,15 @@
   ],
   "debug": [
     {
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 25,
+      "afterFilter": 23
+    },
+    {
       "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -81,15 +90,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 25,
-      "afterFilter": 23
     },
     {
       "query": "\"بسمایه\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 8
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
+      "beforeFilter": 10,
+      "afterFilter": 10
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -278,7 +278,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 12,
-      "afterFilter": 7
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -317,15 +317,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"العراق\" \"حل ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 3
-    },
-    {
       "query": "\"العراق\" \"مدن سكنية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -333,6 +324,15 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 7
+    },
+    {
+      "query": "\"العراق\" \"حل ازمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 319,
+      "beforeFilter": 332,
       "afterFilter": 30,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 11
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
-          "matchedCount": 4
+          "parsedCount": 45,
+          "matchedCount": 5
         },
         {
           "id": "dijlah",
@@ -68881,13 +68881,13 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 163,
-    "aiProcessed": 88,
+    "aiProcessed": 90,
     "added": 0,
     "changed": 0,
     "excluded": 3,
-    "failed": 88,
+    "failed": 90,
     "retained": 1288,
-    "pending": 88,
+    "pending": 90,
     "deferred": 0
   },
   "pendingArticles": [
@@ -71142,6 +71142,53 @@
       "collection_method": "iraq-media-rss",
       "sourceType": "iraq-media-rss",
       "firstSeenAt": "2026-12-30T03:34:42.490Z"
+    },
+    {
+      "title": "العراق يخفف أزمة الكهرباء عبر الطاقة الشمسية - العربي الجديد",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "العربي الجديد",
+      "publishedAt": "2026-12-30T02:00:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQVHJmcUtSQVV3dlpKSVBDRzZtYlNYbEMzbG9WMXpNVjdJT3ZZR21nNlBxRzlPb0J2NGRBYURkR1RGVFZIVzJ3VUxyXzNqOHgwQ3VtZEpMTE8zRDIzNDY4VnI0bTRaU2dTMDRfSUdleXd2b1lJeWs4QzJiT00zVTRUTHQxUGFXcmRER3N4Umx5bkhYODF0aVJXMWgyU1FBVjE4YWJtdks0LXhaWG1lMnRHekVoU1ZBb2hvYXVkQlh1dG1sd1VpYlcxZjVibmNhZHN5YkdNT3QtRmhhTUZPLUhLN24tcTdWZ1FCUkw3MkFKWmlYZHdBTV9kQ1dxTGRxWUtwWi1UaUVaRGFQR0ZITUdaUDRFZi1QOW5iRURha0dNeTg0OHkzMzNlem91bjNfRnlhaFpiX2NacFFqWVJoU3c0NWxmdEZvcmRuUjUyNWRKYkFjRlRNeExobmNoOTBHT1lXRjFGdU1rT3hjdWFzOV9MTmhjbE9IbG5hOWlOeDJNbjNyeC1BYkNR0gGHA0FVX3lxTFBUcmZxS1JBVXd2WkpJUENHNm1iU1hsQzNsb1Yxek1WN0lPdllHbWc2UHFHOU9vQnY0ZEFhRGRHVEZUVkhXMndVTHJfM2o4eDBDdW1kSkxMTzNEMjM0NjhWcjRtNFpTZ1MwNF9JR2V5d3ZvWUl5azhDMmJPTTNVNFRMdDFQYVdyZERHc3hSbHluSFg4MXRpUlcxaDJTUUFWMThhYm12SzQteFpYbWUydEd6RWhTVkFvaG9hdWRCWHV0bWx3VWliVzFmNWJuY2Fkc3liR01PdC1GaGFNRk8tSEs3bi1xN1ZnUUJSTDcyQUpaaVhkd0FNX2RDV3FMZHFZS3BaLVRpRVpEYVBHRkhNR1pQNEVmLVA5bmJFRGFrR015ODQ4eTMzM2V6b3VuM19GeWFoWmJfY1pwUWpZUmhTdzQ1bGZ0Rm9yZG5SNTI1ZEpiQWNGVE14TGhuY2g5MEdPWVdGMUZ1TWtPeGN1YXM5X0xOaGNsT0hsbmE5aU54Mk1uM3J4LUFiQ1E?oc=5",
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "category": "overseas",
+      "description": "العراق يخفف أزمة الكهرباء عبر الطاقة الشمسية العربي الجديد",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T04:36:53.541Z"
+    },
+    {
+      "title": "شبكة الساعة | أخبار | هذا اليوم",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-30T04:41:13.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://hathalyoum.net/site/1549/%D8%B4%D8%A8%D9%83%D8%A9+%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9",
+      "query": "iraq-media-site:hathalyoum",
+      "category": "overseas",
+      "description": "شبكة إعلامية تُعنى بالشأن العراقي ومنحازة للوطن والمواطن وتعكس قـيمه وحقوقه وقضاياه مختصة برصد الأخبار وتحليل الأحداث حول الشأن العراقي وانعكاساته. بين صرامة الدولة وعقدة الولاء.. هل تنجح الحكومة العراقية في إخضاع النجباء لسلطة القانون؟ شبكة الساعة منذ 5 ساعات شبكة الساعة منذ 5 ساعات",
+      "cleanText": "بين صرامة الدولة وعقدة الولاء.. هل تنجح الحكومة العراقية في إخضاع النجباء لسلطة القانون؟ شبكة الساعة منذ 5 ساعات شبكة الساعة منذ 5 ساعات",
+      "articleLead": "بين صرامة الدولة وعقدة الولاء.. هل تنجح الحكومة العراقية في إخضاع النجباء لسلطة القانون؟ شبكة الساعة منذ 5 ساعات شبكة الساعة منذ 5 ساعات",
+      "sourceContentLevel": "body",
+      "fullText": "بين صرامة الدولة وعقدة الولاء.. هل تنجح الحكومة العراقية في إخضاع النجباء لسلطة القانون؟ شبكة الساعة منذ 5 ساعات شبكة الساعة منذ 5 ساعات",
+      "originalTextLength": 136,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-30T04:36:53.541Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
