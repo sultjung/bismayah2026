@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-30T14:41:52.241Z",
+  "generatedAt": "2026-12-30T15:41:29.847Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1061,
+  "count": 1064,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,21 +23,21 @@
   ],
   "debug": [
     {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -73,8 +73,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
+      "beforeFilter": 1,
+      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 84,
-      "afterFilter": 73
+      "beforeFilter": 86,
+      "afterFilter": 75
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 83,
-      "afterFilter": 72
+      "beforeFilter": 84,
+      "afterFilter": 74
+    },
+    {
+      "query": "\"한화\" \"인프라\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 44,
+      "afterFilter": 40
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -111,15 +120,6 @@
       "rateLimits": 0,
       "beforeFilter": 6,
       "afterFilter": 0
-    },
-    {
-      "query": "\"한화\" \"인프라\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 46,
-      "afterFilter": 41
     },
     {
       "query": "비스마야",
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 15
+      "beforeFilter": 28,
+      "afterFilter": 16
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 22,
       "afterFilter": 9
     },
     {
@@ -172,8 +172,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
-      "afterFilter": 5
+      "beforeFilter": 6,
+      "afterFilter": 6
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 95
+      "afterFilter": 96
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
-      "afterFilter": 46
+      "beforeFilter": 52,
+      "afterFilter": 48
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 37,
+      "beforeFilter": 38,
       "afterFilter": 0
     },
     {
@@ -244,7 +244,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
+      "beforeFilter": 59,
       "afterFilter": 55
     },
     {
@@ -275,6 +275,15 @@
       "afterFilter": 27
     },
     {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 9
+    },
+    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 60,
       "ok": true,
@@ -282,15 +291,6 @@
       "rateLimits": 0,
       "beforeFilter": 100,
       "afterFilter": 100
-    },
-    {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
-      "afterFilter": 9
     },
     {
       "query": "\"한화 건설부문\"",
@@ -4623,6 +4623,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T12:40:46.394Z"
+    },
+    {
+      "title": "한화 건설부문, 천장형 전기차 충전사업 확대… 이브이시스와 맞손 - S저널",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "S저널",
+      "publishedAt": "2026-12-30T05:36:15.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rbW96a2hoY0RRZmtiMTRtbXpmdzBmZGpWdnFmVlFCUk1YeEt1NjNyVk5KYlZXdDRkYzlOd2FHblBoVzk4THhDOXVQbzF2NDQ1V3pST201YWRBbl82YThCWU5Wd3NXclI2NUFKWklB?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 천장형 전기차 충전사업 확대… 이브이시스와 맞손 S저널",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T15:41:29.847Z"
     },
     {
       "title": "천장서 충전기가 내려온다…한화 건설부문, 이브이시스와 맞손 - 중앙이코노미뉴스",
@@ -17913,6 +17933,44 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "이라크·헤즈볼라 위기, 합의 도출, 그 배경과 원인 - 한국공공정책신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한국공공정책신문",
+      "publishedAt": "2026-12-30T15:29:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5uZXFoRlh1YmNibHpSWkNoSnk2MVRRSnlzWFFMNG1VaEEzVC14R2VzYXNQVEVQS0pOcFBnYWE2UWdMX3M?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "이라크·헤즈볼라 위기, 합의 도출, 그 배경과 원인 한국공공정책신문",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T15:41:29.847Z"
+    },
+    {
+      "title": "이라크·헤즈볼라 위기, 합의 도출, 그 배경과 원인 - 한국공공정책신문",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한국공공정책신문",
+      "publishedAt": "2026-12-30T15:29:21.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4Q0FRY29Da2VpcjNTYXhkbDZMalNpSGtMb1dFQm45R3JnenRXblh1QzRVYWpZeXZDd29qdURKVkp1dFZa?oc=5",
+      "query": "\"이라크\" \"주택\"",
+      "category": "domestic",
+      "description": "이라크·헤즈볼라 위기, 합의 도출, 그 배경과 원인 한국공공정책신문",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-30T15:41:29.847Z"
+    },
+    {
       "title": "엑슨(XOM) 주가, 이라크 유전 계약 체결 후 공정가치보다 낮을 수 있어 - Simply Wall St",
       "titleKo": "",
       "summaryKo": "",
@@ -21128,9 +21186,9 @@
     }
   ],
   "incremental": {
-    "reused": 398,
+    "reused": 400,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 3,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
@@ -21139,13 +21197,13 @@
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-30T14:41:52.241Z",
+  "lastNewArticleAt": "2026-12-30T15:41:29.847Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

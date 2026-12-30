@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T14:41:52.241Z",
+  "generatedAt": "2026-12-30T15:41:29.847Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -277,8 +277,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
-      "afterFilter": 6
+      "beforeFilter": 14,
+      "afterFilter": 8
+    },
+    {
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -286,17 +295,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 8
+      "beforeFilter": 19,
+      "afterFilter": 7
     },
     {
-      "query": "\"العراق\" \"وحدات سكنية\"",
+      "query": "\"العراق\" \"ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 16
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 19,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -306,15 +315,6 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 2
-    },
-    {
-      "query": "\"العراق\" \"ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 20,
-      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 19,
       "afterFilter": 5
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 320,
-      "afterFilter": 17,
+      "beforeFilter": 336,
+      "afterFilter": 14,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 0
+              "count": 1
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 5
+          "matchedCount": 4
         },
         {
           "id": "alawla",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 12,
-          "parsedCount": 11,
+          "parsedCount": 12,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 2
+          "parsedCount": 45,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 146,
+    "reused": 147,
     "aiProcessed": 134,
     "added": 0,
     "changed": 0,
     "excluded": 3,
     "failed": 134,
-    "retained": 1305,
+    "retained": 1304,
     "pending": 134,
     "deferred": 0
   },
@@ -71948,7 +71948,7 @@
       "publishedAt": "2026-12-30T12:34:34.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lV195STZzVVFKVW9vN1BFVnpyamlrVVFZd2x2VVVoRi15OC1wWmRrUng0TktKb2lpM3RnWVZncDJHQVd0SVhjMjRR?oc=5",
-      "query": "\"العراق\" \"أزمة السكن\"",
+      "query": "\"العراق\" \"توزيع الأراضي\"",
       "category": "overseas",
       "description": "العجز السكني في العراق يتجاوز 3 ملايين وحدة.. هل تكفي الأراضي الجديدة؟ شفقنا العربي",
       "relevanceScore": 65,
@@ -72201,7 +72201,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "شفق نيوز",
-      "publishedAt": "2026-12-30T13:51:55.000Z",
+      "publishedAt": "2026-12-30T14:48:45.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMixAVBVV95cUxONjFxTzVoRlhBdjBxT0JaQ1RZQ1hob3QzMExZVXl0UDZKNnVUUXNreXBiNXZxMk5pSTA4TE9kQzY4ZW5SOERBcjlfNnhfckFMYjNqTnQ5b3d3V3p2WEFiSnZnVU5aMVBRRlYtZTd5cmxfcW5yVEFpb20xZEk4M0pKdkNCNG9WZ3RXX3pjNGVlNTMtYmFqWmtFRHJ5Z0otZW91TUFMQzlTQVFVLU56YlhGYW1paFZXblFlWjFrZUVweGoxQzZnQW92SWQtWU4yTE5LUDF2YnpXVjNkT1lxd051STNuemJLMnA4RXlLb1NqaGtndGZrVXdUSnVMWVlMdlFpU2pxQmFQWEdSZ0JzeWFrS1lnaFU3aUJFR0xqS2hyTVlQdlpZbWhmOUw0YWxYLWxndVZNRnVqbEdzN29nZVJ5Q2xJOHpITTZ1QzhLRE1Hbzd2bjNoT210QVZqN3dIeFBTa2hQTHpkUWI0OTNsUk5IbC1TdHVlcXl3U29xTHpNcDdQYnktRDRJdGNPVDF6LUZyRzZkMUt3cWxaT3NJTDVzazVnN0g3dlJZQzNySWdmVVNTcVVJME5Ud0RVenNZVjdBdFVzMG5mQnBVenktYUhiQ3JOdVBJejFIVy1KRjgzeEtLaVFaRWtUYXg0YktqVmsyMWw1dFE3alpJVEpTSlhsakc2X2JOSVVNZUlzOTNyUnA4RllEREhGWnNiTTRITXgybkxiWF9vN3pyZVc3Qm8wNUJHVjRjUFdKSEczR19uYzZfM2FkdjNGNHV6XzdHUkYtbUFMUlB1SkZJZ29PZ2V4MFV2bTl3ZGxBTXI5d09Qd3lOV0oxMDBzcWNVeDVhWEg1cmVFRUZxdTNMdXR1T1Vza3BKUnAzcHp4cHpWcGh6RU9Hbjkzb3E5TFVQVUcwTExkc2RNb3RQQ2lLeTJTSGM0dFNIcWo?oc=5",
       "query": "\"بسماية\"",
@@ -72298,7 +72298,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
