@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T21:37:56.722Z",
+  "generatedAt": "2026-12-30T22:41:23.598Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -268,8 +268,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 5
+      "beforeFilter": 25,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
       "afterFilter": 9
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -335,6 +335,15 @@
       "afterFilter": 6
     },
     {
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 8
+    },
+    {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
@@ -342,15 +351,6 @@
       "rateLimits": 0,
       "beforeFilter": 20,
       "afterFilter": 11
-    },
-    {
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -560,6 +560,15 @@
       "afterFilter": 22
     },
     {
+      "query": "\"حيدر مكية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 1,
+      "afterFilter": 0
+    },
+    {
       "query": "\"حيدر مكيه\"",
       "lookbackDays": 60,
       "ok": true,
@@ -569,21 +578,12 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 318,
-      "afterFilter": 15,
+      "beforeFilter": 315,
+      "afterFilter": 13,
       "details": [
         {
           "id": "alrabiaa",
@@ -986,12 +986,12 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 6
+              "count": 5
             }
           ],
-          "candidateCount": 6,
-          "parsedCount": 6,
-          "matchedCount": 1
+          "candidateCount": 5,
+          "parsedCount": 5,
+          "matchedCount": 0
         },
         {
           "id": "iraqinews",
@@ -1018,8 +1018,8 @@
           "list": [
             {
               "url": "https://www.iraqinews.com/iraq/",
-              "ok": true,
-              "count": 2
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,8 +1027,8 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 12,
-          "parsedCount": 12,
+          "candidateCount": 10,
+          "parsedCount": 10,
           "matchedCount": 1
         },
         {
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 30,
-          "matchedCount": 1
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -68880,13 +68880,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 146,
+    "reused": 145,
     "aiProcessed": 157,
     "added": 0,
     "changed": 0,
-    "excluded": 2,
+    "excluded": 1,
     "failed": 157,
-    "retained": 1305,
+    "retained": 1306,
     "pending": 157,
     "deferred": 0
   },
@@ -72109,7 +72109,7 @@
       "titleKo": "",
       "summaryKo": "",
       "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-30T13:36:54.000Z",
+      "publishedAt": "2026-12-30T13:33:20.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VZTYta1dIcFltdmI3SHdTM0tLNGl2cVZVWF9ONVRCcy1IMkkxNU83MGI2Zm9vOTJrWDlsN3REaEdHU3JzUFY2c2ZvLVE?oc=5",
       "query": "\"العراق\" \"مجمعات سكنية\"",
@@ -72394,7 +72394,7 @@
       "publishedAt": "2026-12-30T15:55:24.000Z",
       "publishedDateSource": "rss",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kRmVMOW80Z19yTHdEcnhNa29FRFF3VGxxellLMFpaUjZrb3YxcE5lMXE0ajJTNFN2RE1oZDNnMVNwWEpWSmxxSzZRby1NMzI4?oc=5",
-      "query": "\"العراق\" \"مشروع سكني\"",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
       "category": "overseas",
       "description": "الاستثمار الوطنية تصدر إجازة لمشروع سكني في بغداد بكلفة 550 مليار دينار ضمن مبادرة «وطن» وكالة فيديو الإخبارية",
       "relevanceScore": 75,
@@ -72860,7 +72860,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
