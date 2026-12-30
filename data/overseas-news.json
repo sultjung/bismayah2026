@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T04:36:53.541Z",
+  "generatedAt": "2026-12-30T05:38:20.095Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
-      "afterFilter": 23
+      "beforeFilter": 26,
+      "afterFilter": 24
     },
     {
       "query": "\"بسمايه\"",
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -214,7 +214,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 3
     },
     {
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 10
+      "beforeFilter": 17,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 10
     },
     {
@@ -295,8 +295,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
-      "afterFilter": 9
+      "beforeFilter": 20,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"ازمة السكن\"",
@@ -304,11 +304,20 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -322,17 +331,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 7
-    },
-    {
-      "query": "\"العراق\" \"حل ازمة السكن\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 8,
-      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -358,7 +358,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 20,
       "afterFilter": 10
     },
     {
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -416,15 +416,6 @@
       "afterFilter": 6
     },
     {
-      "query": "\"هيئة الاستثمار\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 13
-    },
-    {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -432,6 +423,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 26,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -569,21 +569,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكيه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"حيدر مكيه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 332,
-      "afterFilter": 30,
+      "beforeFilter": 319,
+      "afterFilter": 23,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 6
+          "matchedCount": 4
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 10
+          "matchedCount": 6
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 6
+              "count": 7
             }
           ],
-          "candidateCount": 6,
-          "parsedCount": 6,
+          "candidateCount": 7,
+          "parsedCount": 7,
           "matchedCount": 1
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 5
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 5
+          "parsedCount": 32,
+          "matchedCount": 4
         },
         {
           "id": "dijlah",
@@ -59143,47 +59143,6 @@
       "aiProcessedAt": "2026-12-16T13:39:11.724Z"
     },
     {
-      "title": "بينها طريق التنمية ومطار بغداد.. تحالف إقليمي يعرض 6 مشاريع كبرى للاستثمار في العراق - شفق نيوز",
-      "titleKo": "이라크, 6개 대형 투자 프로젝트 발표",
-      "summaryKo": "이라크에서 6개의 대형 투자 프로젝트가 발표되었다.\n이 프로젝트들은 개발 도로와 바그다드 공항을 포함한다.",
-      "source": "شفق نيوز",
-      "publishedAt": "2026-12-16T11:01:07.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxNaEJZUzEwUUVyNllKNXluS1pqdXR4emdZN3Zld2czTWJUdERYWWZpM2wwdHdIaUw1NC1JalBqSXpSZ0R0ZUJWN0NyT2o5VG9hMW1JeGlkWUpIcWdpQV9sekZ5R0dodGxzVTFVbVFzbU9sZ0hKcXp4dmF2cWYxd0F6ZW1WOHhBZ2oyYVpIRVNUQTdoQktfV1FHN3lWbkxZTWZITjJ6cHdFWkRqdk83cDdDMXJ6eG5Tc1A2NE9PdFd5RXVtUUtKTUhwYmx1aGIwN3FvUWtLN2hJcDlmTkhaaS1hUHhhMVJyTFNSakVFbS1VTURDaU9Yb3hpaU1OUjExczhDM2lWb3dIMHg5dF9LOG9KREZCWldCN0plZkxvZ1FKaXI5d3FWbC1FNE1tVGtVR3RVRkh2ckNMcm91aVZSSzFMOUZnNE1tV0REU2IyM09ORDQyRWxYTjBZZjJmMGIwSU4zUGZuX2xVaUo1YWRyZlJtdHI0RE1fZE9YNm53OFlnTl9LSXdGblI3MUMxbHAwUFpKUm0yckJQX3BrNDlGRFlvZnIwMExqNDV5SHZtMkZqV01jcEpjODlid2xFN3NjeGhxazluVWRxRE82M3BCWlBNRWRwenp3VVo1cF9lRkpLMER6TEhKbXBTQlVhdU5jSS1zVVFFX3dJLU5MX1B0WGkzVEZvaFhfVEhOWlREajUwZm9IbzgzY3dhNTA5TVJZcmdRRTQ2MjZpaktjTTlKTVYtcjlZdGtPcEo4LUk4RVdVbDNtQkdEZXhQd3Y1bzRCQVlSZlJQVXN2VF9qMmU5ODNZVGk4d1RaOXM5QWV6U1dod25UTW0yNXFzV1g1X05DS29DODVuTDhWZVI4b1dhek8zT2l3TkxhcUdYbzU4b0NB?oc=5",
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "category": "overseas",
-      "description": "بينها طريق التنمية ومطار بغداد.. تحالف إقليمي يعرض 6 مشاريع كبرى للاستثمار في العراق شفق نيوز",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [
-        "프로젝트는 지역 연합체에 의해 제안되었다.",
-        "주요 투자 분야는 인프라와 교통이다."
-      ],
-      "reportBullet": "12.16, 이라크, 6개 대형 투자 프로젝트 발표.",
-      "reportSubBullets": [
-        "프로젝트에는 개발 도로와 바그다드 공항이 포함된다.",
-        "지역 연합체가 주도하는 투자 제안이다."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "economy",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-16T11:42:47.372Z",
-      "aiInputFingerprint": "a3d7fe43f6d63f97f22fd66d36394c022aec3c5576809c330fa5b0a5e8c6453f",
-      "aiProcessedAt": "2026-12-16T11:42:47.372Z"
-    },
-    {
       "title": "البنك الدولي يوافق على مشروع لتحديث 1047 كم من سكك حديد العراق - بوابة الغد",
       "titleKo": "세계은행, 이라크 철도 현대화 프로젝트 승인",
       "summaryKo": "세계은행이 이라크의 1,047km 철도 현대화 프로젝트를 승인하였다.",
@@ -59393,6 +59352,47 @@
       "firstSeenAt": "2026-12-16T08:34:57.433Z",
       "aiInputFingerprint": "265002b7accb8002301876ca3431d8ef6566c514f753dc03a1241220eddc3063",
       "aiProcessedAt": "2026-12-16T08:34:57.433Z"
+    },
+    {
+      "title": "بينها طريق التنمية ومطار بغداد.. تحالف إقليمي يعرض 6 مشاريع كبرى للاستثمار في العراق - شفق نيوز",
+      "titleKo": "이라크, 6개 대형 투자 프로젝트 발표",
+      "summaryKo": "이라크에서 6개의 대형 투자 프로젝트가 발표되었다.\n이 프로젝트들은 개발 도로와 바그다드 공항을 포함한다.",
+      "source": "شفق نيوز",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxNaEJZUzEwUUVyNllKNXluS1pqdXR4emdZN3Zld2czTWJUdERYWWZpM2wwdHdIaUw1NC1JalBqSXpSZ0R0ZUJWN0NyT2o5VG9hMW1JeGlkWUpIcWdpQV9sekZ5R0dodGxzVTFVbVFzbU9sZ0hKcXp4dmF2cWYxd0F6ZW1WOHhBZ2oyYVpIRVNUQTdoQktfV1FHN3lWbkxZTWZITjJ6cHdFWkRqdk83cDdDMXJ6eG5Tc1A2NE9PdFd5RXVtUUtKTUhwYmx1aGIwN3FvUWtLN2hJcDlmTkhaaS1hUHhhMVJyTFNSakVFbS1VTURDaU9Yb3hpaU1OUjExczhDM2lWb3dIMHg5dF9LOG9KREZCWldCN0plZkxvZ1FKaXI5d3FWbC1FNE1tVGtVR3RVRkh2ckNMcm91aVZSSzFMOUZnNE1tV0REU2IyM09ORDQyRWxYTjBZZjJmMGIwSU4zUGZuX2xVaUo1YWRyZlJtdHI0RE1fZE9YNm53OFlnTl9LSXdGblI3MUMxbHAwUFpKUm0yckJQX3BrNDlGRFlvZnIwMExqNDV5SHZtMkZqV01jcEpjODlid2xFN3NjeGhxazluVWRxRE82M3BCWlBNRWRwenp3VVo1cF9lRkpLMER6TEhKbXBTQlVhdU5jSS1zVVFFX3dJLU5MX1B0WGkzVEZvaFhfVEhOWlREajUwZm9IbzgzY3dhNTA5TVJZcmdRRTQ2MjZpaktjTTlKTVYtcjlZdGtPcEo4LUk4RVdVbDNtQkdEZXhQd3Y1bzRCQVlSZlJQVXN2VF9qMmU5ODNZVGk4d1RaOXM5QWV6U1dod25UTW0yNXFzV1g1X05DS29DODVuTDhWZVI4b1dhek8zT2l3TkxhcUdYbzU4b0NB?oc=5",
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "بينها طريق التنمية ومطار بغداد.. تحالف إقليمي يعرض 6 مشاريع كبرى للاستثمار في العراق شفق نيوز",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [
+        "프로젝트는 지역 연합체에 의해 제안되었다.",
+        "주요 투자 분야는 인프라와 교통이다."
+      ],
+      "reportBullet": "12.16, 이라크, 6개 대형 투자 프로젝트 발표.",
+      "reportSubBullets": [
+        "프로젝트에는 개발 도로와 바그다드 공항이 포함된다.",
+        "지역 연합체가 주도하는 투자 제안이다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-16T11:42:47.372Z",
+      "aiInputFingerprint": "a3d7fe43f6d63f97f22fd66d36394c022aec3c5576809c330fa5b0a5e8c6453f",
+      "aiProcessedAt": "2026-12-16T11:42:47.372Z"
     },
     {
       "title": "\"ليست استهدافا لأي مكون\".. الحشد الشعبي في العراق يعيد هيكلة قيادة الجزيرة و3 ألوية",
@@ -68881,13 +68881,13 @@
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
     "reused": 163,
-    "aiProcessed": 90,
+    "aiProcessed": 92,
     "added": 0,
     "changed": 0,
     "excluded": 3,
-    "failed": 90,
+    "failed": 92,
     "retained": 1288,
-    "pending": 90,
+    "pending": 92,
     "deferred": 0
   },
   "pendingArticles": [
@@ -71189,6 +71189,57 @@
       "collection_method": "iraq-media-direct",
       "sourceType": "iraq-media-direct",
       "firstSeenAt": "2026-12-30T04:36:53.541Z"
+    },
+    {
+      "title": "طائرات الحرب بارتفاعات منخفضة في سماء العراق غداً.. الدفاع: فعالية جوية",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-30T05:13:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292270",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "طائرات الحرب بارتفاعات منخفضة في سماء العراق غداً.. الدفاع: فعالية جوية...",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "firstSeenAt": "2026-12-30T05:38:20.095Z"
+    },
+    {
+      "title": "كتائب حزب الله تؤكد عقد اجتماع بين الحميداوي والزيدي",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-29T20:15:18.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/politics/585087/%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D9%88%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "أكدت كتائب حزب الله في العراق، الثلاثاء، عقد اجتماع بين أمينها العام أبو حسين الحميداوي ورئيس الوزراء علي الزيدي. أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع بين أمينها العام أبو حسين الحميداوي ورئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع بين رئيس الوزراء علي الزيدي والأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "cleanText": "أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع بين أمينها العام أبو حسين الحميداوي ورئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع بين رئيس الوزراء علي الزيدي والأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "articleLead": "أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع بين أمينها العام أبو حسين الحميداوي ورئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع بين رئيس الوزراء علي الزيدي والأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "sourceContentLevel": "body",
+      "fullText": "أكدت كتائب حزب الله في العراق ، الثلاثاء، عقد اجتماع بين أمينها العام أبو حسين الحميداوي ورئيس الوزراء علي الزيدي . وقالت الدائرة الإعلامية لكتائب حزب الله في بيان، \"برعاية الحاج الكبير أبو حسن العامري ، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي ، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة\". وأضاف \"خلال الساعات المقبلة سيصدر بيان رسمي عن كتائب حزب الله بخصوص هذا الشأن\". وكان المكتب الاعلامي للأمين العام لمنظمة بدر هادي العامري كشف، عن اجتماع بين رئيس الوزراء علي الزيدي والأمين العام لكتائب حزب الله أبو حسين الحميداوي، وأعلن عن \"مخرجات ايجابية\".",
+      "originalTextLength": 642,
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "firstSeenAt": "2026-12-30T05:38:20.095Z"
     }
   ],
   "lastNewArticleAt": "2026-12-28T21:35:08.471Z",
@@ -71197,7 +71248,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
