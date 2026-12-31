@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-31T10:36:39.403Z",
+  "generatedAt": "2026-12-31T11:35:21.491Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1633,
+  "count": 1640,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -92,6 +92,15 @@
       "afterFilter": 0
     },
     {
+      "query": "\"بسمایه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"مشروع بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -99,15 +108,6 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 5
-    },
-    {
-      "query": "\"بسمایه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -137,15 +137,6 @@
       "afterFilter": 2
     },
     {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -153,6 +144,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
+    },
+    {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 17,
       "afterFilter": 10
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -313,8 +313,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 3
+      "beforeFilter": 8,
+      "afterFilter": 2
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -335,6 +335,15 @@
       "afterFilter": 5
     },
     {
+      "query": "\"العراق\" \"مدن جديدة\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 8
+    },
+    {
       "query": "\"العراق\" \"توزيع الأراضي\"",
       "lookbackDays": 60,
       "ok": true,
@@ -344,31 +353,22 @@
       "afterFilter": 12
     },
     {
-      "query": "\"العراق\" \"مدن جديدة\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 8
-    },
-    {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 12
-    },
-    {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 14
+    },
+    {
+      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 19,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
+      "beforeFilter": 24,
       "afterFilter": 7
     },
     {
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 327,
-      "afterFilter": 22,
+      "beforeFilter": 326,
+      "afterFilter": 27,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 0
+              "count": 1
             }
           ],
           "candidateCount": 45,
@@ -778,7 +778,7 @@
             {
               "url": "https://today-agency.net/",
               "ok": true,
-              "count": 44
+              "count": 45
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 5
+          "matchedCount": 7
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 15
+              "count": 13
             }
           ],
-          "candidateCount": 15,
-          "parsedCount": 15,
+          "candidateCount": 13,
+          "parsedCount": 13,
           "matchedCount": 3
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 3
+          "parsedCount": 32,
+          "matchedCount": 6
         },
         {
           "id": "dijlah",
@@ -7363,6 +7363,56 @@
       "firstSeenAt": "2026-11-25T03:57:33.581Z",
       "aiInputFingerprint": "29941d88c0fbf4feef3d7be19c23d8f3b49caabbe2daae5eea376a168e812920",
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
+    },
+    {
+      "title": "فيديو | مبادرة وطن تفتح أبواب التملك وتحول حلم السكن إلى واقع لعائلات بغداد.. شنو تفاصيلها؟",
+      "titleKo": "바그다드, 주택 소유 기회 제공하는 '국가 이니셔티브' 발표",
+      "summaryKo": "이라크 바그다드에서 주택 소유를 위한 새로운 이니셔티브가 발표되었다.\n이 프로그램은 바그다드 시민들에게 주택 소유의 기회를 제공하고, 주거 문제 해결을 목표로 하고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T11:19:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293085",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "فيديو | مبادرة وطن تفتح أبواب التملك وتحول حلم السكن إلى واقع لعائلات بغداد.. شنو تفاصيلها؟",
+      "relevanceScore": 65,
+      "priority": "normal",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "바그다드에서 새로운 주택 소유 이니셔티브 발표.",
+        "이 프로그램은 시민들에게 주택 소유 기회를 제공.",
+        "주거 문제 해결을 위한 목표 설정."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 바그다드, 주택 소유 이니셔티브 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "b356570455e0cef1adc8c2a4e5a7307ea1ad30a751b4bfdb6b506a14c147856d",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
     },
     {
       "title": "عمليات بغداد تحذر من الألعاب النارية ليلة رأس السنة وتتوعد المخالفين بإجراءات قانونية",
@@ -21285,6 +21335,124 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "الموصل تستقبل العام الجديد بأمنيات الاستقرار والأمان وتطلع لعودة السياح الاجانب",
+      "titleKo": "모술, 새해 맞이 안정과 안전에 대한 희망",
+      "summaryKo": "모술은 새해를 맞이하며 안정과 안전에 대한 희망으로 가득 차 있다.\n시민들은 도시가 안전해진 것에 대해 감사하며, 내년에는 관광이 더욱 활성화되기를 기대하고 있다.\n특히, 기독교 공동체는 크리스마스와 새해를 축하하며 도시의 다양성과 공존을 보여주고 있다.\n시민들은 정부와 보안군의 노력 덕분에 모술이 안전한 도시로 거듭났다고 전했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:35:18.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334369",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "تقارير و تحقيقات الموصل / نينا / تستعد مدينة الموصل لاستقبال احتفالات رأس السنة الميلادية وسط أجواء من التفاؤل والأمل بعام جديد يحمل للعراقيين مزيدا من الاستقرار والأمان فيما تتجه أنظار الموصليين إلى مستقبل مدينتهم التي استعادت حضورها على خارطة المدن الآمنة، وأصبحت محطة للزائرين والسياح بعد سنوات من التحديات. وتتزامن هذه الأجواء مع احتفالات أبناء المكون المسيحي بأعياد الميلاد ورأس السنة في مشهد يعكس تنوع المدينة وتعايش مكوناتها وسط تطلعات بأن تستمر أجواء الأمن والاستقرار خلال العام المقبل. ويقول المواطن محمد وليد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" أمنيته مع حلول العام الجديد أن يبقى العراق آمنا ومستقرا وأن تتعزز الأوضاع الأمنية في جميع المحافظات مشيرا إلى أن الموصل أصبحت اليوم مدينة آمنة بفضل جهود القوات الأمنية والحكومة الاتحادية والحكومة المحلية، متمنيا أن تستمر هذه الجهود لحماية المواطنين\" من جانبه يأمل زكريا البدراني أن\" تشهد المدينة مزيدا من الانتعاش السياحي خلال العام المقبل وأن تتحول إلى وجهة يقصدها السياح من الدول العربية بعد أن استعادت مكانتها وأصبحت تستقبل الزائرين من مختلف المناطق\". أما المواطنة أم إيمان الحديدي\" فتتمنى أن يحمل العام الجديد الخير لجميع العراقيين وأن يعم السلام والاستقرار في البلاد، وأن يحفظ الله العراق وشعبه وحكومته، وتبقى الموصل مدينة آمنة تحتضن أبناءها وزائريها\" وبين الأمنيات والآمال يودع الموصليون عاما مضى متطلعين إلى عام جديد تترسخ فيه الطمأنينة، وتتسع فيه فرص الإعمار والسياحة والحياة\" /انتهى",
+      "cleanText": "الموصل / نينا / تستعد مدينة الموصل لاستقبال احتفالات رأس السنة الميلادية وسط أجواء من التفاؤل والأمل بعام جديد يحمل للعراقيين مزيدا من الاستقرار والأمان فيما تتجه أنظار الموصليين إلى مستقبل مدينتهم التي استعادت حضورها على خارطة المدن الآمنة، وأصبحت محطة للزائرين والسياح بعد سنوات من التحديات. وتتزامن هذه الأجواء مع احتفالات أبناء المكون المسيحي بأعياد الميلاد ورأس السنة في مشهد يعكس تنوع المدينة وتعايش مكوناتها وسط تطلعات بأن تستمر أجواء الأمن والاستقرار خلال العام المقبل. ويقول المواطن محمد وليد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" أمنيته مع حلول العام الجديد أن يبقى العراق آمنا ومستقرا وأن تتعزز الأوضاع الأمنية في جميع المحافظات مشيرا إلى أن الموصل أصبحت اليوم مدينة آمنة بفضل جهود القوات الأمنية والحكومة الاتحادية والحكومة المحلية، متمنيا أن تستمر هذه الجهود لحماية المواطنين\" من جانبه يأمل زكريا البدراني أن\" تشهد المدينة مزيدا من الانتعاش السياحي خلال العام المقبل وأن تتحول إلى وجهة يقصدها السياح من الدول العربية بعد أن استعادت مكانتها وأصبحت تستقبل الزائرين من مختلف المناطق\". أما المواطنة أم إيمان الحديدي\" فتتمنى أن يحمل العام الجديد الخير لجميع العراقيين وأن يعم السلام والاستقرار في البلاد، وأن يحفظ الله العراق وشعبه وحكومته، وتبقى الموصل مدينة آمنة تحتضن أبناءها وزائريها\" وبين الأمنيات والآمال يودع الموصليون عاما مضى متطلعين إلى عام جديد تترسخ فيه الطمأنينة، وتتسع فيه فرص الإعمار والسياحة والحياة\" /انتهى",
+      "articleLead": "الموصل / نينا / تستعد مدينة الموصل لاستقبال احتفالات رأس السنة الميلادية وسط أجواء من التفاؤل والأمل بعام جديد يحمل للعراقيين مزيدا من الاستقرار والأمان فيما تتجه أنظار الموصليين إلى مستقبل مدينتهم التي استعادت حضورها على خارطة المدن الآمنة، وأصبحت محطة للزائرين والسياح بعد سنوات من التحديات. وتتزامن هذه الأجواء مع احتفالات أبناء المكون المسيحي بأعياد الميلاد ورأس السنة في مشهد يعكس تنوع المدينة وتعايش مكوناتها وسط تطلعات بأن تستمر أجواء الأمن والاستقرار خلال العام المقبل. ويقول المواطن محمد وليد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" أمنيته مع حلول العام الجديد أن يبقى العراق آمنا ومستقرا وأن تتعزز الأوضاع الأمنية في جميع المحافظات مشيرا إلى أن الموصل أصبحت اليوم مدينة آمنة بفضل جهود القوات الأمنية والحكومة الاتحادية والحكومة المحلية، متمنيا أن تستمر هذه الجهود لحماية الموا",
+      "sourceContentLevel": "body",
+      "fullText": "الموصل / نينا / تستعد مدينة الموصل لاستقبال احتفالات رأس السنة الميلادية وسط أجواء من التفاؤل والأمل بعام جديد يحمل للعراقيين مزيدا من الاستقرار والأمان فيما تتجه أنظار الموصليين إلى مستقبل مدينتهم التي استعادت حضورها على خارطة المدن الآمنة، وأصبحت محطة للزائرين والسياح بعد سنوات من التحديات. وتتزامن هذه الأجواء مع احتفالات أبناء المكون المسيحي بأعياد الميلاد ورأس السنة في مشهد يعكس تنوع المدينة وتعايش مكوناتها وسط تطلعات بأن تستمر أجواء الأمن والاستقرار خلال العام المقبل. ويقول المواطن محمد وليد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن\" أمنيته مع حلول العام الجديد أن يبقى العراق آمنا ومستقرا وأن تتعزز الأوضاع الأمنية في جميع المحافظات مشيرا إلى أن الموصل أصبحت اليوم مدينة آمنة بفضل جهود القوات الأمنية والحكومة الاتحادية والحكومة المحلية، متمنيا أن تستمر هذه الجهود لحماية المواطنين\" من جانبه يأمل زكريا البدراني أن\" تشهد المدينة مزيدا من الانتعاش السياحي خلال العام المقبل وأن تتحول إلى وجهة يقصدها السياح من الدول العربية بعد أن استعادت مكانتها وأصبحت تستقبل الزائرين من مختلف المناطق\". أما المواطنة أم إيمان الحديدي\" فتتمنى أن يحمل العام الجديد الخير لجميع العراقيين وأن يعم السلام والاستقرار في البلاد، وأن يحفظ الله العراق وشعبه وحكومته، وتبقى الموصل مدينة آمنة تحتضن أبناءها وزائريها\" وبين الأمنيات والآمال يودع الموصليون عاما مضى متطلعين إلى عام جديد تترسخ فيه الطمأنينة، وتتسع فيه فرص الإعمار والسياحة والحياة\" /انتهى",
+      "originalTextLength": 1347,
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "모술은 새해를 맞아 안정과 안전에 대한 희망으로 가득 차 있다.",
+        "시민들은 모술이 안전해진 것에 대해 감사하고 있다.",
+        "내년에는 관광이 더욱 활성화되기를 기대하고 있다.",
+        "기독교 공동체는 크리스마스와 새해를 축하하고 있다.",
+        "시민들은 정부와 보안군의 노력 덕분에 모술이 안전한 도시로 거듭났다고 전했다.",
+        "모술은 다양한 문화가 공존하는 도시로서의 모습을 보여주고 있다."
+      ],
+      "readerBriefKo": [
+        "모술은 새해를 맞아 안정과 안전에 대한 희망으로 가득 차 있다.",
+        "시민들은 모술이 안전해진 것에 대해 감사하고 있다.",
+        "내년에는 관광이 더욱 활성화되기를 기대하고 있다.",
+        "기독교 공동체는 크리스마스와 새해를 축하하고 있다.",
+        "모술은 다양한 문화가 공존하는 도시로서의 모습을 보여주고 있다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년 12월 31일, 모술 시민, 새해에 대한 안정과 안전에 대한 희망 표명.",
+      "reportSubBullets": [
+        "시민들은 모술이 안전해진 것에 대해 감사하고 있다.",
+        "내년에는 관광이 더욱 활성화되기를 기대하고 있다."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "3b79a8d0ab292993dc4e76ae05bf4d149cdaa175e6c9e478b61fa028121d8d83",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
+    },
+    {
+      "title": "وزير التعليم: نعمل على استثمار إمكانات المؤسسات الجامعية وتفعيل براءات الاختراع والمكاتب الاستشارية",
+      "titleKo": "이라크 교육부, 대학 기관의 잠재력 활용 및 특허 활성화 추진",
+      "summaryKo": "이라크 교육부 장관 하이더 바하 알하스니는 대학 기관의 잠재력을 활용하고 특허 및 자문 사무소를 활성화할 계획이라고 밝혔다.\n그는 연구 과학의 중요성을 강조하며 실험실 인프라 개발과 신뢰할 수 있는 학술 출판 지원에 힘쓰고 있다고 전했다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T10:55:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293072",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد - واع أكد وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الخميس، العمل على استثمار إمكانات المؤسسات الجامعية وتفعيل براءات الاختراع والمكاتب الاستشارية، فيما أشار الى ان الوزارة تولي البحث العلمي أهمية متقدمة من خلال تطوير البنى التحتية للمختبرات ودعم النشر العلمي الرصين. وذكر ...",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "하이더 바하 알하스니, 대학 기관의 잠재력 활용 계획 발표.",
+        "특허 및 자문 사무소 활성화 추진.",
+        "연구 과학의 중요성 강조.",
+        "실험실 인프라 개발 지원.",
+        "신뢰할 수 있는 학술 출판 지원."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 교육부, 대학 기관의 잠재력 활용 및 특허 활성화 추진.",
+      "reportSubBullets": [
+        "하이더 바하 알하스니, 연구 과학의 중요성 강조.",
+        "실험실 인프라 개발 및 학술 출판 지원 계획."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "a6e364e9a7f80cc72bf56c54d231af331f8c6ae8faed4feb097697045e8e489d",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
     },
     {
       "title": "Iraq allocates $43 million to revive Saudi border crossing after 35 years - Iraqi News",
@@ -46307,9 +46475,11 @@
         "이 프로젝트는 이라크 중앙부에 위치한다.",
         "지역 경제에 긍정적인 영향을 미칠 것으로 예상된다."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T12:38:53.149Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이라크 총리 모하메드 시아 알-수다니가 2024년 5월 9일 바빌론 주에서 에티하드 제분소 프로젝트의 건설을 시작했다. 이 프로젝트는 이라크 중앙에 위치한 바빌론 주에서 진행된다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "5.9, 이라크 총리, 에티하드 제분소 건설 착공.",
       "reportSubBullets": [],
       "reportImplication": "",
@@ -46325,7 +46495,225 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T12:38:53.149Z",
       "aiInputFingerprint": "8c7e11ff6dd204079ae68f7ebfa29996319630383d1ed9cca828158b65be886a",
-      "aiProcessedAt": "2026-12-28T12:38:53.149Z"
+      "aiProcessedAt": "2026-12-28T12:38:53.149Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
+    },
+    {
+      "title": "وزير التعليم يفتتح مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك",
+      "titleKo": "이라크 교육부 장관, 커르쿠크 대학교에서 학술 및 서비스 프로젝트 개소",
+      "summaryKo": "이라크 교육부 장관 하이더 바하 알하센이 커르쿠크 대학교에서 학술 및 서비스 프로젝트와 태양광 에너지 시스템을 개소했다.\n이번 개소식은 교육부의 공식 발표에 따라 진행되었으며, 장관은 대학 내 여러 단과대를 방문했다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T11:30:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293091",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع افتتح وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الخميس، مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك وذكر بيان للوزارة، تلقته وكالة الأنباء العراقية (واع)، أن \"وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، تجوّل في عدد من كليات الجامعة، برفقه ...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "하이더 바하 알하센, 커르쿠크 대학교에서 프로젝트 개소.",
+        "학술 및 서비스 프로젝트와 태양광 에너지 시스템 포함.",
+        "교육부 공식 발표에 따른 행사 진행.",
+        "장관, 대학 내 여러 단과대 방문."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 교육부, 커르쿠크 대학교에서 학술 및 서비스 프로젝트 개소.",
+      "reportSubBullets": [
+        "하이더 바하 알하센 장관, 태양광 에너지 시스템 포함한 프로젝트 개소.",
+        "교육부 발표에 따라 행사 진행."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "a8655b4e8352f9803f0af3f70fdee66f07f95b2556ea91ee8852a16f3324cc87",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
+    },
+    {
+      "title": "الخارجية تبحث مع السفير الإيراني تعزيز التعاون ومتابعة اتفاقات طهران",
+      "titleKo": "이라크 외교부, 이란 대사와 협력 강화 논의",
+      "summaryKo": "이라크 외교부의 이중관계 담당 차관이 이란 대사와 만나 양국 간 협력 강화를 논의했다.\n이 회의는 외교부 본부에서 진행되었으며, 양측은 공동 관심사에 대한 협력 방안을 모색했다.\n또한, 이란을 방문한 이라크 총리의 합의 사항 이행의 중요성에 대해서도 강조했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:23:47.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334370",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد / نينا / التقى وكيل وزارة الخارجية لشؤون العلاقات الثنائية السفير نزار الخيرالله، اليوم الخميس، سفير الجمهورية الإسلامية الإيرانية لدى العراق محمد كاظم آل صادق، لبحث تعزيز التعاون الثنائي بين البلدين. وذكرت وزارة الخارجية، في بيان:\" أن الجانبين بحثا خلال اللقاء الذي عُقد في مقر الوزارة، سبل تعزيز آفاق التعاون الثنائي ومتابعة الملفات ذات الاهتمام المشترك\". وأكد الجانبان، بحسب البيان، \"أهمية متابعة وتنفيذ مخرجات الاتفاقات والتفاهمات التي جرى التوصل إليها خلال زيارة رئيس مجلس الوزراء علي الزيدي إلى طهران، بما يسهم في تعزيز التعاون بين البلدين وتطوير العلاقات الثنائية في مختلف المجالات\"./انتهى3",
+      "cleanText": "بغداد / نينا / التقى وكيل وزارة الخارجية لشؤون العلاقات الثنائية السفير نزار الخيرالله، اليوم الخميس، سفير الجمهورية الإسلامية الإيرانية لدى العراق محمد كاظم آل صادق، لبحث تعزيز التعاون الثنائي بين البلدين. وذكرت وزارة الخارجية، في بيان:\" أن الجانبين بحثا خلال اللقاء الذي عُقد في مقر الوزارة، سبل تعزيز آفاق التعاون الثنائي ومتابعة الملفات ذات الاهتمام المشترك\". وأكد الجانبان، بحسب البيان، \"أهمية متابعة وتنفيذ مخرجات الاتفاقات والتفاهمات التي جرى التوصل إليها خلال زيارة رئيس مجلس الوزراء علي الزيدي إلى طهران، بما يسهم في تعزيز التعاون بين البلدين وتطوير العلاقات الثنائية في مختلف المجالات\"./انتهى3",
+      "articleLead": "بغداد / نينا / التقى وكيل وزارة الخارجية لشؤون العلاقات الثنائية السفير نزار الخيرالله، اليوم الخميس، سفير الجمهورية الإسلامية الإيرانية لدى العراق محمد كاظم آل صادق، لبحث تعزيز التعاون الثنائي بين البلدين. وذكرت وزارة الخارجية، في بيان:\" أن الجانبين بحثا خلال اللقاء الذي عُقد في مقر الوزارة، سبل تعزيز آفاق التعاون الثنائي ومتابعة الملفات ذات الاهتمام المشترك\". وأكد الجانبان، بحسب البيان، \"أهمية متابعة وتنفيذ مخرجات الاتفاقات والتفاهمات التي جرى التوصل إليها خلال زيارة رئيس مجلس الوزراء علي الزيدي إلى طهران، بما يسهم في تعزيز التعاون بين البلدين وتطوير العلاقات الثنائية في مختلف المجالات\"./انتهى3",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / التقى وكيل وزارة الخارجية لشؤون العلاقات الثنائية السفير نزار الخيرالله، اليوم الخميس، سفير الجمهورية الإسلامية الإيرانية لدى العراق محمد كاظم آل صادق، لبحث تعزيز التعاون الثنائي بين البلدين. وذكرت وزارة الخارجية، في بيان:\" أن الجانبين بحثا خلال اللقاء الذي عُقد في مقر الوزارة، سبل تعزيز آفاق التعاون الثنائي ومتابعة الملفات ذات الاهتمام المشترك\". وأكد الجانبان، بحسب البيان، \"أهمية متابعة وتنفيذ مخرجات الاتفاقات والتفاهمات التي جرى التوصل إليها خلال زيارة رئيس مجلس الوزراء علي الزيدي إلى طهران، بما يسهم في تعزيز التعاون بين البلدين وتطوير العلاقات الثنائية في مختلف المجالات\"./انتهى3",
+      "originalTextLength": 603,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "이라크 외교부 차관과 이란 대사 간 회의 진행",
+        "양국 간 협력 강화 방안 논의",
+        "공동 관심사에 대한 협력 방안 모색",
+        "이라크 총리의 이란 방문 결과 이행 강조",
+        "회의는 외교부 본부에서 개최"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 외교부, 이란 대사와 협력 강화 논의.",
+      "reportSubBullets": [
+        "이란 대사와의 회의에서 양국 간 협력 방안 논의.",
+        "이란 방문 후 합의 사항 이행의 중요성 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "1ce5556fa71d4298aa202c99a0d16fc0c6552b3aeb54090401c25d4bfd429c2e",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
+    },
+    {
+      "title": "قائد عمليات بغداد يوعز بغلق (16) مشروعاً مخالفاً لشروط السلامة في مدينة الكاظمية المقدسة.",
+      "titleKo": "바그다드 작전 사령관, 카드미야에서 16개 안전 기준 위반 프로젝트 폐쇄 지시",
+      "summaryKo": "바그다드 작전 사령관이 카르미야에서 안전 기준을 위반한 16개 프로젝트를 폐쇄하라고 지시했다.\n이는 방문객의 안전을 보장하기 위한 조치로, 방화 및 사고 위험을 줄이기 위한 소방청의 캠페인 일환이다.\n바그다드 작전 사령부는 소방청과 협력하여 지속적인 점검을 실시할 것이라고 밝혔다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:18:10.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334367",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "امنية بغداد/ نينا /أوعز اللواء الركن قائد عمليات بغداد، اليوم الخميس، بغلق (16) مشروعاً حيوياً وتجارياً مخالفاً لشروط وضوابط السلامة الصادرة عن مديرية الدفاع المدني في مدينة الكاظمية المقدسة. وقالت القيادة في بيان\" انه يأتي ذلك حفاظاً على أمن وسلامة الزائرين ومن خلال الحملة التي اطلقتها قواطع ومفارز مديرية الدفاع المدني للحد من مخاطر الحرائق والحوادث العرضية في المناطق التي تشهد كثافة بشرية عالية خلال أيام الزيارة بأشراف مباشر من اللواء مدير عام مديرية الدفاع المدني. واكدت قيادة عمليات بغداد استمرار حملاتها التفتيشية بالتنسيق مع مديرية الدفاع المدني والجهات ذات العلاقة في محافظة بغداد، مشددةً على عدم التهاون مع أي مخالفة تهدد الأمن العام وسلامة المواطنين./انتهى ص",
+      "cleanText": "بغداد/ نينا /أوعز اللواء الركن قائد عمليات بغداد، اليوم الخميس، بغلق (16) مشروعاً حيوياً وتجارياً مخالفاً لشروط وضوابط السلامة الصادرة عن مديرية الدفاع المدني في مدينة الكاظمية المقدسة. وقالت القيادة في بيان\" انه يأتي ذلك حفاظاً على أمن وسلامة الزائرين ومن خلال الحملة التي اطلقتها قواطع ومفارز مديرية الدفاع المدني للحد من مخاطر الحرائق والحوادث العرضية في المناطق التي تشهد كثافة بشرية عالية خلال أيام الزيارة بأشراف مباشر من اللواء مدير عام مديرية الدفاع المدني. واكدت قيادة عمليات بغداد استمرار حملاتها التفتيشية بالتنسيق مع مديرية الدفاع المدني والجهات ذات العلاقة في محافظة بغداد، مشددةً على عدم التهاون مع أي مخالفة تهدد الأمن العام وسلامة المواطنين./انتهى ص",
+      "articleLead": "بغداد/ نينا /أوعز اللواء الركن قائد عمليات بغداد، اليوم الخميس، بغلق (16) مشروعاً حيوياً وتجارياً مخالفاً لشروط وضوابط السلامة الصادرة عن مديرية الدفاع المدني في مدينة الكاظمية المقدسة. وقالت القيادة في بيان\" انه يأتي ذلك حفاظاً على أمن وسلامة الزائرين ومن خلال الحملة التي اطلقتها قواطع ومفارز مديرية الدفاع المدني للحد من مخاطر الحرائق والحوادث العرضية في المناطق التي تشهد كثافة بشرية عالية خلال أيام الزيارة بأشراف مباشر من اللواء مدير عام مديرية الدفاع المدني. واكدت قيادة عمليات بغداد استمرار حملاتها التفتيشية بالتنسيق مع مديرية الدفاع المدني والجهات ذات العلاقة في محافظة بغداد، مشددةً على عدم التهاون مع أي مخالفة تهدد الأمن العام وسلامة المواطنين./انتهى ص",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /أوعز اللواء الركن قائد عمليات بغداد، اليوم الخميس، بغلق (16) مشروعاً حيوياً وتجارياً مخالفاً لشروط وضوابط السلامة الصادرة عن مديرية الدفاع المدني في مدينة الكاظمية المقدسة. وقالت القيادة في بيان\" انه يأتي ذلك حفاظاً على أمن وسلامة الزائرين ومن خلال الحملة التي اطلقتها قواطع ومفارز مديرية الدفاع المدني للحد من مخاطر الحرائق والحوادث العرضية في المناطق التي تشهد كثافة بشرية عالية خلال أيام الزيارة بأشراف مباشر من اللواء مدير عام مديرية الدفاع المدني. واكدت قيادة عمليات بغداد استمرار حملاتها التفتيشية بالتنسيق مع مديرية الدفاع المدني والجهات ذات العلاقة في محافظة بغداد، مشددةً على عدم التهاون مع أي مخالفة تهدد الأمن العام وسلامة المواطنين./انتهى ص",
+      "originalTextLength": 665,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "바그다드 작전 사령관이 카르미야에서 16개 프로젝트 폐쇄를 지시함.",
+        "폐쇄 조치는 안전 기준 위반에 따른 것임.",
+        "방문객의 안전을 보장하기 위한 조치로 시행됨.",
+        "소방청의 캠페인에 따라 방화 및 사고 위험을 줄이기 위한 노력임.",
+        "바그다드 작전 사령부는 지속적인 점검을 실시할 계획임.",
+        "안전 위협이 있는 모든 위반 사항에 대해 엄격히 대처할 것임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 바그다드 작전 사령부, 카르미야에서 16개 프로젝트 폐쇄 지시.",
+      "reportSubBullets": [
+        "안전 기준 위반에 따른 조치.",
+        "방문객 안전 보장을 위한 캠페인 일환."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "9707b5140961d999021ac99ff242a014cc4b4a17443fd2fbebac1098c7d72fd1",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
+    },
+    {
+      "title": "قائد عمليات بغداد يوعز بغلق (16) مشروعاً مخالفاً لشروط السلامة في الكاظمية المقدسة",
+      "titleKo": "바그다드 작전 사령관, 카드미야에서 안전 기준 위반한 16개 프로젝트 폐쇄 지시",
+      "summaryKo": "바그다드 작전 사령관이 카드미야 지역에서 안전 기준을 위반한 16개 프로젝트의 폐쇄를 지시했다.\n이는 지역 안전을 강화하기 위한 조치로 보인다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T11:06:59.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293078",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "قائد عمليات بغداد يوعز بغلق (16) مشروعاً مخالفاً لشروط السلامة في الكاظمية المقدسة...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "바그다드 작전 사령관의 지시로 16개 프로젝트가 폐쇄됨.",
+        "폐쇄된 프로젝트들은 안전 기준을 위반한 것으로 확인됨.",
+        "카드미야 지역에서의 안전 강화가 목적임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 바그다드 작전 사령관, 카드미야에서 안전 기준 위반 프로젝트 폐쇄 지시.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T11:35:21.491Z",
+      "aiInputFingerprint": "e88ef2a385827787962ad5b78445fba7906a8ad7a8c079e3867ea56c76a5d791",
+      "aiProcessedAt": "2026-12-31T11:35:21.491Z"
     },
     {
       "title": "الحج والعمرة مع البنك المركزي العراقي السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي",
@@ -52386,9 +52774,13 @@
         "환경청은 환경 허가를 받지 않은 활동에 대한 감시를 지속할 예정이다.",
         "환경 보호 및 공공 건강을 위한 조치로 시행되었다."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T12:38:53.149Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "닌와 환경청이 바이시카의 아부 자르부아 마을에 위치한 불법 타이어 소각 공장을 폐쇄했다. 이 공장은 환경 허가 없이 운영되고 있었으며, 이는 환경 오염을 줄이고 공공 건강을 보호하기 위한 감독 조치의 일환이다.",
+        "환경부는 법률 부서와 바이시카 환경 부서의 협조로 폐쇄 명령을 시행했으며, 환경 경찰의 지원을 받았다. 폐쇄 명령은 환경부 장관의 지시에 따라 2009년 환경 보호 및 개선 법 제11조에 근거하여 30일 동안 유효하며, 필요 시 연장될 수 있다.",
+        "닌와 환경청의 아브드 알만임 자라르 알자부리는 환경 허가 없이 운영되는 활동에 대한 감독 및 법적 조치를 지속적으로 시행하겠다고 밝혔다. 그는 산업 및 서비스 활동이 작업을 시작하기 전에 환경 규정을 준수해야 한다고 강조했다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T11:35:21.491Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-28, 닌와 환경청, 불법 타이어 소각 공장 폐쇄.",
       "reportSubBullets": [
         "환경 허가 없이 운영된 공장에 대해 폐쇄 조치가 취해졌다.",
@@ -52407,7 +52799,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T12:38:53.149Z",
       "aiInputFingerprint": "8b60ebf0595447a237f90601835392a3a5b211f4867c6f2b3ca184dcab0ca9ab",
-      "aiProcessedAt": "2026-12-28T12:38:53.149Z"
+      "aiProcessedAt": "2026-12-28T12:38:53.149Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "وزير الدفاع يستقبل أمين السر العام للوزارة وقائد فرقة المغاوير الثانية والعشرين بمناسبة تسنمهما مهامهما",
@@ -79009,18 +79402,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 179,
-    "aiProcessed": 3,
-    "added": 3,
+    "reused": 181,
+    "aiProcessed": 7,
+    "added": 7,
     "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 1451,
+    "retained": 1452,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T10:36:39.403Z",
+  "lastNewArticleAt": "2026-12-31T11:35:21.491Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
