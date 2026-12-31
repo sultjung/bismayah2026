@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-31T11:35:21.491Z",
+  "generatedAt": "2026-12-31T12:42:33.586Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1640,
+  "count": 1655,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -137,6 +137,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"خدمات بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -144,15 +153,6 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
-    },
-    {
-      "query": "\"خدمات بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"ماء بسماية\"",
@@ -214,7 +214,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 8,
       "afterFilter": 3
     },
     {
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 18,
       "afterFilter": 10
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 18,
       "afterFilter": 6
     },
     {
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -349,7 +349,16 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 22,
+      "afterFilter": 13
+    },
+    {
+      "query": "\"العراق\" \"توزيع الاراضي\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 19,
       "afterFilter": 12
     },
     {
@@ -358,17 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 14
-    },
-    {
-      "query": "\"العراق\" \"توزيع الاراضي\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 19,
-      "afterFilter": 12
+      "beforeFilter": 27,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -422,16 +422,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 13
-    },
-    {
-      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 1
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
@@ -440,6 +431,15 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 2,
+      "afterFilter": 1
+    },
+    {
+      "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 1,
       "afterFilter": 1
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 22
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 326,
-      "afterFilter": 27,
+      "beforeFilter": 328,
+      "afterFilter": 34,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 6
         },
         {
           "id": "iraq-parliament",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 7
+          "matchedCount": 10
         },
         {
           "id": "alawla",
@@ -986,12 +986,12 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 13
+              "count": 14
             }
           ],
-          "candidateCount": 13,
-          "parsedCount": 13,
-          "matchedCount": 3
+          "candidateCount": 14,
+          "parsedCount": 14,
+          "matchedCount": 4
         },
         {
           "id": "iraqinews",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
+          "parsedCount": 33,
           "matchedCount": 6
         },
         {
@@ -7365,6 +7365,204 @@
       "aiProcessedAt": "2026-11-25T03:57:33.581Z"
     },
     {
+      "title": "الاستثمار تصدر إجازة لتطوير 1400 دونم سكني في ذي قار - شبكة الساعة",
+      "titleKo": "이라크, 디카르에서 1400두남 주택 개발 허가 발급",
+      "summaryKo": "이라크 국가투자위원회가 디카르에서 1400두남 규모의 주택 개발을 위한 허가를 발급했다.\n이번 개발은 지역 주택 공급을 확대하고 주거 환경을 개선하는 데 기여할 것으로 기대된다.",
+      "source": "شبكة الساعة",
+      "publishedAt": "2026-12-31T12:40:45.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNbXRrM1Ziak9xaWMybWRmbExsMjBEYkhETFFnbXphc3pHQVNYbmsyNXRvMTJJUkI3R0owZFJTZHVkQjFPRG9EcWhxUUY1TncxaEhWSHdoajZZR1FfNTIwMHNIT2NBZ2VIZ1JrODNVODZkVTNpUUZYdU81b0NqN3ZJejdISk1ONG5WUldwbXFOYllFaVA3dGdqa0VqSjlGMnBwb2x1Qm0wVEducGtrRVJKOVVDcmY2QjRaY0twYm9YdlpPdjVGN1Uxb2tXQV9ibGViYld3U0pjQTVWaktUUk5JWkVHdzlZWDdPeEFzblR0QkFORllfSGFQbFVWdHpqRTVzanZSSHNRMWdNa2pwblhCM3NtT1RmMU5sNkpNVUpraGtJbl9LWmRqa1BLdC1TQ1VrckYtdU51UnZ1QnRpZm84QXo2QWp2QlVJTjZNYkJtOGxmM3FFaXpsYVlQbnJ4SkdVa1IwcWxxTlhBVHhqY29RWkdKMFpEdUNlUDdZRllKNU9NX2picEZUQWNRUU5KbTdoX1RvVQ?oc=5",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
+      "category": "overseas",
+      "description": "الاستثمار تصدر إجازة لتطوير 1400 دونم سكني في ذي قار شبكة الساعة",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "디카르에서 1400두남 규모의 주택 개발 허가 발급",
+        "국가투자위원회가 주택 공급 확대를 목표로 함",
+        "지역 주민의 주거 환경 개선 기대"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 국가투자위원회, 디카르 주택 개발 허가 발급.",
+      "reportSubBullets": [
+        "1400두남 규모의 주택 개발 포함.",
+        "지역 주택 공급 확대 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "57ad80a4a38a374f5d9b772d094e2c6d58f7206c261dc10a05c1e6b9019fa9af",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "الاستثمار تمنح إجازة تطوير 1400 دونم سكني بذي قار - kalimaiq.com",
+      "titleKo": "이라크, 바디카르에서 1400던움 주택 개발 허가",
+      "summaryKo": "이라크 투자위원회가 바디카르 주에서 1400던움 규모의 주택 개발 허가를 부여했다.\n이번 개발 프로젝트는 지역 주택 수요를 충족시키기 위한 노력의 일환으로 진행된다.",
+      "source": "kalimaiq.com",
+      "publishedAt": "2026-12-31T12:39:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WcW9ybVZ6N2RDeEVwdXlPMmlzeXlWYkdueGducGJiUUJaTlNVMTlaUEhORmlBY1RabXFHU183eGhmQXpOYkRaelJIbkZWdGdX?oc=5",
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "الاستثمار تمنح إجازة تطوير 1400 دونم سكني بذي قار kalimaiq.com",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 투자위원회가 바디카르 주에서 주택 개발 허가를 발표함.",
+        "개발 면적은 1400던움에 해당함.",
+        "이번 프로젝트는 지역 주민의 주택 수요를 충족하기 위한 목적임.",
+        "허가된 개발은 향후 지역 경제 활성화에 기여할 것으로 기대됨."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 투자위원회, 바디카르 주택 개발 허가.",
+      "reportSubBullets": [
+        "개발 면적 1400던움.",
+        "지역 주택 수요 충족 목적."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "6c7033922e3b941fdab08319d2b7ad6bb74f436411ed04987fc6e1a49d33e385",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "ضمن مبادرة وطن.. هيئة الاستثمار تصدر إجازة لتطوير 1400 دونم سكني في ذي قار",
+      "titleKo": "이라크, 1400던엄 주거지 개발 허가 발급",
+      "summaryKo": "이라크 국가투자청이 '국가 이니셔티브'의 일환으로 디카르에서 1400던엄 규모의 주거지 개발 허가를 발급했다.\n이 프로젝트는 주거지 기반 시설을 포함한다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T12:30:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293122",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع أصدرت الهيئة الوطنية للاستثمار، اليوم الخميس، إجازة استثمارية لتطوير 1400 دونم سكني في ذي قار ضمن مبادرة وطن. وقالت الهيئة في بيان تلقته وكالة الانباء العراقية (واع)، انها \"️أصدرت الاجازة الاستثمارية الخاصة بأنشاء مشروع لتطوير الأراضي السكنية المخدومة في محافظة ذي قار، ضمن مبادرة وطن...",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택정책/주택난",
+        "NIC/투자위원회+주택/투자",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 국가투자청은 2026년 12월 31일, 디카르에서 1400던엄 규모의 주거지 개발을 위한 투자 허가를 발표했다.",
+        "이 개발은 '국가 이니셔티브'의 일환으로 진행되며, 주거지에 필요한 기반 시설이 포함될 예정이다.",
+        "이 프로젝트는 지역 주민들에게 주거 공간을 제공하고, 지역 경제 활성화에 기여할 것으로 기대된다."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "이라크 국가투자청, 디카르에서 1400던엄 주거지 개발 허가 발급",
+      "reportSubBullets": [
+        "국가 이니셔티브의 일환으로 진행됨",
+        "주거지 기반 시설 포함"
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "544aec994aba844fb1e876ee39fdc6e20cac11ab27f2ced3829c73d74b4830b1",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "ضمن مبادرة وطن.. هيئة الاستثمار تصدر إجازة لتطوير 1400 دونم سكني في ذي قار - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 1400던움 주택 개발 허가 발급",
+      "summaryKo": "이라크 국가투자위원회가 1400던움 규모의 주택 개발 프로젝트에 대한 허가를 발급했다.\n이 프로젝트는 디카르 지역에서 진행될 예정이다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-31T12:25:54.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80Sk9XVW13TDNEeDBsY3lyeVF6ZFdxa3dwMGpfSFh1cHZrYlJoaTlST2dHcG9zNlJOVmZYcjNTZlgtdmhyWDN6LTMxT2dOd2laU1E?oc=5",
+      "query": "\"هيئة الاستثمار\" \"سكني\"",
+      "category": "overseas",
+      "description": "ضمن مبادرة وطن.. هيئة الاستثمار تصدر إجازة لتطوير 1400 دونم سكني في ذي قار وكالة الانباء العراقية (واع)",
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 국가투자위원회가 주택 개발 허가를 발급함.",
+        "프로젝트 규모는 1400던움에 해당함.",
+        "디카르 지역에서 진행될 예정임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 국가투자위원회, 1400던움 주택 개발 허가 발급.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "d5103e0ad6254280832a29feaf57c7eef83a190cc17d75e8406318950d5623f2",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
       "title": "فيديو | مبادرة وطن تفتح أبواب التملك وتحول حلم السكن إلى واقع لعائلات بغداد.. شنو تفاصيلها؟",
       "titleKo": "바그다드, 주택 소유 기회 제공하는 '국가 이니셔티브' 발표",
       "summaryKo": "이라크 바그다드에서 주택 소유를 위한 새로운 이니셔티브가 발표되었다.\n이 프로그램은 바그다드 시민들에게 주택 소유의 기회를 제공하고, 주거 문제 해결을 목표로 하고 있다.",
@@ -7580,6 +7778,65 @@
       "firstSeenAt": "2026-12-31T10:36:39.403Z",
       "aiInputFingerprint": "50d9eb3c52c9c4eb0fb78e46e013f45aa81fe54a2edd0b0d17a0fd7979ba4c34",
       "aiProcessedAt": "2026-12-31T10:36:39.403Z"
+    },
+    {
+      "title": "عمليات بغداد تحذر من إطلاق الألعاب النارية والمفرقعات خلال احتفالات رأس السنة",
+      "titleKo": "바그다드, 새해 맞이 불꽃놀이 금지 경고",
+      "summaryKo": "바그다드 작전 사령부는 새해 맞이 축제 기간 동안 호텔, 주거 지역, 시장 및 상업 프로젝트 내에서 불꽃놀이와 폭죽 사용을 금지한다고 발표했다.\n이는 시민과 재산의 안전을 보장하고, 불법 사용으로 인한 피해를 예방하기 위한 조치이다.\n또한, 폭죽 사용이 시민들에게 불안과 공포를 초래할 수 있다고 강조했다.\n사령부는 법규를 위반하는 경우 법적 조치를 취할 것이라고 밝혔다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-31T09:45:08.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/localnews/585174/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%81%D8%B1%D9%82%D8%B9%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7%D8%AA-%D8%B1%D8%A3",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – أمن حذرت قيادة عمليات بغداد، اليوم الخميس، من إطلاق الألعاب النارية والمفرقعات بمختلف أشكالها داخل الفنادق والأحياء السكنية والأسواق والمشاريع التجارية، تزامناً مع احتفالات أعياد رأس السنة الميلادية. السومرية نيوز – أمن حذرت قيادة عمليات بغداد ، اليوم الخميس، من إطلاق الألعاب النارية والمفرقعات بمختلف أشكالها داخل الفنادق والأحياء السكنية والأسواق والمشاريع التجارية، تزامناً مع احتفالات أعياد رأس السنة الميلادية. وذكرت القيادة في تنويه، أن هذا الإجراء يأتي حرصاً على أمن وسلامة المواطنين والممتلكات العامة والخاصة، وتجنباً للأضرار والخسائر المادية الناجمة عن الاستخدام الخاطئ والعشوائي للألعاب النارية. وأضافت أن إطلاق المفرقعات يتسبب بالإزعاج والهلع لدى المواطنين، ولا سيما المرضى وكبار السن والأطفال. وأكدت القيادة أن مفارزها الأمنية المنتشرة في عموم قواطع المسؤولية ستتخذ الإجراءات القانونية بحق المخالفين للضوابط المعمول بها في مديرية الدفاع المدني العامة.",
+      "cleanText": "السومرية نيوز – أمن حذرت قيادة عمليات بغداد ، اليوم الخميس، من إطلاق الألعاب النارية والمفرقعات بمختلف أشكالها داخل الفنادق والأحياء السكنية والأسواق والمشاريع التجارية، تزامناً مع احتفالات أعياد رأس السنة الميلادية. وذكرت القيادة في تنويه، أن هذا الإجراء يأتي حرصاً على أمن وسلامة المواطنين والممتلكات العامة والخاصة، وتجنباً للأضرار والخسائر المادية الناجمة عن الاستخدام الخاطئ والعشوائي للألعاب النارية. وأضافت أن إطلاق المفرقعات يتسبب بالإزعاج والهلع لدى المواطنين، ولا سيما المرضى وكبار السن والأطفال. وأكدت القيادة أن مفارزها الأمنية المنتشرة في عموم قواطع المسؤولية ستتخذ الإجراءات القانونية بحق المخالفين للضوابط المعمول بها في مديرية الدفاع المدني العامة.",
+      "articleLead": "السومرية نيوز – أمن حذرت قيادة عمليات بغداد ، اليوم الخميس، من إطلاق الألعاب النارية والمفرقعات بمختلف أشكالها داخل الفنادق والأحياء السكنية والأسواق والمشاريع التجارية، تزامناً مع احتفالات أعياد رأس السنة الميلادية. وذكرت القيادة في تنويه، أن هذا الإجراء يأتي حرصاً على أمن وسلامة المواطنين والممتلكات العامة والخاصة، وتجنباً للأضرار والخسائر المادية الناجمة عن الاستخدام الخاطئ والعشوائي للألعاب النارية. وأضافت أن إطلاق المفرقعات يتسبب بالإزعاج والهلع لدى المواطنين، ولا سيما المرضى وكبار السن والأطفال. وأكدت القيادة أن مفارزها الأمنية المنتشرة في عموم قواطع المسؤولية ستتخذ الإجراءات القانونية بحق المخالفين للضوابط المعمول بها في مديرية الدفاع المدني العامة.",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – أمن حذرت قيادة عمليات بغداد ، اليوم الخميس، من إطلاق الألعاب النارية والمفرقعات بمختلف أشكالها داخل الفنادق والأحياء السكنية والأسواق والمشاريع التجارية، تزامناً مع احتفالات أعياد رأس السنة الميلادية. وذكرت القيادة في تنويه، أن هذا الإجراء يأتي حرصاً على أمن وسلامة المواطنين والممتلكات العامة والخاصة، وتجنباً للأضرار والخسائر المادية الناجمة عن الاستخدام الخاطئ والعشوائي للألعاب النارية. وأضافت أن إطلاق المفرقعات يتسبب بالإزعاج والهلع لدى المواطنين، ولا سيما المرضى وكبار السن والأطفال. وأكدت القيادة أن مفارزها الأمنية المنتشرة في عموم قواطع المسؤولية ستتخذ الإجراءات القانونية بحق المخالفين للضوابط المعمول بها في مديرية الدفاع المدني العامة.",
+      "originalTextLength": 664,
+      "relevanceScore": 65,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+주택정책/주택난",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "바그다드 작전 사령부, 새해 축제 기간 불꽃놀이 금지 발표.",
+        "호텔, 주거 지역, 시장 및 상업 프로젝트 내에서 폭죽 사용 금지.",
+        "시민과 재산의 안전을 위한 조치로 설명.",
+        "불법 사용으로 인한 피해 예방을 목표로 함.",
+        "폭죽 사용이 시민들에게 불안과 공포를 초래할 수 있다고 경고.",
+        "법규 위반 시 법적 조치 취할 것임을 강조."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 바그다드 작전 사령부, 새해 축제 기간 불꽃놀이 금지 발표.",
+      "reportSubBullets": [
+        "호텔, 주거 지역, 시장 및 상업 프로젝트 내에서 폭죽 사용 금지.",
+        "시민과 재산의 안전을 위한 조치로 설명."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "3586af83cd086866b2e862744cf5634bc18061ca8e41223873d2d887a7af945f",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
     },
     {
       "title": "محافظ بغداد: توقيع العقد الثالث ضمن مبادرة \"وطن\" لتوفير الأراضي السكنية المخدومة",
@@ -19767,50 +20024,6 @@
       "aiProcessedAt": "2026-12-19T12:41:20.832Z"
     },
     {
-      "title": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" - E C O N O M Y - N E W S",
-      "titleKo": "이라크, 니나와주에 투자 허가 2건 발급",
-      "summaryKo": "이라크 국가투자위원회가 니나와주에서 '와탄' 이니셔티브에 따라 두 건의 투자 허가를 발급하였다.\n이 투자 허가는 지역 경제 발전을 위한 중요한 조치로 평가된다.",
-      "source": "E C O N O M Y - N E W S",
-      "publishedAt": "2026-12-16T15:13:23.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iYkF4a3dBTVIwSU5WT1o2SGJuS0lHWDZsVThueUVYdjQ4RHpmYTNGZE1GazBhV0FidkVHVmR5T3NCY3o4TzR3dWFCZ2NlMFI1S3dOWVAxVTRWcnNjLWc?oc=5",
-      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
-      "category": "overseas",
-      "description": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" E C O N O M Y - N E W S",
-      "relevanceScore": 60,
-      "priority": "high",
-      "matchedRules": [
-        "NIC/투자위원회+주택/투자"
-      ],
-      "excludedRules": [],
-      "sourceContentLevel": "snippet",
-      "bodyFetchStatus": "unresolved-google-link",
-      "detailsKo": [
-        "니나와주에서 두 건의 투자 허가 발급",
-        "'와탄' 이니셔티브에 따른 투자 허가",
-        "지역 경제 발전을 위한 조치로 평가됨"
-      ],
-      "reportBullet": "2026-12-16, 이라크 국가투자위원회, 니나와주 투자 허가 2건 발급.",
-      "reportSubBullets": [
-        "니나와주에서의 투자 허가는 지역 경제에 긍정적인 영향을 미칠 것으로 기대됨.",
-        "'와탄' 이니셔티브는 이라크의 경제 회복을 목표로 함."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "economy",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-22T22:38:52.326Z",
-      "aiInputFingerprint": "60b42b0f841340a454a9de1126e95713a15593195eb3c36aebe5ff75849ec020",
-      "aiProcessedAt": "2026-12-22T22:38:52.326Z"
-    },
-    {
       "title": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\"",
       "titleKo": "이라크 니나와주, 투자 허가 두 건 발급",
       "summaryKo": "이라크 국가투자위원회가 니나와주에서 '와탄' 이니셔티브에 따라 두 건의 투자 허가를 발급하였다.",
@@ -19980,6 +20193,50 @@
       "firstSeenAt": "2026-12-16T11:42:47.372Z",
       "aiInputFingerprint": "2ce2456a07227059a11802d3b34097fee19b0a21de10e0e964001a26d0abdbb2",
       "aiProcessedAt": "2026-12-16T11:42:47.372Z"
+    },
+    {
+      "title": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" - E C O N O M Y - N E W S",
+      "titleKo": "이라크, 니나와주에 투자 허가 2건 발급",
+      "summaryKo": "이라크 국가투자위원회가 니나와주에서 '와탄' 이니셔티브에 따라 두 건의 투자 허가를 발급하였다.\n이 투자 허가는 지역 경제 발전을 위한 중요한 조치로 평가된다.",
+      "source": "E C O N O M Y - N E W S",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iYkF4a3dBTVIwSU5WT1o2SGJuS0lHWDZsVThueUVYdjQ4RHpmYTNGZE1GazBhV0FidkVHVmR5T3NCY3o4TzR3dWFCZ2NlMFI1S3dOWVAxVTRWcnNjLWc?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "الهيئة الوطنية للاستثمار تصدر إجازتين استثماريتين في نينوى ضمن مبادرة \"وطن\" E C O N O M Y - N E W S",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "니나와주에서 두 건의 투자 허가 발급",
+        "'와탄' 이니셔티브에 따른 투자 허가",
+        "지역 경제 발전을 위한 조치로 평가됨"
+      ],
+      "reportBullet": "2026-12-16, 이라크 국가투자위원회, 니나와주 투자 허가 2건 발급.",
+      "reportSubBullets": [
+        "니나와주에서의 투자 허가는 지역 경제에 긍정적인 영향을 미칠 것으로 기대됨.",
+        "'와탄' 이니셔티브는 이라크의 경제 회복을 목표로 함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-22T22:38:52.326Z",
+      "aiInputFingerprint": "60b42b0f841340a454a9de1126e95713a15593195eb3c36aebe5ff75849ec020",
+      "aiProcessedAt": "2026-12-22T22:38:52.326Z"
     },
     {
       "title": "الهيئة الوطنية للاستثمار والصناعة تتفقان على برنامج موحد للنهوض بالصناعة العراقية في 2027 - شبكة تواصل الإخبارية",
@@ -21337,6 +21594,124 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "أمطار غزيرة تغرق مناطق في الموصل ومطالبات بمعالجة اختناقات شبكات مياه الصرف الصحي",
+      "titleKo": "모술, 폭우로 인한 침수 발생 및 하수도 문제 해결 요구",
+      "summaryKo": "모술에서는 최근 3일간 지속된 폭우로 인해 10개 이상의 지역에서 침수와 물 고임 현상이 발생했다.\n이로 인해 일부 가정은 집을 떠나 인근 지역으로 대피해야 했다.\n주민들은 하수도 시스템의 문제를 해결할 것을 요구하고 있다.\n모술의 하수도 관리 책임자는 기술 인력들이 24시간 작업 중이며, 문제 해결을 위한 재정 지원이 필요하다고 밝혔다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:49:48.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334374",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة الموصل / نينا /تعيش مدينة الموصل منذ ثلاثة أيام تحت تأثير موجات متواصلة من الأمطار الغزيرة تسببت بحدوث تجمعات مائية وفيضانات في أكثر من عشر مناطق ما اضطر عدد من العائلات إلى مغادرة منازلها واللجوء إلى مناطق مجاورة وسط مخاوف من استمرار هطول الأمطار وتفاقم الأوضاع. ويقول المواطن الحاج محمد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"ارتفاع مناسيب المياه وتجمعها في الشوارع اضطر عائلته إلى ترك منزلها والتوجه إلى الحي المقابل بعد تعذر الحركة نتيجة غمر المياه للطرق مطالبا بمعالجة اختناقات شبكات المجاري ووضع حلول تمنع تكرار هذه المعاناة مع كل موجة أمطار\". من جانبه أعلن مدير مجاري نينوى المهندس محمود يونس فرج للوكالة الوطنية العراقية للانباء / نينا /إن\" استنفار الكوادر الفنية والهندسية في الموصل والأقضية والنواحي مؤكدا استمرار العمل على مدار الساعة لتصريف مياه الأمطار فيما سجلت بعض الاختناقات في حي العربي والتعليم\". وأوضح أن\" أسباب تلك الحالات مشخصة وأُعدت كشوفات فنية لمعالجتها بصورة نهائية بانتظار تخصيص المبالغ المالية اللازمة لتنفيذ الحلول الجذرية\". وتعيد الأمطار المتكررة ملف البنى التحتية وشبكات تصريف المياه إلى الواجهة وسط مطالبات بالاسراع في معالجة المناطق التي تشهد اختناقات متكررة\" /انتهى",
+      "cleanText": "الموصل / نينا /تعيش مدينة الموصل منذ ثلاثة أيام تحت تأثير موجات متواصلة من الأمطار الغزيرة تسببت بحدوث تجمعات مائية وفيضانات في أكثر من عشر مناطق ما اضطر عدد من العائلات إلى مغادرة منازلها واللجوء إلى مناطق مجاورة وسط مخاوف من استمرار هطول الأمطار وتفاقم الأوضاع. ويقول المواطن الحاج محمد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"ارتفاع مناسيب المياه وتجمعها في الشوارع اضطر عائلته إلى ترك منزلها والتوجه إلى الحي المقابل بعد تعذر الحركة نتيجة غمر المياه للطرق مطالبا بمعالجة اختناقات شبكات المجاري ووضع حلول تمنع تكرار هذه المعاناة مع كل موجة أمطار\". من جانبه أعلن مدير مجاري نينوى المهندس محمود يونس فرج للوكالة الوطنية العراقية للانباء / نينا /إن\" استنفار الكوادر الفنية والهندسية في الموصل والأقضية والنواحي مؤكدا استمرار العمل على مدار الساعة لتصريف مياه الأمطار فيما سجلت بعض الاختناقات في حي العربي والتعليم\". وأوضح أن\" أسباب تلك الحالات مشخصة وأُعدت كشوفات فنية لمعالجتها بصورة نهائية بانتظار تخصيص المبالغ المالية اللازمة لتنفيذ الحلول الجذرية\". وتعيد الأمطار المتكررة ملف البنى التحتية وشبكات تصريف المياه إلى الواجهة وسط مطالبات بالاسراع في معالجة المناطق التي تشهد اختناقات متكررة\" /انتهى",
+      "articleLead": "الموصل / نينا /تعيش مدينة الموصل منذ ثلاثة أيام تحت تأثير موجات متواصلة من الأمطار الغزيرة تسببت بحدوث تجمعات مائية وفيضانات في أكثر من عشر مناطق ما اضطر عدد من العائلات إلى مغادرة منازلها واللجوء إلى مناطق مجاورة وسط مخاوف من استمرار هطول الأمطار وتفاقم الأوضاع. ويقول المواطن الحاج محمد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"ارتفاع مناسيب المياه وتجمعها في الشوارع اضطر عائلته إلى ترك منزلها والتوجه إلى الحي المقابل بعد تعذر الحركة نتيجة غمر المياه للطرق مطالبا بمعالجة اختناقات شبكات المجاري ووضع حلول تمنع تكرار هذه المعاناة مع كل موجة أمطار\". من جانبه أعلن مدير مجاري نينوى المهندس محمود يونس فرج للوكالة الوطنية العراقية للانباء / نينا /إن\" استنفار الكوادر الفنية والهندسية في الموصل والأقضية والنواحي مؤكدا استمرار العمل على مدار الساعة لتصريف مياه الأمطار فيما سجلت بعض الاخت",
+      "sourceContentLevel": "body",
+      "fullText": "الموصل / نينا /تعيش مدينة الموصل منذ ثلاثة أيام تحت تأثير موجات متواصلة من الأمطار الغزيرة تسببت بحدوث تجمعات مائية وفيضانات في أكثر من عشر مناطق ما اضطر عدد من العائلات إلى مغادرة منازلها واللجوء إلى مناطق مجاورة وسط مخاوف من استمرار هطول الأمطار وتفاقم الأوضاع. ويقول المواطن الحاج محمد في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"ارتفاع مناسيب المياه وتجمعها في الشوارع اضطر عائلته إلى ترك منزلها والتوجه إلى الحي المقابل بعد تعذر الحركة نتيجة غمر المياه للطرق مطالبا بمعالجة اختناقات شبكات المجاري ووضع حلول تمنع تكرار هذه المعاناة مع كل موجة أمطار\". من جانبه أعلن مدير مجاري نينوى المهندس محمود يونس فرج للوكالة الوطنية العراقية للانباء / نينا /إن\" استنفار الكوادر الفنية والهندسية في الموصل والأقضية والنواحي مؤكدا استمرار العمل على مدار الساعة لتصريف مياه الأمطار فيما سجلت بعض الاختناقات في حي العربي والتعليم\". وأوضح أن\" أسباب تلك الحالات مشخصة وأُعدت كشوفات فنية لمعالجتها بصورة نهائية بانتظار تخصيص المبالغ المالية اللازمة لتنفيذ الحلول الجذرية\". وتعيد الأمطار المتكررة ملف البنى التحتية وشبكات تصريف المياه إلى الواجهة وسط مطالبات بالاسراع في معالجة المناطق التي تشهد اختناقات متكررة\" /انتهى",
+      "originalTextLength": 1113,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "모술에서 3일간 폭우가 지속되며 10개 이상의 지역에서 침수 발생.",
+        "일부 주민들은 집을 떠나 인근 지역으로 대피.",
+        "주민들은 하수도 시스템의 문제 해결을 요구.",
+        "모술 하수도 관리 책임자는 24시간 작업 중임을 강조.",
+        "문제 해결을 위한 재정 지원이 필요하다고 언급.",
+        "반복적인 폭우로 인해 인프라 문제에 대한 논의가 재조명됨."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 모술, 폭우로 인한 침수 발생.",
+      "reportSubBullets": [
+        "10개 이상의 지역에서 물 고임 현상 발생.",
+        "주민들이 하수도 문제 해결을 요구."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "3308a04c68ec523a1b2df093bd2a4ada4a628ffbab46339fa86cf236952b5ff9",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "الاعرجي والعامري يبحثان دعم توجهات الحكومة في حماية مؤسسات الدولة والحفاظ على المصالح العليا للبلاد",
+      "titleKo": "이라크 정부의 국가 기관 보호 방안 논의",
+      "summaryKo": "이라크의 보안 고문인 카심 알아르지와 바드르 조직의 하디 아미리가 만나 국가 기관 보호와 국가 이익 유지를 위한 정부의 방향성을 지원하기 위한 논의를 진행했다.\n두 사람은 이라크의 안전과 안정성을 강화하기 위한 국가적 노력이 중요하다고 강조했다.\n또한, 새해에는 평화와 번영이 이라크 전역에 퍼지기를 희망했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:43:24.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334377",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "سياسية بغداد / نينا / التقى المستشار الأمني لرئيس مجلس الوزراء، قاسم الأعرجي، اليوم الخميس، الأمين العام لمنظمة بدر، هادي العامري، مثمّناً الجهود الكبيرة في حفظ الدم العراقي، ومنع الفتنة، ودعم الدولة واستقرارها. وجرى خلال اللقاء بحث مستجدات الأوضاع في البلاد، والتأكيد على أهمية تضافر الجهود الوطنية، بما يسهم في ترسيخ الأمن والاستقرار، وصون السلم المجتمعي، ودعم توجهات الحكومة ورئيس مجلس الوزراء في حماية مؤسسات الدولة والحفاظ على المصالح العليا للبلاد. واعرب الجانبان :\" عن الأمل بأن يكون العام الجديد عاماً يسوده الخير والسلام، وأن يعمّ الأمن والأمان والاستقرار ربوع العراق، وينعم جميع أبناء الشعب العراقي، بمختلف مكوناتهم، بالأمن والطمأنينة والازدهار./انتهى3",
+      "cleanText": "بغداد / نينا / التقى المستشار الأمني لرئيس مجلس الوزراء، قاسم الأعرجي، اليوم الخميس، الأمين العام لمنظمة بدر، هادي العامري، مثمّناً الجهود الكبيرة في حفظ الدم العراقي، ومنع الفتنة، ودعم الدولة واستقرارها. وجرى خلال اللقاء بحث مستجدات الأوضاع في البلاد، والتأكيد على أهمية تضافر الجهود الوطنية، بما يسهم في ترسيخ الأمن والاستقرار، وصون السلم المجتمعي، ودعم توجهات الحكومة ورئيس مجلس الوزراء في حماية مؤسسات الدولة والحفاظ على المصالح العليا للبلاد. واعرب الجانبان :\" عن الأمل بأن يكون العام الجديد عاماً يسوده الخير والسلام، وأن يعمّ الأمن والأمان والاستقرار ربوع العراق، وينعم جميع أبناء الشعب العراقي، بمختلف مكوناتهم، بالأمن والطمأنينة والازدهار./انتهى3",
+      "articleLead": "بغداد / نينا / التقى المستشار الأمني لرئيس مجلس الوزراء، قاسم الأعرجي، اليوم الخميس، الأمين العام لمنظمة بدر، هادي العامري، مثمّناً الجهود الكبيرة في حفظ الدم العراقي، ومنع الفتنة، ودعم الدولة واستقرارها. وجرى خلال اللقاء بحث مستجدات الأوضاع في البلاد، والتأكيد على أهمية تضافر الجهود الوطنية، بما يسهم في ترسيخ الأمن والاستقرار، وصون السلم المجتمعي، ودعم توجهات الحكومة ورئيس مجلس الوزراء في حماية مؤسسات الدولة والحفاظ على المصالح العليا للبلاد. واعرب الجانبان :\" عن الأمل بأن يكون العام الجديد عاماً يسوده الخير والسلام، وأن يعمّ الأمن والأمان والاستقرار ربوع العراق، وينعم جميع أبناء الشعب العراقي، بمختلف مكوناتهم، بالأمن والطمأنينة والازدهار./انتهى3",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد / نينا / التقى المستشار الأمني لرئيس مجلس الوزراء، قاسم الأعرجي، اليوم الخميس، الأمين العام لمنظمة بدر، هادي العامري، مثمّناً الجهود الكبيرة في حفظ الدم العراقي، ومنع الفتنة، ودعم الدولة واستقرارها. وجرى خلال اللقاء بحث مستجدات الأوضاع في البلاد، والتأكيد على أهمية تضافر الجهود الوطنية، بما يسهم في ترسيخ الأمن والاستقرار، وصون السلم المجتمعي، ودعم توجهات الحكومة ورئيس مجلس الوزراء في حماية مؤسسات الدولة والحفاظ على المصالح العليا للبلاد. واعرب الجانبان :\" عن الأمل بأن يكون العام الجديد عاماً يسوده الخير والسلام، وأن يعمّ الأمن والأمان والاستقرار ربوع العراق، وينعم جميع أبناء الشعب العراقي، بمختلف مكوناتهم، بالأمن والطمأنينة والازدهار./انتهى3",
+      "originalTextLength": 655,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "카심 알아르지와 하디 아미리의 회의 개최",
+        "이라크의 안전과 안정성 강화를 위한 국가적 노력 강조",
+        "정부의 국가 기관 보호 방향성 지원 논의",
+        "새해에 평화와 번영을 기원",
+        "모든 이라크 국민의 안전과 안정 보장 희망"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 보안 고문, 국가 기관 보호 방안 논의.",
+      "reportSubBullets": [
+        "카심 알아르지와 하디 아미리의 회의 개최.",
+        "이라크의 안전과 안정성 강화를 위한 국가적 노력 강조."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "카심 알아르지",
+        "하디 아미리"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "15cbeaec8eced33015cf5f30496ca5aeb10be0f3008ad5e70decb701137d8e12",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
       "title": "الموصل تستقبل العام الجديد بأمنيات الاستقرار والأمان وتطلع لعودة السياح الاجانب",
       "titleKo": "모술, 새해 맞이 안정과 안전에 대한 희망",
       "summaryKo": "모술은 새해를 맞이하며 안정과 안전에 대한 희망으로 가득 차 있다.\n시민들은 도시가 안전해진 것에 대해 감사하며, 내년에는 관광이 더욱 활성화되기를 기대하고 있다.\n특히, 기독교 공동체는 크리스마스와 새해를 축하하며 도시의 다양성과 공존을 보여주고 있다.\n시민들은 정부와 보안군의 노력 덕분에 모술이 안전한 도시로 거듭났다고 전했다.",
@@ -21399,6 +21774,64 @@
       "firstSeenAt": "2026-12-31T11:35:21.491Z",
       "aiInputFingerprint": "3b79a8d0ab292993dc4e76ae05bf4d149cdaa175e6c9e478b61fa028121d8d83",
       "aiProcessedAt": "2026-12-31T11:35:21.491Z"
+    },
+    {
+      "title": "وفاة ثلاثة معتمرين وإصابة اثنين من السليمانية بحادث مروري في السعودية",
+      "titleKo": "사우디에서 교통사고로 3명 사망, 2명 부상",
+      "summaryKo": "이라크 쿠르드 자치구의 하즈 및 성지순례 위원회는 사우디아라비아에서 발생한 교통사고로 인해 3명이 사망하고 2명이 부상했다고 발표했다.\n사망자는 여성, 어린이, 남성으로 확인되었으며, 이들은 개인 차량을 이용해 성지순례를 위해 사우디로 향하던 중 사고를 당했다.\n위원회는 이라크의 하즈 및 성지순례 위원회와 협력하여 유해 이송 절차를 진행하고 있으며, 피해자 유해를 고향인 슬레마니아로 돌려보내기 위한 조치를 취하고 있다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-31T11:06:31.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/localnews/585181/%D9%88%D9%81%D8%A7%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D9%85%D8%B9%D8%AA%D9%85%D8%B1%D9%8A%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%B1%D9%88%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – محليات أعلنت هيئة الحج والعمرة في إقليم كردستان، اليوم الخميس، وفاة ثلاثة معتمرين وإصابة اثنين آخرين من أبناء محافظة السليمانية، إثر حادث مروري وقع في المملكة العربية السعودية. السومرية نيوز – محليات أعلنت هيئة الحج والعمرة في إقليم كردستان ، اليوم الخميس، وفاة ثلاثة معتمرين وإصابة اثنين آخرين من أبناء محافظة السليمانية ، إثر حادث مروري وقع في المملكة العربية السعودية . وقال المتحدث باسم الهيئة، كاروان ستوني، إن المتوفين هم امرأة وطفل ورجل، مبيناً أنهم توجهوا إلى السعودية بسيارتهم الشخصية لأداء مناسك العمرة، بحسب الوكالة الرسمية . وأضاف أن الهيئة تعمل بالتنسيق مع الهيئة العليا للحج والعمرة في العراق ودائرة صحة الأنبار ، لاستكمال إجراءات نقل الجثامين. وأشار ستوني إلى إرسال وفد من الهيئة لمتابعة الإجراءات والعمل على إعادة جثامين الضحايا إلى مدينة السليمانية .",
+      "cleanText": "السومرية نيوز – محليات أعلنت هيئة الحج والعمرة في إقليم كردستان ، اليوم الخميس، وفاة ثلاثة معتمرين وإصابة اثنين آخرين من أبناء محافظة السليمانية ، إثر حادث مروري وقع في المملكة العربية السعودية . وقال المتحدث باسم الهيئة، كاروان ستوني، إن المتوفين هم امرأة وطفل ورجل، مبيناً أنهم توجهوا إلى السعودية بسيارتهم الشخصية لأداء مناسك العمرة، بحسب الوكالة الرسمية . وأضاف أن الهيئة تعمل بالتنسيق مع الهيئة العليا للحج والعمرة في العراق ودائرة صحة الأنبار ، لاستكمال إجراءات نقل الجثامين. وأشار ستوني إلى إرسال وفد من الهيئة لمتابعة الإجراءات والعمل على إعادة جثامين الضحايا إلى مدينة السليمانية .",
+      "articleLead": "السومرية نيوز – محليات أعلنت هيئة الحج والعمرة في إقليم كردستان ، اليوم الخميس، وفاة ثلاثة معتمرين وإصابة اثنين آخرين من أبناء محافظة السليمانية ، إثر حادث مروري وقع في المملكة العربية السعودية . وقال المتحدث باسم الهيئة، كاروان ستوني، إن المتوفين هم امرأة وطفل ورجل، مبيناً أنهم توجهوا إلى السعودية بسيارتهم الشخصية لأداء مناسك العمرة، بحسب الوكالة الرسمية . وأضاف أن الهيئة تعمل بالتنسيق مع الهيئة العليا للحج والعمرة في العراق ودائرة صحة الأنبار ، لاستكمال إجراءات نقل الجثامين. وأشار ستوني إلى إرسال وفد من الهيئة لمتابعة الإجراءات والعمل على إعادة جثامين الضحايا إلى مدينة السليمانية .",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – محليات أعلنت هيئة الحج والعمرة في إقليم كردستان ، اليوم الخميس، وفاة ثلاثة معتمرين وإصابة اثنين آخرين من أبناء محافظة السليمانية ، إثر حادث مروري وقع في المملكة العربية السعودية . وقال المتحدث باسم الهيئة، كاروان ستوني، إن المتوفين هم امرأة وطفل ورجل، مبيناً أنهم توجهوا إلى السعودية بسيارتهم الشخصية لأداء مناسك العمرة، بحسب الوكالة الرسمية . وأضاف أن الهيئة تعمل بالتنسيق مع الهيئة العليا للحج والعمرة في العراق ودائرة صحة الأنبار ، لاستكمال إجراءات نقل الجثامين. وأشار ستوني إلى إرسال وفد من الهيئة لمتابعة الإجراءات والعمل على إعادة جثامين الضحايا إلى مدينة السليمانية .",
+      "originalTextLength": 590,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "사우디아라비아에서 교통사고 발생",
+        "사망자는 여성, 어린이, 남성 3명",
+        "부상자는 2명",
+        "피해자들은 개인 차량으로 성지순례 중이었음",
+        "이라크 하즈 및 성지순례 위원회가 유해 이송 절차 진행 중",
+        "슬레마니아로 유해를 돌려보내기 위한 조치 취함"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 하즈 및 성지순례 위원회, 사우디 교통사고로 3명 사망 발표.",
+      "reportSubBullets": [
+        "사고로 2명 부상.",
+        "유해 이송 절차를 위해 협력 중."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "0b0e3f7ed28fe6881e150198636ed546e9042284a090697e228ae4f29feee11d",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
     },
     {
       "title": "وزير التعليم: نعمل على استثمار إمكانات المؤسسات الجامعية وتفعيل براءات الاختراع والمكاتب الاستشارية",
@@ -36620,42 +37053,6 @@
       "aiProcessedAt": "2026-12-17T07:38:02.962Z"
     },
     {
-      "title": "الزيدي يبحث مع شركات تركية تنفيذ بنى تحتية للمدن الاقتصادية العراقية - الكويت بوست",
-      "titleKo": "알자이디, 이라크 경제 도시 인프라 구축을 위한 터키 기업과 협의",
-      "summaryKo": "알자이디가 이라크의 경제 도시를 위한 인프라 구축을 위해 터키 기업들과 논의하였다.",
-      "source": "الكويت بوست",
-      "publishedAt": "2026-12-17T05:21:10.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsRVJUMG9zVWNCVXFfX3NETk9hNkU3OTRnUVBXSEJOUXFHZG1FeC1DbmZrc3dnc0lGVmZqVWlvSGJFdnJtakJmY0wxeWZIdGRma1BGVlU4R2I5YkVCRFE?oc=5",
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
-      "category": "overseas",
-      "description": "الزيدي يبحث مع شركات تركية تنفيذ بنى تحتية للمدن الاقتصادية العراقية الكويت بوست",
-      "relevanceScore": 50,
-      "priority": "normal",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발",
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "detailsKo": [],
-      "reportBullet": "12.17, 알자이디, 터키 기업과 인프라 구축 협의.",
-      "reportSubBullets": [],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 60,
-      "importance_score": 60,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "watch",
-      "aiSummaryVersion": "source-facts-only-v3",
-      "firstSeenAt": "2026-12-17T05:35:44.317Z",
-      "aiInputFingerprint": "2e64790998174cec88761334c8b3e1a7db0b2c2cdef36233a37bf5325160ddc3",
-      "aiProcessedAt": "2026-12-17T05:35:44.317Z"
-    },
-    {
       "title": "الدوحة: ندعم جهود تسوية الخلافات بين إقليم كردستان وبغداد",
       "titleKo": "카타르, 이라크 중앙정부와 쿠르드 자치정부 간 갈등 해결 지원",
       "summaryKo": "카타르가 이라크 중앙정부와 쿠르드 자치정부 간의 갈등 해결을 위한 대화 노력을 지지한다고 밝혔다.",
@@ -37488,6 +37885,42 @@
       "firstSeenAt": "2026-12-15T14:58:51.465Z",
       "aiInputFingerprint": "033ff59b30f96f07a2ba1034f9bc1a41aa24733a3683ada8e210745fda6f436d",
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
+    },
+    {
+      "title": "الزيدي يبحث مع شركات تركية تنفيذ بنى تحتية للمدن الاقتصادية العراقية - الكويت بوست",
+      "titleKo": "알자이디, 이라크 경제 도시 인프라 구축을 위한 터키 기업과 협의",
+      "summaryKo": "알자이디가 이라크의 경제 도시를 위한 인프라 구축을 위해 터키 기업들과 논의하였다.",
+      "source": "الكويت بوست",
+      "publishedAt": "2026-12-15T07:22:40.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsRVJUMG9zVWNCVXFfX3NETk9hNkU3OTRnUVBXSEJOUXFHZG1FeC1DbmZrc3dnc0lGVmZqVWlvSGJFdnJtakJmY0wxeWZIdGRma1BGVlU4R2I5YkVCRFE?oc=5",
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "category": "overseas",
+      "description": "الزيدي يبحث مع شركات تركية تنفيذ بنى تحتية للمدن الاقتصادية العراقية الكويت بوست",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "detailsKo": [],
+      "reportBullet": "12.17, 알자이디, 터키 기업과 인프라 구축 협의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-only-v3",
+      "firstSeenAt": "2026-12-17T05:35:44.317Z",
+      "aiInputFingerprint": "2e64790998174cec88761334c8b3e1a7db0b2c2cdef36233a37bf5325160ddc3",
+      "aiProcessedAt": "2026-12-17T05:35:44.317Z"
     },
     {
       "title": "UAE’s Etisalat acquires 25% stake in Iraq’s iQ Group - Iraqi News",
@@ -46499,6 +46932,339 @@
       "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
+      "title": "رفع الغرامة لـ 10 ملايين دينار.. الدفاع المدني تعلن عن أبرز المقترحات لتعديل قانونها",
+      "titleKo": "이라크 소방청, 법 개정 제안 발표",
+      "summaryKo": "이라크 소방청이 법 개정에 대한 주요 제안을 발표했다.\n제안에는 위반 시 부과되는 벌금을 1천만 디나르로 인상하고, 15일 이상 위반한 프로젝트를 폐쇄할 수 있는 권한을 부여하는 내용이 포함되어 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T12:25:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293116",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع - هندرين مكي أعلنت مديرية الدفاع المدني العامة، اليوم الخميس، عن أبرز المقترحات لتعديل قانونها، فيما أشارت الى أنها تتضمن رفع الغرامة لـ 10 ملايين دينار ومنح صلاحية واسعة لإغلاق المشاريع المخالفة أكثر من 15 يوماً. وقال مدير قسم العلاقات والإعلام في المديرية، نؤاس صباح ،لوكالة الأنباء...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "소방청, 법 개정 제안 발표.",
+        "위반 시 부과되는 벌금을 1천만 디나르로 인상.",
+        "15일 이상 위반한 프로젝트 폐쇄 권한 부여."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 소방청, 법 개정 제안 발표.",
+      "reportSubBullets": [
+        "위반 시 부과되는 벌금을 1천만 디나르로 인상.",
+        "15일 이상 위반한 프로젝트 폐쇄 권한 부여."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "395925daf2582bb86c929b365eca5af63a0c87f497051623fa99fd08379f603d",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "محافظ أربيل يسلّم وكالة الأنباء العراقية كتاب شكر إزاء التغطية لأعمال وأنشطة ومشاريع المحافظة",
+      "titleKo": "에르빌 주지사, 이라크 뉴스 통신에 감사 서한 전달",
+      "summaryKo": "에르빌 주지사 우미드 후슈나우가 이라크 뉴스 통신에 감사 서한을 전달했다.\n그는 언론의 활동과 프로젝트 보도를 축하하며, 기자들과의 만남을 가졌다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T12:25:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293117",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أربيل - واع - إيفان ناصر حسن سلّم محافظ أربيل، أوميد خوشناو، اليوم الخميس، وكالة الأنباء العراقية (واع) كتاب شكر إزاء التغطية لأعمال وأنشطة ومشاريع المحافظة. وقال محافظ أربيل خلال استقباله ممثلين وصحفيين من نخبة وسائل الإعلام، بحضور مراسل وكالة الأنباء العراقية (واع): \"نهنئ الصحفيين ووسائل الإع...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "에르빌 주지사 우미드 후슈나우는 12월 31일 이라크 뉴스 통신(واع)에 감사 서한을 전달했다.",
+        "그는 기자들과의 만남에서 언론의 에르빌 주의 활동과 프로젝트에 대한 보도를 축하했다.",
+        "후슈나우는 언론의 역할이 중요하다고 강조하며, 앞으로도 지속적인 협력을 다짐했다."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "에르빌 주지사가 이라크 뉴스 통신에 감사 서한을 전달함.",
+      "reportSubBullets": [
+        "주지사는 기자들과의 만남에서 언론의 역할을 강조함.",
+        "앞으로의 지속적인 협력을 다짐함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "우미드 후슈나우"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "7903ac75f402da7167a4c5eb6897fbaa1a53266a192fc12b80b1d3006fcb7779",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "وزير الصناعة يبحث مع الهيئة العامة للجمارك تذليل المعوقات وتسهيل الإجراءات أمام الصناعيين",
+      "titleKo": "이라크 산업부 장관, 세관과 산업인 지원 방안 논의",
+      "summaryKo": "이라크 산업부 장관인 모하메드 누리(Mohammed Nuri)가 세관 총국장인 타메르 카심 다우드(Thamer Qasim Dawood)와 회의를 열고 산업인들의 애로사항을 해소하고 절차를 간소화하는 방안을 논의했다.\n이 회의는 산업 부문의 발전을 위한 중요한 조치로 평가된다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T12:19:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293114",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد- واع بحث وزير الصناعة والمعادن، محمد نوري، اليوم الخميس، مع مدير عام الهيئة العامة للجمارك، ثامر قاسم داود، تذليل المعوقات وتسهيل الإجراءات أمام الصناعيين. وذكر المكتب الإعلامي لوزير الصناعة والمعادن،في بيان تلقته وكالة الأنباء العراقية(واع)،أن \"وزير الصناعة والمعادن، محمد نوري عقد اجتماعا...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "모하메드 누리 산업부 장관과 타메르 카심 다우드 세관 총국장이 회의 개최.",
+        "회의에서 산업인들의 애로사항 해소 방안 논의.",
+        "절차 간소화 방안도 함께 검토됨.",
+        "산업 부문 발전을 위한 조치로 중요성이 강조됨."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 산업부, 세관과 산업인 지원 방안 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [
+        "모하메드 누리",
+        "타메르 카심 다우드"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "86c16efb3e2f7e8ccf3767b397e4f3fe7d72c4d0c61107276e37cb0b6bcf49ad",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "شفق نيوز..العراق يترقب اكتشافاً نفطياً نهاية 2027 وإنتاج 30 ألف برميل يومياً في 2028",
+      "titleKo": "이라크, 2027년 말 석유 발견 기대 및 2028년 3만 배럴 생산 계획",
+      "summaryKo": "이라크 석유부 장관인 바심 알 아바디는 아부 카이마 유전에서 2차원 지진 조사와 평가용 우물 두 개를 완료했다고 밝혔다.\n그는 2027년 말에 석유 발견을 발표할 예정이라고 전했다.\n초기 생산은 2028년 말부터 시작되며, 하루 3만 배럴을 목표로 하고 있다.\n이 유전은 국경 근처에 위치해 있으며, 이라크의 석유 자원을 보호하고 개발하는 데 중요한 역할을 할 것으로 기대된다.",
+      "source": "Shafaq",
+      "publishedAt": "2026-12-31T12:07:29.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81%D8%A7-%D9%86%D9%81%D8%B7%D9%8A%D8%A7-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2027-%D9%88-%D9%86%D8%AA%D8%A7%D8%AC-30-%D9%84%D9%81-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D8%A7-%D9%81%D9%8A-2028",
+      "query": "iraq-media-site:shafaq",
+      "category": "overseas",
+      "description": "شفق نيوز- بغدادأعلن وزير النفط ال&#159 2026-12-31T12:07:29+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز- بغداد أعلن وزير النفط العراقي، باسم محمد خضير العبادي، يوم الخميس، إنجاز أعمال المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميين في حقل أبو خيمة النفطي الحدودي بمحافظة المثنى، متوقعاً الإعلان عن اكتشاف نفطي في الحقل نهاية عام 2027. وقال العبادي، خلال احتفالية نظمتها الوزارة بمشاركة شركتي نفط ذي قار والاستكشافات النفطية وشركة \"زنهوا\" الصينية المشغلة للحقل، إن الإعلان عن الاكتشاف النفطي سيعقبه تقديم الإعلان التجاري والانتقال إلى مرحلة تطوير الحقل. وأوضح أن الإنتاج الأولي للحقل، وفقاً لعقد الاستكشاف والتطوير والإنتاج، من المقرر أن يبدأ نهاية عام 2028، بمعدل 30 ألف برميل يومياً. وأشار العبادي إلى أن حقل أبو خيمة يكتسب أهمية استراتيجية خاصة لكونه من الحقول الحدودية التي توليها الوزارة أولوية في إطار حماية الثروات الهيدروكربونية العراقية واستثمارها. ولفت إلى أن استراتيجية الحكومة ووزارة النفط ترتكز على توسيع النشاط الاستكشافي والتطويري ليشمل عموم البلاد، والعمل على جعل جميع المحافظات العراقية منتجة للنفط والغاز، بما يسهم في تحقيق التنمية الاقتصادية المتوازنة وتوفير فرص العمل وتعظيم موارد الدولة. وشدد الوزير على ضرورة استكمال مراحل معالجة البيانات الزلزالية وتفسيرها، تمهيداً لإعداد الخطط المستقبلية لتقييم الحقل وتطويره، مشيداً بجهود ملاكات الفرقة الزلزالية السادسة التابعة لشركة الاستكشافات النفطية في إنجاز أعمال المسح رغم صعوبة تضاريس المنطقة. وختم العبادي، حديثه بدعم الوزارة للشركات العالمية العاملة في العراق، مؤكداً حرصها على تذليل العقبات وتسريع تنفيذ المشاريع النفطية، مع الالتزام بمعايير الصحة والسلامة والبيئة.",
+      "cleanText": "2026-12-31T12:07:29+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز- بغداد أعلن وزير النفط العراقي، باسم محمد خضير العبادي، يوم الخميس، إنجاز أعمال المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميين في حقل أبو خيمة النفطي الحدودي بمحافظة المثنى، متوقعاً الإعلان عن اكتشاف نفطي في الحقل نهاية عام 2027. وقال العبادي، خلال احتفالية نظمتها الوزارة بمشاركة شركتي نفط ذي قار والاستكشافات النفطية وشركة \"زنهوا\" الصينية المشغلة للحقل، إن الإعلان عن الاكتشاف النفطي سيعقبه تقديم الإعلان التجاري والانتقال إلى مرحلة تطوير الحقل. وأوضح أن الإنتاج الأولي للحقل، وفقاً لعقد الاستكشاف والتطوير والإنتاج، من المقرر أن يبدأ نهاية عام 2028، بمعدل 30 ألف برميل يومياً. وأشار العبادي إلى أن حقل أبو خيمة يكتسب أهمية استراتيجية خاصة لكونه من الحقول الحدودية التي توليها الوزارة أولوية في إطار حماية الثروات الهيدروكربونية العراقية واستثمارها. ولفت إلى أن استراتيجية الحكومة ووزارة النفط ترتكز على توسيع النشاط الاستكشافي والتطويري ليشمل عموم البلاد، والعمل على جعل جميع المحافظات العراقية منتجة للنفط والغاز، بما يسهم في تحقيق التنمية الاقتصادية المتوازنة وتوفير فرص العمل وتعظيم موارد الدولة. وشدد الوزير على ضرورة استكمال مراحل معالجة البيانات الزلزالية وتفسيرها، تمهيداً لإعداد الخطط المستقبلية لتقييم الحقل وتطويره، مشيداً بجهود ملاكات الفرقة الزلزالية السادسة التابعة لشركة الاستكشافات النفطية في إنجاز أعمال المسح رغم صعوبة تضاريس المنطقة. وختم العبادي، حديثه بدعم الوزارة للشركات العالمية العاملة في العراق، مؤكداً حرصها على تذليل العقبات وتسريع تنفيذ المشاريع النفطية، مع الالتزام بمعايير الصحة والسلامة والبيئة.",
+      "articleLead": "2026-12-31T12:07:29+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز- بغداد أعلن وزير النفط العراقي، باسم محمد خضير العبادي، يوم الخميس، إنجاز أعمال المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميين في حقل أبو خيمة النفطي الحدودي بمحافظة المثنى، متوقعاً الإعلان عن اكتشاف نفطي في الحقل نهاية عام 2027. وقال العبادي، خلال احتفالية نظمتها الوزارة بمشاركة شركتي نفط ذي قار والاستكشافات النفطية وشركة \"زنهوا\" الصينية المشغلة للحقل، إن الإعلان عن الاكتشاف النفطي سيعقبه تقديم الإعلان التجاري والانتقال إلى مرحلة تطوير الحقل. وأوضح أن الإنتاج الأولي للحقل، وفقاً لعقد الاستكشاف والتطوير والإنتاج، من المقرر أن يبدأ نهاية عام 2028، بمعدل 30 ألف برميل يومياً. وأشار العبادي إلى أن حقل أبو خيمة يكتسب أهمية استراتيجية خاصة لكونه من الحقول الحدودية التي توليها الوزارة أولوية في إطار حماية الثروات الهيدروك",
+      "sourceContentLevel": "body",
+      "fullText": "2026-12-31T12:07:29+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز- بغداد أعلن وزير النفط العراقي، باسم محمد خضير العبادي، يوم الخميس، إنجاز أعمال المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميين في حقل أبو خيمة النفطي الحدودي بمحافظة المثنى، متوقعاً الإعلان عن اكتشاف نفطي في الحقل نهاية عام 2027. وقال العبادي، خلال احتفالية نظمتها الوزارة بمشاركة شركتي نفط ذي قار والاستكشافات النفطية وشركة \"زنهوا\" الصينية المشغلة للحقل، إن الإعلان عن الاكتشاف النفطي سيعقبه تقديم الإعلان التجاري والانتقال إلى مرحلة تطوير الحقل. وأوضح أن الإنتاج الأولي للحقل، وفقاً لعقد الاستكشاف والتطوير والإنتاج، من المقرر أن يبدأ نهاية عام 2028، بمعدل 30 ألف برميل يومياً. وأشار العبادي إلى أن حقل أبو خيمة يكتسب أهمية استراتيجية خاصة لكونه من الحقول الحدودية التي توليها الوزارة أولوية في إطار حماية الثروات الهيدروكربونية العراقية واستثمارها. ولفت إلى أن استراتيجية الحكومة ووزارة النفط ترتكز على توسيع النشاط الاستكشافي والتطويري ليشمل عموم البلاد، والعمل على جعل جميع المحافظات العراقية منتجة للنفط والغاز، بما يسهم في تحقيق التنمية الاقتصادية المتوازنة وتوفير فرص العمل وتعظيم موارد الدولة. وشدد الوزير على ضرورة استكمال مراحل معالجة البيانات الزلزالية وتفسيرها، تمهيداً لإعداد الخطط المستقبلية لتقييم الحقل وتطويره، مشيداً بجهود ملاكات الفرقة الزلزالية السادسة التابعة لشركة الاستكشافات النفطية في إنجاز أعمال المسح رغم صعوبة تضاريس المنطقة. وختم العبادي، حديثه بدعم الوزارة للشركات العالمية العاملة في العراق، مؤكداً حرصها على تذليل العقبات وتسريع تنفيذ المشاريع النفطية، مع الالتزام بمعايير الصحة والسلامة والبيئة.",
+      "originalTextLength": 1505,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "바심 알 아바디 장관, 아부 카이마 유전에서 2D 지진 조사 및 평가용 우물 두 개 완료.",
+        "2027년 말 석유 발견 발표 예정.",
+        "2028년 말부터 하루 3만 배럴 생산 목표.",
+        "아부 카이마 유전, 이라크 석유 자원 보호 및 개발에 전략적 중요성.",
+        "정부 및 석유부, 전국적으로 탐사 및 개발 활동 확대 계획.",
+        "석유 프로젝트의 신속한 실행을 위한 글로벌 기업 지원 강조."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 석유부, 아부 카이마 유전에서 지진 조사 및 평가용 우물 완료.",
+      "reportSubBullets": [
+        "2027년 말 석유 발견 발표 예정.",
+        "2028년 말부터 하루 3만 배럴 생산 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 80,
+      "importance_score": 80,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "e3eca2c2d43b64303c4048d2adc2989f48f625ba42d90c60e6c945c48404867d",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "منفذ ربيعة يقترب من استكمال مرحلته الأولى ونينوى تخطط لرفع طاقته إلى 1500 شاحنة يوميا",
+      "titleKo": "닌와주, 리비아 국경 통로 확장 계획",
+      "summaryKo": "닌와주가 리비아 국경 통로인 '리비아 통로'의 수용 능력을 확장하고 하루 1,500대의 트럭이 통과할 수 있도록 계획하고 있다.\n현재 통과하는 트럭 수는 200~300대에 불과하다.\n닌와주 주지사인 압둘 카디르 알다히일은 이 통로가 개통 이후 840억 디나르 이상의 수익을 기록했다고 밝혔다.\n또한, 통로의 첫 번째 개발 단계가 거의 완료되었으며, 두 번째 단계 준비 작업이 진행 중이라고 전했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:53:29.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334379",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة الموصل / نينا / تتجه محافظة نينوى إلى تعزيز موقعها التجاري عبر منفذ ربيعة الحدودي من خلال خطط لتوسيع طاقته الاستيعابية ورفع حركة الشاحنات إلى 1500 شاحنة يوميا مقارنة بالمعدل الحالي الذي يتراوح بين 200 و300 شاحنة، في خطوة تستهدف تنشيط التبادل التجاري وزيادة موارد المحافظة. وقال محافظ نينوى عبد القادر الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"المنفذ سجل إيرادات تجاوزت 84 مليار دينار منذ افتتاحه\" مبينا أن \"حركة التجارة شهدت عبور نحو 12 ألف شاحنة باتجاه العراق مقابل تصدير أكثر من 17 ألف شاحنة فضلا عن حركة الترانزيت والأنشطة التجارية الأخرى\" . وأضاف أن\" المرحلة الأولى من أعمال تطوير المنفذ أوشكت على الانجاز فيما يجري العمل للتحضير للمرحلة الثانية بما يتيح استقبال أعداد أكبر من الشاحنات وتحسين الخدمات المقدمة للتجار والناقلين\". وأشار الدخيل إلى أن\" الجهات المعنية والشركة المنفذة تواصل أعمالها رغم عدم صرف مستحقاتها المالية حتى الآن\". ويعد منفذ ربيعة أحد المنافذ المهمة في تنشيط الحركة التجارية بين العراق وسوريا فيما يعول عليه لدعم اقتصاد نينوى وتعزيز إيراداتها خلال المرحلة المقبلة.\"/انتهى",
+      "cleanText": "الموصل / نينا / تتجه محافظة نينوى إلى تعزيز موقعها التجاري عبر منفذ ربيعة الحدودي من خلال خطط لتوسيع طاقته الاستيعابية ورفع حركة الشاحنات إلى 1500 شاحنة يوميا مقارنة بالمعدل الحالي الذي يتراوح بين 200 و300 شاحنة، في خطوة تستهدف تنشيط التبادل التجاري وزيادة موارد المحافظة. وقال محافظ نينوى عبد القادر الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"المنفذ سجل إيرادات تجاوزت 84 مليار دينار منذ افتتاحه\" مبينا أن \"حركة التجارة شهدت عبور نحو 12 ألف شاحنة باتجاه العراق مقابل تصدير أكثر من 17 ألف شاحنة فضلا عن حركة الترانزيت والأنشطة التجارية الأخرى\" . وأضاف أن\" المرحلة الأولى من أعمال تطوير المنفذ أوشكت على الانجاز فيما يجري العمل للتحضير للمرحلة الثانية بما يتيح استقبال أعداد أكبر من الشاحنات وتحسين الخدمات المقدمة للتجار والناقلين\". وأشار الدخيل إلى أن\" الجهات المعنية والشركة المنفذة تواصل أعمالها رغم عدم صرف مستحقاتها المالية حتى الآن\". ويعد منفذ ربيعة أحد المنافذ المهمة في تنشيط الحركة التجارية بين العراق وسوريا فيما يعول عليه لدعم اقتصاد نينوى وتعزيز إيراداتها خلال المرحلة المقبلة.\"/انتهى",
+      "articleLead": "الموصل / نينا / تتجه محافظة نينوى إلى تعزيز موقعها التجاري عبر منفذ ربيعة الحدودي من خلال خطط لتوسيع طاقته الاستيعابية ورفع حركة الشاحنات إلى 1500 شاحنة يوميا مقارنة بالمعدل الحالي الذي يتراوح بين 200 و300 شاحنة، في خطوة تستهدف تنشيط التبادل التجاري وزيادة موارد المحافظة. وقال محافظ نينوى عبد القادر الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"المنفذ سجل إيرادات تجاوزت 84 مليار دينار منذ افتتاحه\" مبينا أن \"حركة التجارة شهدت عبور نحو 12 ألف شاحنة باتجاه العراق مقابل تصدير أكثر من 17 ألف شاحنة فضلا عن حركة الترانزيت والأنشطة التجارية الأخرى\" . وأضاف أن\" المرحلة الأولى من أعمال تطوير المنفذ أوشكت على الانجاز فيما يجري العمل للتحضير للمرحلة الثانية بما يتيح استقبال أعداد أكبر من الشاحنات وتحسين الخدمات المقدمة للتجار والناقلين\". وأشار الدخيل إلى أن\" الجهات المعنية والشركة المنف",
+      "sourceContentLevel": "body",
+      "fullText": "الموصل / نينا / تتجه محافظة نينوى إلى تعزيز موقعها التجاري عبر منفذ ربيعة الحدودي من خلال خطط لتوسيع طاقته الاستيعابية ورفع حركة الشاحنات إلى 1500 شاحنة يوميا مقارنة بالمعدل الحالي الذي يتراوح بين 200 و300 شاحنة، في خطوة تستهدف تنشيط التبادل التجاري وزيادة موارد المحافظة. وقال محافظ نينوى عبد القادر الدخيل في تصريح للوكالة الوطنية العراقية للانباء / نينا /إن \"المنفذ سجل إيرادات تجاوزت 84 مليار دينار منذ افتتاحه\" مبينا أن \"حركة التجارة شهدت عبور نحو 12 ألف شاحنة باتجاه العراق مقابل تصدير أكثر من 17 ألف شاحنة فضلا عن حركة الترانزيت والأنشطة التجارية الأخرى\" . وأضاف أن\" المرحلة الأولى من أعمال تطوير المنفذ أوشكت على الانجاز فيما يجري العمل للتحضير للمرحلة الثانية بما يتيح استقبال أعداد أكبر من الشاحنات وتحسين الخدمات المقدمة للتجار والناقلين\". وأشار الدخيل إلى أن\" الجهات المعنية والشركة المنفذة تواصل أعمالها رغم عدم صرف مستحقاتها المالية حتى الآن\". ويعد منفذ ربيعة أحد المنافذ المهمة في تنشيط الحركة التجارية بين العراق وسوريا فيما يعول عليه لدعم اقتصاد نينوى وتعزيز إيراداتها خلال المرحلة المقبلة.\"/انتهى",
+      "originalTextLength": 1014,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "닌와주가 리비아 국경 통로의 수용 능력을 하루 1,500대로 확대할 계획.",
+        "현재 통과하는 트럭 수는 200~300대.",
+        "통로 개통 이후 840억 디나르 이상의 수익 기록.",
+        "약 12,000대의 트럭이 이 통로를 통해 이라크로 진입.",
+        "17,000대 이상의 트럭이 수출되었으며, 기타 상업 활동도 활발.",
+        "첫 번째 개발 단계가 거의 완료되었고, 두 번째 단계 준비 작업이 진행 중."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 닌와주, 리비아 국경 통로 수용 능력 확대 계획.",
+      "reportSubBullets": [
+        "하루 1,500대의 트럭 수용 목표.",
+        "통로 개통 이후 840억 디나르 수익 기록."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "dbad1075963f5cb11b8d2405a9bc6ff20c960892381a74462ad82f8bb61b4abf",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
+      "title": "وزير التعليم يفتتح مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك",
+      "titleKo": "이라크 교육부 장관, 커르쿠크 대학교에서 학술 및 서비스 프로젝트 개소",
+      "summaryKo": "이라크 교육부 장관 하이더 바하 알하산이 커르쿠크 대학교에서 학술 및 서비스 프로젝트와 태양광 시스템을 개소했다.\n그는 공학부에서 태양광 시스템의 기술 사양과 운영 능력을 점검했으며, 인문학 교육부 건물과 중앙 회의실도 개소했다.\n또한, 대학의 과학 및 전문 전시회를 열어 연구 성과와 혁신을 선보였다.\n교육부 장관은 대학의 연구 결과를 지역 사회의 필요에 맞춰 조정할 것을 강조했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T11:44:55.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334376",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا /افتتح وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الخميس، مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك وذكر بيان للوزارة، أن \"الحسني، تجوّل في عدد من كليات الجامعة، برفقه رئيسها، عمران جمال حسن، وافتتح منظومة الطاقة الشمسية في كلية الهندسة، مطلعاً على مواصفاتها الفنية وقدراتها التشغيلية ودورها في تعزيز الاعتماد على مصادر الطاقة المتجددة\". وأضاف أن \"الوزير افتتح البناية الملحقة بكلية التربية للعلوم الإنسانية، وما توفره من مساحات إضافية لدعم العملية التعليمية، فضلاً عن قاعة السلام المركزية المخصصة لاحتضان المؤتمرات والندوات والفعاليات الأكاديمية\". وفي سياق متصل، أوضح البيان أن \"وزير التعليم افتتح أيضا المعارض العلمية والتخصصية لكليات الجامعة التي استعرضت حصيلة من النتاجات البحثية والابتكارات والمشاريع التطبيقية، عكست تنوع الحقول المعرفية وتكامل المسارات الأكاديمية والبحثية وما تتيحه من إمكانات لتوظيف المعرفة في ابتكار الحلول وتقديم مخرجات علمية تستجيب لأولويات التنمية واحتياجات المجتمع\". من جهة اخرى أكد وزير التعليم المضي في توجيه مخرجات الجامعات والبحوث العلمية نحو احتياجات المجتمع وأولويات التنمية وتعزيز الصلة بين البرامج الأكاديمية ومتطلبات القطاعات الإنتاجية والخدمية. وقالت وزارة التعليم في بيان\" جاء ذلك خلال اجتماعه بمجلس جامعة كركوك، بحضور رئيس الجامعة الدكتور عمران جمال حسن وعمداء الكليات، حيث شدد وزير التعليم ضرورة مواءمة التخصصات والبرامج الدراسية مع التحولات العلمية واحتياجات سوق العمل وتطوير مسارات التعليم التطبيقي، بما يعزز كفاءة الخريجين وقدرتهم على الاندماج في مجالات العمل والإنتاج. وأضاف أن البحث العلمي يتجه نحو معالجة التحديات التي تواجه مؤسسات الدولة من خلال توجيه البحوث إلى التطبيقات العملية وتفعيل المشروعات البحثية المشتركة وتوظيف الخبرات الجامعية في خدمة القطاعات الإنتاجية والخدمية وتوسيع مجالات التعاون بينها وبين المؤسسات ذات العلاقة. ووجه باعتماد مسارات عمل واضحة لتطوير البنية التحتية البحثية والمختبرية وتعزيز كفاءة إدارة الموارد والإمكانات الجامعية، وتفعيل مؤشرات قياس الأداء الأكاديمي والإداري، مع تحديد الأولويات التنفيذية ومتابعة مستويات الإنجاز في مختلف التشكيلات الجامعية. واستمع وزير التعليم العالي والبحث العلمي إلى آراء ومقترحات عمداء الكليات بشأن احتياجات التشكيلات العلمية وأولوياتها الأكاديمية والبحثية ومشروعاتها المستقبلية ومناقشة متطلبات الارتقاء بمستوى الأداء وتطوير البرامج العلمية والإدارية في ضوء خطط الوزارة وتوجهاتها./انتهى ص",
+      "cleanText": "بغداد/ نينا /افتتح وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الخميس، مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك وذكر بيان للوزارة، أن \"الحسني، تجوّل في عدد من كليات الجامعة، برفقه رئيسها، عمران جمال حسن، وافتتح منظومة الطاقة الشمسية في كلية الهندسة، مطلعاً على مواصفاتها الفنية وقدراتها التشغيلية ودورها في تعزيز الاعتماد على مصادر الطاقة المتجددة\". وأضاف أن \"الوزير افتتح البناية الملحقة بكلية التربية للعلوم الإنسانية، وما توفره من مساحات إضافية لدعم العملية التعليمية، فضلاً عن قاعة السلام المركزية المخصصة لاحتضان المؤتمرات والندوات والفعاليات الأكاديمية\". وفي سياق متصل، أوضح البيان أن \"وزير التعليم افتتح أيضا المعارض العلمية والتخصصية لكليات الجامعة التي استعرضت حصيلة من النتاجات البحثية والابتكارات والمشاريع التطبيقية، عكست تنوع الحقول المعرفية وتكامل المسارات الأكاديمية والبحثية وما تتيحه من إمكانات لتوظيف المعرفة في ابتكار الحلول وتقديم مخرجات علمية تستجيب لأولويات التنمية واحتياجات المجتمع\". من جهة اخرى أكد وزير التعليم المضي في توجيه مخرجات الجامعات والبحوث العلمية نحو احتياجات المجتمع وأولويات التنمية وتعزيز الصلة بين البرامج الأكاديمية ومتطلبات القطاعات الإنتاجية والخدمية. وقالت وزارة التعليم في بيان\" جاء ذلك خلال اجتماعه بمجلس جامعة كركوك، بحضور رئيس الجامعة الدكتور عمران جمال حسن وعمداء الكليات، حيث شدد وزير التعليم ضرورة مواءمة التخصصات والبرامج الدراسية مع التحولات العلمية واحتياجات سوق العمل وتطوير مسارات التعليم التطبيقي، بما يعزز كفاءة الخريجين وقدرتهم على الاندماج في مجالات العمل والإنتاج. وأضاف أن البحث العلمي يتجه نحو معالجة التحديات التي تواجه مؤسسات الدولة من خلال توجيه البحوث إلى التطبيقات العملية وتفعيل المشروعات البحثية المشتركة وتوظيف الخبرات الجامعية في خدمة القطاعات الإنتاجية والخدمية وتوسيع مجالات التعاون بينها وبين المؤسسات ذات العلاقة. ووجه باعتماد مسارات عمل واضحة لتطوير البنية التحتية البحثية والمختبرية وتعزيز كفاءة إدارة الموارد والإمكانات الجامعية، وتفعيل مؤشرات قياس الأداء الأكاديمي والإداري، مع تحديد الأولويات التنفيذية ومتابعة مستويات الإنجاز في مختلف التشكيلات الجامعية. واستمع وزير التعليم العالي والبحث العلمي إلى آراء ومقترحات عمداء الكليات بشأن احتياجات التشكيلات العلمية وأولوياتها الأكاديمية والبحثية ومشروعاتها المستقبلية ومناقشة متطلبات الارتقاء بمستوى الأداء وتطوير البرامج العلمية والإدارية في ضوء خطط الوزارة وتوجهاتها./انتهى ص",
+      "articleLead": "بغداد/ نينا /افتتح وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الخميس، مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك وذكر بيان للوزارة، أن \"الحسني، تجوّل في عدد من كليات الجامعة، برفقه رئيسها، عمران جمال حسن، وافتتح منظومة الطاقة الشمسية في كلية الهندسة، مطلعاً على مواصفاتها الفنية وقدراتها التشغيلية ودورها في تعزيز الاعتماد على مصادر الطاقة المتجددة\". وأضاف أن \"الوزير افتتح البناية الملحقة بكلية التربية للعلوم الإنسانية، وما توفره من مساحات إضافية لدعم العملية التعليمية، فضلاً عن قاعة السلام المركزية المخصصة لاحتضان المؤتمرات والندوات والفعاليات الأكاديمية\". وفي سياق متصل، أوضح البيان أن \"وزير التعليم افتتح أيضا المعارض العلمية والتخصصية لكليات الجامعة التي استعرضت حصيلة من النتاجات البحثية والابتكارات والمشاريع التطبيقية، عكست تنوع الحقول المعرفية وتكامل الم",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /افتتح وزير التعليم العالي والبحث العلمي، حيدر بهاء الحسني، اليوم الخميس، مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك وذكر بيان للوزارة، أن \"الحسني، تجوّل في عدد من كليات الجامعة، برفقه رئيسها، عمران جمال حسن، وافتتح منظومة الطاقة الشمسية في كلية الهندسة، مطلعاً على مواصفاتها الفنية وقدراتها التشغيلية ودورها في تعزيز الاعتماد على مصادر الطاقة المتجددة\". وأضاف أن \"الوزير افتتح البناية الملحقة بكلية التربية للعلوم الإنسانية، وما توفره من مساحات إضافية لدعم العملية التعليمية، فضلاً عن قاعة السلام المركزية المخصصة لاحتضان المؤتمرات والندوات والفعاليات الأكاديمية\". وفي سياق متصل، أوضح البيان أن \"وزير التعليم افتتح أيضا المعارض العلمية والتخصصية لكليات الجامعة التي استعرضت حصيلة من النتاجات البحثية والابتكارات والمشاريع التطبيقية، عكست تنوع الحقول المعرفية وتكامل المسارات الأكاديمية والبحثية وما تتيحه من إمكانات لتوظيف المعرفة في ابتكار الحلول وتقديم مخرجات علمية تستجيب لأولويات التنمية واحتياجات المجتمع\". من جهة اخرى أكد وزير التعليم المضي في توجيه مخرجات الجامعات والبحوث العلمية نحو احتياجات المجتمع وأولويات التنمية وتعزيز الصلة بين البرامج الأكاديمية ومتطلبات القطاعات الإنتاجية والخدمية. وقالت وزارة التعليم في بيان\" جاء ذلك خلال اجتماعه بمجلس جامعة كركوك، بحضور رئيس الجامعة الدكتور عمران جمال حسن وعمداء الكليات، حيث شدد وزير التعليم ضرورة مواءمة التخصصات والبرامج الدراسية مع التحولات العلمية واحتياجات سوق العمل وتطوير مسارات التعليم التطبيقي، بما يعزز كفاءة الخريجين وقدرتهم على الاندماج في مجالات العمل والإنتاج. وأضاف أن البحث العلمي يتجه نحو معالجة التحديات التي تواجه مؤسسات الدولة من خلال توجيه البحوث إلى التطبيقات العملية وتفعيل المشروعات البحثية المشتركة وتوظيف الخبرات الجامعية في خدمة القطاعات الإنتاجية والخدمية وتوسيع مجالات التعاون بينها وبين المؤسسات ذات العلاقة. ووجه باعتماد مسارات عمل واضحة لتطوير البنية التحتية البحثية والمختبرية وتعزيز كفاءة إدارة الموارد والإمكانات الجامعية، وتفعيل مؤشرات قياس الأداء الأكاديمي والإداري، مع تحديد الأولويات التنفيذية ومتابعة مستويات الإنجاز في مختلف التشكيلات الجامعية. واستمع وزير التعليم العالي والبحث العلمي إلى آراء ومقترحات عمداء الكليات بشأن احتياجات التشكيلات العلمية وأولوياتها الأكاديمية والبحثية ومشروعاتها المستقبلية ومناقشة متطلبات الارتقاء بمستوى الأداء وتطوير البرامج العلمية والإدارية في ضوء خطط الوزارة وتوجهاتها./انتهى ص",
+      "originalTextLength": 2240,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "하이더 바하 알하산 장관이 커르쿠크 대학교에서 태양광 시스템을 개소함.",
+        "인문학 교육부의 추가 건물과 중앙 회의실을 개소함.",
+        "대학의 과학 및 전문 전시회에서 연구 성과를 발표함.",
+        "장관이 대학의 연구 결과를 지역 사회의 필요에 맞출 것을 강조함.",
+        "대학 프로그램과 산업 요구를 연결할 필요성을 언급함.",
+        "연구 인프라와 자원 관리의 효율성을 높이기 위한 방안을 제시함."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 교육부, 커르쿠크 대학교에서 학술 및 서비스 프로젝트 개소.",
+      "reportSubBullets": [
+        "태양광 시스템의 기술 사양과 운영 능력을 점검함.",
+        "연구 결과를 지역 사회의 필요에 맞춰 조정할 것을 강조함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "22ec6e277a670f3a4a9c626a5c84ddd43cb849bdcff502d1ee21a9b10db7fbc8",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
+    },
+    {
       "title": "وزير التعليم يفتتح مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك",
       "titleKo": "이라크 교육부 장관, 커르쿠크 대학교에서 학술 및 서비스 프로젝트 개소",
       "summaryKo": "이라크 교육부 장관 하이더 바하 알하센이 커르쿠크 대학교에서 학술 및 서비스 프로젝트와 태양광 에너지 시스템을 개소했다.\n이번 개소식은 교육부의 공식 발표에 따라 진행되었으며, 장관은 대학 내 여러 단과대를 방문했다.",
@@ -46997,6 +47763,66 @@
       "firstSeenAt": "2026-12-31T09:23:35.720Z",
       "aiInputFingerprint": "0e43dd70c1e103c0e3693d61c252d33482951665e3a94280c52682b89a552835",
       "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "الحج: تحرك حكومي بالتنسيق مع البنك المركزي لخفض كلفة الحج للموسم الحالي",
+      "titleKo": "이라크, 올해 하계 성지순례 비용 절감을 위한 정부 조치",
+      "summaryKo": "이라크 고위 하주 및 우마르 위원회는 중앙은행과 회의를 개최하여 올해 하계 성지순례 비용 절감 방안을 논의했다.\n이는 알리 파흘 알자이디 총리의 지시에 따른 것으로, 경제적 어려움을 고려한 조치이다.\n위원회는 하주들이 재정적 부담을 덜 수 있도록 노력하고 있으며, 중앙은행 총재와의 협력을 통해 문제 해결 방안을 모색하고 있다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-31T08:47:09.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/localnews/585169/%D8%A7%D9%84%D8%AD%D8%AC-%D8%AA%D8%AD%D8%B1%D9%83-%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%84%D8%AE%D9%81%D8%B6-%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC-%D9%84%D9%84%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – محليات أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. السومرية نيوز – محليات أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي ، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي ، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله الحرام، وتيسير أداء مناسك الحج ، مشيرة إلى أن الاجتماع بحث المعالجات اللازمة لتقليل الكلفة. وأعربت الهيئة عن شكرها لرئيس مجلس الوزراء على توجيهاته واهتمامه بالملف، كما ثمنت مساندة أعضاء لجنة الأوقاف والشؤون الدينية النيابية، وتعاون محافظ البنك المركزي وجهوده في بحث سبل معالجة التحديات وتخفيف كلفة الحج. وأكدت الهيئة أهمية التعاون بين مؤسسات الدولة لتقديم الخدمات والرعاية للحجاج، وتذليل العقبات أمام رحلتهم لأداء مناسك الحج.",
+      "cleanText": "السومرية نيوز – محليات أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي ، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي ، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله الحرام، وتيسير أداء مناسك الحج ، مشيرة إلى أن الاجتماع بحث المعالجات اللازمة لتقليل الكلفة. وأعربت الهيئة عن شكرها لرئيس مجلس الوزراء على توجيهاته واهتمامه بالملف، كما ثمنت مساندة أعضاء لجنة الأوقاف والشؤون الدينية النيابية، وتعاون محافظ البنك المركزي وجهوده في بحث سبل معالجة التحديات وتخفيف كلفة الحج. وأكدت الهيئة أهمية التعاون بين مؤسسات الدولة لتقديم الخدمات والرعاية للحجاج، وتذليل العقبات أمام رحلتهم لأداء مناسك الحج.",
+      "articleLead": "السومرية نيوز – محليات أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي ، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي ، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله الحرام، وتيسير أداء مناسك الحج ، مشيرة إلى أن الاجتماع بحث المعالجات اللازمة لتقليل الكلفة. وأعربت الهيئة عن شكرها لرئيس مجلس الوزراء على توجيهاته واهتمامه بالملف، كما ثمنت مساندة أعضاء لجنة الأوقاف والشؤون الدينية النيابية، وتعاون محافظ البنك المركزي وجهوده في بحث سبل معالجة التحديات وتخفيف كلفة الحج. وأكدت الهيئة أهمية التعاون بين مؤسسات الدولة لتقديم الخدمات والرعاية للحجاج، وتذليل العقبات أمام رحلتهم لأداء مناسك الحج.",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – محليات أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي ، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي ، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله الحرام، وتيسير أداء مناسك الحج ، مشيرة إلى أن الاجتماع بحث المعالجات اللازمة لتقليل الكلفة. وأعربت الهيئة عن شكرها لرئيس مجلس الوزراء على توجيهاته واهتمامه بالملف، كما ثمنت مساندة أعضاء لجنة الأوقاف والشؤون الدينية النيابية، وتعاون محافظ البنك المركزي وجهوده في بحث سبل معالجة التحديات وتخفيف كلفة الحج. وأكدت الهيئة أهمية التعاون بين مؤسسات الدولة لتقديم الخدمات والرعاية للحجاج، وتذليل العقبات أمام رحلتهم لأداء مناسك الحج.",
+      "originalTextLength": 755,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "고위 하주 및 우마르 위원회가 중앙은행과 회의 개최.",
+        "회의는 알리 파흘 알자이디 총리의 지시에 따른 것.",
+        "하계 성지순례 비용 절감 방안 논의.",
+        "경제적 어려움 고려한 조치.",
+        "하주들의 재정적 부담 경감을 위한 노력.",
+        "중앙은행 총재와의 협력 통해 문제 해결 모색."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 고위 하주 및 우마르 위원회, 중앙은행과 회의 개최.",
+      "reportSubBullets": [
+        "하계 성지순례 비용 절감 방안 논의.",
+        "알리 파흘 알자이디 총리의 지시에 따른 회의."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 파흘 알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T12:42:33.586Z",
+      "aiInputFingerprint": "95eeb605f5c36c76fb670d367ecb3c1be8161cbd670aa76fba937af075687812",
+      "aiProcessedAt": "2026-12-31T12:42:33.586Z"
     },
     {
       "title": "شفق نيوز..سوق العراق للأوراق المالية يتداول 949 مليار سهم بقيمة 667.8 مليار دينار خلال 2026",
@@ -52835,9 +53661,14 @@
         "임무 수행의 정확성 및 훈련 강화 주문.",
         "전투원들의 필요 사항에 대한 관심 필요."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T12:38:53.149Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이라크 국방부 장관 나이프 마키프 알샤므리(Naif Makif Al-Shammari)가 10월 9일, 국방부 본부에서 두 차례의 별도 회의에서 새로운 임무를 맡은 국방부 비서실장 윌리드 칼리파 마지드(Walid Khalifa Majid)와 제22 공수여단장 수우드 살라흐 아흐메드(Suud Salah Ahmed)를 환영했다.",
+        "장관은 이들에게 임무 수행에 대한 축하의 말을 전하며, 두 사람의 책임 수행에 성공을 기원했다.",
+        "회의 중 장관은 부서 간의 협력과 조정의 중요성을 강조하며, 행정 및 현장 성과 향상을 위한 노력을 촉구했다.",
+        "또한, 임무 수행의 정확성과 지침 이행, 전투 준비 태세 및 훈련의 발전, 그리고 군인들의 요구 사항에 대한 적절한 관심을 기울일 것을 강조했다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "12.28, 이라크 국방부, 새 임명자들과 면담.",
       "reportSubBullets": [
         "국방부 장관, 부서 간 협력 강조.",
@@ -52856,7 +53687,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T12:38:53.149Z",
       "aiInputFingerprint": "db746ffc76c56443720b14ac599e9dfc01cc58449050a0548e4b08548dde899e",
-      "aiProcessedAt": "2026-12-28T12:38:53.149Z"
+      "aiProcessedAt": "2026-12-28T12:38:53.149Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "المحادثات والتسجيلات أمام القضاء العراقي.. شروط اعتماد الأدلة الرقمية وحدود استخدامها",
@@ -52892,9 +53724,15 @@
         "디지털 증거는 개인의 사생활을 침해하지 않아야 하며, 법적 절차에 따라 수집되어야 함.",
         "이라크 법원은 디지털 증거에 대한 법적 기준을 마련하고 있으며, 이를 통해 법적 절차의 투명성을 높이고자 함."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T12:38:53.149Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이라크의 두 판사가 법원에서 디지털 증거를 인정하기 위한 법적 및 기술적 기준을 공개했다. 이들은 대화, 녹음, 사진 및 전자 데이터를 증거로 사용할 수 있으며, 이의 진위와 합법성을 확인해야 한다고 밝혔다.",
+        "판사 이야드 모하센은 디지털 증거가 법적 가치를 지닌 모든 정보로 정의되며, 이는 스마트 기기와 컴퓨터를 통해 생성, 저장, 전송 또는 처리된다고 설명했다. 주요 유형으로는 소셜 미디어 메시지, 이메일, 음성 및 비디오 녹음, 디지털 사진 등이 포함된다.",
+        "디지털 증거는 이라크 법원에서 인정받을 수 있으며, 형사 사건에서는 판사가 신뢰할 수 있는 증거를 바탕으로 판단할 수 있다. 그러나 민사 및 상업 사건에서는 법적 증거 규칙에 따라야 한다.",
+        "디지털 증거의 인정은 두 가지 주요 조건을 충족해야 하며, 이는 증거가 조작되지 않았음을 입증하고, 법적으로 수집되어야 한다는 것이다. 또한, 법원은 증거의 진위를 확인하기 위해 기술 전문가를 임명할 수 있다.",
+        "법원은 통신사와 협력하여 전화번호 및 계정의 소속을 확인할 수 있으며, 디지털 증거의 수집 및 분석을 위한 전문 부서도 운영하고 있다. 판사들은 개인 정보 보호와 관련된 법적 요구 사항을 준수해야 한다고 강조했다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T12:42:33.586Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-28, 이라크 법원, 디지털 증거 채택 기준 공개.",
       "reportSubBullets": [
         "디지털 증거는 법원에서 인정받기 위해 합법적으로 수집되어야 함.",
@@ -52913,7 +53751,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T12:38:53.149Z",
       "aiInputFingerprint": "add321c2276370a5687f5d2804f707c0b5f4cf39dbc17be88eb77a7df587014d",
-      "aiProcessedAt": "2026-12-28T12:38:53.149Z"
+      "aiProcessedAt": "2026-12-28T12:38:53.149Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "لجنة تقييم الهشاشة والاستقرار في العراق تبحث آليات الرقابة الوقائية على الموازنة العامة",
@@ -79402,24 +80241,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 181,
-    "aiProcessed": 7,
-    "added": 7,
+    "reused": 186,
+    "aiProcessed": 15,
+    "added": 15,
     "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 1452,
+    "retained": 1454,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T11:35:21.491Z",
+  "lastNewArticleAt": "2026-12-31T12:42:33.586Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
