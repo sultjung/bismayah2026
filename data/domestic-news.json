@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-31T06:39:06.144Z",
+  "generatedAt": "2026-12-31T07:36:55.058Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1092,
+  "count": 1094,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -50,6 +50,15 @@
       "afterFilter": 4
     },
     {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
+      "afterFilter": 1
+    },
+    {
       "query": "\"이라크\" \"투자\"",
       "lookbackDays": 1,
       "ok": true,
@@ -57,15 +66,6 @@
       "rateLimits": 0,
       "beforeFilter": 5,
       "afterFilter": 4
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 2,
-      "afterFilter": 1
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 43,
-      "afterFilter": 21
+      "beforeFilter": 45,
+      "afterFilter": 19
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
-      "afterFilter": 20
+      "beforeFilter": 20,
+      "afterFilter": 18
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
-      "afterFilter": 20
+      "beforeFilter": 37,
+      "afterFilter": 18
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 6,
       "afterFilter": 0
     },
     {
@@ -145,17 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 17
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 3
+      "beforeFilter": 27,
+      "afterFilter": 18
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -163,8 +154,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 11
+      "beforeFilter": 24,
+      "afterFilter": 12
+    },
+    {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 8,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -191,7 +191,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 87
+      "afterFilter": 86
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 98,
-      "afterFilter": 85
+      "beforeFilter": 96,
+      "afterFilter": 84
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -209,7 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 50,
-      "afterFilter": 43
+      "afterFilter": 44
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -236,7 +236,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 52,
-      "afterFilter": 26
+      "afterFilter": 25
     },
     {
       "query": "\"이라크\" \"사업\"",
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
-      "afterFilter": 55
+      "beforeFilter": 57,
+      "afterFilter": 54
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,7 +253,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 73,
+      "beforeFilter": 72,
       "afterFilter": 62
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 66,
-      "afterFilter": 48
+      "afterFilter": 49
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -280,8 +280,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 10
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 62,
       "afterFilter": 16
     }
   ],
@@ -4973,6 +4973,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T05:38:20.095Z"
+    },
+    {
+      "title": "한화 건설부문, 이브이시스와 맞손…천장형 전기차 충전기 보급 확대 - 브릿지경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "브릿지경제",
+      "publishedAt": "2026-12-30T05:04:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85aURPUnhCd3B5UHFqLTNjbG1qRzdrVUp6c0ZRemlFMFNrNVcyTGJKamx3b2V3eExHNXE4RXdOVGl3UDdSdExVR2N5enBkU19lZDBWeE5QQQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 이브이시스와 맞손…천장형 전기차 충전기 보급 확대 브릿지경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-31T07:36:55.058Z"
     },
     {
       "title": "한화 건설부문, 이브이시스와 맞손…천장형 전기차 충전기 보급 확대 - 브릿지경제",
@@ -18401,6 +18421,25 @@
       "firstSeenAt": "2026-12-14T05:14:50.953Z"
     },
     {
+      "title": "日, 이라크와 9년 만에 정상회담...중동 원유 공급망 다변화 - 뉴스핌",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴스핌",
+      "publishedAt": "2026-12-31T06:57:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUDJyZ2ZvSDRYOWJYd2VqU0hoZkpQZmNlaWsyOVVoaGdvTXhLSUNhVF9IYmhGN0k4RV9QTnZBR0VvQmV0X052TkFnaWVZY0JfSTd3TXZoOEZrdUhw?oc=5",
+      "query": "\"이라크\" \"사업\"",
+      "category": "domestic",
+      "description": "日, 이라크와 9년 만에 정상회담...중동 원유 공급망 다변화 뉴스핌",
+      "relevanceScore": 18,
+      "priority": "normal",
+      "matchedRules": [
+        "제목:이라크 단독"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-31T07:36:55.058Z"
+    },
+    {
       "title": "日, 이라크와 내달 9년만에 정상회담…\"원유 조달처로 주목\" - 연합뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -21749,18 +21788,18 @@
     }
   ],
   "incremental": {
-    "reused": 406,
+    "reused": 402,
     "aiProcessed": 0,
     "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 684,
+    "retained": 690,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T06:39:06.144Z",
+  "lastNewArticleAt": "2026-12-31T07:36:55.058Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
