@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-31T04:40:21.319Z",
+  "generatedAt": "2026-12-31T05:35:44.431Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1088,
+  "count": 1090,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 3
+      "beforeFilter": 5,
+      "afterFilter": 4
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -55,7 +55,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 41,
-      "afterFilter": 32
+      "beforeFilter": 40,
+      "afterFilter": 28
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 38,
-      "afterFilter": 34
+      "beforeFilter": 30,
+      "afterFilter": 27
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,8 +109,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 40,
-      "afterFilter": 28
+      "beforeFilter": 38,
+      "afterFilter": 24
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -146,7 +146,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -155,7 +155,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 9,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -191,7 +191,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 87
+      "afterFilter": 86
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 97,
-      "afterFilter": 85
+      "beforeFilter": 99,
+      "afterFilter": 86
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -209,7 +209,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 49,
-      "afterFilter": 45
+      "afterFilter": 44
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -236,7 +236,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 52,
-      "afterFilter": 25
+      "afterFilter": 26
+    },
+    {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 58,
+      "afterFilter": 54
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -244,8 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 71,
-      "afterFilter": 62
+      "beforeFilter": 72,
+      "afterFilter": 61
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -253,17 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 66,
+      "beforeFilter": 65,
       "afterFilter": 47
-    },
-    {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 2,
-      "rateLimits": 2,
-      "beforeFilter": 60,
-      "afterFilter": 56
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 27
+      "beforeFilter": 29,
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
+      "beforeFilter": 61,
       "afterFilter": 16
     }
   ],
@@ -5053,6 +5053,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T07:43:33.500Z"
+    },
+    {
+      "title": "한화 건설부문 “천장서 내려오는 전기차 충전기, 내년 한화포레나 적용” - 대한경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "대한경제",
+      "publishedAt": "2026-12-30T04:18:30.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWgwQTRBUVUzdmU5ZkFGbTlhMENSSmlqSXhGVHF6TmNnVVRXamV6R285MXcwYWJvNnBVV2xtRk1BZ1NPY3NBcFUyYmNCYlJPU09lbXAwMmR1RXdJVXYxeUpDdG0yTkhBZWJJYlQ0WFZSeDRhVWg2NUhsQnpIYnBlelZ4amc4UQ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문 “천장서 내려오는 전기차 충전기, 내년 한화포레나 적용” 대한경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-31T05:35:44.431Z"
     },
     {
       "title": "롯데이노베이트 EVSIS, 한화 건설부문과 맞손…천장형 충전 서비스 확대 - 전자신문",
@@ -13772,6 +13792,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "[건설업계 브리핑] 삼성물산·IPARK현산·대우건설·동부건설·현대건설·한화건설·LH·현엔 - 한국아이닷컴",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "한국아이닷컴",
+      "publishedAt": "2026-12-30T09:25:04.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85eXgxZFM3aXpzZHVSN2pKYXlBQUpPalA0bVlBSUFhVm9LaThqOEdNZTNjQi1OdERNVHBxdFpFQ0pBVG5Qd2JUckdjaDN3eWtVdHNiVm1fOHo5UEpvczM4eERoVUpycFBmYkZJ0gFvQVVfeXFMTzNaREhHU3E4WGEzRk94MmhCbFc1OGVvaWExRWpwaWFSeWlFSjFHYjRiZi1WVWJPYWN3WlpxVS15aVJ3SDFvcVZSNVR3SG1TOFZxeElCMjlPajdKblNyRktwVnFqNTM1SmgtWElwa1RF?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "[건설업계 브리핑] 삼성물산·IPARK현산·대우건설·동부건설·현대건설·한화건설·LH·현엔 한국아이닷컴",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-31T05:35:44.431Z"
+    },
+    {
       "title": "[건설업계 브리핑] 삼성물산·IPARK현산·대우건설·동부건설·현대건설·한화건설·LH·현엔 - 데일리한국",
       "titleKo": "",
       "summaryKo": "",
@@ -21671,24 +21711,24 @@
     }
   ],
   "incremental": {
-    "reused": 401,
+    "reused": 405,
     "aiProcessed": 0,
     "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 685,
+    "retained": 683,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T04:40:21.319Z",
+  "lastNewArticleAt": "2026-12-31T05:35:44.431Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
