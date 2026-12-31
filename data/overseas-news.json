@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-31T02:37:19.616Z",
+  "generatedAt": "2026-12-31T03:34:11.479Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 25
+      "beforeFilter": 28,
+      "afterFilter": 26
     },
     {
       "query": "\"بسمايه\"",
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"شقق بسماية\"",
@@ -188,7 +188,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 11,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -200,21 +200,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 3
-    },
-    {
       "query": "\"شركة هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
+      "afterFilter": 3
+    },
+    {
+      "query": "\"هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 11
     },
     {
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 10
     },
     {
@@ -313,7 +313,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -322,7 +322,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -367,7 +367,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 12
     },
     {
@@ -376,7 +376,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 11
     },
     {
@@ -443,15 +443,6 @@
       "afterFilter": 1
     },
     {
-      "query": "\"العراق\" \"عقد\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 8
-    },
-    {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -461,13 +452,22 @@
       "afterFilter": 17
     },
     {
+      "query": "\"العراق\" \"عقد\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 23,
+      "afterFilter": 8
+    },
+    {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 320,
-      "afterFilter": 12,
+      "beforeFilter": 288,
+      "afterFilter": 9,
       "details": [
         {
           "id": "alrabiaa",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 12,
-          "parsedCount": 11,
+          "parsedCount": 12,
           "matchedCount": 1
         },
         {
@@ -1042,8 +1042,8 @@
             },
             {
               "url": "https://hathalyoum.net/feed/",
-              "ok": true,
-              "count": 30
+              "ok": false,
+              "error": "The operation was aborted due to timeout"
             }
           ],
           "sitemap": [
@@ -1056,13 +1056,13 @@
           "list": [
             {
               "url": "https://hathalyoum.net/",
-              "ok": true,
-              "count": 45
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 45,
-          "parsedCount": 33,
-          "matchedCount": 3
+          "candidateCount": 0,
+          "parsedCount": 0,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -23947,9 +23947,14 @@
         "정부 및 인권 단체와 협력하여 절차 가속화 계획.",
         "피한, 이라크 역사에서의 범죄와 인권 침해를 강조."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T15:38:37.293Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "2026년 12월 28일, 이라크 바빌 주에서 아드난 피한 의장이 최근 발견된 집단 묘지 현장을 방문했다. 그는 이 현장이 인류에 대한 범죄와 집단학살에 해당하는 과거 정권의 범죄를 증명한다고 밝혔다.",
+        "피한 의장은 집단 묘지에 1991년 민중 봉기에 참여한 이라크 국민의 유해가 포함되어 있다고 전했다. 그는 이러한 장소에 대한 관심 부족을 지적하며, 이들이 이라크 역사에서 어두운 시기를 기록하고 있다고 강조했다.",
+        "의장은 국회가 집단 묘지 문제에 특별한 관심을 기울일 것이라고 밝혔으며, 이를 위해 희생자 재단 및 정부 기관, 인권 단체와 협력하여 묘지 개방과 유해 신원 확인 절차를 신속히 진행할 계획이라고 전했다.",
+        "그는 또한 실종자의 행방을 계속해서 조사하고, 이라크 국민이 겪은 범죄와 인권 침해를 기록하는 작업을 지속할 것이라고 강조했다. 이러한 노력은 희생자의 권리를 보장하고 국가의 기억을 보존하는 데 중요하다고 덧붙였다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T03:34:11.479Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "12.28, 이라크 의회, 집단묘지 개방 및 희생자 신원 확인 촉진.",
       "reportSubBullets": [
         "아드난 피한, 집단묘지 현장 방문 후 특별 관심 표명.",
@@ -23970,7 +23975,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T15:38:37.293Z",
       "aiInputFingerprint": "1a44151e796dfa10603938fa22b7f9a390a40e66806d42c3a821cf8b745d3ab0",
-      "aiProcessedAt": "2026-12-28T15:38:37.293Z"
+      "aiProcessedAt": "2026-12-28T15:38:37.293Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "101 مليون دينار بتواقيع مزورة.. النزاهة تطيح بثلاثة موظفين في الأنبار",
@@ -24008,9 +24014,14 @@
         "부정 사용된 자금의 원본과 관련 서류가 확보됨.",
         "체포된 직원들은 법원에 송치됨."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T15:38:37.293Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "안바르 주의 사클라위야에서 도로 유지보수를 위한 8개의 재정 지원에 대한 감사가 진행되었고, 이 과정에서 허위 서명이 발견되어 세 명의 지방 정부 직원이 체포되었다.",
+        "연방 부패 방지 위원회는 1억 1,830만 디나르 규모의 재정 지원이 도로 프로젝트에 할당되었으나, 실제로는 해당 금액을 수령하지 않은 사람들의 서명이 포함되어 있었다고 밝혔다.",
+        "안바르 조사 사무소의 팀이 법원 명령에 따라 재정 위반 사항을 조사하였고, 이 과정에서 허위 서명이 포함된 8개의 재정 지원이 적발되었다.",
+        "팀은 적발된 증거와 함께 피의자들을 라마디 부패 사건 전담 법원에 제출하였으며, 법원은 이들을 형법 제331조에 따라 구속하기로 결정하였다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T03:34:11.479Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "12.28, 이라크 부패 방지 위원회, 안바르주 도로 유지보수 자금 부정 사용 사건 조사.",
       "reportSubBullets": [
         "8개의 자금에서 위조 서명이 발견됨.",
@@ -24029,7 +24040,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T15:38:37.293Z",
       "aiInputFingerprint": "847e1980e43be284a1dd52bbb22219a9484687b501a5fecfee3a43f0f8f62c43",
-      "aiProcessedAt": "2026-12-28T15:38:37.293Z"
+      "aiProcessedAt": "2026-12-28T15:38:37.293Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "فيحان يدعو من موقعِ المقبرةِ الجماعيةِ في بابل إلى توثيقِ جرائمِ النظامِ السابق",
@@ -33093,51 +33105,6 @@
       "aiProcessedAt": "2026-12-18T22:37:20.225Z"
     },
     {
-      "title": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "titleKo": "이라크 기획부 장관, 국가 이니셔티브에 따른 분배된 토지 건설 자금 계획 발표",
-      "summaryKo": "이라크 기획부 장관이 국가 이니셔티브에 따라 분배된 토지의 건설을 위한 자금 조달 계획을 발표함.\n이 계획은 대출을 통해 이루어질 예정이며, 구체적인 세부 사항은 아직 공개되지 않음.",
-      "source": "وكالة الانباء العراقية (واع)",
-      "publishedAt": "2026-12-18T20:41:00.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQ0pNc0xpZUVVTmVlT1FKNExxUzAtWGZrTEtPWHVBem5jY01SNUZiNjc0OVFMNGU4SHQ1Y0h1RkZqajh4eUgzb1RuSTQ?oc=5",
-      "query": "\"العراق\" \"حل أزمة السكن\"",
-      "category": "overseas",
-      "description": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
-      "relevanceScore": 50,
-      "priority": "normal",
-      "matchedRules": [
-        "이라크+건설/인프라/도시개발"
-      ],
-      "excludedRules": [],
-      "sourceContentLevel": "snippet",
-      "bodyFetchStatus": "unresolved-google-link",
-      "detailsKo": [
-        "이라크 기획부 장관의 발표 내용",
-        "국가 이니셔티브에 따른 분배된 토지 건설",
-        "대출을 통한 자금 조달 계획",
-        "구체적인 세부 사항 미제공"
-      ],
-      "reportBullet": "2026-12-21, 이라크 기획부, 국가 이니셔티브에 따른 건설 자금 계획 발표.",
-      "reportSubBullets": [
-        "분배된 토지의 건설을 위한 자금 조달 방식으로 대출 활용.",
-        "구체적인 실행 계획 및 세부 사항은 추후 공개 예정."
-      ],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "construction",
-      "importanceScore": 60,
-      "importance_score": 60,
-      "bismayahRelevance": "none",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-21T18:33:58.403Z",
-      "aiInputFingerprint": "76614cf77291fc92b5acda1274f85a55d71bbd0e2f62ccb97757ed963054c7c8",
-      "aiProcessedAt": "2026-12-21T18:33:58.403Z"
-    },
-    {
       "title": "الكهرباء: تنفيذ عقود الامتياز لن يرفع تعرفة الطاقة على المواطنين",
       "titleKo": "이라크 전기부, 전기 요금 인상 없음을 확인",
       "summaryKo": "이라크 전기부는 금요일, 계약 실행이 시민들의 전기 요금 인상으로 이어지지 않을 것이라고 발표했다.\n이 계약은 전력 배급 부문의 발전과 서비스 향상을 위한 정부의 전략적 계획의 일환이다.\n프로젝트는 배급 네트워크의 현대화와 자동화, 스마트 계량 시스템 도입, 전기 손실 감소, 운영 및 유지보수 효율성 향상을 목표로 한다.",
@@ -36449,6 +36416,51 @@
       "firstSeenAt": "2026-12-16T11:42:47.372Z",
       "aiInputFingerprint": "28f5eca9a0144d51e607a53e15199b0771d5d581ee83be77f08e51ad9a467962",
       "aiProcessedAt": "2026-12-16T11:42:47.372Z"
+    },
+    {
+      "title": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크 기획부 장관, 국가 이니셔티브에 따른 분배된 토지 건설 자금 계획 발표",
+      "summaryKo": "이라크 기획부 장관이 국가 이니셔티브에 따라 분배된 토지의 건설을 위한 자금 조달 계획을 발표함.\n이 계획은 대출을 통해 이루어질 예정이며, 구체적인 세부 사항은 아직 공개되지 않음.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-15T20:41:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQ0pNc0xpZUVVTmVlT1FKNExxUzAtWGZrTEtPWHVBem5jY01SNUZiNjc0OVFMNGU4SHQ1Y0h1RkZqajh4eUgzb1RuSTQ?oc=5",
+      "query": "\"العراق\" \"حل أزمة السكن\"",
+      "category": "overseas",
+      "description": "وزير التخطيط: خطة لتمويل بناء الأراضي الموزعة ضمن مبادرة وطن عن طريق القروض » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 기획부 장관의 발표 내용",
+        "국가 이니셔티브에 따른 분배된 토지 건설",
+        "대출을 통한 자금 조달 계획",
+        "구체적인 세부 사항 미제공"
+      ],
+      "reportBullet": "2026-12-21, 이라크 기획부, 국가 이니셔티브에 따른 건설 자금 계획 발표.",
+      "reportSubBullets": [
+        "분배된 토지의 건설을 위한 자금 조달 방식으로 대출 활용.",
+        "구체적인 실행 계획 및 세부 사항은 추후 공개 예정."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "construction",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-21T18:33:58.403Z",
+      "aiInputFingerprint": "76614cf77291fc92b5acda1274f85a55d71bbd0e2f62ccb97757ed963054c7c8",
+      "aiProcessedAt": "2026-12-21T18:33:58.403Z"
     },
     {
       "title": "الدفاع والداخلية توجهان رسائلاً الى ألوية الكتائب الملغاة",
@@ -77524,13 +77536,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 174,
-    "aiProcessed": 1,
-    "added": 1,
+    "reused": 173,
+    "aiProcessed": 0,
+    "added": 0,
     "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 1433,
+    "retained": 1435,
     "pending": 0,
     "deferred": 0
   },
@@ -77541,7 +77553,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
