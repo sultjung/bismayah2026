@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-31T08:39:54.822Z",
+  "generatedAt": "2026-12-31T09:23:35.720Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1620,
+  "count": 1630,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,11 +79,11 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 26
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
-      "query": "\"بسمایه\"",
+      "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -92,11 +92,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"بسمايه\"",
+      "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 10
     },
     {
@@ -278,7 +278,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 26,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 19
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -332,7 +332,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 8,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"العراق\" \"مدن جديدة\"",
@@ -407,15 +407,6 @@
       "afterFilter": 3
     },
     {
-      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 6
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -423,6 +414,15 @@
       "rateLimits": 0,
       "beforeFilter": 26,
       "afterFilter": 13
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 20,
+      "afterFilter": 6
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -578,21 +578,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 6,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 3
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 323,
-      "afterFilter": 17,
+      "beforeFilter": 333,
+      "afterFilter": 22,
       "details": [
         {
           "id": "alrabiaa",
@@ -664,7 +664,7 @@
             {
               "url": "https://alrabiaa.tv/",
               "ok": true,
-              "count": 1
+              "count": 0
             }
           ],
           "candidateCount": 45,
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 4
         },
         {
           "id": "alawla",
@@ -986,12 +986,12 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 12
+              "count": 13
             }
           ],
-          "candidateCount": 12,
-          "parsedCount": 12,
-          "matchedCount": 2
+          "candidateCount": 13,
+          "parsedCount": 13,
+          "matchedCount": 3
         },
         {
           "id": "iraqinews",
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 4
+              "count": 5
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 10,
-          "matchedCount": 2
+          "matchedCount": 5
         },
         {
           "id": "hathalyoum",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
+          "parsedCount": 40,
           "matchedCount": 4
         },
         {
@@ -8383,7 +8383,7 @@
         "프로그램의 구체적인 실행 계획은 아직 공개되지 않음."
       ],
       "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T13:38:21.850Z",
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
       "readerBriefVersion": "facts-reader-v1",
       "reportBullet": "12.28, 이라크 정부, '와탄' 이니셔티브를 통한 토지 분배 추진.",
       "reportSubBullets": [
@@ -8403,7 +8403,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T13:38:21.850Z",
       "aiInputFingerprint": "a374d9fc9ae0305ad8a9682ca07e527e20a99cf04d8a3dc0d76ff7add3fd66a1",
-      "aiProcessedAt": "2026-12-28T13:38:21.850Z"
+      "aiProcessedAt": "2026-12-28T13:38:21.850Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "فيديو | مبادرة \"وطن\" تمضي نحو توزيع الأراضي بعموم العراق | #نشرة_الرابعة مع ديالا وسوف - هذا اليوم",
@@ -18830,6 +18831,66 @@
       "aiProcessedAt": "2026-12-03T20:33:11.355Z"
     },
     {
+      "title": "Baghdad caps 2026 with major infrastructure and urban development projects - Iraqi News",
+      "titleKo": "바그다드, 2026년까지 주요 인프라 및 도시 개발 프로젝트 추진",
+      "summaryKo": "바그다드는 2026년까지 도시 인프라를 대폭 업데이트하는 데 성공했다.\n바그다드 시청 대변인 우다이 알잔딜은 알샤압 수조를 개통했으며, 이 수조는 135,000세제곱미터의 저장 용량을 갖추고 있다고 밝혔다.\n또한, 러스타미야에서 다섯 개의 수자원 시설이 가동을 시작했다.\n시청은 하수 처리 시설을 새로 설치하고, 하루 200,000세제곱미터를 처리할 수 있는 알칸사 하수 프로젝트를 진행 중이다.\n교통 혼잡을 완화하기 위한 도로 연결 및 교량 복원 작업도 진행되고 있다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-31T08:53:45.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/baghdad-caps-2026-with-major-infrastructure-and-urban-development-projects/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Baghdad has made tremendous progress in updating its urban infrastructure until 2026, with projects ranging from water supply to transit, public spaces, and historic restoration. Baghdad Municipality [&hellip;] Baghdad (IraqiNews.com) – Baghdad has made tremendous progress in updating its urban infrastructure until 2026, with projects ranging from water supply to transit, public spaces, and historic restoration. Baghdad Municipality spokesman Uday Al-Jandil said that the city has inaugurated the Al-Shaab water reservoir, which has a storage capacity of 135,000 cubic meters, as well as the start functioning of five water facilities in Rustamiya. The municipality also established and repaired wastewater treatment facilities while working on the Al-Khansa sewage project, which is expected to process 200,000 cubic meters per day. New road connections, bridge restoration, and planning for additional transportation infrastructure were among the measures taken to alleviate traffic congestion. The municipality announced the launch of 17 new or refurbished parks and gardens, as well as the ongoing construction of the Abu Nuwas and Al-Krayat waterfronts. Restoration activities also included Baghdad’s famous Al-Rasheed Street and the surrounding region of the Baghdadi Museum. The accomplishments represent continued attempts to modernize Iraq’s capital, accommodate its rising population, and retain its particular cultural and architectural character. Tags: Abu Bakr al-Baghdadi Baghdad iraq",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자",
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Baghdad has made tremendous progress in updating its urban infrastructure until 2026, with projects ranging from water supply to transit, public spaces, and historic restoration. Baghdad Municipality spokesman Uday Al-Jandil said that the city has inaugurated the Al-Shaab water reservoir, which has a storage capacity of 135,000 cubic meters, as well as the start functioning of five water facilities in Rustamiya. The municipality also established and repaired wastewater treatment facilities while working on the Al-Khansa sewage project, which is expected to process 200,000 cubic meters per day. New road connections, bridge restoration, and planning for additional transportation infrastructure were among the measures taken to alleviate traffic congestion. The municipality announced the launch of 17 new or refurbished parks and gardens, as well as the ongoing construction of the Abu Nuwas and Al-Krayat waterfronts. Restoration activities also included Baghdad’s famous Al-Rasheed Street and the surrounding region of the Baghdadi Museum. The accomplishments represent continued attempts to modernize Iraq’s capital, accommodate its rising population, and retain its particular cultural and architectural character. Tags: Abu Bakr al-Baghdadi Baghdad iraq",
+      "articleLead": "Baghdad (IraqiNews.com) – Baghdad has made tremendous progress in updating its urban infrastructure until 2026, with projects ranging from water supply to transit, public spaces, and historic restoration. Baghdad Municipality spokesman Uday Al-Jandil said that the city has inaugurated the Al-Shaab water reservoir, which has a storage capacity of 135,000 cubic meters, as well as the start functioning of five water facilities in Rustamiya. The municipality also established and repaired wastewater treatment facilities while working on the Al-Khansa sewage project, which is expected to process 200,000 cubic meters per day. New road connections, bridge restoration, and planning for additional transportation infrastructure were among the measures taken to alleviate traffic congestion. The munici",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Baghdad has made tremendous progress in updating its urban infrastructure until 2026, with projects ranging from water supply to transit, public spaces, and historic restoration. Baghdad Municipality spokesman Uday Al-Jandil said that the city has inaugurated the Al-Shaab water reservoir, which has a storage capacity of 135,000 cubic meters, as well as the start functioning of five water facilities in Rustamiya. The municipality also established and repaired wastewater treatment facilities while working on the Al-Khansa sewage project, which is expected to process 200,000 cubic meters per day. New road connections, bridge restoration, and planning for additional transportation infrastructure were among the measures taken to alleviate traffic congestion. The municipality announced the launch of 17 new or refurbished parks and gardens, as well as the ongoing construction of the Abu Nuwas and Al-Krayat waterfronts. Restoration activities also included Baghdad’s famous Al-Rasheed Street and the surrounding region of the Baghdadi Museum. The accomplishments represent continued attempts to modernize Iraq’s capital, accommodate its rising population, and retain its particular cultural and architectural character. Tags: Abu Bakr al-Baghdadi Baghdad iraq",
+      "originalTextLength": 1291,
+      "detailsKo": [
+        "알샤압 수조 개통, 저장 용량 135,000세제곱미터.",
+        "러스타미야에서 다섯 개의 수자원 시설 가동 시작.",
+        "하수 처리 시설 설치 및 알칸사 하수 프로젝트 진행 중.",
+        "교통 혼잡 완화를 위한 도로 연결 및 교량 복원 작업 실시.",
+        "17개의 새로운 공원 및 정원 개장.",
+        "알라시드 거리 및 바그다드 박물관 주변 복원 작업 포함."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년, 바그다드 시청, 도시 인프라 업데이트 추진.",
+      "reportSubBullets": [
+        "알샤압 수조 개통, 저장 용량 135,000세제곱미터.",
+        "러스타미야에서 다섯 개의 수자원 시설 가동 시작."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "39b3c077d8b49fa1512f9e9347a16be4251536078ac76745598173b6c852a6c5",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
       "title": "هيئة الاستثمار تصدر إجازة استثمارية ببغداد ضمن مبادرة \"وطن\" بكلفة 550 مليار دينار - شبكة الساعة",
       "titleKo": "이라크, 5500억 디나르 규모의 '와탄' 투자 허가 발급",
       "summaryKo": "이라크의 투자위원회가 바그다드에서 '와탄' 이니셔티브의 일환으로 5500억 디나르 규모의 투자 허가를 발급했다.\n이번 허가는 지역 경제 활성화를 목표로 하고 있으며, 구체적인 프로젝트 내용은 공개되지 않았다.",
@@ -21057,6 +21118,119 @@
       "aiInputFingerprint": "e5687519fb41a73b6c366665a34adb8298f16e672edebe277298abaae013b431",
       "aiProcessedAt": "2026-11-30T00:01:18.941Z",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "Iraq allocates $43 million to revive Saudi border crossing after 35 years - Iraqi News",
+      "titleKo": "이라크, 35년 만에 사우디 국경 통로 재개를 위한 4300만 달러 배정",
+      "summaryKo": "이라크가 사우디 아라비아와의 알주마이마 국경 통로 재개를 위해 650억 이라크 디나르(4300만 달러)를 배정했다.\n이 프로젝트는 2027년 초에 착공될 예정이며, 이라크 총리의 승인을 기다리고 있다.\n해당 통로는 1991년 걸프 전쟁 이후 폐쇄되었으며, 재개될 경우 양국 간 상업 및 투자 촉진에 기여할 것으로 기대된다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-31T09:20:13.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-allocates-43-million-to-revive-saudi-border-crossing-after-35-years/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq is pressing ahead with plans to reopen the Al-Jumaimah border crossing with Saudi Arabia, committing 65 billion Iraqi dinars ($43.3 million) to the project, which may [&hellip;] Baghdad (IraqiNews.com) – Iraq is pressing ahead with plans to reopen the Al-Jumaimah border crossing with Saudi Arabia, committing 65 billion Iraqi dinars ($43.3 million) to the project, which may reopen an important regional gateway after 35 years of closure. Construction of the crossing’s infrastructure is anticipated to begin in early 2027, pending permission from Iraqi Prime Minister Ali Falih Al-Zaidi. Ahmed Mohsen Al-Dreyoul, head of the Muthanna Provincial Council, indicated that the funds were provided by a government fund aimed at rehabilitating Iraq’s weakest governorates. The local administration has finished the required technical preparations, and work is underway to reconstruct the road that connects the border crossing to Samawah, the province seat. The Al-Jumaimah crossing, which was closed after the Gulf War in 1991, is about 280 kilometers from Samawah, on Iraq’s border with Saudi Arabia. Its ultimate reinstatement might boost bilateral commerce, attract investment to southern Iraq, and offer an alternative route for Iraqi pilgrims visiting Saudi Arabia for Hajj and Umrah. The project may also provide prospects for logistics organizations, commercial centers, industrial facilities, and other enterprises in Muthanna. The move comes as Baghdad and Riyadh’s ties continue to improve, with Al-Zaidi’s administration pursuing stronger economic collaboration with Saudi Arabia and other Gulf Cooperation Council (GCC) nations. The rebuilding of Al-Jumaimah is another step toward linking Iraq to Gulf markets and increasing its role in regional commerce and transportation networks. Tags: Baghdad GCC iraq Iraqi dinar Muthanna Saudi Arabia",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq is pressing ahead with plans to reopen the Al-Jumaimah border crossing with Saudi Arabia, committing 65 billion Iraqi dinars ($43.3 million) to the project, which may reopen an important regional gateway after 35 years of closure. Construction of the crossing’s infrastructure is anticipated to begin in early 2027, pending permission from Iraqi Prime Minister Ali Falih Al-Zaidi. Ahmed Mohsen Al-Dreyoul, head of the Muthanna Provincial Council, indicated that the funds were provided by a government fund aimed at rehabilitating Iraq’s weakest governorates. The local administration has finished the required technical preparations, and work is underway to reconstruct the road that connects the border crossing to Samawah, the province seat. The Al-Jumaimah crossing, which was closed after the Gulf War in 1991, is about 280 kilometers from Samawah, on Iraq’s border with Saudi Arabia. Its ultimate reinstatement might boost bilateral commerce, attract investment to southern Iraq, and offer an alternative route for Iraqi pilgrims visiting Saudi Arabia for Hajj and Umrah. The project may also provide prospects for logistics organizations, commercial centers, industrial facilities, and other enterprises in Muthanna. The move comes as Baghdad and Riyadh’s ties continue to improve, with Al-Zaidi’s administration pursuing stronger economic collaboration with Saudi Arabia and other Gulf Cooperation Council (GCC) nations. The rebuilding of Al-Jumaimah is another step toward linking Iraq to Gulf markets and increasing its role in regional commerce and transportation networks. Tags: Baghdad GCC iraq Iraqi dinar Muthanna Saudi Arabia",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq is pressing ahead with plans to reopen the Al-Jumaimah border crossing with Saudi Arabia, committing 65 billion Iraqi dinars ($43.3 million) to the project, which may reopen an important regional gateway after 35 years of closure. Construction of the crossing’s infrastructure is anticipated to begin in early 2027, pending permission from Iraqi Prime Minister Ali Falih Al-Zaidi. Ahmed Mohsen Al-Dreyoul, head of the Muthanna Provincial Council, indicated that the funds were provided by a government fund aimed at rehabilitating Iraq’s weakest governorates. The local administration has finished the required technical preparations, and work is underway to reconstruct the road that connects the border crossing to Samawah, the province seat. The Al-Jumaimah crossing",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq is pressing ahead with plans to reopen the Al-Jumaimah border crossing with Saudi Arabia, committing 65 billion Iraqi dinars ($43.3 million) to the project, which may reopen an important regional gateway after 35 years of closure. Construction of the crossing’s infrastructure is anticipated to begin in early 2027, pending permission from Iraqi Prime Minister Ali Falih Al-Zaidi. Ahmed Mohsen Al-Dreyoul, head of the Muthanna Provincial Council, indicated that the funds were provided by a government fund aimed at rehabilitating Iraq’s weakest governorates. The local administration has finished the required technical preparations, and work is underway to reconstruct the road that connects the border crossing to Samawah, the province seat. The Al-Jumaimah crossing, which was closed after the Gulf War in 1991, is about 280 kilometers from Samawah, on Iraq’s border with Saudi Arabia. Its ultimate reinstatement might boost bilateral commerce, attract investment to southern Iraq, and offer an alternative route for Iraqi pilgrims visiting Saudi Arabia for Hajj and Umrah. The project may also provide prospects for logistics organizations, commercial centers, industrial facilities, and other enterprises in Muthanna. The move comes as Baghdad and Riyadh’s ties continue to improve, with Al-Zaidi’s administration pursuing stronger economic collaboration with Saudi Arabia and other Gulf Cooperation Council (GCC) nations. The rebuilding of Al-Jumaimah is another step toward linking Iraq to Gulf markets and increasing its role in regional commerce and transportation networks. Tags: Baghdad GCC iraq Iraqi dinar Muthanna Saudi Arabia",
+      "originalTextLength": 1672,
+      "detailsKo": [
+        "알주마이마 국경 통로는 이라크와 사우디 아라비아의 국경에 위치하며, 사무와에서 약 280킬로미터 떨어져 있다.",
+        "해당 통로 재개는 이라크의 경제 협력을 강화하고, 남부 이라크에 대한 투자 유치에 기여할 것으로 예상된다.",
+        "프로젝트는 이라크 정부의 약한 주 정부를 재활하기 위한 기금에서 지원받는다.",
+        "현지 행정은 필요한 기술 준비를 완료했으며, 국경 통로와 사무와를 연결하는 도로 재건 작업이 진행 중이다.",
+        "알주마이마 통로의 재개는 이라크 순례자들이 사우디 아라비아를 방문하는 대체 경로를 제공할 수 있다.",
+        "이번 조치는 이라크와 GCC 국가 간의 경제 협력을 강화하는 일환으로 진행된다."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년, 이라크 정부, 알주마이마 국경 통로 재개를 위한 650억 이라크 디나르 배정.",
+      "reportSubBullets": [
+        "2027년 초 착공 예정, 총리 승인 대기 중.",
+        "국경 통로 재개로 양국 간 상업 및 투자 촉진 기대."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 80,
+      "importance_score": 80,
+      "bismayahRelevance": "none",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "9055ebf89927db4ef13c8e65df00dff6a3efd85669f3420627f7489f0100c184",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "الكهرباء: 800 ميغاواط من الطاقة الشمسية ستدخل الخدمة وندرس بيع الفائض للشبكة الوطنية",
+      "titleKo": "이라크, 2027년까지 800MW 태양광 발전소 가동 예정",
+      "summaryKo": "이라크 전력부는 2027년까지 약 800MW의 태양광 발전소가 가동될 것이라고 발표했다.\n또한, 가정에서 생산된 잉여 태양광 에너지를 국가 전력망에 판매할 계획도 밝혔다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T09:00:07.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293018",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد – واع – محمد الطالبي أعلنت وزارة الكهرباء ،اليوم الخميس، أن القدرات الإنتاجية لمشاريع الطاقة الشمسية المتوقع دخولها الخدمة خلال عام 2027 تبلغ نحو 800 ميغاواط، فيما أكدت توجهها لإتاحة بيع فائض الطاقة الشمسية المنزلية إلى الشبكة الوطنية. وقال المتحدث باسم وزارة الكهرباء، أحمد تركي جياد، لوكا...",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "2027년까지 800MW의 태양광 발전소 가동 예정.",
+        "가정용 태양광 에너지의 잉여분을 국가 전력망에 판매할 계획.",
+        "전력부 대변인 아흐메드 터키 지야드의 발표.",
+        "태양광 프로젝트의 생산 능력에 대한 정보 제공.",
+        "전력망 판매에 대한 구체적인 조건은 미제공."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2027년, 이라크 전력부, 800MW 태양광 발전소 가동 예정.",
+      "reportSubBullets": [
+        "가정용 태양광 에너지 잉여분의 국가 전력망 판매 계획."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "c8f2504acc32757c45fbeb2b6bf3e152b44c0d2608a350673df5fae9f082bb85",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
     },
     {
       "title": "العراق... كشف ملابسات اختفاء شاب والعثور على جثته في برميل ماء!",
@@ -43525,6 +43699,52 @@
       "aiProcessedAt": "2026-12-05T19:30:18.841Z"
     },
     {
+      "title": "مصر والعراق يبحثان إقامة معرض دائم للمنتجات المصرية وتوسيع مشاركة الشركات في إعادة الإعمار - موقع مصر الإخباري",
+      "titleKo": "이집트와 이라크, 제품 전시회 개최 및 재건 사업 참여 확대 논의",
+      "summaryKo": "이집트와 이라크가 이집트 제품의 상설 전시회 개최와 이라크 재건 사업에 이집트 기업의 참여 확대를 논의했다.\n양국은 경제 협력 강화를 위해 다양한 방안을 모색하고 있으며, 이를 통해 상호 이익을 도모할 계획이다.",
+      "source": "موقع مصر الإخباري",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPalZFTy12OENyNE9pNXRBRHFJUy1hcHZ5YnFncEpUdWRIY1l6WnUtY1pzZkRxWHBpLXhBaG0wYURhRUhIQlAyb0VLWmZ3LWQzOHQyZGt3bXI2dEJ5c05hTGk4T3U4RVJONDN5Ny1NdEI2eHFUbFpVV0VhV3ZON3g0R3hVekN2SDh5Q05FYmRlM3g2ZFN0Y3Nmd1gtaTFRMlVkVS0yeVFPdEpKQzV0X0RwMEh2VU8taDQwejI1MVhsY05WMHFqaWtCYjI2SFhYQkpfNVpWY0I3a1VmTDZYalFFSmY0TkRNZ2FGbnRTOGpvRGxjd0Q3aU0zenFwUkR6ZUJtdTlQZVBsSnJETWRoLUJQbnhRQVJISTI3MFA3NXh3TDNSSTZpa21MUDBwNGZrd2NVNWpzZTVfNjBEbmdQUlJ6WVJB?oc=5",
+      "query": "\"العراق\" \"اعمار\" \"مشروع\"",
+      "category": "overseas",
+      "description": "مصر والعراق يبحثان إقامة معرض دائم للمنتجات المصرية وتوسيع مشاركة الشركات في إعادة الإعمار موقع مصر الإخباري",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이집트와 이라크가 제품 전시회 개최를 논의함.",
+        "재건 사업에 이집트 기업의 참여 확대를 목표로 함.",
+        "양국 간 경제 협력 강화를 위한 방안 모색 중임.",
+        "상호 이익을 도모하기 위한 계획 수립 예정임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-11-22, 이집트와 이라크, 제품 전시회 개최 및 재건 사업 참여 확대 논의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "5a8bbb9c14c7d8e194ce38080961e0984b16b0844aa91da9162e3e0454f6812a",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
       "title": "محطات الرصد تتعطل والأنشطة المخالفة مستمرة.. ماذا يحدث في سماء بغداد؟ - وكالة الصحافة المستقلة",
       "titleKo": "바그다드 하늘에서의 불법 활동 지속",
       "summaryKo": "바그다드에서 감시 시스템이 중단되었으며, 불법 활동이 계속되고 있다.",
@@ -45939,6 +46159,347 @@
       "firstSeenAt": "2026-12-28T12:38:53.149Z",
       "aiInputFingerprint": "8c7e11ff6dd204079ae68f7ebfa29996319630383d1ed9cca828158b65be886a",
       "aiProcessedAt": "2026-12-28T12:38:53.149Z"
+    },
+    {
+      "title": "الحج والعمرة مع البنك المركزي العراقي السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي",
+      "titleKo": "이라크, 올해 하즈 비용 절감을 위한 방안 논의",
+      "summaryKo": "이라크 하즈 및 우마르 위원회는 중앙은행과 회의를 열어 올해 하즈 비용 절감 방안을 논의했다.\n이 회의는 알리 파흘 알자이디 총리의 지시에 따라 진행되었으며, 경제적 어려움을 고려한 조치로 설명되었다.\n위원회는 하즈 수행을 위한 지원을 강조하며, 모든 국가 기관의 협력을 요청했다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T09:22:17.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334352",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا /بحثت الهيئة العليا للحج والعمرة مع البنك المركزي العراقي السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي . وقال بيان للهيئة :\"أنه انطلاقاً من حرص الحكومة العراقية على رعاية ضيوف الرحمن، وتأكيداً لاهتمامها بتيسير أداء مناسك الحج، وبتوجيه من رئيس مجلس الوزراء علي فالح الزيدي عُقد اجتماع مع البنك المركزي العراقي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة وما تفرضه من تحديات وأعباء على المواطنين. واشار البيان الى أن هذا التحرك يأتي في إطار المسؤولية الوطنية والإنسانية تجاه حجاج بيت الله الحرام، وإيماناً بأن خدمة ضيوف الرحمن شرف ومسؤولية، وأن تذليل العقبات أمامهم واجب يستحق تضافر جهود جميع مؤسسات الدولة. واضاف:\"وبهذه المناسبة، نعرب عن بالغ شكرنا وعظيم تقديرنا لرئيس مجلس الوزراء على توجيهاته واهتمامه المباشر بهذا الملف، كما نتقدم بالشكر والتقدير إلى أعضاء مجلس النواب في لجنة الأوقاف والشؤون الدينية على مساندتهم وحرصهم على تخفيف كلفة الحج عن المواطنين، وإلى محافظ البنك المركزي العراقي الذي أبدى تعاوناً عالياً وتفهماً كبيراً، وبذل جهوداً مخلصة لتذليل الصعوبات والتحديات، ووضع المعالجات اللازمة خدمةً لحجاج بيت الله الحرام. وتابع:\"إننا نثمّن هذه المواقف الوطنية التي تجسد روح التكامل والتعاون بين مؤسسات الدولة، ونجدد عهدنا بأن تبقى خدمة الحجاج ورعايتهم وتيسير رحلتهم الإيمانية في مقدمة أولوياتنا. وبين أن خدمة ضيوف الرحمن ليست مجرد واجب إداري، بل شرف وطني وأمانة دينية، نسأل الله أن يوفقنا جميعاً لأدائها بما يليق بمكانة هذه الفريضة المباركة./انتهى2",
+      "cleanText": "بغداد/ نينا /بحثت الهيئة العليا للحج والعمرة مع البنك المركزي العراقي السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي . وقال بيان للهيئة :\"أنه انطلاقاً من حرص الحكومة العراقية على رعاية ضيوف الرحمن، وتأكيداً لاهتمامها بتيسير أداء مناسك الحج، وبتوجيه من رئيس مجلس الوزراء علي فالح الزيدي عُقد اجتماع مع البنك المركزي العراقي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة وما تفرضه من تحديات وأعباء على المواطنين. واشار البيان الى أن هذا التحرك يأتي في إطار المسؤولية الوطنية والإنسانية تجاه حجاج بيت الله الحرام، وإيماناً بأن خدمة ضيوف الرحمن شرف ومسؤولية، وأن تذليل العقبات أمامهم واجب يستحق تضافر جهود جميع مؤسسات الدولة. واضاف:\"وبهذه المناسبة، نعرب عن بالغ شكرنا وعظيم تقديرنا لرئيس مجلس الوزراء على توجيهاته واهتمامه المباشر بهذا الملف، كما نتقدم بالشكر والتقدير إلى أعضاء مجلس النواب في لجنة الأوقاف والشؤون الدينية على مساندتهم وحرصهم على تخفيف كلفة الحج عن المواطنين، وإلى محافظ البنك المركزي العراقي الذي أبدى تعاوناً عالياً وتفهماً كبيراً، وبذل جهوداً مخلصة لتذليل الصعوبات والتحديات، ووضع المعالجات اللازمة خدمةً لحجاج بيت الله الحرام. وتابع:\"إننا نثمّن هذه المواقف الوطنية التي تجسد روح التكامل والتعاون بين مؤسسات الدولة، ونجدد عهدنا بأن تبقى خدمة الحجاج ورعايتهم وتيسير رحلتهم الإيمانية في مقدمة أولوياتنا. وبين أن خدمة ضيوف الرحمن ليست مجرد واجب إداري، بل شرف وطني وأمانة دينية، نسأل الله أن يوفقنا جميعاً لأدائها بما يليق بمكانة هذه الفريضة المباركة./انتهى2",
+      "articleLead": "بغداد/ نينا /بحثت الهيئة العليا للحج والعمرة مع البنك المركزي العراقي السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي . وقال بيان للهيئة :\"أنه انطلاقاً من حرص الحكومة العراقية على رعاية ضيوف الرحمن، وتأكيداً لاهتمامها بتيسير أداء مناسك الحج، وبتوجيه من رئيس مجلس الوزراء علي فالح الزيدي عُقد اجتماع مع البنك المركزي العراقي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة وما تفرضه من تحديات وأعباء على المواطنين. واشار البيان الى أن هذا التحرك يأتي في إطار المسؤولية الوطنية والإنسانية تجاه حجاج بيت الله الحرام، وإيماناً بأن خدمة ضيوف الرحمن شرف ومسؤولية، وأن تذليل العقبات أمامهم واجب يستحق تضافر جهود جميع مؤسسات الدولة. واضاف:\"وبهذه المناسبة، نعرب عن بالغ شكرنا وعظيم تقديرنا لرئيس مجلس الوزراء على توجيهاته واهتمامه المباشر بهذا الملف، كما نتقدم بالش",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /بحثت الهيئة العليا للحج والعمرة مع البنك المركزي العراقي السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي . وقال بيان للهيئة :\"أنه انطلاقاً من حرص الحكومة العراقية على رعاية ضيوف الرحمن، وتأكيداً لاهتمامها بتيسير أداء مناسك الحج، وبتوجيه من رئيس مجلس الوزراء علي فالح الزيدي عُقد اجتماع مع البنك المركزي العراقي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة وما تفرضه من تحديات وأعباء على المواطنين. واشار البيان الى أن هذا التحرك يأتي في إطار المسؤولية الوطنية والإنسانية تجاه حجاج بيت الله الحرام، وإيماناً بأن خدمة ضيوف الرحمن شرف ومسؤولية، وأن تذليل العقبات أمامهم واجب يستحق تضافر جهود جميع مؤسسات الدولة. واضاف:\"وبهذه المناسبة، نعرب عن بالغ شكرنا وعظيم تقديرنا لرئيس مجلس الوزراء على توجيهاته واهتمامه المباشر بهذا الملف، كما نتقدم بالشكر والتقدير إلى أعضاء مجلس النواب في لجنة الأوقاف والشؤون الدينية على مساندتهم وحرصهم على تخفيف كلفة الحج عن المواطنين، وإلى محافظ البنك المركزي العراقي الذي أبدى تعاوناً عالياً وتفهماً كبيراً، وبذل جهوداً مخلصة لتذليل الصعوبات والتحديات، ووضع المعالجات اللازمة خدمةً لحجاج بيت الله الحرام. وتابع:\"إننا نثمّن هذه المواقف الوطنية التي تجسد روح التكامل والتعاون بين مؤسسات الدولة، ونجدد عهدنا بأن تبقى خدمة الحجاج ورعايتهم وتيسير رحلتهم الإيمانية في مقدمة أولوياتنا. وبين أن خدمة ضيوف الرحمن ليست مجرد واجب إداري، بل شرف وطني وأمانة دينية، نسأل الله أن يوفقنا جميعاً لأدائها بما يليق بمكانة هذه الفريضة المباركة./انتهى2",
+      "originalTextLength": 1417,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "이라크 하즈 및 우마르 위원회가 중앙은행과 하즈 비용 절감 방안을 논의함.",
+        "회의는 알리 파흘 알자이디 총리의 지시에 따라 진행됨.",
+        "위원회는 경제적 어려움을 고려한 지원 필요성을 강조함.",
+        "하즈 수행 지원은 국가의 책임으로 인식됨.",
+        "위원회는 모든 국가 기관의 협력을 요청함.",
+        "하즈 서비스는 단순한 행정적 의무가 아닌 국가적 의무로 강조됨."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 하즈 및 우마르 위원회, 중앙은행과 하즈 비용 절감 방안 논의.",
+      "reportSubBullets": [
+        "알리 파흘 알자이디 총리의 지시에 따라 회의 진행.",
+        "경제적 어려움에 대한 고려가 주요 논의 사항으로 언급됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "5892a376055f01e213f73737ac1d065e2b04e102088f9631c9305777700047dc",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "الحج: تحرك حكومي بالتنسيق مع البنك المركزي لخفض كلفة الحج للموسم الحالي",
+      "titleKo": "이라크, 올해 하즈 비용 절감을 위한 정부 조치 발표",
+      "summaryKo": "이라크 고위 하즈 및 우므라 위원회는 중앙은행과의 회의를 개최했다고 발표했다.\n이는 알리 파흘리 알자이디 총리의 지시에 따른 것으로, 올해 하즈 비용을 줄이기 위한 방안을 논의하기 위함이다.\n위원회는 현재의 경제적 상황을 고려하여 하즈 비용 부담을 경감하려는 노력을 하고 있다고 밝혔다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T09:15:05.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293025",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان تلقت “العالم الجديد” نسخة منه، أن التحرك يأتي في إطار الحرص على تخفي...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان تلقت “ العالم الجديد” نسخة منه، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله […]",
+      "fullText": "أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان تلقت “ العالم الجديد” نسخة منه، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله […]",
+      "articleLead": "أعلنت الهيئة العليا للحج والعمرة، عقد اجتماع مع البنك المركزي العراقي، بتوجيه من رئيس مجلس الوزراء علي فالح الزيدي، لبحث السبل الكفيلة بتخفيض كلفة الحج للموسم الحالي، ومراعاة الظروف الاقتصادية والمالية الراهنة. وذكرت الهيئة في بيان تلقت “ العالم الجديد” نسخة منه، أن التحرك يأتي في إطار الحرص على تخفيف الأعباء المالية عن حجاج بيت الله […]",
+      "originalTextLength": 339,
+      "resolvedArticleUrl": "https://hathalyoum.net/articles/4293025",
+      "sourceContentLevel": "body",
+      "bodyFetchStatus": "ok",
+      "detailsKo": [
+        "이라크 고위 하즈 및 우므라 위원회, 중앙은행과 회의 개최.",
+        "회의는 알리 파흘리 알자이디 총리의 지시에 따른 것.",
+        "올해 하즈 비용 절감을 위한 방안 논의.",
+        "현재 경제적 상황을 고려한 조치.",
+        "하즈 비용 부담 경감을 위한 노력."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 고위 하즈 및 우므라 위원회, 중앙은행과 회의 개최.",
+      "reportSubBullets": [
+        "알리 파흘리 알자이디 총리의 지시에 따른 회의.",
+        "올해 하즈 비용 절감을 위한 방안 논의."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 파흘리 알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "3c1badeb6b6c0544e6b478fdab481c1da50ff8517e058cfae4021f8ce83b3624",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "Iraq completes drilling phase at Abu Khaimah oil field - Iraqi News",
+      "titleKo": "이라크, 아부 카이마 유전 개발 드릴링 단계 완료",
+      "summaryKo": "이라크가 남부 무산나 주에 위치한 아부 카이마 유전 개발을 진행하며 드릴링 단계를 완료했다.\n이 과정은 중국 에너지 기업인 진화와의 협력으로 이루어졌다.\n이라크 국영 석유 탐사 회사는 2026년 7월 진화와의 지진 조사 계약을 체결했으며, 현장에서는 지질 형성과 탄화수소 잠재력을 조사하고 있다.\n이라크 석유 당국과 현장 운영자들은 2027년 평가 프로그램을 수립하기 위해 아부 카이마-2 우물의 드릴링 데이터를 평가했다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-31T08:59:54.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-advances-abu-khaimah-oil-development-with-chinas-zhenhua/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq is moving forward with the development of the Abu Khaimah oil field in the southern governorate of Muthanna, with the completion of a drilling phase marking [&hellip;] Baghdad (IraqiNews.com) – Iraq is moving forward with the development of the Abu Khaimah oil field in the southern governorate of Muthanna, with the completion of a drilling phase marking another milestone in the country’s collaboration with Chinese energy giant Zhenhua. Iraqi broadcaster Al-Mirbad announced the drilling milestone on Thursday, as exploration and assessment work at the site continue. In July 2026, Iraq’s state-owned Oil Exploration Company signed a seismic survey contract with Zhenhua as part of the country’s fifth and sixth oil licensing rounds. The initiative comprises Iraqi technical professionals working with the Chinese operator to examine the field’s geological formations and hydrocarbon potential. Iraqi oil authorities and field operator representatives met in August to assess drilling data from the Abu Khaimah-2 well and outline a 2027 evaluation program. Seismic exploration efforts spanning over 400 square kilometers were also announced in October under the direction of the Dhi Qar Oil Company. The development of Abu Khaimah is part of Iraq’s overall goal to increase oil and gas reserves, attract foreign investment, and develop energy resources beyond its existing producing fields. The field’s development might also boost economic activity in Muthanna, a governorate whose oil sector is less established than in adjacent Basra and Dhi Qar. Tags: Basra Dhi Qar Energy Gas iraq Muthanna Oil",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq is moving forward with the development of the Abu Khaimah oil field in the southern governorate of Muthanna, with the completion of a drilling phase marking another milestone in the country’s collaboration with Chinese energy giant Zhenhua. Iraqi broadcaster Al-Mirbad announced the drilling milestone on Thursday, as exploration and assessment work at the site continue. In July 2026, Iraq’s state-owned Oil Exploration Company signed a seismic survey contract with Zhenhua as part of the country’s fifth and sixth oil licensing rounds. The initiative comprises Iraqi technical professionals working with the Chinese operator to examine the field’s geological formations and hydrocarbon potential. Iraqi oil authorities and field operator representatives met in August to assess drilling data from the Abu Khaimah-2 well and outline a 2027 evaluation program. Seismic exploration efforts spanning over 400 square kilometers were also announced in October under the direction of the Dhi Qar Oil Company. The development of Abu Khaimah is part of Iraq’s overall goal to increase oil and gas reserves, attract foreign investment, and develop energy resources beyond its existing producing fields. The field’s development might also boost economic activity in Muthanna, a governorate whose oil sector is less established than in adjacent Basra and Dhi Qar. Tags: Basra Dhi Qar Energy Gas iraq Muthanna Oil",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq is moving forward with the development of the Abu Khaimah oil field in the southern governorate of Muthanna, with the completion of a drilling phase marking another milestone in the country’s collaboration with Chinese energy giant Zhenhua. Iraqi broadcaster Al-Mirbad announced the drilling milestone on Thursday, as exploration and assessment work at the site continue. In July 2026, Iraq’s state-owned Oil Exploration Company signed a seismic survey contract with Zhenhua as part of the country’s fifth and sixth oil licensing rounds. The initiative comprises Iraqi technical professionals working with the Chinese operator to examine the field’s geological formations and hydrocarbon potential. Iraqi oil authorities and field operator representatives met in August",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq is moving forward with the development of the Abu Khaimah oil field in the southern governorate of Muthanna, with the completion of a drilling phase marking another milestone in the country’s collaboration with Chinese energy giant Zhenhua. Iraqi broadcaster Al-Mirbad announced the drilling milestone on Thursday, as exploration and assessment work at the site continue. In July 2026, Iraq’s state-owned Oil Exploration Company signed a seismic survey contract with Zhenhua as part of the country’s fifth and sixth oil licensing rounds. The initiative comprises Iraqi technical professionals working with the Chinese operator to examine the field’s geological formations and hydrocarbon potential. Iraqi oil authorities and field operator representatives met in August to assess drilling data from the Abu Khaimah-2 well and outline a 2027 evaluation program. Seismic exploration efforts spanning over 400 square kilometers were also announced in October under the direction of the Dhi Qar Oil Company. The development of Abu Khaimah is part of Iraq’s overall goal to increase oil and gas reserves, attract foreign investment, and develop energy resources beyond its existing producing fields. The field’s development might also boost economic activity in Muthanna, a governorate whose oil sector is less established than in adjacent Basra and Dhi Qar. Tags: Basra Dhi Qar Energy Gas iraq Muthanna Oil",
+      "originalTextLength": 1433,
+      "detailsKo": [
+        "이라크가 아부 카이마 유전의 드릴링 단계를 완료함.",
+        "중국 진화와 협력하여 유전 개발 진행 중.",
+        "2026년 7월, 이라크 국영 석유 탐사 회사가 진화와 지진 조사 계약 체결.",
+        "현장에서 지질 형성과 탄화수소 잠재력 조사 진행.",
+        "2027년 평가 프로그램을 위한 드릴링 데이터 평가 완료.",
+        "Dhi Qar 석유 회사 주도 하에 400 제곱킬로미터 규모의 지진 탐사 계획 발표."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년 12월 31일, 이라크, 아부 카이마 유전 드릴링 단계 완료.",
+      "reportSubBullets": [
+        "아부 카이마 유전 개발은 중국 진화와의 협력으로 진행됨.",
+        "2026년 7월, 진화와 지진 조사 계약 체결."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "ae6e7723b9892f1936ccf014170c2e96e3a58e78d81440e7ce45135db6b15868",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "العدل تطلق نظام أتمتة المعاملات في ثلاث مديريات ببغداد",
+      "titleKo": "이라크 법무부, 바그다드에서 거래 자동화 시스템 도입",
+      "summaryKo": "이라크 법무부가 바그다드의 세 개 집행 부서에서 거래 자동화 시스템을 도입했다고 발표했다.\n이번 시스템 도입은 디지털 전환을 촉진하고 사법 부서의 업무 방식을 현대화하기 위한 계획의 일환이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T08:55:06.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293017",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "أعلنت وزارة العدل، اليوم الخميس، إطلاق نظام أتمتة إنجاز المعاملات في ثلاث مديريات للتنفيذ، ضمن خطتها الرامية إلى تعزيز التحول الرقمي وتحديث آليات العمل في الدوائر العدلية....",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 법무부, 거래 자동화 시스템 도입 발표.",
+        "시스템은 바그다드의 세 개 집행 부서에서 운영될 예정이다.",
+        "디지털 전환 촉진 및 사법 부서 현대화 목표.",
+        "법무부의 전반적인 업무 효율성 향상 기대."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 법무부, 거래 자동화 시스템 도입 발표.",
+      "reportSubBullets": [
+        "바그다드의 세 개 집행 부서에서 운영 예정.",
+        "디지털 전환 및 사법 부서 현대화 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "face96f60f7152d993fd5cd8210f12d9bbbb64e5e8109d4b031fdf9e65d0c087",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "سوق العراق للأوراق المالية يتداول 949 مليار سهم بقيمة 667.8 مليار دينار خلال 2026",
+      "titleKo": "2026년 이라크 증권시장, 949억 주 거래",
+      "summaryKo": "2026년 이라크 증권시장에서 총 949억 주가 거래되었으며, 거래 총액은 6678억 디나르에 달했다.\n이 거래는 234회에 걸쳐 이루어졌고, 총 24만8343건의 거래 계약이 체결되었다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T08:55:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293015",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "شفق نيوز - بغداد سجل سوق العراق للأوراق المالية خلال عام 2026 تداول 949 ملياراً و47 مليوناً و85 ألفاً و842 سهماً، بقيمة إجمالية بلغت 667 ملياراً و844 مليوناً و227 ألفاً و521 ديناراً، عبر 248 ألفاً و343 عقد تداول، توزعت على 234 جلسة، وفق التقرير السنوي للسوق لعام 2026. وبحسب التقرير، الذي اطلعت علي...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "2026년 이라크 증권시장 거래량: 949억 주",
+        "거래 총액: 6678억 디나르",
+        "총 거래 계약 수: 24만8343건",
+        "거래 세션 수: 234회"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년, 이라크 증권시장, 949억 주 거래.",
+      "reportSubBullets": [
+        "거래 총액 6678억 디나르.",
+        "234회 거래 세션에서 24만8343건 계약 체결."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "0e43dd70c1e103c0e3693d61c252d33482951665e3a94280c52682b89a552835",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
+    },
+    {
+      "title": "شفق نيوز..سوق العراق للأوراق المالية يتداول 949 مليار سهم بقيمة 667.8 مليار دينار خلال 2026",
+      "titleKo": "2026년 이라크 증시, 949억 주식 거래 및 6678억 디나르 규모 기록",
+      "summaryKo": "2026년 이라크 증권 거래소에서 949억 주식이 거래되었으며, 총 거래 가치는 6678억 디나르에 달했다.\n이 기간 동안 248,343건의 거래가 이루어졌고, 234회의 거래 세션이 진행되었다.\n보고서에 따르면, 시장에 상장된 기업은 총 105개로, 이 중 29개는 비정상 거래 시장에서 거래되고 있다.\nISX60 지수는 877.63포인트로 마감했으며, ISX15 지수는 10% 하락한 1072.14포인트를 기록했다.\n전자 거래 시스템 개발이 지속되고 있으며, 온라인 거래 시스템과 거래 방식 개선이 포함된다.",
+      "source": "Shafaq",
+      "publishedAt": "2026-12-31T08:46:31.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D9%84-%D9%88%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%AA%D8%AF%D8%A7%D9%88%D9%84-949-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%B3%D9%87%D9%85-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-667-8-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2026",
+      "query": "iraq-media-site:shafaq",
+      "category": "overseas",
+      "description": "شفق نيوز - بغدادسجل سوق العراق للأ&#16 لقطة لإحدى جلسات التداول للأسهم في 2026/ سوق العراق للأوراق المالية 2026-12-31T08:46:31+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز - بغداد سجل سوق العراق للأوراق المالية خلال عام 2026 تداول 949 ملياراً و47 مليوناً و85 ألفاً و842 سهماً، بقيمة إجمالية بلغت 667 ملياراً و844 مليوناً و227 ألفاً و521 ديناراً، عبر 248 ألفاً و343 عقد تداول، توزعت على 234 جلسة، وفق التقرير السنوي للسوق لعام 2026. وبحسب التقرير، الذي اطلعت عليه وكالة شفق نيوز بلغ عدد الشركات المدرجة في السوق 105 شركات، منها 29 شركة متداولة ضمن سوق التداول غير النظامي (OTC)، فيما بلغ عدد الشركات التي جرى التداول على أسهمها 134 شركة. وعلى صعيد مؤشرات السوق، أغلق مؤشر ISX60 عند مستوى 877.63 نقطة، فيما سجل مؤشر ISX15 مستوى 1072.14 نقطة، مع تراجع الأخير بنسبة 10%، بينما لم تتضح نسبة تراجع المؤشر الأول في البيانات المتاحة. وأشار التقرير إلى استمرار العمل على تطوير أنظمة التداول الإلكتروني، بما يشمل نظام التداول عبر الإنترنت (Online Trading System)، وتحديث آليات التداول وتعزيز الخدمات المقدمة للمستثمرين.",
+      "cleanText": "لقطة لإحدى جلسات التداول للأسهم في 2026/ سوق العراق للأوراق المالية 2026-12-31T08:46:31+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز - بغداد سجل سوق العراق للأوراق المالية خلال عام 2026 تداول 949 ملياراً و47 مليوناً و85 ألفاً و842 سهماً، بقيمة إجمالية بلغت 667 ملياراً و844 مليوناً و227 ألفاً و521 ديناراً، عبر 248 ألفاً و343 عقد تداول، توزعت على 234 جلسة، وفق التقرير السنوي للسوق لعام 2026. وبحسب التقرير، الذي اطلعت عليه وكالة شفق نيوز بلغ عدد الشركات المدرجة في السوق 105 شركات، منها 29 شركة متداولة ضمن سوق التداول غير النظامي (OTC)، فيما بلغ عدد الشركات التي جرى التداول على أسهمها 134 شركة. وعلى صعيد مؤشرات السوق، أغلق مؤشر ISX60 عند مستوى 877.63 نقطة، فيما سجل مؤشر ISX15 مستوى 1072.14 نقطة، مع تراجع الأخير بنسبة 10%، بينما لم تتضح نسبة تراجع المؤشر الأول في البيانات المتاحة. وأشار التقرير إلى استمرار العمل على تطوير أنظمة التداول الإلكتروني، بما يشمل نظام التداول عبر الإنترنت (Online Trading System)، وتحديث آليات التداول وتعزيز الخدمات المقدمة للمستثمرين.",
+      "articleLead": "لقطة لإحدى جلسات التداول للأسهم في 2026/ سوق العراق للأوراق المالية 2026-12-31T08:46:31+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز - بغداد سجل سوق العراق للأوراق المالية خلال عام 2026 تداول 949 ملياراً و47 مليوناً و85 ألفاً و842 سهماً، بقيمة إجمالية بلغت 667 ملياراً و844 مليوناً و227 ألفاً و521 ديناراً، عبر 248 ألفاً و343 عقد تداول، توزعت على 234 جلسة، وفق التقرير السنوي للسوق لعام 2026. وبحسب التقرير، الذي اطلعت عليه وكالة شفق نيوز بلغ عدد الشركات المدرجة في السوق 105 شركات، منها 29 شركة متداولة ضمن سوق التداول غير النظامي (OTC)، فيما بلغ عدد الشركات التي جرى التداول على أسهمها 134 شركة. وعلى صعيد مؤشرات السوق، أغلق مؤشر ISX60 عند مستوى 877.63 نقطة، فيما سجل مؤشر ISX15 مستوى 1072.14 نقطة، مع تراجع الأخير بنسبة 10%، بينما لم تتضح نسبة تراجع المؤشر الأول في البيانات المتاحة. وأشا",
+      "sourceContentLevel": "body",
+      "fullText": "لقطة لإحدى جلسات التداول للأسهم في 2026/ سوق العراق للأوراق المالية 2026-12-31T08:46:31+00:00 Share font Enable Reading Mode A- A A+ شفق نيوز - بغداد سجل سوق العراق للأوراق المالية خلال عام 2026 تداول 949 ملياراً و47 مليوناً و85 ألفاً و842 سهماً، بقيمة إجمالية بلغت 667 ملياراً و844 مليوناً و227 ألفاً و521 ديناراً، عبر 248 ألفاً و343 عقد تداول، توزعت على 234 جلسة، وفق التقرير السنوي للسوق لعام 2026. وبحسب التقرير، الذي اطلعت عليه وكالة شفق نيوز بلغ عدد الشركات المدرجة في السوق 105 شركات، منها 29 شركة متداولة ضمن سوق التداول غير النظامي (OTC)، فيما بلغ عدد الشركات التي جرى التداول على أسهمها 134 شركة. وعلى صعيد مؤشرات السوق، أغلق مؤشر ISX60 عند مستوى 877.63 نقطة، فيما سجل مؤشر ISX15 مستوى 1072.14 نقطة، مع تراجع الأخير بنسبة 10%، بينما لم تتضح نسبة تراجع المؤشر الأول في البيانات المتاحة. وأشار التقرير إلى استمرار العمل على تطوير أنظمة التداول الإلكتروني، بما يشمل نظام التداول عبر الإنترنت (Online Trading System)، وتحديث آليات التداول وتعزيز الخدمات المقدمة للمستثمرين.",
+      "originalTextLength": 979,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "2026년 이라크 증권 거래소에서 949억 주식 거래.",
+        "총 거래 가치는 6678억 디나르.",
+        "248,343건의 거래가 234회 세션에서 이루어짐.",
+        "상장 기업 수는 105개, 그 중 29개는 비정상 거래 시장에서 거래.",
+        "ISX60 지수는 877.63포인트, ISX15 지수는 1072.14포인트로 마감.",
+        "전자 거래 시스템 개발 및 온라인 거래 시스템 업데이트 지속."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년, 이라크 증권 거래소, 949억 주식 거래 및 6678억 디나르 규모 기록.",
+      "reportSubBullets": [
+        "248,343건의 거래가 234회 세션에서 진행됨.",
+        "ISX15 지수 10% 하락, ISX60 지수는 하락률 미확인."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T09:23:35.720Z",
+      "aiInputFingerprint": "3c42164f19740e7091042c3d62efcbfade51869970efb7fac02209135ed285a1",
+      "aiProcessedAt": "2026-12-31T09:23:35.720Z"
     },
     {
       "title": "النزاهة: رؤساء السلطات الثلاث أول المفصحين عن ذممهم المالية لعام 2027",
@@ -51471,11 +52032,14 @@
         "프로젝트 진행률은 3%에 불과함."
       ],
       "readerBriefKo": [
-        "바그다드 주지사는 유니타 지역 하수 프로젝트의 저조한 진행 상황에 대해 시행사에 경고를 발령.",
-        "주지사는 30일 이내에 작업 속도를 개선하지 않으면 더 강력한 조치를 취할 것이라고 경고."
+        "바그다드 주지사 아투안 알아투아니가 유니타 지역 하수도 프로젝트 현장을 방문하며, 공사 지연으로 인한 시민들의 고통을 더 이상 방치하지 않겠다고 밝혔다.",
+        "그는 시행사에 공식 경고를 발령하고, 작업 진행 속도를 높이기 위해 30일의 기회를 부여했다.",
+        "알아투아니는 유니타 지역 주민들의 불만이 몇 달 전부터 지방 정부에 접수되었으며, 이전에도 시행사에 경고를 했다고 전했다.",
+        "그는 최근 며칠간 내린 비로 인해 여러 지역에서 여전히 문제가 발생하고 있으며, 지난 5개월간 공사 진행률이 3%에 불과하다고 강조했다.",
+        "주지사는 향후 작업이 개선되지 않을 경우 더 강력한 조치를 취할 것이라고 경고하며, 프로젝트를 가속화하기 위한 위원회를 구성할 계획임을 밝혔다."
       ],
-      "readerBriefAttemptAt": "2026-12-28T13:38:21.850Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefAttemptAt": "2026-12-31T09:23:35.720Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-28, 바그다드 주지사, 유니타 지역 하수 프로젝트 시행사에 경고.",
       "reportSubBullets": [
         "시행사는 30일 이내에 작업 속도를 개선해야 함.",
@@ -51494,7 +52058,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T13:38:21.850Z",
       "aiInputFingerprint": "c5b8ea213829d7aa825401855262266c3dfc31f859b1e0a751cfd9d08d0604b7",
-      "aiProcessedAt": "2026-12-28T13:38:21.850Z"
+      "aiProcessedAt": "2026-12-28T13:38:21.850Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "الأمين العام لأوبك ووزير الطاقة الأردني يشاركان في منتدى بغداد الدولي للاستثمار في الطاقة",
@@ -78264,24 +78829,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 173,
-    "aiProcessed": 8,
-    "added": 8,
+    "reused": 174,
+    "aiProcessed": 10,
+    "added": 10,
     "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 1439,
+    "retained": 1446,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T08:39:54.822Z",
+  "lastNewArticleAt": "2026-12-31T09:23:35.720Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
