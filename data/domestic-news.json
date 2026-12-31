@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-31T01:01:48.962Z",
+  "generatedAt": "2026-12-31T01:35:27.162Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1079,
+  "count": 1080,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -23,21 +23,21 @@
   ],
   "debug": [
     {
+      "query": "비스마야",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 1,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 1,
-      "afterFilter": 0
-    },
-    {
-      "query": "비스마야",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
       "afterFilter": 0
     },
     {
@@ -50,6 +50,15 @@
       "afterFilter": 2
     },
     {
+      "query": "\"이라크\" \"건설\"",
+      "lookbackDays": 1,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 2,
+      "afterFilter": 0
+    },
+    {
       "query": "\"이라크\" \"투자\"",
       "lookbackDays": 1,
       "ok": true,
@@ -57,15 +66,6 @@
       "rateLimits": 0,
       "beforeFilter": 3,
       "afterFilter": 2
-    },
-    {
-      "query": "\"이라크\" \"건설\"",
-      "lookbackDays": 1,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 2,
-      "afterFilter": 0
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 76,
-      "afterFilter": 67
+      "beforeFilter": 65,
+      "afterFilter": 57
     },
     {
       "query": "\"한화 건설부문\"",
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 71,
-      "afterFilter": 64
+      "beforeFilter": 63,
+      "afterFilter": 57
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 44,
+      "beforeFilter": 45,
       "afterFilter": 42
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 6,
       "afterFilter": 0
     },
     {
@@ -140,15 +140,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"이라크\" \"사업\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 17
-    },
-    {
       "query": "\"이라크\" \"건설\"",
       "lookbackDays": 7,
       "ok": true,
@@ -156,6 +147,15 @@
       "rateLimits": 0,
       "beforeFilter": 8,
       "afterFilter": 2
+    },
+    {
+      "query": "\"이라크\" \"사업\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 28,
+      "afterFilter": 17
     },
     {
       "query": "\"이라크\" \"투자\"",
@@ -200,7 +200,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 91
+      "afterFilter": 89
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 52,
-      "afterFilter": 46
+      "beforeFilter": 51,
+      "afterFilter": 45
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 60,
-      "afterFilter": 56
+      "beforeFilter": 59,
+      "afterFilter": 55
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,7 +253,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 70,
+      "beforeFilter": 71,
       "afterFilter": 60
     },
     {
@@ -263,7 +263,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 66,
-      "afterFilter": 49
+      "afterFilter": 48
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +271,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 27
+      "beforeFilter": 29,
+      "afterFilter": 28
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 95
+      "afterFilter": 94
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -5029,6 +5029,26 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T03:34:42.490Z"
+    },
+    {
+      "title": "한화 건설부문-이브이시스, 천장형 전기차 충전 시스템 보급 확대 - 국토경제",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "국토경제",
+      "publishedAt": "2026-12-30T02:55:26.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qeXJIeXlfQ194cGtqc1lCYlBpeFl2dENhWXV3UDQyckF3cWpqcUtKQTNTakpoYV9IZFBFQ0ZIc0NkSVR4WER3S29ldFlheFhFb1daVnJoTUYySVZzbFhENWpBdktQYmVKcWfSAW5BVV95cUxOMElPNXBHdU92YkxHRmk2SXgzNlpSU1Fra1d3SlJCR0JwOUJjX0RFaDg2Ui00RnBVYml4amlHcVU3VVV1cDdQay1sZDNseDQ2Q2tmOTVlVS1maEEtdEZQNjdBU0kyZUw3Q0Y1OGxPdw?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문-이브이시스, 천장형 전기차 충전 시스템 보급 확대 국토경제",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-31T01:35:27.162Z"
     },
     {
       "title": "한화 건설부문, 이브이시스와 전기차 충전사업 협력…내년 신축 단지부터 적용 - 로이슈",
@@ -21489,24 +21509,24 @@
     }
   ],
   "incremental": {
-    "reused": 400,
+    "reused": 397,
     "aiProcessed": 0,
-    "added": 2,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 677,
+    "retained": 682,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T01:01:48.962Z",
+  "lastNewArticleAt": "2026-12-31T01:35:27.162Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 2,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-31T01:01:48.962Z",
+  "generatedAt": "2026-12-31T01:35:27.162Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -155,15 +155,6 @@
       "afterFilter": 9
     },
     {
-      "query": "\"ماء بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"بسماية\"",
       "lookbackDays": 60,
       "ok": true,
@@ -171,6 +162,15 @@
       "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 8
+    },
+    {
+      "query": "\"ماء بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 26,
       "afterFilter": 11
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 9
+      "beforeFilter": 25,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -358,8 +358,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 11
+      "beforeFilter": 19,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 28,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -395,7 +395,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 5
+      "afterFilter": 6
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
@@ -412,7 +412,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 6
     },
     {
@@ -565,7 +565,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 2,
       "afterFilter": 0
     },
     {
@@ -578,21 +578,21 @@
       "afterFilter": 0
     },
     {
+      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 9,
+      "afterFilter": 0
+    },
+    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 7,
-      "afterFilter": 0
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -610,7 +610,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -628,15 +628,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 0
     },
     {
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 332,
-      "afterFilter": 11,
+      "beforeFilter": 319,
+      "afterFilter": 13,
       "details": [
         {
           "id": "alrabiaa",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 0
+          "parsedCount": 32,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -50144,9 +50144,13 @@
         "유적지 보호 및 문화유산 보존을 위한 필수 자원 제공 계획.",
         "니누아의 관광 산업 발전을 위한 노력 지속."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T16:39:02.777Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이란의 관광 및 고고학 장관인 알리 압달 하디 다키리(Ali Abdul Hadi Al-Dakhili)가 니나와의 관광 부서와 고고학 및 유산 감독 사무소를 방문했다. 이번 방문에는 관광청장인 암마르 살만 아비드와 고고학 및 유산청의 조사 및 탐사 부서장인 알리 아비드 샬감이 동행했다.",
+        "다키리 장관은 현장 직원들과의 회의에서 그들의 주요 요구사항과 업무 진행에 있어 직면한 도전 과제를 청취하고, 이를 해결하기 위한 방안을 논의했다. 그는 필수 자원의 제공이 기관의 성과 향상에 기여할 것이라고 강조했다.",
+        "방문 중 다키리 장관은 팀워크의 중요성을 강조하며, 고고학 및 유산 분야의 모든 인력에 대한 직접적인 지원을 약속했다. 그는 또한 니나와 주의 유적지 보호와 역사적 유산 보존을 위한 작업을 강화할 것이라고 밝혔다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T01:35:27.162Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-28, 이라크 관광부, 니누아 관광 부서 및 유적 관리 사무소 방문.",
       "reportSubBullets": [
         "직원들과의 회의에서 필요 사항 청취.",
@@ -50165,7 +50169,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T16:39:02.777Z",
       "aiInputFingerprint": "14a4e39eb8d5f8e61c346790f59d1812ddc779237943909a5951b04dd48dea3c",
-      "aiProcessedAt": "2026-12-28T16:39:02.777Z"
+      "aiProcessedAt": "2026-12-28T16:39:02.777Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "وزارة النقل: النقل البري تُعزز كفاءة إدارة العمليات في المنافذِ الحدودية وساحاتِ التبادل التجاري",
@@ -50200,9 +50205,12 @@
         "교통부의 효율성 향상 및 상업 교환소의 원활한 운영을 목표로 함.",
         "세미나에서는 최종 화물 인도 지침에 대한 교육도 포함됨."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T16:39:02.777Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이라크 바그다드에서 교통부의 지시에 따라 일반 육상 운송 회사가 전문 세미나를 개최했다. 이번 세미나는 국경 통과 지점과 상업 교환 장소에서의 작업 방식과 선발 기준을 개선하기 위한 것이다.",
+        "회사의 카림 카젬 총괄 이사는 인력 재교육과 절차 간소화의 중요성을 강조하며, 이를 통해 성과의 효율성을 높이고 상업 교환의 원활한 흐름을 촉진할 것이라고 밝혔다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T01:35:27.162Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-28, 이라크 교통부, 국경 통과 및 상업 교환소 운영 개선 세미나 개최.",
       "reportSubBullets": [
         "세미나는 교통부 장관의 지시에 따라 진행됨.",
@@ -50221,7 +50229,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T16:39:02.777Z",
       "aiInputFingerprint": "586387247fcd04c7777043f2a7600b6ff9b42b4f10ba5f8d54fdec0aff9833d9",
-      "aiProcessedAt": "2026-12-28T16:39:02.777Z"
+      "aiProcessedAt": "2026-12-28T16:39:02.777Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "وزير الشباب والرياضة يضع منشآت الوزارة في خدمةِ الرياضة العراقية دعماً لإتحاد ألعاب القوى",
@@ -77447,13 +77456,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 175,
+    "reused": 179,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 2,
     "failed": 0,
-    "retained": 1432,
+    "retained": 1428,
     "pending": 0,
     "deferred": 0
   },
