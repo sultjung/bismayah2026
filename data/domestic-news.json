@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2026-12-31T15:34:36.065Z",
+  "generatedAt": "2026-12-31T16:36:17.132Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1102,
+  "count": 1103,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -92,7 +92,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 54,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"한화 건설부문\"",
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
+      "beforeFilter": 19,
       "afterFilter": 3
     },
     {
@@ -145,7 +145,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 17
     },
     {
@@ -190,7 +190,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 96,
+      "beforeFilter": 98,
       "afterFilter": 84
     },
     {
@@ -199,7 +199,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 92,
+      "beforeFilter": 93,
       "afterFilter": 81
     },
     {
@@ -212,15 +212,6 @@
       "afterFilter": 47
     },
     {
-      "query": "\"한화\" \"플랜트\"",
-      "lookbackDays": 7,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 35,
-      "afterFilter": 0
-    },
-    {
       "query": "비스마야",
       "lookbackDays": 60,
       "ok": true,
@@ -230,12 +221,21 @@
       "afterFilter": 12
     },
     {
+      "query": "\"한화\" \"플랜트\"",
+      "lookbackDays": 7,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 36,
+      "afterFilter": 0
+    },
+    {
       "query": "\"한화\" \"이라크\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
+      "beforeFilter": 50,
       "afterFilter": 25
     },
     {
@@ -253,7 +253,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 72,
+      "beforeFilter": 73,
       "afterFilter": 62
     },
     {
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 63,
-      "afterFilter": 48
+      "beforeFilter": 64,
+      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -1631,6 +1631,27 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T08:41:48.236Z"
+    },
+    {
+      "title": "한화 건설부문, 이브이시스와 전기차 충전 인프라 사업 협력 - 아이뉴스24",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "아이뉴스24",
+      "publishedAt": "2026-12-30T08:24:46.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84ZDhqUF9sNHVZRXc3b1NQbTU1aWM1SDJIdHJ3NWR6Qk5ubkpZQ3dCcDVWMmZTZ0YtZU5nTmVZYWJqTFMtRC1OUzFBMmM?oc=5",
+      "query": "\"한화 건설부문\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 이브이시스와 전기차 충전 인프라 사업 협력 아이뉴스24",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2026-12-31T16:36:17.132Z"
     },
     {
       "title": "한화 건설부문·이브이시스, 천장형 전기차 충전 인프라 맞손 - 공공뉴스",
@@ -21941,24 +21962,24 @@
     }
   ],
   "incremental": {
-    "reused": 400,
+    "reused": 399,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 702,
+    "retained": 703,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T13:37:24.757Z",
+  "lastNewArticleAt": "2026-12-31T16:36:17.132Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
