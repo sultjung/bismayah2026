@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-31T07:36:55.058Z",
+  "generatedAt": "2026-12-31T08:39:54.822Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1612,
+  "count": 1620,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -74,7 +74,16 @@
   ],
   "debug": [
     {
-      "query": "\"بسمايه\"",
+      "query": "\"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 28,
+      "afterFilter": 26
+    },
+    {
+      "query": "\"بسمایه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -83,20 +92,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"بسماية\"",
+      "query": "\"بسمايه\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 1,
       "rateLimits": 1,
-      "beforeFilter": 26,
-      "afterFilter": 24
-    },
-    {
-      "query": "\"بسمایه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -188,7 +188,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 11,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 4,
       "afterFilter": 3
     },
     {
@@ -236,22 +236,22 @@
       "afterFilter": 0
     },
     {
+      "query": "\"Bismayah\" \"Hanwha\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 0,
+      "afterFilter": 0
+    },
+    {
       "query": "\"العراق\" \"مشاريع سكنية\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 16,
       "afterFilter": 10
-    },
-    {
-      "query": "\"Bismayah\" \"Hanwha\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 0,
-      "afterFilter": 0
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
+      "beforeFilter": 22,
       "afterFilter": 4
     },
     {
@@ -304,7 +304,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
+      "beforeFilter": 18,
       "afterFilter": 7
     },
     {
@@ -313,7 +313,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -322,7 +322,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 9,
       "afterFilter": 2
     },
     {
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 13
+      "beforeFilter": 28,
+      "afterFilter": 14
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 23,
       "afterFilter": 7
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 11
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -578,21 +578,21 @@
       "afterFilter": 0
     },
     {
-      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 0
-    },
-    {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 6,
+      "afterFilter": 0
+    },
+    {
+      "query": "\"هيئة الاستثمار\" \"البرلمان\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 325,
-      "afterFilter": 14,
+      "beforeFilter": 323,
+      "afterFilter": 17,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "iraq-parliament",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 13
+              "count": 12
             }
           ],
-          "candidateCount": 13,
-          "parsedCount": 13,
+          "candidateCount": 12,
+          "parsedCount": 12,
           "matchedCount": 2
         },
         {
@@ -1019,7 +1019,7 @@
             {
               "url": "https://www.iraqinews.com/iraq/",
               "ok": true,
-              "count": 1
+              "count": 4
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1029,7 +1029,7 @@
           ],
           "candidateCount": 11,
           "parsedCount": 10,
-          "matchedCount": 0
+          "matchedCount": 2
         },
         {
           "id": "hathalyoum",
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 32,
+          "parsedCount": 31,
           "matchedCount": 4
         },
         {
@@ -6265,6 +6265,69 @@
       "reportUsefulness": "include",
       "aiSummaryVersion": "report-structured-v2-fulltext-politics",
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "Iraq approves $367 million housing project in Baghdad - Iraqi News",
+      "titleKo": "이라크, 바그다드에서 3억 6700만 달러 주택 프로젝트 승인",
+      "summaryKo": "이라크 국가투자위원회(NIC)는 바그다드에서 약 5억 5000만 이라크 디나르(3억 6700만 달러) 규모의 주택 개발 투자 라이센스를 승인했다.\n이 프로젝트는 약 4,000 두남(1,000 헥타르) 규모로, 알리 알자이디 총리의 와탄 주택 제안의 일환이다.\nNIC는 이 이니셔티브가 민간 부문 참여를 통해 주택 개발을 가속화할 것이라고 밝혔다.\n와탄 프로그램은 100만 개의 서비스된 주택 부지를 제공하는 것을 목표로 하며, 중산층 이라크 가구의 주택 소유 접근성을 높이는 데 기여할 예정이다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-31T07:59:44.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-approves-367-million-housing-project-in-baghdad/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) – Iraq’s National Investment Commission (NIC) has approved an investment license for a significant residential development in Baghdad worth roughly 550 billion Iraqi dinars ($367 million), helping manage [&hellip;] Baghdad (IraqiNews.com) – Iraq’s National Investment Commission (NIC) has approved an investment license for a significant residential development in Baghdad worth roughly 550 billion Iraqi dinars ($367 million), helping manage the nation’s expanding housing demands. The project, which would span around 4,000 dunams (1,000 hectares), is part of Prime Minister Ali Al-Zaidi’s Watan housing proposal. The NIC declared on Wednesday that the initiative would feature private-sector engagement in planning and constructing residential land, thereby complementing the government’s objective to speed housing developments in Iraq. The Watan program aims to provide one million serviced residential plots, therefore increasing access to homeownership, especially among middle-income Iraqi households. According to the National Investment Commission, more than 3.6 million families have signed up for the project as of December 27, demonstrating the size of demand for cheap housing. To alleviate Iraq’s long-standing housing deficit, Al-Zaidi’s government has prioritized private investment, the development of new residential cities, and the growth of the domestic building sector. The Baghdad development is another step in implementing the government’s housing policy via approved investment projects. Tags: Baghdad iraq Iraqi dinar",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "주택 주제 직접 언급",
+        "이라크+주택사업",
+        "NIC/투자위원회+주택/투자",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) – Iraq’s National Investment Commission (NIC) has approved an investment license for a significant residential development in Baghdad worth roughly 550 billion Iraqi dinars ($367 million), helping manage the nation’s expanding housing demands. The project, which would span around 4,000 dunams (1,000 hectares), is part of Prime Minister Ali Al-Zaidi’s Watan housing proposal. The NIC declared on Wednesday that the initiative would feature private-sector engagement in planning and constructing residential land, thereby complementing the government’s objective to speed housing developments in Iraq. The Watan program aims to provide one million serviced residential plots, therefore increasing access to homeownership, especially among middle-income Iraqi households. According to the National Investment Commission, more than 3.6 million families have signed up for the project as of December 27, demonstrating the size of demand for cheap housing. To alleviate Iraq’s long-standing housing deficit, Al-Zaidi’s government has prioritized private investment, the development of new residential cities, and the growth of the domestic building sector. The Baghdad development is another step in implementing the government’s housing policy via approved investment projects. Tags: Baghdad iraq Iraqi dinar",
+      "articleLead": "Baghdad (IraqiNews.com) – Iraq’s National Investment Commission (NIC) has approved an investment license for a significant residential development in Baghdad worth roughly 550 billion Iraqi dinars ($367 million), helping manage the nation’s expanding housing demands. The project, which would span around 4,000 dunams (1,000 hectares), is part of Prime Minister Ali Al-Zaidi’s Watan housing proposal. The NIC declared on Wednesday that the initiative would feature private-sector engagement in planning and constructing residential land, thereby complementing the government’s objective to speed housing developments in Iraq. The Watan program aims to provide one million serviced residential plots, therefore increasing access to homeownership, especially among middle-income Iraqi households. Accor",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) – Iraq’s National Investment Commission (NIC) has approved an investment license for a significant residential development in Baghdad worth roughly 550 billion Iraqi dinars ($367 million), helping manage the nation’s expanding housing demands. The project, which would span around 4,000 dunams (1,000 hectares), is part of Prime Minister Ali Al-Zaidi’s Watan housing proposal. The NIC declared on Wednesday that the initiative would feature private-sector engagement in planning and constructing residential land, thereby complementing the government’s objective to speed housing developments in Iraq. The Watan program aims to provide one million serviced residential plots, therefore increasing access to homeownership, especially among middle-income Iraqi households. According to the National Investment Commission, more than 3.6 million families have signed up for the project as of December 27, demonstrating the size of demand for cheap housing. To alleviate Iraq’s long-standing housing deficit, Al-Zaidi’s government has prioritized private investment, the development of new residential cities, and the growth of the domestic building sector. The Baghdad development is another step in implementing the government’s housing policy via approved investment projects. Tags: Baghdad iraq Iraqi dinar",
+      "originalTextLength": 1329,
+      "detailsKo": [
+        "이라크 국가투자위원회가 바그다드에서 주택 개발 프로젝트 승인",
+        "프로젝트 규모: 약 5억 5000만 이라크 디나르(3억 6700만 달러)",
+        "개발 면적: 약 4,000 두남(1,000 헥타르)",
+        "알리 알자이디 총리의 와탄 주택 제안의 일환",
+        "민간 부문 참여를 통한 주택 개발 가속화",
+        "와탄 프로그램은 100만 개의 서비스된 주택 부지 제공 목표"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 국가투자위원회, 바그다드 주택 개발 프로젝트 승인.",
+      "reportSubBullets": [
+        "프로젝트 규모: 5억 5000만 이라크 디나르.",
+        "개발 면적: 4,000 두남."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 80,
+      "importance_score": 80,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "e6ca75166b7f5003ada129c61fbb868ad7397d7c57b4421f6d0f07e073854f29",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
     },
     {
       "title": "الاستثمار الوطنية تصدر إجازة لمشروع سكني في بغداد بكلفة 550 مليار دينار ضمن مبادرة «وطن» - وكالة فيديو الإخبارية",
@@ -20996,6 +21059,236 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "العراق... كشف ملابسات اختفاء شاب والعثور على جثته في برميل ماء!",
+      "titleKo": "이라크, 청년 실종 사건 및 시신 발견 경과 발표",
+      "summaryKo": "이라크에서 한 청년이 실종된 후 시신이 물통에서 발견된 사건의 경과가 발표됐다.\n경찰은 사건의 배경을 조사 중이며, 관련자들을 추적하고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T08:25:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293001",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "العراق... كشف ملابسات اختفاء شاب والعثور على جثته في برميل ماء!...",
+      "relevanceScore": 50,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "청년 실종 사건 발생",
+        "시신이 물통에서 발견됨",
+        "경찰, 사건 배경 조사 중",
+        "관련자 추적 진행 중"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 경찰, 청년 실종 사건 경과 발표.",
+      "reportSubBullets": [
+        "청년 실종 사건 발생.",
+        "시신이 물통에서 발견됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "9d3d1068ba4e4de0a5c9d20d4e63457d5dee1758987bd80b7031a05408b6c3b7",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
+      "title": "Iraq advances reconstruction of Jurf Al-Sakhr to facilitate return of displaced families - Iraqi News",
+      "titleKo": "이라크, 이르프 알사크르 재건 계획 착수",
+      "summaryKo": "이라크가 이르프 알사크르 재건을 위한 포괄적인 계획을 시작했다.\n이는 10년 이상 이 지역에서 이주한 가족들이 돌아올 수 있도록 하는 중요한 조치이다.\n이라크 엔지니어링 및 서비스 노력 팀의 후세인 파라즈 알하스나위 의장은 4개의 국영 건설 회사로 구성된 공동 위원회를 구성했다고 발표했다.\n이 계획은 주거 단지, 수도 및 전력망, 학교, 의료 기관 등 필수 공공 인프라의 수리를 포함한다.",
+      "source": "Iraqi News",
+      "publishedAt": "2026-12-31T08:01:25.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.iraqinews.com/iraq/iraq-advances-reconstruction-of-jurf-al-sakhr-to-facilitate-return-of-displaced-families/",
+      "query": "iraq-media-site:iraqinews",
+      "category": "overseas",
+      "description": "Baghdad (IraqiNews.com) — Iraq has begun establishing a comprehensive rebuilding plan for Jurf Al-Sakhr, also known as Jurf Al-Nasr in Babil Governorate, a significant step toward allowing the return of [&hellip;] Baghdad (IraqiNews.com) — Iraq has begun establishing a comprehensive rebuilding plan for Jurf Al-Sakhr, also known as Jurf Al-Nasr in Babil Governorate, a significant step toward allowing the return of families displaced for more than a decade. Hussein Faraj Al-Hasnawi, chairman of Iraq’s Engineering and Services Effort Team, announced the formation of a joint committee made up of four state-owned construction companies: Al-Faw, Ashur, Hammurabi, and Al-Farouk. The plan involves the repair of residential complexes, water and power networks, schools, healthcare institutions, and other critical public infrastructure. The development comes after Prime Minister Ali Al-Zaidi’s historic visit to Jurf Al-Sakhr on December 18, a visit that was the first by an Iraqi prime minister since 2014. During his visit, Al-Zaidi highlighted the significance of restoring state authority and ensuring that all military formations obey the government’s orders. Thousands of displaced families have been unable to return to the region since ISIS was forced out in 2014, with the district later coming under the control of Iran-backed military factions. The rebuilding plan is a further step in the government’s attempts to restore regular civilian life, establish national sovereignty, and solve one of Iraq’s long-standing displacement issues. Tags: Babil Iran iraq ISIS News Islamic State",
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "en",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "cleanText": "Baghdad (IraqiNews.com) — Iraq has begun establishing a comprehensive rebuilding plan for Jurf Al-Sakhr, also known as Jurf Al-Nasr in Babil Governorate, a significant step toward allowing the return of families displaced for more than a decade. Hussein Faraj Al-Hasnawi, chairman of Iraq’s Engineering and Services Effort Team, announced the formation of a joint committee made up of four state-owned construction companies: Al-Faw, Ashur, Hammurabi, and Al-Farouk. The plan involves the repair of residential complexes, water and power networks, schools, healthcare institutions, and other critical public infrastructure. The development comes after Prime Minister Ali Al-Zaidi’s historic visit to Jurf Al-Sakhr on December 18, a visit that was the first by an Iraqi prime minister since 2014. During his visit, Al-Zaidi highlighted the significance of restoring state authority and ensuring that all military formations obey the government’s orders. Thousands of displaced families have been unable to return to the region since ISIS was forced out in 2014, with the district later coming under the control of Iran-backed military factions. The rebuilding plan is a further step in the government’s attempts to restore regular civilian life, establish national sovereignty, and solve one of Iraq’s long-standing displacement issues. Tags: Babil Iran iraq ISIS News Islamic State",
+      "articleLead": "Baghdad (IraqiNews.com) — Iraq has begun establishing a comprehensive rebuilding plan for Jurf Al-Sakhr, also known as Jurf Al-Nasr in Babil Governorate, a significant step toward allowing the return of families displaced for more than a decade. Hussein Faraj Al-Hasnawi, chairman of Iraq’s Engineering and Services Effort Team, announced the formation of a joint committee made up of four state-owned construction companies: Al-Faw, Ashur, Hammurabi, and Al-Farouk. The plan involves the repair of residential complexes, water and power networks, schools, healthcare institutions, and other critical public infrastructure. The development comes after Prime Minister Ali Al-Zaidi’s historic visit to Jurf Al-Sakhr on December 18, a visit that was the first by an Iraqi prime minister since 2014. Duri",
+      "sourceContentLevel": "body",
+      "fullText": "Baghdad (IraqiNews.com) — Iraq has begun establishing a comprehensive rebuilding plan for Jurf Al-Sakhr, also known as Jurf Al-Nasr in Babil Governorate, a significant step toward allowing the return of families displaced for more than a decade. Hussein Faraj Al-Hasnawi, chairman of Iraq’s Engineering and Services Effort Team, announced the formation of a joint committee made up of four state-owned construction companies: Al-Faw, Ashur, Hammurabi, and Al-Farouk. The plan involves the repair of residential complexes, water and power networks, schools, healthcare institutions, and other critical public infrastructure. The development comes after Prime Minister Ali Al-Zaidi’s historic visit to Jurf Al-Sakhr on December 18, a visit that was the first by an Iraqi prime minister since 2014. During his visit, Al-Zaidi highlighted the significance of restoring state authority and ensuring that all military formations obey the government’s orders. Thousands of displaced families have been unable to return to the region since ISIS was forced out in 2014, with the district later coming under the control of Iran-backed military factions. The rebuilding plan is a further step in the government’s attempts to restore regular civilian life, establish national sovereignty, and solve one of Iraq’s long-standing displacement issues. Tags: Babil Iran iraq ISIS News Islamic State",
+      "originalTextLength": 1381,
+      "detailsKo": [
+        "이라크가 이르프 알사크르 재건을 위한 계획을 시작함.",
+        "후세인 파라즈 알하스나위 의장이 공동 위원회 구성을 발표함.",
+        "위원회는 알파우, 아슈르, 함무라비, 알파루크 등 4개의 국영 건설 회사로 구성됨.",
+        "계획에는 주거 단지, 수도 및 전력망, 학교, 의료 기관 수리가 포함됨.",
+        "알자이디 총리가 2014년 이후 처음으로 이르프 알사크르를 방문함.",
+        "재건 계획은 이라크의 장기적인 이주 문제 해결을 위한 정부의 노력의 일환임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 정부, 이르프 알사크르 재건 계획 착수.",
+      "reportSubBullets": [
+        "후세인 파라즈 알하스나위 의장, 공동 위원회 구성 발표.",
+        "4개 국영 건설 회사 참여."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 80,
+      "importance_score": 80,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "high",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "88c321afe5548ee432babe3062470371d7d8fa043368e6864562d4a7f461909f",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
+      "title": "بالوثيقة.. إعفاء مدير مطار بغداد الدولي وتكليف بديل عنه",
+      "titleKo": "바그다드 국제공항 관리자 교체",
+      "summaryKo": "이라크 교통부 장관인 와합 살만 모하메드 알하스니가 바그다드 국제공항 관리자 해임을 발표했다.\n해임된 하르스 마스나 타하 씨는 원래 소속인 이라크 항공사로 복귀하게 된다.\n새로운 공항 관리자에는 하마자 압델 카림 나짐 씨가 임명되었다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-31T07:21:20.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/localnews/585164/%D8%A8%D8%A7%D9%84%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%88%D8%AA%D9%83%D9%84%D9%8A%D9%81-%D8%A8%D8%AF%D9%8A%D9%84-%D8%B9%D9%86%D9%87",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – بغداد أصدر وزير النقل وهب سلمان محمد الحسني، أمراً وزارياً يقضي بإعفاء مدير قسم مطار بغداد الدولي من منصبه، وتكليف بديل عنه لإدارة المطار. السومرية نيوز – بغداد أصدر وزير النقل وهب سلمان محمد الحسني ، أمراً وزارياً يقضي بإعفاء مدير قسم مطار بغداد الدولي من منصبه، وتكليف بديل عنه لإدارة المطار. وبحسب وثيقة صادرة عن مكتب الوزير بتاريخ (30 كانون الأول 2026)، حصلت السومرية نيوز على نسخة منها، \"فقد تقرر إعفاء (حارث مثنى طه) من مهام مدير قسم مطار بغداد الدولي ، وإعادته إلى دائرته الأصلية (الشركة العامة للخطوط الجوية العراقية) بناءً على طلبه\". وأضافت الوثيقة أن \"الأمر تضمن أيضاً تنسيب (حمزة عبد الكريم نجم)، الموظف في الشركة العامة لتنفيذ مشاريع النقل والمواصلات، إلى الشركة العامة لإدارة المطارات والملاحة الجوية، وتكليفه بمهام مدير قسم مطار بغداد الدولي\".",
+      "cleanText": "السومرية نيوز – بغداد أصدر وزير النقل وهب سلمان محمد الحسني ، أمراً وزارياً يقضي بإعفاء مدير قسم مطار بغداد الدولي من منصبه، وتكليف بديل عنه لإدارة المطار. وبحسب وثيقة صادرة عن مكتب الوزير بتاريخ (30 كانون الأول 2026)، حصلت السومرية نيوز على نسخة منها، \"فقد تقرر إعفاء (حارث مثنى طه) من مهام مدير قسم مطار بغداد الدولي ، وإعادته إلى دائرته الأصلية (الشركة العامة للخطوط الجوية العراقية) بناءً على طلبه\". وأضافت الوثيقة أن \"الأمر تضمن أيضاً تنسيب (حمزة عبد الكريم نجم)، الموظف في الشركة العامة لتنفيذ مشاريع النقل والمواصلات، إلى الشركة العامة لإدارة المطارات والملاحة الجوية، وتكليفه بمهام مدير قسم مطار بغداد الدولي\".",
+      "articleLead": "السومرية نيوز – بغداد أصدر وزير النقل وهب سلمان محمد الحسني ، أمراً وزارياً يقضي بإعفاء مدير قسم مطار بغداد الدولي من منصبه، وتكليف بديل عنه لإدارة المطار. وبحسب وثيقة صادرة عن مكتب الوزير بتاريخ (30 كانون الأول 2026)، حصلت السومرية نيوز على نسخة منها، \"فقد تقرر إعفاء (حارث مثنى طه) من مهام مدير قسم مطار بغداد الدولي ، وإعادته إلى دائرته الأصلية (الشركة العامة للخطوط الجوية العراقية) بناءً على طلبه\". وأضافت الوثيقة أن \"الأمر تضمن أيضاً تنسيب (حمزة عبد الكريم نجم)، الموظف في الشركة العامة لتنفيذ مشاريع النقل والمواصلات، إلى الشركة العامة لإدارة المطارات والملاحة الجوية، وتكليفه بمهام مدير قسم مطار بغداد الدولي\".",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – بغداد أصدر وزير النقل وهب سلمان محمد الحسني ، أمراً وزارياً يقضي بإعفاء مدير قسم مطار بغداد الدولي من منصبه، وتكليف بديل عنه لإدارة المطار. وبحسب وثيقة صادرة عن مكتب الوزير بتاريخ (30 كانون الأول 2026)، حصلت السومرية نيوز على نسخة منها، \"فقد تقرر إعفاء (حارث مثنى طه) من مهام مدير قسم مطار بغداد الدولي ، وإعادته إلى دائرته الأصلية (الشركة العامة للخطوط الجوية العراقية) بناءً على طلبه\". وأضافت الوثيقة أن \"الأمر تضمن أيضاً تنسيب (حمزة عبد الكريم نجم)، الموظف في الشركة العامة لتنفيذ مشاريع النقل والمواصلات، إلى الشركة العامة لإدارة المطارات والملاحة الجوية، وتكليفه بمهام مدير قسم مطار بغداد الدولي\".",
+      "originalTextLength": 618,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "교통부 장관의 명령으로 바그다드 국제공항 관리자 해임.",
+        "해임된 관리자는 이라크 항공사로 복귀.",
+        "새로운 공항 관리자 임명.",
+        "명령서는 2026년 12월 30일자로 발행됨.",
+        "새 관리자는 교통 및 통신 프로젝트 회사 소속.",
+        "새 관리자는 공항 및 항공 내비게이션 관리 회사로 전임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년 12월 30일, 이라크 교통부, 바그다드 국제공항 관리자 해임 및 교체 결정.",
+      "reportSubBullets": [
+        "해임된 관리자는 이라크 항공사로 복귀.",
+        "새로운 관리자는 교통 및 통신 프로젝트 회사 소속."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "aba219f4eccbdd2321edd68d2513c73340755c85f71343aaa927f4d345a69e7d",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
+      "title": "تبديل الرايات في الكاظمية إيذاناً ببدء مراسم الزيارة الرجبية",
+      "titleKo": "카드미야에서의 기념식 준비 시작",
+      "summaryKo": "카드미야에서 임마무스(Musa) 순교 기념식이 시작되었으며, 이와 관련하여 서비스 및 물류 준비가 진행되고 있다.\n카르디미야 성전은 방문객의 원활한 이동을 위해 새로운 조직 절차를 도입하고, 바그다드 주 정부는 방문객을 위한 도시 건설의 필요성을 강조했다.\n교통부는 대중교통 수단의 준비 상태를 높이고, 방문객의 이동을 지원하기 위한 계획을 세우고 있다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-31T06:39:43.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/localnews/585159/%D8%AA%D8%A8%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A7%D8%B8%D9%85%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B0%D8%A7%D9%86%D8%A7%D9%8B-%D8%A8%D8%A8%D8%AF%D8%A1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A8%D9%8A%D8%A9",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "السومرية نيوز – محلي أذنت مراسم تبديل الرايات في مرقد الإمامين الكاظمين (عليهما السلام) يوم أمس، واتشاح مدينة الكاظمية بالسواد، ببدء إحياء ذكرى استشهاد الإمام موسى بن جعفر (عليه السلام)، وسط استعدادات خدمية ولوجستية مكثفة باشرت بها الجهات المعنية لاستقبال جموع الزائرين من داخل البلاد وخارجها وتأمين إنسيابية حركتهم وتوفير متطلبات الزيارة الرجبية. السومرية نيوز – محلي أذنت مراسم تبديل الرايات في مرقد الإمامين الكاظمين (عليهما السلام) يوم أمس، واتشاح مدينة الكاظمية بالسواد، ببدء إحياء ذكرى استشهاد الإمام موسى بن جعفر (عليه السلام)، وسط استعدادات خدمية ولوجستية مكثفة باشرت بها الجهات المعنية لاستقبال جموع الزائرين من داخل البلاد وخارجها وتأمين إنسيابية حركتهم وتوفير متطلبات الزيارة الرجبية. وفي إطار استعدادات الزيارة، شرعت العتبة الكاظمية المقدسة بإجراءات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، في وقت أكدت فيه محافظة بغداد أهمية إنشاء مدينة للزائرين في أطراف العاصمة، ورفعت وزارة النقل جاهزية أسطول حافلاتها وقطاراتها لتأمين عمليات التفويج والعودة. وقال الأمين العام للعتبة حيدر عبد الأمير ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز ، إن \"أمانة العتبة باشرت في وقت مبكر بمجمل الاستعدادات والتحضيرات اللوجستية والفنية والخدمية والأمنية الخاصة بالزيارة، التي تصادف في الخامس والعشرين من شهر رجب، الموافق الرابع من كانون الثاني المقبل\". وأوضح أن \"وحدة إحياء الشعائر الحسينية التابعة للعتبة شرعت باعتماد آليات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، تتضمن إصدار تصاريح الدخول وتنظيم نصب السرادق والهيئات الخدمية في شوارع المدينة وضواحيها، وفق ضوابط محددة تضمن إنسيابية الحركة وتحافظ على قدسية المناسبة\". وأكد عبد الأمير أن \"التركيز خلال الزيارة الحالية لن ينصب على أعداد المواكب بقدر ما سيتجه إلى تعزيز نوعية الخدمات المقدمة للزائرين، بموجب شروط ومعايير جديدة جرى اعتمادها في عملية التسجيل\". تعزيز الاتصالات والخدمات الطبية وأشار الأمين العام للعتبة إلى \"تفعيل ملف الاتصالات بالتنسيق مع هيئة الإعلام والاتصالات، باعتباره أحد المحاور المهمة في إنجاح الزيارة\"، مبيناً أن \"التنسيق تضمن الاتفاق على تعزيز كفاءة شبكات الهاتف النقال والتعاون مع الشركات المزودة لخدمة الإنترنت، لضمان استمرارية الخدمة وتلافي الزخم المحتمل خلال ذروة توافد الزائرين\". وأضاف أن \"هذه الخطوات تأتي في إطار تكامل الجهود بين العتبة والجهات المعنية بقطاع الاتصالات، لتوفير خدمات تتناسب مع حجم التوافد المليوني\". وفي ما يتعلق بالخدمات الصحية، بين عبد الأمير أن \"شعبة الطبابة عقدت اجتماعاً مع نظيرتها في العتبة العباسية المقدسة، بهدف إعداد خريطة مشتركة لتوزيع الفرق الطبية على امتداد طرق الزائرين، فضلاً عن التنسيق في إخلاء ونقل الحالات الطارئة للإسهام في توفير الرعاية الصحية اللازمة خلال أيام الزيارة\". ولفت إلى أن \"الزيارة السابقة التي شهدتها مدينة الكاظمية في منتصف كانون الثاني الماضي، سجلت مشاركة أكثر من 1395 موكباً وهيئة خدمية، بواقع 372 موكب سير و1023 موكباً خدمياً توزعت داخل المدينة ومحيط المرقد الشريف، فيما بلغ عدد الزائرين، بحسب الإحصائية نحو 14 مليون زائر\". مدينة للزائرين في بغداد وعلى صعيد متصل، أكد رئيس اللجنة العليا للزيارات المليونية، النائب الفني لمحافظ بغداد، هاني الربيعي ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز، أن \"المحافظة تعمل على توفير أقصى درجات الخدمة للزائرين، متوقعاً وصول أعداد كبيرة من الوفود من خارج البلاد للمشاركة في إحياء المناسبة\". وشدد الربيعي على \"أهمية إنشاء مدينة للزائري",
+      "cleanText": "السومرية نيوز – محلي أذنت مراسم تبديل الرايات في مرقد الإمامين الكاظمين (عليهما السلام) يوم أمس، واتشاح مدينة الكاظمية بالسواد، ببدء إحياء ذكرى استشهاد الإمام موسى بن جعفر (عليه السلام)، وسط استعدادات خدمية ولوجستية مكثفة باشرت بها الجهات المعنية لاستقبال جموع الزائرين من داخل البلاد وخارجها وتأمين إنسيابية حركتهم وتوفير متطلبات الزيارة الرجبية. وفي إطار استعدادات الزيارة، شرعت العتبة الكاظمية المقدسة بإجراءات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، في وقت أكدت فيه محافظة بغداد أهمية إنشاء مدينة للزائرين في أطراف العاصمة، ورفعت وزارة النقل جاهزية أسطول حافلاتها وقطاراتها لتأمين عمليات التفويج والعودة. وقال الأمين العام للعتبة حيدر عبد الأمير ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز ، إن \"أمانة العتبة باشرت في وقت مبكر بمجمل الاستعدادات والتحضيرات اللوجستية والفنية والخدمية والأمنية الخاصة بالزيارة، التي تصادف في الخامس والعشرين من شهر رجب، الموافق الرابع من كانون الثاني المقبل\". وأوضح أن \"وحدة إحياء الشعائر الحسينية التابعة للعتبة شرعت باعتماد آليات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، تتضمن إصدار تصاريح الدخول وتنظيم نصب السرادق والهيئات الخدمية في شوارع المدينة وضواحيها، وفق ضوابط محددة تضمن إنسيابية الحركة وتحافظ على قدسية المناسبة\". وأكد عبد الأمير أن \"التركيز خلال الزيارة الحالية لن ينصب على أعداد المواكب بقدر ما سيتجه إلى تعزيز نوعية الخدمات المقدمة للزائرين، بموجب شروط ومعايير جديدة جرى اعتمادها في عملية التسجيل\". تعزيز الاتصالات والخدمات الطبية وأشار الأمين العام للعتبة إلى \"تفعيل ملف الاتصالات بالتنسيق مع هيئة الإعلام والاتصالات، باعتباره أحد المحاور المهمة في إنجاح الزيارة\"، مبيناً أن \"التنسيق تضمن الاتفاق على تعزيز كفاءة شبكات الهاتف النقال والتعاون مع الشركات المزودة لخدمة الإنترنت، لضمان استمرارية الخدمة وتلافي الزخم المحتمل خلال ذروة توافد الزائرين\". وأضاف أن \"هذه الخطوات تأتي في إطار تكامل الجهود بين العتبة والجهات المعنية بقطاع الاتصالات، لتوفير خدمات تتناسب مع حجم التوافد المليوني\". وفي ما يتعلق بالخدمات الصحية، بين عبد الأمير أن \"شعبة الطبابة عقدت اجتماعاً مع نظيرتها في العتبة العباسية المقدسة، بهدف إعداد خريطة مشتركة لتوزيع الفرق الطبية على امتداد طرق الزائرين، فضلاً عن التنسيق في إخلاء ونقل الحالات الطارئة للإسهام في توفير الرعاية الصحية اللازمة خلال أيام الزيارة\". ولفت إلى أن \"الزيارة السابقة التي شهدتها مدينة الكاظمية في منتصف كانون الثاني الماضي، سجلت مشاركة أكثر من 1395 موكباً وهيئة خدمية، بواقع 372 موكب سير و1023 موكباً خدمياً توزعت داخل المدينة ومحيط المرقد الشريف، فيما بلغ عدد الزائرين، بحسب الإحصائية نحو 14 مليون زائر\". مدينة للزائرين في بغداد وعلى صعيد متصل، أكد رئيس اللجنة العليا للزيارات المليونية، النائب الفني لمحافظ بغداد، هاني الربيعي ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز، أن \"المحافظة تعمل على توفير أقصى درجات الخدمة للزائرين، متوقعاً وصول أعداد كبيرة من الوفود من خارج البلاد للمشاركة في إحياء المناسبة\". وشدد الربيعي على \"أهمية إنشاء مدينة للزائرين في أطراف العاصمة تستوعب الأعداد الكبيرة منهم\"، مبيناً أن \"طلباً سابقاً بهذا الخصوص ورد من السفارة الإيرانية، إلا إن المشروع لا يزال قيد الدراسة، ولم يتم التوصل إلى اتفاق بشأنه حتى الآن\". وأشار إلى أن \"خطة المحافظة ستكون ساندة لجهود الجهات المعنية من النواحي الخدمية والفنية والأمنية، من خلال توفير الحوضيات اللازمة وتأمين طرق الزائرين ومتابعة أي خروق قد تحصل أثناء الزيارة\". رفع جاهزية أسطول النقل من جانبها، استكملت وزارة النقل استعداداتها الخدمية واللوجستية لتأمين نقل زائري الإمام موسى الكاظم (عليه السلام)، من خلال تهيئة أسطول الحافلات وتشغيل القطارات، وتنظيم محاور التفويج من وإلى مدينة الكاظمية المقدسة، بالتنسيق مع الجهات الأمنية. وقال المتحدث باسم الوزارة، علي الخالدي ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز، إن \"الوزارة سخرت إمكاناتها لتلبية متطلبات الزيارة، ووضعت خطة متكاملة لتنظيم حركة الزائرين وتوفير وسائل النقل اللازمة، بالتنسيق مع قيادات العمليات لتحديد مسارات التفويج ونقاط تجمع الركاب لتسهيل إنسيابية الحركة\". وأضاف أن \"الوزارة نفذت حملة واسعة لتأهيل حافلاتها ورفع جاهزيتها الفنية\"، موضحاً أن \"أعمال التأهيل شملت صيانة المحركات وتهيئة المقصورات الداخلية لضمان سلامة الحافلات وكفاءتها التشغيلية خلال أيام الزيارة\". وبين الخالدي أن \"الحافلات ستنتشر على المحاور المؤدية إلى مدينة الكاظمية وفق خطة تراعي كثافة أعداد الزائرين وتحد من الزخم المروري في الطرق المحيطة بالمدينة\". وأشار إلى أن \" الشركة العامة لنقل المسافرين والوفود استكملت تهيئة أسطولها للمشاركة في خطة النقل، فيما تواصل الوزارة متابعة تنفيذ الخطة ميدانياً وتنسيق جهود تشكيلاتها وشركاتها لضمان توزيع الآليات وفق الحاجة الفعلية والاستجابة لمتطلبات حركة الزائرين وتأمين عودتهم بإنسيابية وسلامة\".",
+      "articleLead": "السومرية نيوز – محلي أذنت مراسم تبديل الرايات في مرقد الإمامين الكاظمين (عليهما السلام) يوم أمس، واتشاح مدينة الكاظمية بالسواد، ببدء إحياء ذكرى استشهاد الإمام موسى بن جعفر (عليه السلام)، وسط استعدادات خدمية ولوجستية مكثفة باشرت بها الجهات المعنية لاستقبال جموع الزائرين من داخل البلاد وخارجها وتأمين إنسيابية حركتهم وتوفير متطلبات الزيارة الرجبية. وفي إطار استعدادات الزيارة، شرعت العتبة الكاظمية المقدسة بإجراءات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، في وقت أكدت فيه محافظة بغداد أهمية إنشاء مدينة للزائرين في أطراف العاصمة، ورفعت وزارة النقل جاهزية أسطول حافلاتها وقطاراتها لتأمين عمليات التفويج والعودة. وقال الأمين العام للعتبة حيدر عبد الأمير ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز ، إن \"أمانة العتبة باشرت في وقت مبكر بمجمل الاستعدادات والتحضيرات اللوجستية و",
+      "sourceContentLevel": "body",
+      "fullText": "السومرية نيوز – محلي أذنت مراسم تبديل الرايات في مرقد الإمامين الكاظمين (عليهما السلام) يوم أمس، واتشاح مدينة الكاظمية بالسواد، ببدء إحياء ذكرى استشهاد الإمام موسى بن جعفر (عليه السلام)، وسط استعدادات خدمية ولوجستية مكثفة باشرت بها الجهات المعنية لاستقبال جموع الزائرين من داخل البلاد وخارجها وتأمين إنسيابية حركتهم وتوفير متطلبات الزيارة الرجبية. وفي إطار استعدادات الزيارة، شرعت العتبة الكاظمية المقدسة بإجراءات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، في وقت أكدت فيه محافظة بغداد أهمية إنشاء مدينة للزائرين في أطراف العاصمة، ورفعت وزارة النقل جاهزية أسطول حافلاتها وقطاراتها لتأمين عمليات التفويج والعودة. وقال الأمين العام للعتبة حيدر عبد الأمير ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز ، إن \"أمانة العتبة باشرت في وقت مبكر بمجمل الاستعدادات والتحضيرات اللوجستية والفنية والخدمية والأمنية الخاصة بالزيارة، التي تصادف في الخامس والعشرين من شهر رجب، الموافق الرابع من كانون الثاني المقبل\". وأوضح أن \"وحدة إحياء الشعائر الحسينية التابعة للعتبة شرعت باعتماد آليات تنظيمية جديدة لمنح الموافقات الرسمية للمواكب والهيئات الحسينية، تتضمن إصدار تصاريح الدخول وتنظيم نصب السرادق والهيئات الخدمية في شوارع المدينة وضواحيها، وفق ضوابط محددة تضمن إنسيابية الحركة وتحافظ على قدسية المناسبة\". وأكد عبد الأمير أن \"التركيز خلال الزيارة الحالية لن ينصب على أعداد المواكب بقدر ما سيتجه إلى تعزيز نوعية الخدمات المقدمة للزائرين، بموجب شروط ومعايير جديدة جرى اعتمادها في عملية التسجيل\". تعزيز الاتصالات والخدمات الطبية وأشار الأمين العام للعتبة إلى \"تفعيل ملف الاتصالات بالتنسيق مع هيئة الإعلام والاتصالات، باعتباره أحد المحاور المهمة في إنجاح الزيارة\"، مبيناً أن \"التنسيق تضمن الاتفاق على تعزيز كفاءة شبكات الهاتف النقال والتعاون مع الشركات المزودة لخدمة الإنترنت، لضمان استمرارية الخدمة وتلافي الزخم المحتمل خلال ذروة توافد الزائرين\". وأضاف أن \"هذه الخطوات تأتي في إطار تكامل الجهود بين العتبة والجهات المعنية بقطاع الاتصالات، لتوفير خدمات تتناسب مع حجم التوافد المليوني\". وفي ما يتعلق بالخدمات الصحية، بين عبد الأمير أن \"شعبة الطبابة عقدت اجتماعاً مع نظيرتها في العتبة العباسية المقدسة، بهدف إعداد خريطة مشتركة لتوزيع الفرق الطبية على امتداد طرق الزائرين، فضلاً عن التنسيق في إخلاء ونقل الحالات الطارئة للإسهام في توفير الرعاية الصحية اللازمة خلال أيام الزيارة\". ولفت إلى أن \"الزيارة السابقة التي شهدتها مدينة الكاظمية في منتصف كانون الثاني الماضي، سجلت مشاركة أكثر من 1395 موكباً وهيئة خدمية، بواقع 372 موكب سير و1023 موكباً خدمياً توزعت داخل المدينة ومحيط المرقد الشريف، فيما بلغ عدد الزائرين، بحسب الإحصائية نحو 14 مليون زائر\". مدينة للزائرين في بغداد وعلى صعيد متصل، أكد رئيس اللجنة العليا للزيارات المليونية، النائب الفني لمحافظ بغداد، هاني الربيعي ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز، أن \"المحافظة تعمل على توفير أقصى درجات الخدمة للزائرين، متوقعاً وصول أعداد كبيرة من الوفود من خارج البلاد للمشاركة في إحياء المناسبة\". وشدد الربيعي على \"أهمية إنشاء مدينة للزائرين في أطراف العاصمة تستوعب الأعداد الكبيرة منهم\"، مبيناً أن \"طلباً سابقاً بهذا الخصوص ورد من السفارة الإيرانية، إلا إن المشروع لا يزال قيد الدراسة، ولم يتم التوصل إلى اتفاق بشأنه حتى الآن\". وأشار إلى أن \"خطة المحافظة ستكون ساندة لجهود الجهات المعنية من النواحي الخدمية والفنية والأمنية، من خلال توفير الحوضيات اللازمة وتأمين طرق الزائرين ومتابعة أي خروق قد تحصل أثناء الزيارة\". رفع جاهزية أسطول النقل من جانبها، استكملت وزارة النقل استعداداتها الخدمية واللوجستية لتأمين نقل زائري الإمام موسى الكاظم (عليه السلام)، من خلال تهيئة أسطول الحافلات وتشغيل القطارات، وتنظيم محاور التفويج من وإلى مدينة الكاظمية المقدسة، بالتنسيق مع الجهات الأمنية. وقال المتحدث باسم الوزارة، علي الخالدي ، في تصريح للصحيفة الرسمية وتابعته السومرية نيوز، إن \"الوزارة سخرت إمكاناتها لتلبية متطلبات الزيارة، ووضعت خطة متكاملة لتنظيم حركة الزائرين وتوفير وسائل النقل اللازمة، بالتنسيق مع قيادات العمليات لتحديد مسارات التفويج ونقاط تجمع الركاب لتسهيل إنسيابية الحركة\". وأضاف أن \"الوزارة نفذت حملة واسعة لتأهيل حافلاتها ورفع جاهزيتها الفنية\"، موضحاً أن \"أعمال التأهيل شملت صيانة المحركات وتهيئة المقصورات الداخلية لضمان سلامة الحافلات وكفاءتها التشغيلية خلال أيام الزيارة\". وبين الخالدي أن \"الحافلات ستنتشر على المحاور المؤدية إلى مدينة الكاظمية وفق خطة تراعي كثافة أعداد الزائرين وتحد من الزخم المروري في الطرق المحيطة بالمدينة\". وأشار إلى أن \" الشركة العامة لنقل المسافرين والوفود استكملت تهيئة أسطولها للمشاركة في خطة النقل، فيما تواصل الوزارة متابعة تنفيذ الخطة ميدانياً وتنسيق جهود تشكيلاتها وشركاتها لضمان توزيع الآليات وفق الحاجة الفعلية والاستجابة لمتطلبات حركة الزائرين وتأمين عودتهم بإنسيابية وسلامة\".",
+      "originalTextLength": 4381,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "카드미야에서 임마무스 순교 기념식 준비가 시작됨.",
+        "방문객의 원활한 이동을 위한 서비스 및 물류 준비가 진행됨.",
+        "카르디미야 성전은 새로운 조직 절차를 도입하여 공식 허가를 부여함.",
+        "바그다드 주 정부는 방문객을 위한 도시 건설의 필요성을 강조함.",
+        "교통부는 대중교통 수단의 준비 상태를 높이고 있음.",
+        "지난 기념식에서는 1395개의 서비스 팀이 참여하고, 약 1400만 명의 방문객이 있었음."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 바그다드 주 정부, 방문객을 위한 도시 건설 필요성 강조.",
+      "reportSubBullets": [
+        "카드미야에서 임마무스 순교 기념식 준비 시작.",
+        "교통부, 대중교통 수단 준비 상태 높임."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "indirect",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "97546c69793760cc0569b4dddc60e7ae1f8fc634d31e36290893b37242ba7c3f",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
       "title": "الرئيسان الأمريكي والروسي يبحثان هاتفيا الحرب في أوكرانيا",
       "titleKo": "미국과 러시아 대통령, 우크라이나 전쟁에 대해 전화 회담",
       "summaryKo": "도널드 트럼프 미국 대통령이 블라디미르 푸틴 러시아 대통령과 전화 통화를 진행했다고 밝혔다.\n트럼프 대통령은 푸틴 대통령이 전쟁을 끝내고 평화를 이루고자 하는 강한 의지를 가지고 있다고 전했다.\n러시아 측의 유리 우샤코프 보좌관은 이번 통화가 신뢰를 바탕으로 이루어졌으며, 40분간 지속되었다고 밝혔다.",
@@ -24266,12 +24559,14 @@
         "가스 처리 시설은 환경 영향을 줄이기 위한 노력의 일환."
       ],
       "readerBriefKo": [
-        "동부 바그다드 유전의 석유 생산량은 현재 9만 배럴이며, 2030년까지 20만 배럴로 증가할 예정이다.",
-        "가스 처리 시설은 2026년 8월부터 가동되며, 하루 250만 입방피트를 처리할 수 있다.",
-        "가스 생산량은 2030년까지 하루 1억 5천만 입방피트에 도달할 계획이다."
+        "바그다드 남동부 유전이 2030년까지 하루 20만 배럴의 석유 생산을 목표로 하고 있다. 현재 하루 9만 배럴을 생산하고 있으며, 이 중 6만 배럴은 전력 생산을 위한 전력소에 공급된다.",
+        "유전의 석유 매장량은 150억 배럴로 확인되었으며, 현재 170개의 우물이 파져 있고 그 중 140개가 생산에 들어갔다.",
+        "가스 처리 시설은 2026년 8월부터 가동을 시작했으며, 하루 250만 입방피트의 가스를 생산하고 있다. 2027년 중반에는 두 번째 가스 처리 시설이 추가로 건설될 예정이다.",
+        "가스 생산량은 2030년까지 하루 1억 5천만 입방피트에 이를 계획이며, 이 가스는 국가 전력망에 공급될 예정이다. 가스의 품질은 세계 기준에 부합한다.",
+        "2030년부터는 액화가스(LPG) 생산 시설도 설계될 예정이며, 이는 차량 연료 공급을 지원할 계획이다."
       ],
-      "readerBriefAttemptAt": "2026-12-28T13:38:21.850Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-28, 동부 바그다드 유전, 생산량 증가 계획.",
       "reportSubBullets": [
         "현재 9만 배럴에서 2030년까지 20만 배럴로 증가.",
@@ -24290,7 +24585,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T13:38:21.850Z",
       "aiInputFingerprint": "87d136b26009da19fed4c960ee0fd6e202f39389ce788c261a1682c0383eafe0",
-      "aiProcessedAt": "2026-12-28T13:38:21.850Z"
+      "aiProcessedAt": "2026-12-28T13:38:21.850Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "العراق يقترب من استكمال تهيئة أراضي مبادرة المليون قطعة باستثناء كركوك",
@@ -45645,6 +45941,169 @@
       "aiProcessedAt": "2026-12-28T12:38:53.149Z"
     },
     {
+      "title": "النزاهة: رؤساء السلطات الثلاث أول المفصحين عن ذممهم المالية لعام 2027",
+      "titleKo": "이라크, 2027년 재산 공개 서식 제출 시작",
+      "summaryKo": "이라크 연방 청렴위원회가 2027년 재산 공개 서식을 제출받았다고 발표했다.\n이번 서식은 행정부, 입법부, 사법부의 수장들이 제출한 것으로, 총리 알리 자이디와 국회의장 등의 정보가 포함되어 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T08:22:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292999",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد اليوم - بغداد أعلنت هيئة النزاهة الاتحادية، اليوم الخميس، تسلّم استمارات كشف الذمة المالية لرؤساء السلطات التنفيذية والتشريعية والقضائية للعام 2027. وذكرت الهيئة في بيان تلقته \"بغداد اليوم\" ، أن دائرة الوقاية تسلمت استمارات الإفصاح الخاصة برئيس مجلس الوزراء علي الزيدي، ورئيس مجلس النواب هي...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 연방 청렴위원회가 2027년 재산 공개 서식을 접수함.",
+        "서식 제출 대상은 행정부, 입법부, 사법부의 수장들임.",
+        "총리 알리 자이디의 재산 공개 서식이 포함됨.",
+        "국회의장도 재산 공개 서식을 제출함.",
+        "이번 공개는 투명성을 높이기 위한 노력의 일환임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 연방 청렴위원회, 2027년 재산 공개 서식 접수.",
+      "reportSubBullets": [
+        "행정부, 입법부, 사법부 수장들이 서식을 제출함.",
+        "총리 알리 자이디와 국회의장이 포함됨."
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "알리 자이디"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "97e5b5640929be9e6bb51aab975472dd952bba07f3bcacd9c98955dde98e2eb4",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
+      "title": "العدل تطلق نظام أتمتة إنجاز المعاملات في ثلاث مديريات تنفيذ ببغداد",
+      "titleKo": "이라크 법무부, 3개 집행국에서 거래 자동화 시스템 도입",
+      "summaryKo": "이라크 법무부는 3개 집행국에서 거래 자동화 시스템을 도입했다고 발표했다.\n이번 시스템은 거래 처리의 디지털 전환을 촉진하고, 행정 절차를 간소화하며, 시민들에게 제공되는 서비스의 질을 향상시키기 위한 목적이다.\n이 시스템은 투명성과 정확성을 높이고, 행정의 비효율성을 줄이는 데 기여할 것으로 기대된다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2026-12-31T08:07:26.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334342",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بغداد/ نينا /أعلنت وزارة العدل، اليوم الخميس، إطلاق نظام أتمتة إنجاز المعاملات في ثلاث مديريات. وذكر بيان للوزارة، أن \"الوزارة أطلقت نظام أتمتة إنجاز المعاملات في مديريات تنفيذ الكرادة وبغداد الجديدة والطارمية، ضمن خطتها الرامية إلى تعزيز التحول الرقمي وتحديث آليات العمل في الدوائر العدلية، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين جودة الخدمات المقدمة للمواطنين\". وأضاف،أن \"إطلاق النظام يمثل خطوة مهمة نحو تطوير الأداء المؤسسي، من خلال اعتماد التقنيات الرقمية في إدارة المعاملات، بما يعزز الشفافية والدقة ويحد من الروتين الإداري، فضلاً عن تقليل الوقت والجهد على المواطنين والموظفين\". وتابع أن \"المشروع يأتي تنفيذاً لتوجيهات وزير العدل، خالد شواني، الرامية إلى استكمال تطبيق نظام الأتمتة في جميع مديريات التنفيذ، بما يدعم تحديث بيئة العمل والارتقاء بمستوى الخدمات العدلية وفق المعايير الحديثة\"./انتهى2",
+      "cleanText": "بغداد/ نينا /أعلنت وزارة العدل، اليوم الخميس، إطلاق نظام أتمتة إنجاز المعاملات في ثلاث مديريات. وذكر بيان للوزارة، أن \"الوزارة أطلقت نظام أتمتة إنجاز المعاملات في مديريات تنفيذ الكرادة وبغداد الجديدة والطارمية، ضمن خطتها الرامية إلى تعزيز التحول الرقمي وتحديث آليات العمل في الدوائر العدلية، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين جودة الخدمات المقدمة للمواطنين\". وأضاف،أن \"إطلاق النظام يمثل خطوة مهمة نحو تطوير الأداء المؤسسي، من خلال اعتماد التقنيات الرقمية في إدارة المعاملات، بما يعزز الشفافية والدقة ويحد من الروتين الإداري، فضلاً عن تقليل الوقت والجهد على المواطنين والموظفين\". وتابع أن \"المشروع يأتي تنفيذاً لتوجيهات وزير العدل، خالد شواني، الرامية إلى استكمال تطبيق نظام الأتمتة في جميع مديريات التنفيذ، بما يدعم تحديث بيئة العمل والارتقاء بمستوى الخدمات العدلية وفق المعايير الحديثة\"./انتهى2",
+      "articleLead": "بغداد/ نينا /أعلنت وزارة العدل، اليوم الخميس، إطلاق نظام أتمتة إنجاز المعاملات في ثلاث مديريات. وذكر بيان للوزارة، أن \"الوزارة أطلقت نظام أتمتة إنجاز المعاملات في مديريات تنفيذ الكرادة وبغداد الجديدة والطارمية، ضمن خطتها الرامية إلى تعزيز التحول الرقمي وتحديث آليات العمل في الدوائر العدلية، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين جودة الخدمات المقدمة للمواطنين\". وأضاف،أن \"إطلاق النظام يمثل خطوة مهمة نحو تطوير الأداء المؤسسي، من خلال اعتماد التقنيات الرقمية في إدارة المعاملات، بما يعزز الشفافية والدقة ويحد من الروتين الإداري، فضلاً عن تقليل الوقت والجهد على المواطنين والموظفين\". وتابع أن \"المشروع يأتي تنفيذاً لتوجيهات وزير العدل، خالد شواني، الرامية إلى استكمال تطبيق نظام الأتمتة في جميع مديريات التنفيذ، بما يدعم تحديث بيئة العمل والارتقاء بمستوى الخدمات العدلية وفق المعاي",
+      "sourceContentLevel": "body",
+      "fullText": "بغداد/ نينا /أعلنت وزارة العدل، اليوم الخميس، إطلاق نظام أتمتة إنجاز المعاملات في ثلاث مديريات. وذكر بيان للوزارة، أن \"الوزارة أطلقت نظام أتمتة إنجاز المعاملات في مديريات تنفيذ الكرادة وبغداد الجديدة والطارمية، ضمن خطتها الرامية إلى تعزيز التحول الرقمي وتحديث آليات العمل في الدوائر العدلية، بما يسهم في تبسيط الإجراءات وتسريع إنجاز المعاملات وتحسين جودة الخدمات المقدمة للمواطنين\". وأضاف،أن \"إطلاق النظام يمثل خطوة مهمة نحو تطوير الأداء المؤسسي، من خلال اعتماد التقنيات الرقمية في إدارة المعاملات، بما يعزز الشفافية والدقة ويحد من الروتين الإداري، فضلاً عن تقليل الوقت والجهد على المواطنين والموظفين\". وتابع أن \"المشروع يأتي تنفيذاً لتوجيهات وزير العدل، خالد شواني، الرامية إلى استكمال تطبيق نظام الأتمتة في جميع مديريات التنفيذ، بما يدعم تحديث بيئة العمل والارتقاء بمستوى الخدمات العدلية وفق المعايير الحديثة\"./انتهى2",
+      "originalTextLength": 819,
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "법무부가 거래 자동화 시스템을 도입함.",
+        "대상 지역은 카라다, 바그다드 신도시, 타르미야의 3개 집행국임.",
+        "디지털 기술을 활용하여 거래 관리를 개선하는 것이 목표임.",
+        "시민과 직원의 시간과 노력을 줄이는 데 기여할 것으로 예상됨.",
+        "이 시스템은 법무부 장관의 지시에 따라 시행됨.",
+        "모든 집행국에 자동화 시스템을 적용할 계획임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 법무부, 3개 집행국에서 거래 자동화 시스템 도입.",
+      "reportSubBullets": [
+        "카라다, 바그다드 신도시, 타르미야 지역에서 시행.",
+        "디지털 전환을 통해 행정 절차 간소화 및 서비스 질 향상 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "dc63b163c6774c31390710464f7f2a8b503495ed23a6c954c6583094f9fad6cc",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
+      "title": "وزارة العدل تطلق نظام أتمتة إنجاز المعاملات في ثلاث مديريات تنفيذ ببغداد",
+      "titleKo": "이라크 법무부, 바그다드에서 세 개의 집행 부서에 거래 자동화 시스템 도입",
+      "summaryKo": "이라크 법무부가 바그다드의 세 개 집행 부서에서 거래 자동화 시스템을 도입했다.\n이 시스템은 업무 효율성을 높이고, 시민들에게 더 나은 서비스를 제공하기 위한 목적이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2026-12-31T07:43:06.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4292982",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "وزارة العدل تطلق نظام أتمتة إنجاز المعاملات في ثلاث مديريات تنفيذ ببغداد...",
+      "relevanceScore": 45,
+      "priority": "watch",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "이라크 법무부, 바그다드에서 거래 자동화 시스템 도입",
+        "세 개의 집행 부서에서 운영 예정",
+        "업무 효율성 향상 및 시민 서비스 개선 목표"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-31, 이라크 법무부, 거래 자동화 시스템 도입.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 30,
+      "importance_score": 30,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T08:39:54.822Z",
+      "aiInputFingerprint": "b7ea484a196a85434b7bb3eb1dad2450bca9f9d75760f6a02f1d350b5e855611",
+      "aiProcessedAt": "2026-12-31T08:39:54.822Z"
+    },
+    {
       "title": "شفق نيوز..الزيدي والحلبوسي وزيدان.. أول المفصحين عن ذممهم المالية لعام 2027",
       "titleKo": "이라크 고위 공직자들, 2027년 재산 공개 시작",
       "summaryKo": "이라크 연방 부패 방지 위원회는 2027년 재산 공개를 위해 고위 공직자들이 재산 신고서를 제출했다고 밝혔다.\n이번에 재산을 공개한 인물은 알리 자이디 총리, 하이빗 할부시 국회의장, 파이크 지단 대법원장이다.\n이들은 법률에 따라 재산 신고서를 제출해야 하는 첫 번째 공직자들이다.",
@@ -50947,9 +51406,15 @@
         "위원회는 지역 생산 프로젝트에 대한 평가 연구를 검토.",
         "경제부와 위원회가 협력하여 최종 권고안을 제출하기로 결정."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T17:42:50.970Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이란 경제부 장관 회의가 23차 회의를 개최하고, 현지 생산 지원과 공항 개발, 건강 서비스 개선을 위한 권고안을 발표했다.",
+        "회의는 부총리 모하메드 알리 타미미가 주재하였으며, 기획, 재무, 디지털 경제, 농업, 산업, 노동, 사회 복지, 관광 및 고고학 부처의 장관들이 참석했다.",
+        "회의에서는 하르라 교육 병원과 사다크 교육 병원에 대한 의료 장비 조달 프로젝트를 2026년 계약 중단 결정에서 제외할 것을 권고했다.",
+        "또한, 공항에서 사용되는 전문 장비의 업데이트를 권고하고, 세금 징수와 관련된 명확한 메커니즘을 수립하기 위한 연구를 디지털 경제부에 지시했다.",
+        "회의는 국내 생산 현황에 대한 종합 평가 연구를 검토하고, 이를 바탕으로 국내 제품 보호 및 개발을 위한 권고안을 마련할 것을 제안했다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "12.28, 이라크 경제부, 지역 생산 및 공항 개발 권고안 발표.",
       "reportSubBullets": [
         "부총리 주재 회의에서 여러 부처 장관 참석.",
@@ -50968,7 +51433,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T17:42:50.970Z",
       "aiInputFingerprint": "e93bbef32b536aa5827b401569278f765385abb143415726f41a8578e3f97640",
-      "aiProcessedAt": "2026-12-28T17:42:50.970Z"
+      "aiProcessedAt": "2026-12-28T17:42:50.970Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "محافظ بغداد يوجّه انذارا حاسماً للشركة المنفذة لمشروع مجاري ناحية الوحدة",
@@ -77798,18 +78264,18 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 171,
-    "aiProcessed": 5,
-    "added": 4,
+    "reused": 173,
+    "aiProcessed": 8,
+    "added": 8,
     "changed": 0,
-    "excluded": 3,
+    "excluded": 2,
     "failed": 0,
-    "retained": 1437,
+    "retained": 1439,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-31T07:36:55.058Z",
+  "lastNewArticleAt": "2026-12-31T08:39:54.822Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
