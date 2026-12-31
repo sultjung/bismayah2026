@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2026-12-30T23:47:32.388Z",
+  "generatedAt": "2026-12-31T00:35:06.195Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1605,
+  "count": 1607,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -125,7 +125,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"شقق بسماية\"",
@@ -169,7 +169,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 8
     },
     {
@@ -209,6 +209,15 @@
       "afterFilter": 3
     },
     {
+      "query": "\"شركة هانوا\" \"العراق\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 8,
+      "afterFilter": 3
+    },
+    {
       "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
@@ -216,15 +225,6 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
-    },
-    {
-      "query": "\"شركة هانوا\" \"العراق\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 8,
-      "afterFilter": 3
     },
     {
       "query": "\"Hanwha\" \"Bismayah\"",
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
+      "beforeFilter": 28,
       "afterFilter": 11
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 4
     },
     {
@@ -284,8 +284,8 @@
       "query": "\"العراق\" \"وحدات سكنية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 30,
       "afterFilter": 17
     },
@@ -293,8 +293,8 @@
       "query": "\"العراق\" \"أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 19,
       "afterFilter": 7
     },
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 21,
+      "beforeFilter": 20,
       "afterFilter": 7
     },
     {
@@ -470,15 +470,6 @@
       "afterFilter": 13
     },
     {
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 11
-    },
-    {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -486,6 +477,15 @@
       "rateLimits": 0,
       "beforeFilter": 30,
       "afterFilter": 15
+    },
+    {
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 30,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 23
+      "afterFilter": 22
     },
     {
       "query": "\"حيدر مكية\"",
@@ -565,7 +565,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 1,
+      "beforeFilter": 2,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 331,
-      "afterFilter": 13,
+      "beforeFilter": 327,
+      "afterFilter": 12,
       "details": [
         {
           "id": "alrabiaa",
@@ -712,7 +712,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 4
+          "matchedCount": 2
         },
         {
           "id": "iraq-parliament",
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 12,
-          "parsedCount": 11,
+          "parsedCount": 12,
           "matchedCount": 1
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
-          "matchedCount": 0
+          "parsedCount": 40,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -20558,6 +20558,51 @@
       "aiProcessedAt": "2026-12-05T02:26:12.121Z"
     },
     {
+      "title": "هيئة الاستثمار: مدينة بغداد الاقتصادية ركيزة جديدة لتنشيط القطاعات الإنتاجية » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 바그다드 경제 도시 개발로 생산 부문 활성화",
+      "summaryKo": "이라크 투자위원회는 바그다드 경제 도시가 생산 부문을 활성화하는 새로운 기초가 될 것이라고 밝혔다.\n이 프로젝트는 다양한 산업 분야의 발전을 촉진할 것으로 기대된다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZSnBtZEZIcnhpaHZZSW1kV0M3M0hOMFBEQjBrVDhVbkl0azhHYkpsblA1LXJHQ3h4SkFYYmJQRlpLdzdub3Jsd2xoRW0?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "هيئة الاستثمار: مدينة بغداد الاقتصادية ركيزة جديدة لتنشيط القطاعات الإنتاجية » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 투자위원회, 바그다드 경제 도시 개발 발표.",
+        "프로젝트, 생산 부문 활성화 목표.",
+        "다양한 산업 분야 발전 기대."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T00:35:06.195Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-11-15, 이라크 투자위원회, 바그다드 경제 도시 개발 발표.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T00:35:06.195Z",
+      "aiInputFingerprint": "f320de05a49f7be963b79b05563653ea96cd27c12eef68f6a674ef0f1686be39",
+      "aiProcessedAt": "2026-12-31T00:35:06.195Z"
+    },
+    {
       "title": "هيئة الاستثمار تبحث مشروع إنتاج اليوريا في البصرة بكلفة تتجاوز مليار دولار » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
       "titleKo": "이라크, 바스라에서 10억 달러 규모의 요소 생산 프로젝트 논의",
       "summaryKo": "이라크 투자위원회가 바스라에서 10억 달러를 초과하는 요소 생산 프로젝트를 논의 중이다.\n바스라 지역의 산업 발전 가능성을 시사.",
@@ -21002,6 +21047,65 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "aiInputFingerprint": "0c2bbaa8365e96146fd4d79a5d25a9c0be680999a49f81ef5d698b30de85ba00",
       "aiProcessedAt": "2026-12-30T23:47:32.388Z"
+    },
+    {
+      "title": "العزم يؤكد الأهمية الاستراتيجية للتفاهمات الأخيرة بما يحفظ سيادة العراق",
+      "titleKo": "아짐 동맹, 이라크 주권 보장을 위한 최근 합의의 전략적 중요성 강조",
+      "summaryKo": "아짐 동맹은 최근 합의가 이라크의 주권과 독립적인 결정을 보장하는 데 전략적으로 중요하다고 밝혔다.\n이들은 총리 알리 파흘 알자이디의 대화 결과를 긍정적으로 평가하며, 국가의 통합과 헌법 존중을 강조했다.",
+      "source": "Al-Sumaria TV",
+      "publishedAt": "2026-12-30T18:33:19.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://www.alsumaria.tv/news/politics/585142/%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%81%D8%A7%D9%87%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D8%A8%D9%85%D8%A7-%D9%8A%D8%AD%D9%81%D8%B8-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7",
+      "query": "iraq-media-site:alsumaria",
+      "category": "overseas",
+      "description": "أكد تحالف العزم، اليوم الأربعاء، الأهمية الاستراتيجية للتفاهمات الأخيرة بما يحفظ سيادة العراق واستقلال قراره. ​ أكد تحالف العزم، اليوم الأربعاء، الأهمية الاستراتيجية للتفاهمات الأخيرة بما يحفظ سيادة العراق واستقلال قراره. ​ وجاء في بيان للتحالف، \"يبارك تحالف العزم ما أفضت إليه الحوارات التي أجراها رئيس مجلس الوزراء السيد علي فالح الزيدي من نتائج وتفاهمات أسهمت في نزع فتيل الأزمات وتوحيد الصف العراقي، وأكدت التمسك بالدولة والاحتماء بها والاحتكام إلى دستورها ومؤسساتها\". ورأى التحالف أن \"الأهمية الاستراتيجية لهذه التفاهمات تكمن في تعزيز القناعة الوطنية بأن الدولة التي نحتمي بها جميعاً تقع على عاتقنا جميعاً مسؤولية حمايتها، وأن تبقى مرجعيتها موضع إجماع وطني مهما اتسعت مساحة الاختلاف السياسي، بما يحفظ سيادة العراق واستقلال قراره ويحصّن جبهته الداخلية في مواجهة التحولات والتحديات التي تمر بها المنطقة\". وتقدم تحالف العزم بـ\"خالص الشكر والتقدير إلى رئيس مجلس الوزراء السيد علي فالح الزيدي على جهوده ومساعيه الوطنية\"، مثمناً \"الدور الفاعل للقضاء العراقي، وفي مقدمته رئيس مجلس القضاء الأعلى القاضي الدكتور فائق زيدان ، في الحفاظ على استقرار الدولة ومؤسساتها\"، ومعرباً عن تقديره لـ\" السيد هادي العامري وقادة الإطار التنسيقي لما بذلوه من جهود في تقريب وجهات النظر وتغليب المصلحة الوطنية العليا\". واعرب التحالف عن تطلعه إلى استكمال هذه الجهود في القريب العاجل بالتوصل إلى تفاهمات شاملة ومستدامة بين الحكومة الاتحادية وحكومة إقليم كردستان ، تفضي إلى معالجة الملفات العالقة وفقاً للدستور، وبما يضمن الحقوق والالتزامات المتبادلة، وفق البيان. وتابع أن \"نجاح هذه المساعي من شأنه أن يفتح أمام العراق صفحة جديدة في مسيرته الوطنية، يتجاوز فيها أزماته الداخلية، ويستجمع عناصر قوته، ويوظف طاقاته وإمكاناته في بناء دولة يطمئن جميع أبنائها إلى حاضرهم ومستقبلهم في ظلها، ويشتركون في مسؤولية حمايتها والنهوض بها\".",
+      "cleanText": "أكد تحالف العزم، اليوم الأربعاء، الأهمية الاستراتيجية للتفاهمات الأخيرة بما يحفظ سيادة العراق واستقلال قراره. ​ وجاء في بيان للتحالف، \"يبارك تحالف العزم ما أفضت إليه الحوارات التي أجراها رئيس مجلس الوزراء السيد علي فالح الزيدي من نتائج وتفاهمات أسهمت في نزع فتيل الأزمات وتوحيد الصف العراقي، وأكدت التمسك بالدولة والاحتماء بها والاحتكام إلى دستورها ومؤسساتها\". ورأى التحالف أن \"الأهمية الاستراتيجية لهذه التفاهمات تكمن في تعزيز القناعة الوطنية بأن الدولة التي نحتمي بها جميعاً تقع على عاتقنا جميعاً مسؤولية حمايتها، وأن تبقى مرجعيتها موضع إجماع وطني مهما اتسعت مساحة الاختلاف السياسي، بما يحفظ سيادة العراق واستقلال قراره ويحصّن جبهته الداخلية في مواجهة التحولات والتحديات التي تمر بها المنطقة\". وتقدم تحالف العزم بـ\"خالص الشكر والتقدير إلى رئيس مجلس الوزراء السيد علي فالح الزيدي على جهوده ومساعيه الوطنية\"، مثمناً \"الدور الفاعل للقضاء العراقي، وفي مقدمته رئيس مجلس القضاء الأعلى القاضي الدكتور فائق زيدان ، في الحفاظ على استقرار الدولة ومؤسساتها\"، ومعرباً عن تقديره لـ\" السيد هادي العامري وقادة الإطار التنسيقي لما بذلوه من جهود في تقريب وجهات النظر وتغليب المصلحة الوطنية العليا\". واعرب التحالف عن تطلعه إلى استكمال هذه الجهود في القريب العاجل بالتوصل إلى تفاهمات شاملة ومستدامة بين الحكومة الاتحادية وحكومة إقليم كردستان ، تفضي إلى معالجة الملفات العالقة وفقاً للدستور، وبما يضمن الحقوق والالتزامات المتبادلة، وفق البيان. وتابع أن \"نجاح هذه المساعي من شأنه أن يفتح أمام العراق صفحة جديدة في مسيرته الوطنية، يتجاوز فيها أزماته الداخلية، ويستجمع عناصر قوته، ويوظف طاقاته وإمكاناته في بناء دولة يطمئن جميع أبنائها إلى حاضرهم ومستقبلهم في ظلها، ويشتركون في مسؤولية حمايتها والنهوض بها\".",
+      "articleLead": "أكد تحالف العزم، اليوم الأربعاء، الأهمية الاستراتيجية للتفاهمات الأخيرة بما يحفظ سيادة العراق واستقلال قراره. ​ وجاء في بيان للتحالف، \"يبارك تحالف العزم ما أفضت إليه الحوارات التي أجراها رئيس مجلس الوزراء السيد علي فالح الزيدي من نتائج وتفاهمات أسهمت في نزع فتيل الأزمات وتوحيد الصف العراقي، وأكدت التمسك بالدولة والاحتماء بها والاحتكام إلى دستورها ومؤسساتها\". ورأى التحالف أن \"الأهمية الاستراتيجية لهذه التفاهمات تكمن في تعزيز القناعة الوطنية بأن الدولة التي نحتمي بها جميعاً تقع على عاتقنا جميعاً مسؤولية حمايتها، وأن تبقى مرجعيتها موضع إجماع وطني مهما اتسعت مساحة الاختلاف السياسي، بما يحفظ سيادة العراق واستقلال قراره ويحصّن جبهته الداخلية في مواجهة التحولات والتحديات التي تمر بها المنطقة\". وتقدم تحالف العزم بـ\"خالص الشكر والتقدير إلى رئيس مجلس الوزراء السيد علي فالح الزيدي على جهوده ومساعيه ا",
+      "sourceContentLevel": "body",
+      "fullText": "أكد تحالف العزم، اليوم الأربعاء، الأهمية الاستراتيجية للتفاهمات الأخيرة بما يحفظ سيادة العراق واستقلال قراره. ​ وجاء في بيان للتحالف، \"يبارك تحالف العزم ما أفضت إليه الحوارات التي أجراها رئيس مجلس الوزراء السيد علي فالح الزيدي من نتائج وتفاهمات أسهمت في نزع فتيل الأزمات وتوحيد الصف العراقي، وأكدت التمسك بالدولة والاحتماء بها والاحتكام إلى دستورها ومؤسساتها\". ورأى التحالف أن \"الأهمية الاستراتيجية لهذه التفاهمات تكمن في تعزيز القناعة الوطنية بأن الدولة التي نحتمي بها جميعاً تقع على عاتقنا جميعاً مسؤولية حمايتها، وأن تبقى مرجعيتها موضع إجماع وطني مهما اتسعت مساحة الاختلاف السياسي، بما يحفظ سيادة العراق واستقلال قراره ويحصّن جبهته الداخلية في مواجهة التحولات والتحديات التي تمر بها المنطقة\". وتقدم تحالف العزم بـ\"خالص الشكر والتقدير إلى رئيس مجلس الوزراء السيد علي فالح الزيدي على جهوده ومساعيه الوطنية\"، مثمناً \"الدور الفاعل للقضاء العراقي، وفي مقدمته رئيس مجلس القضاء الأعلى القاضي الدكتور فائق زيدان ، في الحفاظ على استقرار الدولة ومؤسساتها\"، ومعرباً عن تقديره لـ\" السيد هادي العامري وقادة الإطار التنسيقي لما بذلوه من جهود في تقريب وجهات النظر وتغليب المصلحة الوطنية العليا\". واعرب التحالف عن تطلعه إلى استكمال هذه الجهود في القريب العاجل بالتوصل إلى تفاهمات شاملة ومستدامة بين الحكومة الاتحادية وحكومة إقليم كردستان ، تفضي إلى معالجة الملفات العالقة وفقاً للدستور، وبما يضمن الحقوق والالتزامات المتبادلة، وفق البيان. وتابع أن \"نجاح هذه المساعي من شأنه أن يفتح أمام العراق صفحة جديدة في مسيرته الوطنية، يتجاوز فيها أزماته الداخلية، ويستجمع عناصر قوته، ويوظف طاقاته وإمكاناته في بناء دولة يطمئن جميع أبنائها إلى حاضرهم ومستقبلهم في ظلها، ويشتركون في مسؤولية حمايتها والنهوض بها\".",
+      "originalTextLength": 1586,
+      "relevanceScore": 50,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "아짐 동맹은 30일 성명을 통해, 최근의 대화가 이라크의 위기를 완화하고 통합을 이루는 데 기여했다고 전했다.",
+        "이들은 국가의 보호 책임이 모든 국민에게 있다고 강조하며, 정치적 차이를 초월한 국가적 합의의 필요성을 언급했다.",
+        "또한, 이들은 알자이디 총리와 이라크 사법부의 역할을 높이 평가하며, 이란과의 관계에서의 협력을 통해 지속 가능한 합의 도출을 기대하고 있다."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-31T00:35:06.195Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "아짐 동맹, 이라크 주권 보장 위한 합의의 중요성 강조",
+      "reportSubBullets": [
+        "알리 파흘 알자이디 총리의 대화 결과 긍정 평가",
+        "국가 보호 책임은 모든 국민에게 있음 강조"
+      ],
+      "reportImplication": "",
+      "politicalActors": [
+        "아짐 동맹",
+        "알리 파흘 알자이디 총리",
+        "이란"
+      ],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "politics",
+      "importanceScore": 75,
+      "importance_score": 75,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-31T00:35:06.195Z",
+      "aiInputFingerprint": "a2982e425310fab01b44d038d154b9bf9511f889f0fd3ff8553314ac2cb92fce",
+      "aiProcessedAt": "2026-12-31T00:35:06.195Z"
     },
     {
       "title": "/ العزم / يبارك نجاح حوارات الزيدي في نزع فتيل الازمات",
@@ -47097,51 +47201,6 @@
       "aiProcessedAt": "2026-12-30T23:47:32.388Z"
     },
     {
-      "title": "محافظ بغداد يعلن توقيع العقد الثالث مع الشركات المساهمة في مبادرة وطن - شبكة الإعلام العراقي",
-      "titleKo": "바그다드 시장, '국가 이니셔티브' 참여 기업과 세 번째 계약 체결 발표",
-      "summaryKo": "바그다드 시장이 '국가 이니셔티브'에 참여하는 기업들과 세 번째 계약을 체결했다고 발표했다.\n이번 계약은 바그다드의 주택 및 인프라 프로젝트와 관련이 있으며, 구체적인 내용은 공개되지 않았다.",
-      "source": "شبكة الإعلام العراقي",
-      "publishedAt": "2026-12-30T06:46:14.000Z",
-      "publishedDateSource": "rss",
-      "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOa1ZpOVZWNldvUEhGdmVyTFdZRVVWS2s5Y0xjSU05SS1OUTZGUGMxdGxKZTh1LVhBeDRSOXlqT2RzN1BKNHZVcGtoY1cwYk5tWjRETTktb2NnXzBPV3hYT3dMLUM0VE5CTVRIZ2RDYzJSdmpSUWdmck9EOFA2a2E1NlpmV3M2UXV0SzR5MjdfN2FKcVd6aFhWaFBfeDRrZVJNeWhXQ2N1Z0lwTzZvMEs5d3UycjlCei1tbnRMVVlYNHVqUmY3cGozRDI2VmdUTzR0eW1IdG9JLXQwM2g3b21qT19WemU2QWZlcW9HNXZ2cFNWeHpaSGFLWTJrTnZpX216ZDlWQkcxRnVfaTVUcmpUVXZrOWlBUmlrVDZ4ckZFV2FiUHBfcWJHVGpVMTJjOUJWMFp3eUNZUUZmQ2JfREtxdThTTGZ2UXBZcno3RnYwa3pRQ1diV3N4QkFKZ0k4WXFEbFZ2aEU1Z3JTWHJWMnlHdzhCSk5NeWZ0azNzZkxLa1pkb1BmUWdWbExqV3M0QTRPMkx0TVBYSTM2UmNLb1hDQlBnOUwxbjBCNUNxRDV4alI2eHQ1THdYa3E4OUxkSktjZWRKYlAzT2RCZzI2ZkZhUWQxam1YdjRVaGFJSkYwMTI3WmF1MTR6cHc0b0xtQU9abWF4emtDVXlfY2ExdzEtcEVHUl9Jb0RHTHdLeEZ4Qi1rTHVhd3JVV2hYLWhYR3JJVm1LSw?oc=5",
-      "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
-      "category": "overseas",
-      "description": "محافظ بغداد يعلن توقيع العقد الثالث مع الشركات المساهمة في مبادرة وطن شبكة الإعلام العراقي",
-      "relevanceScore": 45,
-      "priority": "high",
-      "matchedRules": [
-        "이라크+계약/수주/프로젝트 발주"
-      ],
-      "excludedRules": [],
-      "sourceContentLevel": "snippet",
-      "bodyFetchStatus": "unresolved-google-link",
-      "detailsKo": [
-        "바그다드 시장이 발표한 계약은 '국가 이니셔티브'의 일환으로 체결됨.",
-        "세 번째 계약 체결로 바그다드의 주택 및 인프라 프로젝트가 진행될 예정임.",
-        "계약의 구체적인 내용이나 참여 기업에 대한 정보는 공개되지 않음."
-      ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-30T23:47:32.388Z",
-      "readerBriefAttemptVersion": "news-reader-v2",
-      "readerBriefVersion": "news-reader-v2",
-      "reportBullet": "2026-12-30, 바그다드 시장, '국가 이니셔티브' 참여 기업과 세 번째 계약 체결.",
-      "reportSubBullets": [],
-      "reportImplication": "",
-      "politicalActors": [],
-      "weeklySignal": "",
-      "possibleImpact": "",
-      "reportCategory": "bismayah",
-      "importanceScore": 70,
-      "importance_score": 70,
-      "bismayahRelevance": "direct",
-      "constructionImpact": "medium",
-      "reportUsefulness": "include",
-      "aiSummaryVersion": "source-facts-complete-v4",
-      "firstSeenAt": "2026-12-30T12:40:46.394Z",
-      "aiInputFingerprint": "c643c23e0d86418759077b0a3c8f084f55baeeb47d4a7552ad1d53ab38b2575d",
-      "aiProcessedAt": "2026-12-30T23:47:32.388Z"
-    },
-    {
       "title": "الزيدي يلتقي أمين عام كتائب حزب الله وحديث عن مخرجات إيجابية",
       "titleKo": "이라크 총리, 카타이브 헤즈볼라 사무총장과 회담",
       "summaryKo": "이라크 총리 알리 자이디가 이란과 연계된 카타이브 헤즈볼라의 사무총장 아부 후세인 하미다위와 회담을 가졌다.\n이 회담에서 긍정적인 결과가 도출되었다고 카타이브 헤즈볼라가 밝혔다.",
@@ -47191,6 +47250,51 @@
       "reportUsefulness": "watch",
       "aiSummaryVersion": "source-facts-complete-v4",
       "aiInputFingerprint": "baf4994aab304bee90cffa8bf717cc42e3e32a715a10420f1d88b9403531b8c1",
+      "aiProcessedAt": "2026-12-30T23:47:32.388Z"
+    },
+    {
+      "title": "محافظ بغداد يعلن توقيع العقد الثالث مع الشركات المساهمة في مبادرة وطن - شبكة الإعلام العراقي",
+      "titleKo": "바그다드 시장, '국가 이니셔티브' 참여 기업과 세 번째 계약 체결 발표",
+      "summaryKo": "바그다드 시장이 '국가 이니셔티브'에 참여하는 기업들과 세 번째 계약을 체결했다고 발표했다.\n이번 계약은 바그다드의 주택 및 인프라 프로젝트와 관련이 있으며, 구체적인 내용은 공개되지 않았다.",
+      "source": "شبكة الإعلام العراقي",
+      "publishedAt": "2026-12-30T00:46:14.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOa1ZpOVZWNldvUEhGdmVyTFdZRVVWS2s5Y0xjSU05SS1OUTZGUGMxdGxKZTh1LVhBeDRSOXlqT2RzN1BKNHZVcGtoY1cwYk5tWjRETTktb2NnXzBPV3hYT3dMLUM0VE5CTVRIZ2RDYzJSdmpSUWdmck9EOFA2a2E1NlpmV3M2UXV0SzR5MjdfN2FKcVd6aFhWaFBfeDRrZVJNeWhXQ2N1Z0lwTzZvMEs5d3UycjlCei1tbnRMVVlYNHVqUmY3cGozRDI2VmdUTzR0eW1IdG9JLXQwM2g3b21qT19WemU2QWZlcW9HNXZ2cFNWeHpaSGFLWTJrTnZpX216ZDlWQkcxRnVfaTVUcmpUVXZrOWlBUmlrVDZ4ckZFV2FiUHBfcWJHVGpVMTJjOUJWMFp3eUNZUUZmQ2JfREtxdThTTGZ2UXBZcno3RnYwa3pRQ1diV3N4QkFKZ0k4WXFEbFZ2aEU1Z3JTWHJWMnlHdzhCSk5NeWZ0azNzZkxLa1pkb1BmUWdWbExqV3M0QTRPMkx0TVBYSTM2UmNLb1hDQlBnOUwxbjBCNUNxRDV4alI2eHQ1THdYa3E4OUxkSktjZWRKYlAzT2RCZzI2ZkZhUWQxam1YdjRVaGFJSkYwMTI3WmF1MTR6cHc0b0xtQU9abWF4emtDVXlfY2ExdzEtcEVHUl9Jb0RHTHdLeEZ4Qi1rTHVhd3JVV2hYLWhYR3JJVm1LSw?oc=5",
+      "query": "\"الهيئة الوطنية للاستثمار\" \"مدن سكنية\"",
+      "category": "overseas",
+      "description": "محافظ بغداد يعلن توقيع العقد الثالث مع الشركات المساهمة في مبادرة وطن شبكة الإعلام العراقي",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "바그다드 시장이 발표한 계약은 '국가 이니셔티브'의 일환으로 체결됨.",
+        "세 번째 계약 체결로 바그다드의 주택 및 인프라 프로젝트가 진행될 예정임.",
+        "계약의 구체적인 내용이나 참여 기업에 대한 정보는 공개되지 않음."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2026-12-30T23:47:32.388Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-30, 바그다드 시장, '국가 이니셔티브' 참여 기업과 세 번째 계약 체결.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "direct",
+      "constructionImpact": "medium",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2026-12-30T12:40:46.394Z",
+      "aiInputFingerprint": "c643c23e0d86418759077b0a3c8f084f55baeeb47d4a7552ad1d53ab38b2575d",
       "aiProcessedAt": "2026-12-30T23:47:32.388Z"
     },
     {
@@ -49783,9 +49887,15 @@
         "사용자 권한 관리 및 데이터 보호 기능 포함.",
         "오프라인에서도 작동하는 스마트 보조 기능 제공."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T18:38:53.842Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "이라크의 석유 제품 배급 회사가 연료 주유소의 봉인 관리 및 아카이빙을 위한 전자 시스템을 도입했다고 발표했다. 이 시스템은 연료 펌프의 봉인 설치 및 제거 작업을 관리하고 감독하는 데 목적이 있다.",
+        "회사는 이 시스템이 현대 기술을 활용하여 업무 효율성을 높이고 정보의 정확성을 개선하는 데 기여할 것이라고 밝혔다. 시스템은 내부 프로그래머의 노력으로 개발되었으며, 기술 요구 사항을 충족하도록 설계되었다.",
+        "이 시스템은 봉인 설치 및 제거 작업을 전자적으로 기록하고, 주유소 및 펌프 데이터를 관리하며, 봉인 상태를 추적할 수 있는 기능을 제공한다. 또한, 사용자 권한을 관리하여 데이터 보호와 접근을 조직적으로 할 수 있도록 한다.",
+        "시스템은 인터넷 연결 없이도 작동하는 인공지능 도우미를 포함하고 있으며, 비정상적인 상황을 분석하고 경고를 제공하여 의사 결정 지원 및 감독 절차의 효율성을 높인다.",
+        "회사는 이 시스템의 도입이 디지털 전환의 중요한 진전을 의미하며, 종이 기록 의존도를 줄이고 절차를 신속하게 하여 데이터의 정확성과 회수 용이성을 강화할 것이라고 강조했다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T00:35:06.195Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "12.28, 이라크 석유 제품 배급 회사, 주유소 전자 시스템 도입 발표.",
       "reportSubBullets": [
         "봉인 관리 및 아카이빙을 위한 전자 시스템 도입.",
@@ -49804,7 +49914,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T18:38:53.842Z",
       "aiInputFingerprint": "e422bc9ab29817637bd2722782425dc903125a2b3501e50a3b293712f5a2e6fc",
-      "aiProcessedAt": "2026-12-28T18:38:53.842Z"
+      "aiProcessedAt": "2026-12-28T18:38:53.842Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "رئيس هيئة المنافذ يوجه بتشديد الرقابة وتسهيل حركة المسافرين والتجارة في منفذ سفوان",
@@ -49840,9 +49951,15 @@
         "사프완 국경은 이라크와 쿠웨이트 간의 중요한 상업 통로.",
         "인프라 및 감시 시스템 개선 필요성 언급."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-28T18:38:53.842Z",
-      "readerBriefVersion": "facts-reader-v1",
+      "readerBriefKo": [
+        "하산 카짐 알아부디 국경 통제 위원장이 10월 2일, 사프완 국경에서 여행자와 상업의 흐름을 원활하게 하기 위해 감시를 강화하라고 지시했다.",
+        "위원장은 국무총리의 지침을 이행하기 위해 사프완 국경을 방문하여 현장 점검을 실시하고, 여행자 흐름과 화물 출입 절차를 점검했다.",
+        "그는 국경에서 활동하는 기관의 대표들과 회의를 열어 업무 진행 방식과 장애물 해결 방안을 논의하고, 필요한 조치를 취할 것을 지시했다.",
+        "위원장은 화물 이동에 대한 통제를 강화하고, 세관 거래에 대한 감시를 엄격히 하며, 밀수 및 조작 시도에 단호히 대응할 것을 강조했다.",
+        "사프완 국경은 이라크와 쿠웨이트 간의 중요한 상업 통로로, 인프라와 감시 시스템을 개선하여 국가 경제와 비석유 수익을 지원해야 한다고 밝혔다."
+      ],
+      "readerBriefAttemptAt": "2026-12-31T00:35:06.195Z",
+      "readerBriefVersion": "news-reader-v2",
       "reportBullet": "12.28, 이라크 국경 통제 위원회, 사프완 국경 통제 강화 지시.",
       "reportSubBullets": [
         "하산 카짐 알아부디, 국경 통제 절차 점검 및 개선 방안 논의.",
@@ -49861,7 +49978,8 @@
       "aiSummaryVersion": "source-facts-complete-v4",
       "firstSeenAt": "2026-12-28T18:38:53.842Z",
       "aiInputFingerprint": "57ebba7ff7e656eb8973400bdcc3d1b93d4b0d0adaa032db5e46bc25e794d7f0",
-      "aiProcessedAt": "2026-12-28T18:38:53.842Z"
+      "aiProcessedAt": "2026-12-28T18:38:53.842Z",
+      "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
       "title": "المنتجات النفطية تستحدث نظاماً الكترونياً لأرشفة ومتابعة الأختام بمحطات الوقود | هذا اليوم",
@@ -77317,24 +77435,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 146,
-    "aiProcessed": 159,
-    "added": 154,
+    "reused": 174,
+    "aiProcessed": 2,
+    "added": 2,
     "changed": 0,
-    "excluded": 7,
+    "excluded": 2,
     "failed": 0,
-    "retained": 1305,
+    "retained": 1431,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2026-12-30T23:47:32.388Z",
+  "lastNewArticleAt": "2026-12-31T00:35:06.195Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 3,
     "sourceFailed": 0
   }
 }
