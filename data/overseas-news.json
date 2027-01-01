@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2027-01-01T00:27:46.322Z",
+  "generatedAt": "2027-01-01T01:23:54.104Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 18,
-      "afterFilter": 10
+      "beforeFilter": 19,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -268,7 +268,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 25,
+      "beforeFilter": 26,
       "afterFilter": 5
     },
     {
@@ -277,8 +277,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 11
+      "beforeFilter": 28,
+      "afterFilter": 12
     },
     {
       "query": "\"العراق\" \"وحدات سكنية\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -305,7 +305,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 18,
-      "afterFilter": 7
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -313,8 +313,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
-      "afterFilter": 2
+      "beforeFilter": 9,
+      "afterFilter": 3
     },
     {
       "query": "\"العراق\" \"حل ازمة السكن\"",
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 10
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -349,8 +349,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 23,
-      "afterFilter": 12
+      "beforeFilter": 24,
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"توزيع الاراضي\"",
@@ -367,7 +367,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 13
     },
     {
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -407,6 +407,15 @@
       "afterFilter": 3
     },
     {
+      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 20,
+      "afterFilter": 7
+    },
+    {
       "query": "\"هيئة الاستثمار\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
@@ -414,15 +423,6 @@
       "rateLimits": 0,
       "beforeFilter": 24,
       "afterFilter": 13
-    },
-    {
-      "query": "\"هيئة الاستثمار\" \"مشروع سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 20,
-      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -448,8 +448,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
-      "afterFilter": 2
+      "beforeFilter": 19,
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -494,7 +494,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 9,
       "afterFilter": 0
     },
     {
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 336,
-      "afterFilter": 34,
+      "beforeFilter": 334,
+      "afterFilter": 31,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 16
+          "matchedCount": 14
         },
         {
           "id": "alawla",
@@ -1018,8 +1018,8 @@
           "list": [
             {
               "url": "https://www.iraqinews.com/iraq/",
-              "ok": true,
-              "count": 6
+              "ok": false,
+              "error": "HTTP 403 Forbidden"
             },
             {
               "url": "https://www.iraqinews.com/business/",
@@ -1027,8 +1027,8 @@
               "error": "HTTP 403 Forbidden"
             }
           ],
-          "candidateCount": 11,
-          "parsedCount": 11,
+          "candidateCount": 10,
+          "parsedCount": 10,
           "matchedCount": 4
         },
         {
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 31,
-          "matchedCount": 1
+          "parsedCount": 30,
+          "matchedCount": 0
         },
         {
           "id": "dijlah",
@@ -23806,8 +23806,14 @@
         "이들은 국가의 보호 책임이 모든 국민에게 있다고 강조하며, 정치적 차이를 초월한 국가적 합의의 필요성을 언급했다.",
         "또한, 이들은 알자이디 총리와 이라크 사법부의 역할을 높이 평가하며, 이란과의 관계에서의 협력을 통해 지속 가능한 합의 도출을 기대하고 있다."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T00:35:06.195Z",
+      "readerBriefKo": [
+        "오늘, 아즈맘 연합은 이라크의 주권과 독립적인 결정을 보장하는 최근의 합의의 전략적 중요성을 강조했다.",
+        "연합은 알리 파흘 알자이디 총리가 이끌었던 대화의 결과로 위기 해소와 이라크 통합에 기여한 점을 축하한다고 밝혔다.",
+        "이들은 국가에 대한 보호 책임이 모든 국민에게 있다는 점을 강조하며, 정치적 차이가 있더라도 국가의 합의된 기준을 유지해야 한다고 전했다.",
+        "연합은 알자이디 총리와 이라크 사법부의 역할을 높이 평가하며, 이라크와 쿠르드 자치정부 간의 포괄적이고 지속 가능한 합의 도출을 기대하고 있다.",
+        "이러한 노력의 성공이 이라크의 새로운 전환점을 열어줄 것이라고 언급하며, 모든 국민이 국가의 미래에 대한 책임을 공유해야 한다고 강조했다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T01:23:54.104Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "아짐 동맹, 이라크 주권 보장 위한 합의의 중요성 강조",
@@ -50252,8 +50258,12 @@
         "일본의 경험을 활용하여 교육 및 문화 협력을 강화할 계획이다.",
         "양측은 프로젝트 시작을 위한 실질적인 요구 사항을 계속 조율하기로 했다."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-30T23:47:32.388Z",
+      "readerBriefKo": [
+        "이라크 교육부는 일본 국제 협력 기구(JICA)와 협력하여 초등학교에서 사회 정서 학습(SEL) 프로젝트를 새해 초에 시작할 계획이다.",
+        "교육부와 JICA 관계자들이 참석한 회의에서는 학생들의 사회적 및 정서적 기술을 개발하고 학습을 지원하는 학교 환경을 조성하기 위한 실행 계획과 활동이 논의되었다.",
+        "양측은 일본의 경험을 활용하고 교육 및 문화 협력을 발전시키는 방안에 대해 논의했으며, 프로젝트 시작을 위한 실무 요구 사항을 완료하고 지속적으로 조율하기로 합의했다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T01:23:54.104Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2027년, 이라크 교육부, JICA와 협력하여 초등학교 SEL 프로젝트 시작.",
@@ -82287,13 +82297,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 201,
+    "reused": 198,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 4,
     "failed": 0,
-    "retained": 1489,
+    "retained": 1492,
     "pending": 0,
     "deferred": 0
   },
@@ -82304,7 +82314,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }

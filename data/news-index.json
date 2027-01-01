@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2027-01-01T00:27:46.322Z",
+  "generatedAt": "2027-01-01T01:23:54.104Z",
   "lookbackDays": 60,
   "translatedBy": "openai",
   "categories": {
     "domestic": {
       "file": "data/domestic-news.json",
       "count": 1108,
-      "generatedAt": "2027-01-01T00:27:46.322Z",
+      "generatedAt": "2027-01-01T01:23:54.104Z",
       "status": "ok",
       "incremental": {
-        "reused": 405,
+        "reused": 400,
         "aiProcessed": 0,
-        "added": 2,
-        "changed": 0,
+        "added": 0,
+        "changed": 1,
         "excluded": 0,
         "failed": 0,
-        "retained": 701,
+        "retained": 707,
         "pending": 0,
         "deferred": 0
       },
@@ -32,42 +32,16 @@
     "overseas": {
       "file": "data/overseas-news.json",
       "count": 1690,
-      "generatedAt": "2027-01-01T00:27:46.322Z",
+      "generatedAt": "2027-01-01T01:23:54.104Z",
       "status": "ok",
       "incremental": {
-        "reused": 201,
+        "reused": 198,
         "aiProcessed": 0,
         "added": 0,
         "changed": 0,
         "excluded": 4,
         "failed": 0,
-        "retained": 1489,
-        "pending": 0,
-        "deferred": 0
-      },
-      "pending": 0,
-      "lastNewArticleAt": "2026-12-31T21:34:53.822Z",
-      "apiError": "",
-      "sourceHealth": {
-        "rssFailed": 0,
-        "rssRateLimited": 0,
-        "rssRecovered": 1,
-        "sourceFailed": 0
-      }
-    },
-    "weeklyContext": {
-      "file": "data/weekly-context-news.json",
-      "count": 1875,
-      "generatedAt": "2026-12-31T21:34:53.822Z",
-      "status": "ok",
-      "incremental": {
-        "reused": 388,
-        "aiProcessed": 17,
-        "added": 17,
-        "changed": 0,
-        "excluded": 0,
-        "failed": 0,
-        "retained": 1470,
+        "retained": 1492,
         "pending": 0,
         "deferred": 0
       },
@@ -81,29 +55,55 @@
         "sourceFailed": 0
       }
     },
-    "politicalActors": {
-      "file": "data/iraq-political-actors.json",
-      "count": 2509,
-      "generatedAt": "2026-12-31T21:34:53.822Z",
+    "weeklyContext": {
+      "file": "data/weekly-context-news.json",
+      "count": 1881,
+      "generatedAt": "2027-01-01T01:23:54.104Z",
       "status": "ok",
       "incremental": {
-        "reused": 631,
+        "reused": 396,
         "aiProcessed": 6,
-        "added": 5,
-        "changed": 1,
+        "added": 6,
+        "changed": 0,
         "excluded": 0,
         "failed": 0,
-        "retained": 1872,
+        "retained": 1479,
         "pending": 0,
         "deferred": 0
       },
       "pending": 0,
-      "lastNewArticleAt": "2026-12-31T21:34:53.822Z",
+      "lastNewArticleAt": "2027-01-01T01:23:54.104Z",
       "apiError": "",
       "sourceHealth": {
         "rssFailed": 0,
         "rssRateLimited": 0,
-        "rssRecovered": 1,
+        "rssRecovered": 0,
+        "sourceFailed": 0
+      }
+    },
+    "politicalActors": {
+      "file": "data/iraq-political-actors.json",
+      "count": 2512,
+      "generatedAt": "2027-01-01T01:23:54.104Z",
+      "status": "ok",
+      "incremental": {
+        "reused": 622,
+        "aiProcessed": 4,
+        "added": 3,
+        "changed": 1,
+        "excluded": 0,
+        "failed": 0,
+        "retained": 1886,
+        "pending": 0,
+        "deferred": 0
+      },
+      "pending": 0,
+      "lastNewArticleAt": "2027-01-01T01:23:54.104Z",
+      "apiError": "",
+      "sourceHealth": {
+        "rssFailed": 0,
+        "rssRateLimited": 0,
+        "rssRecovered": 0,
         "sourceFailed": 0
       }
     },
