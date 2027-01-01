@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2027-01-01T01:23:54.104Z",
+  "generatedAt": "2027-01-01T02:35:25.524Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1108,
+  "count": 1109,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -46,8 +46,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
-      "afterFilter": 3
+      "beforeFilter": 2,
+      "afterFilter": 2
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -55,7 +55,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 0,
+      "beforeFilter": 1,
       "afterFilter": 0
     },
     {
@@ -64,8 +64,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 4,
-      "afterFilter": 4
+      "beforeFilter": 3,
+      "afterFilter": 3
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 50,
+      "beforeFilter": 43,
       "afterFilter": 2
     },
     {
@@ -109,7 +109,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 7,
       "afterFilter": 1
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 3,
+      "beforeFilter": 2,
       "afterFilter": 0
     },
     {
@@ -154,7 +154,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 9,
+      "beforeFilter": 10,
       "afterFilter": 2
     },
     {
@@ -190,8 +190,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 99,
-      "afterFilter": 84
+      "beforeFilter": 100,
+      "afterFilter": 85
     },
     {
       "query": "\"한화 건설부문\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 93,
-      "afterFilter": 80
+      "beforeFilter": 94,
+      "afterFilter": 81
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
-      "afterFilter": 46
+      "beforeFilter": 55,
+      "afterFilter": 47
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
+      "beforeFilter": 50,
       "afterFilter": 25
     },
     {
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 62,
+      "beforeFilter": 61,
       "afterFilter": 17
     }
   ],
@@ -4654,6 +4654,26 @@
       ],
       "excludedRules": [],
       "publishedDateSource": "rss"
+    },
+    {
+      "title": "롯데이노베이트 EVSIS, 한화 건설부문과 MOU 체결… 자체 플랫폼 기반 천장형 충전 서비스 확대 - 인천타임스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "인천타임스",
+      "publishedAt": "2027-01-01T01:26:39.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZM2NQcW9TOU1sQi16bXJ6Ynk1STB5Tk0yMGxLWGdnSWsyZVV5SzNqd1NPNjd5aDI0LWZ1bC1FUnU5MEphdUloUEdkX0Z4RjBlUWhGT3ZB?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "롯데이노베이트 EVSIS, 한화 건설부문과 MOU 체결… 자체 플랫폼 기반 천장형 충전 서비스 확대 인천타임스",
+      "relevanceScore": 75,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2027-01-01T02:35:25.524Z"
     },
     {
       "title": "(주)한화 건설부문 ‘포레나 제주에듀시티’ 분양 중 - 일요시사",
@@ -22060,18 +22080,18 @@
     }
   ],
   "incremental": {
-    "reused": 400,
+    "reused": 404,
     "aiProcessed": 0,
-    "added": 0,
-    "changed": 1,
+    "added": 1,
+    "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 707,
+    "retained": 704,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2027-01-01T00:27:46.322Z",
+  "lastNewArticleAt": "2027-01-01T02:35:25.524Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
