@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2027-01-01T20:37:12.346Z",
+  "generatedAt": "2027-01-01T21:35:37.969Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
-      "afterFilter": 24
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
@@ -101,15 +101,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"مشروع بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 6
-    },
-    {
       "query": "\"مدينة بسماية الجديدة\"",
       "lookbackDays": 60,
       "ok": true,
@@ -117,6 +108,15 @@
       "rateLimits": 0,
       "beforeFilter": 2,
       "afterFilter": 2
+    },
+    {
+      "query": "\"مشروع بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 10,
+      "afterFilter": 5
     },
     {
       "query": "\"مجمع بسماية\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 9
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -187,7 +187,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 12,
       "afterFilter": 10
     },
     {
@@ -259,7 +259,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 25,
       "afterFilter": 12
     },
     {
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 29,
-      "afterFilter": 9
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -349,7 +349,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 22,
+      "beforeFilter": 21,
       "afterFilter": 12
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 12
     },
     {
@@ -448,7 +448,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
+      "beforeFilter": 19,
       "afterFilter": 5
     },
     {
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -467,7 +467,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -583,7 +583,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
+      "beforeFilter": 12,
       "afterFilter": 1
     },
     {
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 303,
+      "beforeFilter": 333,
       "afterFilter": 27,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 13
+          "matchedCount": 11
         },
         {
           "id": "alawla",
@@ -986,11 +986,11 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 22
+              "count": 21
             }
           ],
-          "candidateCount": 22,
-          "parsedCount": 22,
+          "candidateCount": 21,
+          "parsedCount": 21,
           "matchedCount": 5
         },
         {
@@ -1028,7 +1028,7 @@
             }
           ],
           "candidateCount": 11,
-          "parsedCount": 11,
+          "parsedCount": 10,
           "matchedCount": 3
         },
         {
@@ -1042,8 +1042,8 @@
             },
             {
               "url": "https://hathalyoum.net/feed/",
-              "ok": false,
-              "error": "The operation was aborted due to timeout"
+              "ok": true,
+              "count": 30
             }
           ],
           "sitemap": [
@@ -1056,13 +1056,13 @@
           "list": [
             {
               "url": "https://hathalyoum.net/",
-              "ok": false,
-              "error": "HTTP 403 Forbidden"
+              "ok": true,
+              "count": 45
             }
           ],
-          "candidateCount": 0,
-          "parsedCount": 0,
-          "matchedCount": 0
+          "candidateCount": 45,
+          "parsedCount": 32,
+          "matchedCount": 2
         },
         {
           "id": "dijlah",
@@ -22802,8 +22802,13 @@
         "운전자의 교통 규칙 준수 강조",
         "현재까지 도로 차단이 없음"
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T20:36:40.076Z",
+      "readerBriefKo": [
+        "이라크 교통국은 2027년 새해 축하 행사 동안 도로 차단을 하지 않겠다고 발표했다. 교통국장 아디 사미르 팀장은 모든 주에서 내부 및 외부 도로를 포함한 종합 교통 계획을 수립했다고 전했다.",
+        "이번 계획은 새해 축하 행사 기간 동안 주 간 차량 이동이 많을 것으로 예상됨에 따라 마련되었다. 교통국은 고속도로와 외부 도로에 레이더를 배치하고, 도시 내 교통 단속팀을 광범위하게 배치할 예정이다.",
+        "교통국은 직원들에게 교통 흐름을 원활하게 유지하기 위해 올바르게 업무를 수행할 것을 지시했다. 또한 운전자가 교통 규칙과 지침을 준수할 필요성을 강조했다.",
+        "현재까지 도로 차단은 없으며, 교통 흐름은 원활하게 유지되고 있다. 교통국은 축제 기간 동안의 안전한 교통을 보장하기 위해 계속해서 교통 관리에 힘쓰고 있다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T21:35:37.969Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026년 12월 31일, 이라크 교통부, 새해 축제 기간 동안 도로 차단 없음.",
@@ -23041,8 +23046,13 @@
         "국가의 힘을 강화하고 발전을 위한 노력 필요.",
         "모든 국민의 더 나은 미래를 위한 기여 촉구."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T17:42:37.494Z",
+      "readerBriefKo": [
+        "이라크 국회의장 1부인 아드난 피한은 새해를 맞아 이라크 국민과 세계에 축하의 메시지를 전했다.",
+        "그는 2027년 새해가 평화와 안전, 안정이 가득한 해가 되기를 희망한다고 밝혔다.",
+        "피한은 형제애와 연대의 가치를 확립하고, 국가의 단결을 강화할 필요성을 강조했다.",
+        "그는 도전 과제에 대응하기 위한 노력을 통합하여 국가의 힘을 강화하고, 건설과 발전의 길로 나아가야 한다고 말했다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T21:35:37.969Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026년 12월 31일, 이라크 의회 부의장, 새해 맞이 축하 인사 발표.",
@@ -84102,7 +84112,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
