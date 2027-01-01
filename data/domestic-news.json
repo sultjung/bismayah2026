@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2027-01-01T15:33:22.569Z",
+  "generatedAt": "2027-01-01T16:38:34.355Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -55,7 +55,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 2,
+      "beforeFilter": 3,
       "afterFilter": 0
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
-      "afterFilter": 2
+      "beforeFilter": 5,
+      "afterFilter": 1
     },
     {
       "query": "\"한화 건설부문\"",
@@ -163,7 +163,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 12
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 93,
-      "afterFilter": 80
+      "beforeFilter": 94,
+      "afterFilter": 81
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,7 +208,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 54,
+      "beforeFilter": 55,
       "afterFilter": 47
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 51,
-      "afterFilter": 50
+      "beforeFilter": 53,
+      "afterFilter": 52
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -254,7 +254,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 73,
-      "afterFilter": 63
+      "afterFilter": 62
+    },
+    {
+      "query": "\"이라크\" \"투자\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 58,
+      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -264,15 +273,6 @@
       "rateLimits": 0,
       "beforeFilter": 27,
       "afterFilter": 26
-    },
-    {
-      "query": "\"이라크\" \"투자\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 58,
-      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 95
+      "afterFilter": 96
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -316,7 +316,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 61,
+      "beforeFilter": 62,
       "afterFilter": 18
     }
   ],
@@ -22218,13 +22218,13 @@
     }
   ],
   "incremental": {
-    "reused": 401,
+    "reused": 400,
     "aiProcessed": 0,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 714,
+    "retained": 716,
     "pending": 0,
     "deferred": 0
   },
@@ -22235,7 +22235,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 0,
     "sourceFailed": 0
   }
 }
