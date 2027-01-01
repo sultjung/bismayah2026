@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2027-01-01T07:34:23.437Z",
+  "generatedAt": "2027-01-01T08:40:08.080Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1109,
+  "count": 1111,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
+      "beforeFilter": 15,
       "afterFilter": 2
     },
     {
@@ -100,8 +100,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 2
+      "beforeFilter": 7,
+      "afterFilter": 1
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
-      "afterFilter": 21
+      "beforeFilter": 32,
+      "afterFilter": 22
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -163,8 +163,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 12
+      "beforeFilter": 26,
+      "afterFilter": 11
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 94,
-      "afterFilter": 81
+      "beforeFilter": 95,
+      "afterFilter": 82
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -208,8 +208,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 55,
-      "afterFilter": 48
+      "beforeFilter": 54,
+      "afterFilter": 47
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -235,7 +235,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 50,
+      "beforeFilter": 49,
       "afterFilter": 25
     },
     {
@@ -244,7 +244,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 59,
+      "beforeFilter": 58,
       "afterFilter": 55
     },
     {
@@ -262,17 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
-      "afterFilter": 46
-    },
-    {
-      "query": "\"이라크\" \"주택\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 29,
-      "afterFilter": 28
+      "beforeFilter": 66,
+      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -282,6 +273,15 @@
       "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
+    },
+    {
+      "query": "\"이라크\" \"주택\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 29,
+      "afterFilter": 28
     },
     {
       "query": "\"한화\" \"건설\"",
@@ -1549,6 +1549,27 @@
       "firstSeenAt": "2026-12-30T16:41:33.535Z"
     },
     {
+      "title": "한화 건설부문·이브이시스, 천장형 전기차 충전 인프라 구축·운영 업무협약 체결 - 퍼블릭뉴스통신",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "퍼블릭뉴스통신",
+      "publishedAt": "2026-12-30T14:40:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NQlFiSU83NVhfOXdFdXQwVHB3MEpYb3Nmbmp2R3NrVEVCdTA1ZXVVUkdMVXFPdjduTm9WdktKZ0NacWJiYU9MN3I4ankyenlzcVRkbVZndHlEMVBHSmZ4R3pwTTZxdXgxZ3c?oc=5",
+      "query": "\"한화\" \"인프라\"",
+      "category": "domestic",
+      "description": "한화 건설부문·이브이시스, 천장형 전기차 충전 인프라 구축·운영 업무협약 체결 퍼블릭뉴스통신",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2027-01-01T08:40:08.080Z"
+    },
+    {
       "title": "㈜한화 건설부문, 이브이시스와 천장형 전기차 충전 인프라 맞손...11월 '전기차 충전' 관심도↑ - 빅데이터뉴스",
       "titleKo": "",
       "summaryKo": "",
@@ -1967,6 +1988,27 @@
       ],
       "excludedRules": [],
       "firstSeenAt": "2026-12-30T05:38:20.095Z"
+    },
+    {
+      "title": "한화 건설부문, 이브이시스와 전기차 충전 인프라 강화 '맞손' - 뉴시스",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "뉴시스",
+      "publishedAt": "2026-12-30T05:24:52.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FeVkwbjNQNkxXNUNBYkdkTS1WT2JKLUxqWHpEYmZHeGphenNtQTdRcmxXT1h4bTFXMU8tWW8yT3lPYlpHS0oxQlJEOU9WTG1ZZTJJYWVDc1VIbEotcEZhYzNB?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화 건설부문, 이브이시스와 전기차 충전 인프라 강화 '맞손' 뉴시스",
+      "relevanceScore": 100,
+      "priority": "top",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화+건설부문",
+        "제목:한화+인프라"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2027-01-01T08:40:08.080Z"
     },
     {
       "title": "한화 건설부문·이브이시스, 천장형 전기차 충전 인프라 확대 맞손 - 서울타임즈뉴스",
@@ -22080,24 +22122,24 @@
     }
   ],
   "incremental": {
-    "reused": 402,
+    "reused": 405,
     "aiProcessed": 0,
-    "added": 0,
+    "added": 2,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 707,
+    "retained": 704,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2027-01-01T02:35:25.524Z",
+  "lastNewArticleAt": "2027-01-01T08:40:08.080Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
