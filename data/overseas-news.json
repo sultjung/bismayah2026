@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2027-01-01T14:34:44.097Z",
+  "generatedAt": "2027-01-01T15:33:22.569Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1707,
+  "count": 1712,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -79,8 +79,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 24,
-      "afterFilter": 22
+      "beforeFilter": 25,
+      "afterFilter": 23
     },
     {
       "query": "\"بسمايه\"",
@@ -149,8 +149,8 @@
       "query": "\"كهرباء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 9,
       "afterFilter": 9
     },
@@ -158,8 +158,8 @@
       "query": "\"ماء بسماية\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -191,15 +191,6 @@
       "afterFilter": 9
     },
     {
-      "query": "\"السوداني\" \"بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"هانوا\" \"العراق\"",
       "lookbackDays": 60,
       "ok": true,
@@ -207,6 +198,15 @@
       "rateLimits": 0,
       "beforeFilter": 5,
       "afterFilter": 3
+    },
+    {
+      "query": "\"السوداني\" \"بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"شركة هانوا\" \"العراق\"",
@@ -251,7 +251,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 10
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 12
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,15 +304,15 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 8
+      "beforeFilter": 16,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 3
     },
@@ -320,8 +320,8 @@
       "query": "\"العراق\" \"حل ازمة السكن\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
+      "retries": 0,
+      "rateLimits": 0,
       "beforeFilter": 10,
       "afterFilter": 3
     },
@@ -340,8 +340,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
-      "afterFilter": 9
+      "beforeFilter": 29,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -368,7 +368,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -377,7 +377,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 14
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -385,8 +385,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
-      "afterFilter": 4
+      "beforeFilter": 6,
+      "afterFilter": 3
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشاريع سكنية\"",
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
+      "beforeFilter": 11,
       "afterFilter": 5
     },
     {
@@ -449,7 +449,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 19,
-      "afterFilter": 5
+      "afterFilter": 4
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -458,7 +458,16 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 17
+      "afterFilter": 18
+    },
+    {
+      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 16
     },
     {
       "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
@@ -467,16 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 12
-    },
-    {
-      "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 21
+      "afterFilter": 20
     },
     {
       "query": "\"حيدر مكية\"",
@@ -602,7 +602,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 3
+      "afterFilter": 2
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مجلس النواب\"",
@@ -610,8 +610,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
-      "afterFilter": 2
+      "beforeFilter": 9,
+      "afterFilter": 3
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,8 +635,8 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 334,
-      "afterFilter": 30,
+      "beforeFilter": 333,
+      "afterFilter": 32,
       "details": [
         {
           "id": "alrabiaa",
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 12
+          "matchedCount": 14
         },
         {
           "id": "alawla",
@@ -986,12 +986,12 @@
             {
               "url": "https://www.shafaq.com/ar",
               "ok": true,
-              "count": 23
+              "count": 22
             }
           ],
-          "candidateCount": 23,
-          "parsedCount": 23,
-          "matchedCount": 6
+          "candidateCount": 22,
+          "parsedCount": 22,
+          "matchedCount": 5
         },
         {
           "id": "iraqinews",
@@ -1062,7 +1062,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 31,
-          "matchedCount": 2
+          "matchedCount": 3
         },
         {
           "id": "dijlah",
@@ -21907,6 +21907,65 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "لاول مرة عراقيا . . جامعة ديالى تحصل على النفاذ الكامل الى بوابة التعاون الرقمي العالمي",
+      "titleKo": "디알라 대학교, 디지털 협력 포털에 최초로 접근",
+      "summaryKo": "디알라 대학교가 이라크에서 최초로 디지털 협력 포털에 완전 접근 권한을 획득했다.\n이를 통해 대학교는 국내외 디지털 이니셔티브를 등록하고 발표할 수 있게 되었다.\n대학 측은 이번 성과가 디지털 전환과 국제 협력의 중요한 진전을 나타낸다고 밝혔다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2027-01-01T15:11:17.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334548",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة بعقوبة / نينا / حصلت جامعة ديالى ، لاول مرة عراقيا ، على النفاذ الكامل الى بوابة التعاون الرقمي العالمي بما يتيح لها تسجيل مبادراتها الرقمية المحلية والعالمية في البوابة الاممية والاعلان عنها ضمن اطار الميثاق الرقمي العالمي . وقال علي عبد الحسين مدير اعلام جامعة ديالى لمراسل الوكالة الوطنية العراقية للانباء / نينا / :\" ان الجامعة حققت انجازا نوعيا في مجال التحول الرقمي والتعاون الدولي ، الذي يمثل خطوة مهمة نحو تعزيز حضور الجامعات العراقية في الفضاء الرقمي الدولي، واتاحة الفرصة امامها لعرض مبادراتها ومشاريعها الرقمية، وتوسيع آفاق التعاون وتبادل الخبرات مع المؤسسات والجامعات والمنظمات الدولية\". ويعكس هذا التوجه أهمية الدور الذي تؤديه الجامعات العراقية في دعم اهداف التنمية المستدامة، وتعزيز الابتكار، وتوظيف التقنيات الرقمية في خدمة المجتمع، والاسهام في بناء مستقبل رقمي اكثر شمولاً واستدامة./انتهى",
+      "cleanText": "بعقوبة / نينا / حصلت جامعة ديالى ، لاول مرة عراقيا ، على النفاذ الكامل الى بوابة التعاون الرقمي العالمي بما يتيح لها تسجيل مبادراتها الرقمية المحلية والعالمية في البوابة الاممية والاعلان عنها ضمن اطار الميثاق الرقمي العالمي . وقال علي عبد الحسين مدير اعلام جامعة ديالى لمراسل الوكالة الوطنية العراقية للانباء / نينا / :\" ان الجامعة حققت انجازا نوعيا في مجال التحول الرقمي والتعاون الدولي ، الذي يمثل خطوة مهمة نحو تعزيز حضور الجامعات العراقية في الفضاء الرقمي الدولي، واتاحة الفرصة امامها لعرض مبادراتها ومشاريعها الرقمية، وتوسيع آفاق التعاون وتبادل الخبرات مع المؤسسات والجامعات والمنظمات الدولية\". ويعكس هذا التوجه أهمية الدور الذي تؤديه الجامعات العراقية في دعم اهداف التنمية المستدامة، وتعزيز الابتكار، وتوظيف التقنيات الرقمية في خدمة المجتمع، والاسهام في بناء مستقبل رقمي اكثر شمولاً واستدامة./انتهى",
+      "articleLead": "بعقوبة / نينا / حصلت جامعة ديالى ، لاول مرة عراقيا ، على النفاذ الكامل الى بوابة التعاون الرقمي العالمي بما يتيح لها تسجيل مبادراتها الرقمية المحلية والعالمية في البوابة الاممية والاعلان عنها ضمن اطار الميثاق الرقمي العالمي . وقال علي عبد الحسين مدير اعلام جامعة ديالى لمراسل الوكالة الوطنية العراقية للانباء / نينا / :\" ان الجامعة حققت انجازا نوعيا في مجال التحول الرقمي والتعاون الدولي ، الذي يمثل خطوة مهمة نحو تعزيز حضور الجامعات العراقية في الفضاء الرقمي الدولي، واتاحة الفرصة امامها لعرض مبادراتها ومشاريعها الرقمية، وتوسيع آفاق التعاون وتبادل الخبرات مع المؤسسات والجامعات والمنظمات الدولية\". ويعكس هذا التوجه أهمية الدور الذي تؤديه الجامعات العراقية في دعم اهداف التنمية المستدامة، وتعزيز الابتكار، وتوظيف التقنيات الرقمية في خدمة المجتمع، والاسهام في بناء مستقبل رقمي اكثر شمولاً واستدامة./ا",
+      "sourceContentLevel": "body",
+      "fullText": "بعقوبة / نينا / حصلت جامعة ديالى ، لاول مرة عراقيا ، على النفاذ الكامل الى بوابة التعاون الرقمي العالمي بما يتيح لها تسجيل مبادراتها الرقمية المحلية والعالمية في البوابة الاممية والاعلان عنها ضمن اطار الميثاق الرقمي العالمي . وقال علي عبد الحسين مدير اعلام جامعة ديالى لمراسل الوكالة الوطنية العراقية للانباء / نينا / :\" ان الجامعة حققت انجازا نوعيا في مجال التحول الرقمي والتعاون الدولي ، الذي يمثل خطوة مهمة نحو تعزيز حضور الجامعات العراقية في الفضاء الرقمي الدولي، واتاحة الفرصة امامها لعرض مبادراتها ومشاريعها الرقمية، وتوسيع آفاق التعاون وتبادل الخبرات مع المؤسسات والجامعات والمنظمات الدولية\". ويعكس هذا التوجه أهمية الدور الذي تؤديه الجامعات العراقية في دعم اهداف التنمية المستدامة، وتعزيز الابتكار، وتوظيف التقنيات الرقمية في خدمة المجتمع، والاسهام في بناء مستقبل رقمي اكثر شمولاً واستدامة./انتهى",
+      "originalTextLength": 804,
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발",
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "디알라 대학교가 디지털 협력 포털에 최초로 접근 권한을 획득함.",
+        "이로 인해 대학교는 디지털 이니셔티브를 등록하고 발표할 수 있게 됨.",
+        "이번 성과는 이라크 대학의 국제 디지털 공간에서의 존재감을 강화하는 중요한 단계로 평가됨.",
+        "대학 측은 디지털 전환과 국제 협력의 진전을 강조함.",
+        "이러한 접근은 지속 가능한 개발 목표 지원과 혁신 증진에 기여할 것으로 기대됨.",
+        "디지털 기술을 활용하여 사회에 기여하고, 더 포괄적이고 지속 가능한 디지털 미래를 구축하는 데 기여할 것임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2027-01-01, 디알라 대학교, 디지털 협력 포털 접근 권한 획득.",
+      "reportSubBullets": [
+        "디지털 이니셔티브 등록 및 발표 가능.",
+        "이라크 대학의 국제 디지털 존재감 강화."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "other",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2027-01-01T15:33:22.569Z",
+      "aiInputFingerprint": "ada0b72161b87c3108fceac43db446a95adfea2035f6040538eaa18ce3746a54",
+      "aiProcessedAt": "2027-01-01T15:33:22.569Z"
+    },
+    {
       "title": "ضبط 27 حاوية مخالفة لشروط وضوابط الاستيراد في منفذ ميناء أم قصر الأوسط",
       "titleKo": "우르미야 항구에서 수입 규정을 위반한 27개 컨테이너 압수",
       "summaryKo": "이라크 국경 통제 위원회는 우르미야 항구에서 수입 규정을 위반한 27개의 컨테이너를 압수했다고 밝혔다.\n이 컨테이너들은 법적으로 허용된 보관 기간을 초과하여 항구에 머물고 있었으며, 내용물에는 유통 기한이 지난 식품, 타이어, 전기 기기 등이 포함되어 있었다.\n압수된 물품은 법적 절차를 위해 우르미야 항구 세관 경찰서로 이송되었다.",
@@ -23258,8 +23317,13 @@
         "새해는 더 밝은 미래를 위한 기회로 삼아야 함.",
         "이라크의 안전과 안정, 국민의 이익을 최우선으로 하겠다고 다짐."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T14:43:08.297Z",
+      "readerBriefKo": [
+        "이바드 하리부시 이라크 국회의장은 2027년 새해를 맞아 이라크가 더 안전하고 안정적이며 번영하기를 기대한다고 밝혔다.",
+        "하리부시는 새해를 맞이하며 이라크의 국가 기초를 다지고 기관을 강화하기 위한 노력이 필요하다고 강조했다.",
+        "그는 2026년 동안 국회의원들과 모든 관계자들의 노력에 감사의 뜻을 전하며, 새해는 이라크의 미래를 밝히기 위한 기회라고 말했다.",
+        "하리부시는 이라크와 국민의 안전과 존엄을 지키기 위해 기도하며, 모든 이라크 국민에게 새해 인사를 전했다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026년 12월 31일, 이라크 의회, 2027년 더 안전하고 안정된 이라크 기대.",
@@ -28016,6 +28080,54 @@
       "aiInputFingerprint": "86650c38ed1630a1985fedf05d22051485354c870df3edd5db0d0a6dd2154235",
       "aiProcessedAt": "2026-12-28T07:37:51.903Z",
       "readerBriefAttemptVersion": "news-reader-v2"
+    },
+    {
+      "title": "الإعمار توضح ضوابط التقديم على الأراضي المخدومة: طلب واحد لكل أسرة » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+      "titleKo": "이라크, 서비스 제공 토지 신청 규정 발표",
+      "summaryKo": "이라크 건설부는 서비스 제공 토지에 대한 신청 규정을 발표했다.\n각 가구는 하나의 신청서만 제출할 수 있으며, 이는 신청 절차의 간소화를 목표로 하고 있다.",
+      "source": "وكالة الانباء العراقية (واع)",
+      "publishedAt": "2026-12-27T17:02:30.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EYTJoczdsUEtsLU1jb1laRXNpR1NrenJVNTFwNHcwSzlrWmhRc1EtbldReWl5ZVdqbW5rLVE5OVc0Nk9jT2FNQzBnczQ?oc=5",
+      "query": "\"العراق\" \"وحدات سكنية\"",
+      "category": "overseas",
+      "description": "الإعمار توضح ضوابط التقديم على الأراضي المخدومة: طلب واحد لكل أسرة » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
+      "relevanceScore": 50,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+건설/인프라/도시개발"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "서비스 제공 토지 신청 규정 발표",
+        "각 가구는 하나의 신청서만 제출 가능",
+        "신청 절차 간소화 목표"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026-12-27, 이라크 건설부, 서비스 제공 토지 신청 규정 발표.",
+      "reportSubBullets": [
+        "각 가구는 하나의 신청서만 제출 가능.",
+        "신청 절차 간소화 목표."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "bismayah",
+      "importanceScore": 50,
+      "importance_score": 50,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "watch",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2027-01-01T15:33:22.569Z",
+      "aiInputFingerprint": "4a0a95e5cc8a100977be1f9a70bb09f71be047e533a1efcccebf3ef6efe20553",
+      "aiProcessedAt": "2027-01-01T15:33:22.569Z"
     },
     {
       "title": "الزيدي يرأس اجتماعاً لمتابعة مبادرات وطن ومليون أرض زراعية والطاقة الشمسية وخطط زيادة إنتاج النفط والغاز",
@@ -48862,6 +48974,168 @@
       "readerBriefAttemptVersion": "news-reader-v2"
     },
     {
+      "title": "الداخلية: فرقة الرد السريع تباشر تنفيذ الخطة الأمنية والتنظيمية لتأمين الزيارة الرجبية",
+      "titleKo": "이라크 내무부, 라즈비 방문 안전 계획 시행 시작",
+      "summaryKo": "이라크 내무부는 금요일, 빠른 대응 부대가 바그다드에서 라즈비 방문을 위한 안전 및 조직 계획을 시행하기 시작했다고 발표했다.\n이 부대는 첫 번째 여단의 부대가 포함되어 있으며, 방문 기간 동안의 안전을 보장하기 위해 필요한 조치를 취하고 있다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2027-01-01T15:30:03.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293705",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد - واع أعلنت وزارة الداخلية، اليوم الجمعة، أن فرقة الرد السريع باشرت بتنفيذ الخطة الأمنية والتنظيمية لتأمين الزيارة الرجبية في بغداد. وذكر بيان للوزارة، تلقته وكالة الأنباء العراقية (واع)، أن \"قطعات اللواء الأول في قيادة فرقة الرد السريع باشرت بتنفيذ الخطة التنظيمية والتنسيقية الخاصة بالزيا...",
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "내무부, 빠른 대응 부대의 안전 계획 시행 발표",
+        "바그다드에서 라즈비 방문을 위한 조직 계획 시작",
+        "첫 번째 여단 부대 포함",
+        "방문 기간 동안 안전 보장 조치 취함"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2027-01-01, 이라크 내무부, 라즈비 방문 안전 계획 시행 시작.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2027-01-01T15:33:22.569Z",
+      "aiInputFingerprint": "7a66c413008e7f2e0dd185003b83bdea707ccb88b694f23295cfc0b8693a712d",
+      "aiProcessedAt": "2027-01-01T15:33:22.569Z"
+    },
+    {
+      "title": "الدفاع المدني يعزز استعداداته لتأمين مراسم زيارة الإمام موسى بن جعفر (ع)",
+      "titleKo": "이라크, 무사히 순례를 위한 방재 준비 강화",
+      "summaryKo": "이라크 방재청이 카드미야에서의 이맘 무사 빈 자파르 순례를 안전하게 진행하기 위해 준비를 강화하고 있다고 밝혔다.\n방재청은 이와 관련하여 구체적인 지침을 마련하고, 현장에 필요한 인력을 배치할 예정이다.",
+      "source": "Hath Alyaoum",
+      "publishedAt": "2027-01-01T15:07:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://hathalyoum.net/articles/4293702",
+      "query": "iraq-media-rss:hathalyoum",
+      "category": "overseas",
+      "description": "بغداد- واع أعلنت مديرية الدفاع المدني، اليوم الجمعة، تعزيز استعداداتها لتأمين مراسم زيارة استشهاد الإمام موسى بن جعفر (عليه السلام) في مدينة الكاظمية المقدسة. وذكر بيان للمديرية، تلقته وكالة الأنباء العراقية (واع)، أنه \"تنفيذاً لتوجيهات المدير العام للدفاع المدني، اللواء الحقوقي محسن كاظم علك، و...",
+      "relevanceScore": 45,
+      "priority": "normal",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "country": "Iraq",
+      "language": "ar",
+      "collection_method": "iraq-media-rss",
+      "sourceType": "iraq-media-rss",
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "fetch-failed",
+      "detailsKo": [
+        "방재청이 이맘 무사 빈 자파르 순례를 위한 안전 준비를 강화함.",
+        "카드미야에서의 순례 행사에 대한 특별 지침을 마련함.",
+        "현장에 필요한 인력을 배치할 계획임.",
+        "방재청의 지침은 안전한 순례를 보장하기 위한 것임.",
+        "이 조치는 방재청장 모신 카짐 알크의 지시에 따른 것임."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2027-01-01, 이라크 방재청, 이맘 무사 빈 자파르 순례 안전 준비 강화.",
+      "reportSubBullets": [
+        "방재청이 특별 지침을 마련함.",
+        "현장 인력 배치 계획 포함."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "security",
+      "importanceScore": 60,
+      "importance_score": 60,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2027-01-01T15:33:22.569Z",
+      "aiInputFingerprint": "31797b73ec6fd0efbaa67eacf9d7239d4bc4c6415d46c669384e563c45e07a0e",
+      "aiProcessedAt": "2027-01-01T15:33:22.569Z"
+    },
+    {
+      "title": "محافظ الديوانية يعلن ايقاف اجراءات التحاسب الضريبي مع اصحاب المولدات حتى اشعار آخر",
+      "titleKo": "디와니야 주지사, 발전기 소유자에 대한 세금 징수 중단 발표",
+      "summaryKo": "디와니야 주지사인 아바스 잘라미가 발전기 소유자에 대한 세금 징수를 중단한다고 발표했다.\n그는 시민들에게 전기를 공급할 것을 요구하며, 이를 위반할 경우 법적 조치를 취할 것이라고 경고했다.\n또한, 석유 제품 회사의 이사장이 발전기 소유자에게 정해진 양의 경유를 공급하도록 지시했다고 전했다.\n발전기 소유자들은 높은 세금 징수로 인해 전면적인 운영 중단을 선언한 바 있다.",
+      "source": "National Iraq News Agency",
+      "publishedAt": "2027-01-01T14:57:08.000Z",
+      "publishedDateSource": "publisher",
+      "url": "https://ninanews.com/website/News/Details?Key=1334543",
+      "query": "iraq-media-site:nina",
+      "category": "overseas",
+      "description": "عامة الديوانية / نينا / اعلن محافظ الديوانية عباس الزاملي ايقاف إجراءات التحاسب الضريبي لأصحاب المولدات الأهلية إلى إشعار آخر، مع دعوة الى الالتزام بتجهيز المواطنين بالتيار الكهربائي، محذرًا المخالفين من اتخاذ الاجراءات القانونية بحقهم. وقال الزاملي للوكالة الوطنية العراقية للانباء/ نينا ان\" مدير عام شركة المنتجات النفطية أوعز إلى فروع الشركة بتجهيز أصحاب المولدات الأهلية بحصصهم المقررة من مادة \"الكاز\". يشار الى ان اصحاب المولدات الاهلية قاموا باضراب عن التشغيل في عموم المحافظة ، بسبب التحاسب الضريبي العالي \"./انتهى",
+      "cleanText": "الديوانية / نينا / اعلن محافظ الديوانية عباس الزاملي ايقاف إجراءات التحاسب الضريبي لأصحاب المولدات الأهلية إلى إشعار آخر، مع دعوة الى الالتزام بتجهيز المواطنين بالتيار الكهربائي، محذرًا المخالفين من اتخاذ الاجراءات القانونية بحقهم. وقال الزاملي للوكالة الوطنية العراقية للانباء/ نينا ان\" مدير عام شركة المنتجات النفطية أوعز إلى فروع الشركة بتجهيز أصحاب المولدات الأهلية بحصصهم المقررة من مادة \"الكاز\". يشار الى ان اصحاب المولدات الاهلية قاموا باضراب عن التشغيل في عموم المحافظة ، بسبب التحاسب الضريبي العالي \"./انتهى",
+      "articleLead": "الديوانية / نينا / اعلن محافظ الديوانية عباس الزاملي ايقاف إجراءات التحاسب الضريبي لأصحاب المولدات الأهلية إلى إشعار آخر، مع دعوة الى الالتزام بتجهيز المواطنين بالتيار الكهربائي، محذرًا المخالفين من اتخاذ الاجراءات القانونية بحقهم. وقال الزاملي للوكالة الوطنية العراقية للانباء/ نينا ان\" مدير عام شركة المنتجات النفطية أوعز إلى فروع الشركة بتجهيز أصحاب المولدات الأهلية بحصصهم المقررة من مادة \"الكاز\". يشار الى ان اصحاب المولدات الاهلية قاموا باضراب عن التشغيل في عموم المحافظة ، بسبب التحاسب الضريبي العالي \"./انتهى",
+      "sourceContentLevel": "body",
+      "fullText": "الديوانية / نينا / اعلن محافظ الديوانية عباس الزاملي ايقاف إجراءات التحاسب الضريبي لأصحاب المولدات الأهلية إلى إشعار آخر، مع دعوة الى الالتزام بتجهيز المواطنين بالتيار الكهربائي، محذرًا المخالفين من اتخاذ الاجراءات القانونية بحقهم. وقال الزاملي للوكالة الوطنية العراقية للانباء/ نينا ان\" مدير عام شركة المنتجات النفطية أوعز إلى فروع الشركة بتجهيز أصحاب المولدات الأهلية بحصصهم المقررة من مادة \"الكاز\". يشار الى ان اصحاب المولدات الاهلية قاموا باضراب عن التشغيل في عموم المحافظة ، بسبب التحاسب الضريبي العالي \"./انتهى",
+      "originalTextLength": 516,
+      "relevanceScore": 45,
+      "priority": "high",
+      "matchedRules": [
+        "이라크+계약/수주/프로젝트 발주"
+      ],
+      "excludedRules": [],
+      "language": "ar",
+      "country": "Iraq",
+      "collection_method": "iraq-media-direct",
+      "sourceType": "iraq-media-direct",
+      "detailsKo": [
+        "디와니야 주지사, 발전기 소유자에 대한 세금 징수 중단 발표.",
+        "시민들에게 전기 공급을 요구하며 위반 시 법적 조치 경고.",
+        "석유 제품 회사 이사장이 발전기 소유자에게 경유 공급 지시.",
+        "발전기 소유자들, 높은 세금 징수로 운영 중단 선언.",
+        "세금 징수 중단은 추후 공지 시까지 지속될 예정.",
+        "디와니야 지역 내 발전기 운영 상황 변화 예상."
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2027-01-01, 디와니야 주지사, 발전기 소유자에 대한 세금 징수 중단 결정.",
+      "reportSubBullets": [
+        "시민들에게 전기 공급 요구 및 법적 조치 경고.",
+        "석유 제품 회사 이사장이 경유 공급 지시."
+      ],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "none",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2027-01-01T15:33:22.569Z",
+      "aiInputFingerprint": "08ed5ad0171519e0f8fff1a180e5618c065c3689900799a733f1c824ef5ca68c",
+      "aiProcessedAt": "2027-01-01T15:33:22.569Z"
+    },
+    {
       "title": "قيادة عمليات بغداد تعلن استكمال الاستعدادات للزيارة الرجبية",
       "titleKo": "바그다드, 카드미야 방문객 맞이 준비 완료",
       "summaryKo": "바그다드 작전 사령부가 오늘 카르미야를 방문하는 방문객을 맞이하기 위한 모든 준비가 완료되었다고 발표했다.\n이들은 20개의 통제소를 개설하고 12개의 이동 지점을 설정했으며, 59개의 경로를 확보하여 방문객의 안전한 이동을 보장하고 있다.\n또한, 3개의 철도 경로를 확보하여 방문객의 원활한 이동을 지원하고, 8436개의 서비스 대열이 수도 전역에 분포되어 있다고 전했다.",
@@ -49643,8 +49917,12 @@
         "위원회, 지역 프로젝트 평가 및 해결책 제시 예정.",
         "보고서 제출을 통해 청소년 및 스포츠 활성화 기여 계획."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T14:43:08.297Z",
+      "readerBriefKo": [
+        "바그다드에서 청소년 및 스포츠 장관인 사파 알카나니가 카심 스포츠 클럽의 행정 위원회와 만나 클럽 지원 방안을 논의했다.",
+        "알카나니는 바빌 주와 카심 시의 중요성과 희생에 대한 자부심을 표명했다.",
+        "그는 부처 소속 프로젝트를 평가하기 위해 현장 조사 위원회를 구성할 것을 지시했으며, 이 위원회는 해결책과 개선 방안을 포함한 보고서를 제출할 예정이다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T15:33:22.569Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-31, 이라크 청소년 및 스포츠 장관, 카심 스포츠 클럽 지원 방안 논의.",
@@ -83372,24 +83650,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 190,
-    "aiProcessed": 2,
-    "added": 2,
+    "reused": 193,
+    "aiProcessed": 5,
+    "added": 5,
     "changed": 0,
-    "excluded": 4,
+    "excluded": 3,
     "failed": 0,
-    "retained": 1515,
+    "retained": 1514,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2027-01-01T14:34:44.097Z",
+  "lastNewArticleAt": "2027-01-01T15:33:22.569Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 5,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }

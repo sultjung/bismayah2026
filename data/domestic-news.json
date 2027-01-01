@@ -1,13 +1,13 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2027-01-01T14:34:44.097Z",
+  "generatedAt": "2027-01-01T15:33:22.569Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
   "translatedBy": "openai",
   "domesticMinScore": 15,
-  "count": 1115,
+  "count": 1116,
   "queries": [
     "비스마야",
     "\"한화\" \"이라크\"",
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 8,
+      "beforeFilter": 6,
       "afterFilter": 2
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 94,
-      "afterFilter": 81
+      "beforeFilter": 93,
+      "afterFilter": 80
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 33,
+      "beforeFilter": 32,
       "afterFilter": 0
     },
     {
@@ -244,8 +244,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 53,
-      "afterFilter": 52
+      "beforeFilter": 51,
+      "afterFilter": 50
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -253,17 +253,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 72,
-      "afterFilter": 62
-    },
-    {
-      "query": "\"이라크\" \"투자\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 57,
-      "afterFilter": 46
+      "beforeFilter": 73,
+      "afterFilter": 63
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -271,8 +262,17 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 27
+      "beforeFilter": 27,
+      "afterFilter": 26
+    },
+    {
+      "query": "\"이라크\" \"투자\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 58,
+      "afterFilter": 47
     },
     {
       "query": "\"이라크\" \"신도시\"",
@@ -13915,6 +13915,26 @@
       "publishedDateSource": "rss"
     },
     {
+      "title": "한화건설 ‘도마 포레나해모로’ 인기리 분양 중 - 일요시사",
+      "titleKo": "",
+      "summaryKo": "",
+      "source": "일요시사",
+      "publishedAt": "2026-12-31T22:32:02.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGw3UFBYd2hSSDEzRy1Sa1B2dlNCTUFMTFBhZ0c3RUpsUGh2Y2pxN3gzdFpZejdyYkptVFhnOW0tVVZuX242RFBQenJlUlF4b1FwQkR4eTNtNGd3TnNtSW1EWXI0QTNoOW5xcjVvd01TRGFyenJrOWxQYUtrVzljNEZMUENSTHU2dlJJ?oc=5",
+      "query": "\"한화\" \"건설\"",
+      "category": "domestic",
+      "description": "한화건설 ‘도마 포레나해모로’ 인기리 분양 중 일요시사",
+      "relevanceScore": 70,
+      "priority": "high",
+      "matchedRules": [
+        "제목:한화+건설",
+        "제목:한화건설"
+      ],
+      "excludedRules": [],
+      "firstSeenAt": "2027-01-01T15:33:22.569Z"
+    },
+    {
       "title": "한화건설 ‘포레나 제주에듀시티’ 분양 중 - 일요시사",
       "titleKo": "",
       "summaryKo": "",
@@ -22198,7 +22218,7 @@
     }
   ],
   "incremental": {
-    "reused": 400,
+    "reused": 401,
     "aiProcessed": 0,
     "added": 1,
     "changed": 0,
@@ -22209,13 +22229,13 @@
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2027-01-01T14:34:44.097Z",
+  "lastNewArticleAt": "2027-01-01T15:33:22.569Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
