@@ -1,7 +1,7 @@
 {
   "category": "domestic",
   "label": "국내 언론사",
-  "generatedAt": "2027-01-01T04:38:57.788Z",
+  "generatedAt": "2027-01-01T05:38:05.284Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss",
   "maxTotal": 250,
@@ -91,7 +91,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 30,
+      "beforeFilter": 23,
       "afterFilter": 2
     },
     {
@@ -145,8 +145,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 31,
-      "afterFilter": 20
+      "beforeFilter": 32,
+      "afterFilter": 22
     },
     {
       "query": "\"이라크\" \"건설\"",
@@ -199,8 +199,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 94,
-      "afterFilter": 81
+      "beforeFilter": 93,
+      "afterFilter": 80
     },
     {
       "query": "\"한화\" \"인프라\"",
@@ -217,7 +217,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 35,
+      "beforeFilter": 34,
       "afterFilter": 0
     },
     {
@@ -262,8 +262,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 64,
-      "afterFilter": 46
+      "beforeFilter": 65,
+      "afterFilter": 48
     },
     {
       "query": "\"이라크\" \"주택\"",
@@ -275,15 +275,6 @@
       "afterFilter": 28
     },
     {
-      "query": "\"이라크\" \"신도시\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 9,
-      "afterFilter": 9
-    },
-    {
       "query": "\"한화\" \"건설\"",
       "lookbackDays": 60,
       "ok": true,
@@ -291,6 +282,15 @@
       "rateLimits": 0,
       "beforeFilter": 100,
       "afterFilter": 100
+    },
+    {
+      "query": "\"이라크\" \"신도시\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 9,
+      "afterFilter": 9
     },
     {
       "query": "\"한화 건설부문\"",
@@ -308,7 +308,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 100,
-      "afterFilter": 94
+      "afterFilter": 96
     },
     {
       "query": "\"한화\" \"플랜트\"",
@@ -22080,13 +22080,13 @@
     }
   ],
   "incremental": {
-    "reused": 403,
+    "reused": 406,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 0,
     "failed": 0,
-    "retained": 706,
+    "retained": 703,
     "pending": 0,
     "deferred": 0
   },
@@ -22097,7 +22097,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 1,
     "sourceFailed": 0
   }
 }
