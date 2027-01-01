@@ -1,13 +1,13 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2027-01-01T05:38:05.284Z",
+  "generatedAt": "2027-01-01T06:40:20.470Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
   "translatedBy": "openai",
   "overseasMinScore": 40,
-  "count": 1691,
+  "count": 1692,
   "queries": [
     "\"بسماية\"",
     "\"بسمايه\"",
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 6,
+      "beforeFilter": 5,
       "afterFilter": 3
     },
     {
@@ -218,7 +218,7 @@
       "afterFilter": 3
     },
     {
-      "query": "\"Hanwha\" \"Iraq\"",
+      "query": "\"Hanwha\" \"Bismayah\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
@@ -227,11 +227,11 @@
       "afterFilter": 0
     },
     {
-      "query": "\"Hanwha\" \"Bismayah\"",
+      "query": "\"Hanwha\" \"Iraq\"",
       "lookbackDays": 60,
       "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
+      "retries": 1,
+      "rateLimits": 1,
       "beforeFilter": 0,
       "afterFilter": 0
     },
@@ -250,8 +250,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 11
+      "beforeFilter": 18,
+      "afterFilter": 10
     },
     {
       "query": "\"العراق\" \"مشروع سكني\"",
@@ -277,7 +277,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
+      "beforeFilter": 27,
       "afterFilter": 10
     },
     {
@@ -331,7 +331,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 7,
+      "beforeFilter": 8,
       "afterFilter": 5
     },
     {
@@ -367,8 +367,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 28,
-      "afterFilter": 15
+      "beforeFilter": 27,
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"وزارة الاعمار والاسكان\"",
@@ -376,8 +376,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 27,
-      "afterFilter": 14
+      "beforeFilter": 28,
+      "afterFilter": 15
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"مشروع سكني\"",
@@ -434,22 +434,22 @@
       "afterFilter": 1
     },
     {
-      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 1
-    },
-    {
       "query": "\"العراق\" \"عقد\" \"سكني\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 2
+      "beforeFilter": 18,
+      "afterFilter": 4
+    },
+    {
+      "query": "\"العراق\" \"احالة مشروع\" \"سكني\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 2,
+      "afterFilter": 1
     },
     {
       "query": "\"العراق\" \"استثمار\" \"سكني\"",
@@ -470,6 +470,15 @@
       "afterFilter": 16
     },
     {
+      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 0,
+      "rateLimits": 0,
+      "beforeFilter": 30,
+      "afterFilter": 13
+    },
+    {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
@@ -479,22 +488,13 @@
       "afterFilter": 15
     },
     {
-      "query": "\"العراق\" \"بنى تحتية\" \"مشروع\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 1,
-      "rateLimits": 1,
-      "beforeFilter": 30,
-      "afterFilter": 12
-    },
-    {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
       "lookbackDays": 60,
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 16
+      "afterFilter": 17
     },
     {
       "query": "\"Iraq\" \"housing project\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 21
     },
     {
       "query": "\"حيدر مكية\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 351,
+      "beforeFilter": 346,
       "afterFilter": 31,
       "details": [
         {
@@ -1061,7 +1061,7 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 45,
+          "parsedCount": 40,
           "matchedCount": 1
         },
         {
@@ -20523,6 +20523,51 @@
       "firstSeenAt": "2026-12-15T14:58:51.465Z",
       "aiInputFingerprint": "485b917f47e288dc71c8bf89610e98c359c045a1f6238e4e428daf5fa983a07a",
       "aiProcessedAt": "2026-12-15T14:58:51.465Z"
+    },
+    {
+      "title": "الهيئة الوطنية للاستثمار والصناعة تتفقان على برنامج موحد للنهوض بالصناعة العراقية في 2027 - Alsumaria",
+      "titleKo": "이라크 국가투자위원회와 산업부, 2027년 산업 발전을 위한 통합 프로그램 합의",
+      "summaryKo": "이라크 국가투자위원회와 산업부가 2027년까지 이라크 산업 발전을 위한 통합 프로그램에 합의했다.\n이번 협약은 이라크 산업의 경쟁력을 높이고, 경제 성장을 촉진하기 위한 목적을 가지고 있다.",
+      "source": "Alsumaria",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "publishedDateSource": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNdVJxZHF6VkVicG1FNnJXcndJeHd0MUYtd3BmamhmcHZhYk5la295MndIZHpYeEpURDdXVXpUV0lfaVIzd0tNR3NVVU9WdGVJSGFSOUxnNUMyQkoyakFWYmg2RnJYZS1BVWJKYk5tZ2dPTm0zNGx4WV92bjdsY1NiZS1TSl9LVXhEb1pmcWwzdWhFQjJlVk1ia000ajdvSWlqWW1xUmhlOVdxQmNGeWFUTjlBZjZKcGdYdWV0SEpLTnpoLTctdkE2TmRQa0VPcmNGMG1xZkIwblFQaWlvcVlPY2dYZU5MMFlVSUpUckJXQ0tPOWtSRHAwUUI5ekJManZ6NDQ2U1k4QWVtRHZTRXZyakdhNUhjWnFkdFBfaXRudTlUSV9wQlZGZnhhYW44ZE1BM1BWN0xtVmx5V0ZDZHVIQm5vaGlrZC13X3prZTRDVTJGZkxzRGFNWDMxM1RUT1ZxYjJGVzRxMUZqRzQ5dDR2TE5GMmJMUTE4RHNNajVoYkZtQVVWcHp2d2YzQkotSjQ5MEM0NnlQajdXdzVnR1EzS0oyUXpMVHNHemF1SFhrSmhkRmdVcVF0THlGa3NHOXZQQjBaMlpsM1p0cEVGMXN6OUdhTEZocUQzeVRDNExsaXJqak9hTGFJV2hFY1NmZ0lUQU1KX1gwd1N4MDdibzFEMU5jdkxheXppbFhTRV9ZRVdBMWpvemQ5X2FhcmdaeDZnM25CSm9CZXlMcXM4UEVzYnlhaTBxSFdjb1ZVVGNRQk1SRW4xS2c4OGpSaHo?oc=5",
+      "query": "\"رئيس الهيئة الوطنية للاستثمار\"",
+      "category": "overseas",
+      "description": "الهيئة الوطنية للاستثمار والصناعة تتفقان على برنامج موحد للنهوض بالصناعة العراقية في 2027 Alsumaria",
+      "relevanceScore": 60,
+      "priority": "high",
+      "matchedRules": [
+        "NIC/투자위원회+주택/투자"
+      ],
+      "excludedRules": [],
+      "sourceContentLevel": "snippet",
+      "bodyFetchStatus": "unresolved-google-link",
+      "detailsKo": [
+        "이라크 국가투자위원회와 산업부의 협약 체결",
+        "2027년까지 이라크 산업 발전을 위한 프로그램 추진",
+        "산업 경쟁력 향상 및 경제 성장 촉진 목표"
+      ],
+      "readerBriefKo": [],
+      "readerBriefAttemptAt": "2027-01-01T06:40:20.470Z",
+      "readerBriefAttemptVersion": "news-reader-v2",
+      "readerBriefVersion": "news-reader-v2",
+      "reportBullet": "2026년 12월 15일, 이라크 국가투자위원회와 산업부, 2027년 산업 발전 프로그램 합의.",
+      "reportSubBullets": [],
+      "reportImplication": "",
+      "politicalActors": [],
+      "weeklySignal": "",
+      "possibleImpact": "",
+      "reportCategory": "economy",
+      "importanceScore": 70,
+      "importance_score": 70,
+      "bismayahRelevance": "none",
+      "constructionImpact": "low",
+      "reportUsefulness": "include",
+      "aiSummaryVersion": "source-facts-complete-v4",
+      "firstSeenAt": "2027-01-01T06:40:20.470Z",
+      "aiInputFingerprint": "74bc5be4205ca15e863af4be8bb181a7189a9aa18695dd50b028291cc9b70705",
+      "aiProcessedAt": "2027-01-01T06:40:20.470Z"
     },
     {
       "title": "وزارة الدفاع والهيئة الوطنية للاستثمار تضعان آليات مشتركة للمضي بمشاريع المطور العقاري",
@@ -50800,8 +50845,13 @@
         "보안 작업의 효율성 향상 목표.",
         "정부 프로그램 우선 사항과의 일치 강조."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-30T23:47:32.388Z",
+      "readerBriefKo": [
+        "국가안보보좌관 카심 하산 알아부디와 국가작전센터 소장 라자크 후세인 알야쿠비가 정보 교환 메커니즘 개발의 중요성을 강조했다.",
+        "두 사람은 오늘 사무실에서 만나 공동 작업을 발전시키고 기관 간의 조정을 강화하는 방안을 논의했다.",
+        "이들은 보안 관련 업무의 성과를 높이기 위해 지속적인 소통과 조정의 필요성을 재확인했다.",
+        "또한, 이러한 노력이 임무 수행의 준비성과 효율성을 높이고 정부 프로그램의 우선 사항에 부합한다고 밝혔다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T06:40:20.470Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-30, 이라크 국가안보 고문, 정보 교환 협력 중요성 강조.",
@@ -50857,8 +50907,14 @@
         "서비스 제공팀과의 협조 강화를 지시했다.",
         "안전 계획의 원활한 실행을 위한 조치를 논의했다."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-30T23:47:32.388Z",
+      "readerBriefKo": [
+        "이날 이라크 내무부 장관 야세르 말키가 카드미야에서 안전 부대를 점검했다.",
+        "그는 성전환 기념일을 맞아 카드미야로 향하는 인파의 원활한 교통 흐름을 유지할 것을 지시했다.",
+        "내무부는 장관이 현장 점검을 통해 도시와 주변 지역에 배치된 부대의 상황을 확인했다고 밝혔다.",
+        "또한, 장관은 이 행사에 대한 계획의 실행을 모니터링하기 위해 안전 회의를 개최했다.",
+        "그는 서비스 대행사와의 협력을 강화하여 방문객들에게 최상의 편안함과 돌봄을 제공할 것을 강조했다."
+      ],
+      "readerBriefAttemptAt": "2027-01-01T06:40:20.470Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-30, 이라크 내무부, 카르미야에서 안전 계획 점검.",
@@ -82386,24 +82442,24 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 195,
+    "reused": 198,
     "aiProcessed": 1,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "excluded": 5,
     "failed": 0,
-    "retained": 1496,
+    "retained": 1493,
     "pending": 0,
     "deferred": 0
   },
   "pendingArticles": [],
-  "lastNewArticleAt": "2027-01-01T04:38:57.788Z",
+  "lastNewArticleAt": "2027-01-01T06:40:20.470Z",
   "collectionStatus": "ok",
   "apiError": "",
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 1,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
