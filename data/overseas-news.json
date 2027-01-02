@@ -1,7 +1,7 @@
 {
   "category": "overseas",
   "label": "이라크 언론사",
-  "generatedAt": "2027-01-02T01:12:34.984Z",
+  "generatedAt": "2027-01-02T01:39:31.781Z",
   "lookbackDays": 60,
   "sourceType": "google-news-rss+iraq-media-sites",
   "maxTotal": 250,
@@ -107,7 +107,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 6
+      "afterFilter": 5
     },
     {
       "query": "\"مدينة بسماية الجديدة\"",
@@ -124,17 +124,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 12,
-      "afterFilter": 9
-    },
-    {
-      "query": "\"شقق بسماية\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 2,
-      "afterFilter": 2
+      "beforeFilter": 13,
+      "afterFilter": 10
     },
     {
       "query": "\"خدمات بسماية\"",
@@ -144,6 +135,15 @@
       "rateLimits": 0,
       "beforeFilter": 0,
       "afterFilter": 0
+    },
+    {
+      "query": "\"شقق بسماية\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 2,
+      "afterFilter": 2
     },
     {
       "query": "\"كهرباء بسماية\"",
@@ -170,7 +170,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 9
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"بسماية\"",
@@ -178,8 +178,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 10
+      "beforeFilter": 10,
+      "afterFilter": 9
     },
     {
       "query": "\"بغداد\" \"بسماية\"",
@@ -187,8 +187,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 11,
-      "afterFilter": 10
+      "beforeFilter": 12,
+      "afterFilter": 11
     },
     {
       "query": "\"السوداني\" \"بسماية\"",
@@ -205,7 +205,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 5,
+      "beforeFilter": 6,
       "afterFilter": 3
     },
     {
@@ -250,7 +250,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 16,
+      "beforeFilter": 17,
       "afterFilter": 11
     },
     {
@@ -260,7 +260,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 24,
-      "afterFilter": 12
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"مجمع سكني\"",
@@ -287,7 +287,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 20
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"أزمة السكن\"",
@@ -304,8 +304,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 17,
-      "afterFilter": 8
+      "beforeFilter": 16,
+      "afterFilter": 7
     },
     {
       "query": "\"العراق\" \"حل أزمة السكن\"",
@@ -341,7 +341,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 27,
-      "afterFilter": 8
+      "afterFilter": 9
     },
     {
       "query": "\"العراق\" \"توزيع الأراضي\"",
@@ -358,8 +358,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 19,
-      "afterFilter": 12
+      "beforeFilter": 18,
+      "afterFilter": 11
     },
     {
       "query": "\"العراق\" \"وزارة الإعمار والإسكان\"",
@@ -376,7 +376,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 26,
+      "beforeFilter": 27,
       "afterFilter": 14
     },
     {
@@ -394,7 +394,7 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 10,
+      "beforeFilter": 11,
       "afterFilter": 5
     },
     {
@@ -421,8 +421,8 @@
       "ok": true,
       "retries": 0,
       "rateLimits": 0,
-      "beforeFilter": 20,
-      "afterFilter": 12
+      "beforeFilter": 10,
+      "afterFilter": 8
     },
     {
       "query": "\"العراق\" \"إحالة مشروع\" \"سكني\"",
@@ -458,7 +458,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 18
+      "afterFilter": 19
     },
     {
       "query": "\"العراق\" \"البنى التحتية\" \"مشروع\"",
@@ -476,7 +476,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 14
+      "afterFilter": 13
     },
     {
       "query": "\"العراق\" \"إعمار\" \"مشروع\"",
@@ -485,7 +485,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 13
+      "afterFilter": 14
     },
     {
       "query": "\"العراق\" \"اعمار\" \"مشروع\"",
@@ -557,7 +557,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 30,
-      "afterFilter": 23
+      "afterFilter": 22
     },
     {
       "query": "\"حيدر مكية\"",
@@ -569,15 +569,6 @@
       "afterFilter": 0
     },
     {
-      "query": "\"حيدر مكيه\"",
-      "lookbackDays": 60,
-      "ok": true,
-      "retries": 0,
-      "rateLimits": 0,
-      "beforeFilter": 0,
-      "afterFilter": 0
-    },
-    {
       "query": "\"هيئة الاستثمار\" \"البرلمان\"",
       "lookbackDays": 60,
       "ok": true,
@@ -585,6 +576,15 @@
       "rateLimits": 0,
       "beforeFilter": 11,
       "afterFilter": 1
+    },
+    {
+      "query": "\"حيدر مكيه\"",
+      "lookbackDays": 60,
+      "ok": true,
+      "retries": 1,
+      "rateLimits": 1,
+      "beforeFilter": 0,
+      "afterFilter": 0
     },
     {
       "query": "\"الهيئة الوطنية للاستثمار\" \"البرلمان\"",
@@ -611,7 +611,7 @@
       "retries": 0,
       "rateLimits": 0,
       "beforeFilter": 10,
-      "afterFilter": 2
+      "afterFilter": 3
     },
     {
       "query": "\"هيئة الاستثمار\" \"استجواب\"",
@@ -635,7 +635,7 @@
       "source": "iraq-media-sites",
       "ok": true,
       "sourceCount": 14,
-      "beforeFilter": 329,
+      "beforeFilter": 330,
       "afterFilter": 15,
       "details": [
         {
@@ -854,7 +854,7 @@
           ],
           "candidateCount": 45,
           "parsedCount": 45,
-          "matchedCount": 3
+          "matchedCount": 2
         },
         {
           "id": "alawla",
@@ -1061,8 +1061,8 @@
             }
           ],
           "candidateCount": 45,
-          "parsedCount": 30,
-          "matchedCount": 0
+          "parsedCount": 31,
+          "matchedCount": 1
         },
         {
           "id": "dijlah",
@@ -24421,8 +24421,12 @@
         "새 관리자는 교통 및 통신 프로젝트 회사 소속.",
         "새 관리자는 공항 및 항공 내비게이션 관리 회사로 전임."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T08:39:54.822Z",
+      "readerBriefKo": [
+        "이란의 교통부 장관인 와흐브 살만 모하메드 알하스니가 바그다드 국제공항의 관리자를 해임하고 새로운 관리자를 임명하는 명령을 내렸다.",
+        "2026년 12월 30일자로 발행된 문서에 따르면, 하리스 마스나 타하가 바그다드 국제공항 관리직에서 해임되고, 그의 요청에 따라 원래 소속인 이라크 항공사로 복귀하게 된다.",
+        "문서에는 또한 하마자 압둘 카림 나짐이 교통 프로젝트 실행 회사에서 바그다드 국제공항 관리 회사로 전근되어 새로운 관리직을 맡게 된다는 내용이 포함되어 있다."
+      ],
+      "readerBriefAttemptAt": "2027-01-02T01:39:31.781Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026년 12월 30일, 이라크 교통부, 바그다드 국제공항 관리자 해임 및 교체 결정.",
@@ -51829,8 +51833,12 @@
         "이번 재산 공개는 2027년을 위한 것이다.",
         "재산 신고서는 행정부, 입법부, 사법부의 고위 공직자들에게 의무화되어 있다."
       ],
-      "readerBriefKo": [],
-      "readerBriefAttemptAt": "2026-12-31T07:36:55.058Z",
+      "readerBriefKo": [
+        "2026년 12월 31일, 이라크의 연방 부패 방지 위원회가 알리 자이디 총리, 하이빗 할부시 국회의장, 파이크 지단 대법원장 등 고위 공직자들이 2027년 재산 신고서를 제출했다고 발표했다.",
+        "이번 재산 신고는 새해를 맞아 처음으로 이루어진 것으로, 해당 공직자들은 법에 따라 재산을 공개해야 한다.",
+        "부패 방지 위원회는 이들 외에도 법에 명시된 다른 공직자들도 재산 신고를 해야 한다고 강조했다."
+      ],
+      "readerBriefAttemptAt": "2027-01-02T01:39:31.781Z",
       "readerBriefAttemptVersion": "news-reader-v2",
       "readerBriefVersion": "news-reader-v2",
       "reportBullet": "2026-12-31, 이라크 연방 부패 방지 위원회, 고위 공직자 재산 신고서 제출 발표.",
@@ -84281,13 +84289,13 @@
   ],
   "importantSummaryRule": "importanceScore >= 71 => summaryKo has at least 5 Korean lines",
   "incremental": {
-    "reused": 182,
+    "reused": 183,
     "aiProcessed": 0,
     "added": 0,
     "changed": 0,
     "excluded": 4,
     "failed": 0,
-    "retained": 1540,
+    "retained": 1539,
     "pending": 0,
     "deferred": 0
   },
@@ -84298,7 +84306,7 @@
   "sourceHealth": {
     "rssFailed": 0,
     "rssRateLimited": 0,
-    "rssRecovered": 0,
+    "rssRecovered": 2,
     "sourceFailed": 0
   }
 }
